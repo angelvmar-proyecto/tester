@@ -606,6 +606,7 @@ function setupEvents(){
       el.profilesGrid.querySelectorAll('.category-tag').forEach(t => t.classList.toggle('active', t.dataset.profile === state.activeProfile));
       renderCategories();
       renderPhrases();
+      closeAccordions(); // Cierra el menú de perfiles
       haptic();
     });
   }
@@ -618,6 +619,7 @@ function setupEvents(){
     if (el.profilesGrid) el.profilesGrid.querySelectorAll('.category-tag').forEach(t => t.classList.remove('active'));
     renderCategories();
     renderPhrases();
+    closeAccordions(); // Cierra el menú de categorías
     haptic();
   });
 
@@ -824,7 +826,31 @@ function setupEvents(){
     return "(Error de traducción)";
   }
 
+
+  async function liveSpeak(text, langCode) {
+    if (!text) return;
+    try {
+      if (hasCap && Plugins.TextToSpeech) {
+        await Plugins.TextToSpeech.speak({ text, lang: langCode, rate: 0.9, category: 'playback' });
+        return;
+      }
+    } catch(e) { console.warn('Native TTS failed', e); }
+    
+    if ('speechSynthesis' in window) {
+      return new Promise((resolve) => {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = langCode;
+        u.rate = 0.9;
+        u.onend = resolve;
+        u.onerror = resolve;
+        window.speechSynthesis.speak(u);
+      });
+    }
+  }
+
   function startListening(mode) {
+
     if (isLiveBusy) return; // Evitar toques dobles mientras trabaja
 
     const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -868,28 +894,12 @@ function setupEvents(){
       statusEl.textContent = '🔊 Reproduciendo...';
       statusEl.style.color = '#059669';
       
-      if ('speechSynthesis' in window) {
-        const u = new SpeechSynthesisUtterance(translation);
-        u.lang = tgtLang;
-        u.rate = 0.95;
-        
-        // Cuando termina de hablar el celular
-        u.onend = () => {
-          statusEl.textContent = 'Listo para el siguiente turno';
-          statusEl.style.color = '#64748b';
-          setButtonsState(true);
-        };
-        
-        u.onerror = () => {
-          statusEl.textContent = 'Listo para el siguiente turno';
-          statusEl.style.color = '#64748b';
-          setButtonsState(true);
-        };
-        
-        window.speechSynthesis.speak(u);
-      } else {
-        setButtonsState(true);
-      }
+      // Reproducir usando el motor nativo y esperar a que termine
+      await liveSpeak(translation, tgtLang);
+      
+      statusEl.textContent = 'Listo para el siguiente turno';
+      statusEl.style.color = '#64748b';
+      setButtonsState(true);
     };
 
     // Si no se escuchó nada (silencio) o hay error
