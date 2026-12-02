@@ -386,11 +386,25 @@ function escapeHtml(s){
 
 function phraseItemHTML(p){
   let replyHtml = '';
-  if (p.reply_en || p.reply_es) {
+  const isQuestion = p.translation.trim().endsWith('?');
+  
+  // Si tiene respuesta específica, la usamos. Si es pregunta pero no tiene, usamos una genérica.
+  let rEn = p.reply_en;
+  let rEs = p.reply_es;
+  
+  if (isQuestion && !rEn) {
+    rEn = "Let me check that for you. / I can help you with that.";
+    rEs = "Permítame revisar eso por usted. / Puedo ayudarle con eso.";
+  }
+
+  if (isQuestion) {
     replyHtml = '<div style="margin-top:10px; padding:10px; background:#fdfbf7; border:1px solid #d4af37; border-radius:8px;">'
-      + '<div style="font-size:10px; font-weight:700; color:#b8860b; text-transform:uppercase; margin-bottom:4px;">💡 Respuesta Sugerida:</div>'
-      + (p.reply_en ? '<div style="font-size:14px; color:#1e293b; font-weight:600;">' + escapeHtml(p.reply_en) + '</div>' : '')
-      + (p.reply_es ? '<div style="font-size:12px; color:#64748b; margin-top:2px;">' + escapeHtml(p.reply_es) + '</div>' : '')
+      + '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">'
+      + '<span style="font-size:10px; font-weight:700; color:#b8860b; text-transform:uppercase;">💡 Respuesta Sugerida:</span>'
+      + '<button class="saved-btn" data-act="say-reply" data-reply="' + escapeHtml(rEn) + '" style="background:#d4af37; color:#fff; padding:2px 6px; font-size:10px; border-radius:4px;">🔊 Escuchar</button>'
+      + '</div>'
+      + '<div style="font-size:14px; color:#1e293b; font-weight:600;">' + escapeHtml(rEn) + '</div>'
+      + '<div style="font-size:12px; color:#64748b; margin-top:2px;">' + escapeHtml(rEs) + '</div>'
       + '</div>';
   }
 
@@ -538,7 +552,18 @@ function playNextPhrase() {
   }
 }
 
-function setupEvents(){
+function closeAccordions() {
+    const cats = document.getElementById('categoriesGrid');
+    const profs = document.getElementById('profilesGrid');
+    const hCats = document.getElementById('accCategoriasHeader');
+    const hProfs = document.getElementById('accPerfilesHeader');
+    if (cats) cats.classList.remove('active');
+    if (profs) profs.classList.remove('active');
+    if (hCats) hCats.querySelector('span:last-child').textContent = '▼';
+    if (hProfs) hProfs.querySelector('span:last-child').textContent = '▼';
+  }
+
+  function setupEvents(){
   // Lógica de Pestañas
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -709,6 +734,8 @@ function setupEvents(){
       ttsSpeak(p.text, 'es'); haptic();
     } else if(act === 'say-en'){
       ttsSpeak(p.translation, 'en'); haptic();
+    } else if(act === 'say-reply'){
+      ttsSpeak(btn.dataset.reply, 'en'); haptic();
     } else if(act === 'del'){
       if(confirm('¿Eliminar "' + p.text + '"?')){
         state.phrases = state.phrases.filter(x => x.id !== id);
