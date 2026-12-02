@@ -251,6 +251,7 @@ textarea{width:100%;border:none;background:transparent;font-size:16px;resize:non
 <script src="db18-extra.js"></script>
 <script src="db19-hotel.js"></script>
 <script src="db20-clientes.js"></script>
+<script src="db21-pmr.js"></script>
 
 <script>
 const PROFILES = {
@@ -264,7 +265,8 @@ const PROFILES = {
   renta: { name: '🚗 Agente de Renta', cats: ['renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas', 'recepcion'] },
   mesero: { name: '🍽️ Mesero / Rest.', cats: ['room_service', 'producto', 'bienvenida', 'cierre'] },
   tequila: { name: '🥂 Vendedor Tequila', cats: ['tequila', 'producto', 'precios', 'cierre', 'objeciones'] },
-  atencion: { name: '🙋‍♂️ Atención al Cliente', cats: ['preguntas_clientes', 'objeciones', 'informacion', 'cierre'] }
+  atencion: { name: '🙋‍♂️ Atención al Cliente', cats: ['preguntas_clientes', 'objeciones', 'informacion', 'cierre'] },
+  pmr: { name: '♿ Asistente PMR', cats: ['asistencia_pmr', 'aeropuerto', 'informacion', 'preguntas_clientes'] }
 };
 
 const CATEGORY_META = {
@@ -295,6 +297,7 @@ const CATEGORY_META = {
   animacion:     { icon:'🎉', label:'Animación' },
   spa:           { icon:'💆', label:'Spa' },
   preguntas_clientes: { icon:'🙋‍♂️', label:'Preguntas del Cliente' },
+  asistencia_pmr: { icon:'♿', label:'Asistencia PMR' },
   custom:        { icon:'⭐', label:'Personalizadas' }
 };
 function catMeta(c){
@@ -344,7 +347,8 @@ function loadAllData(){
     ['db15_informacion', safe('db15_informacion')], ['db16_extra', safe('db16_extra')],
     ['db17_extra', safe('db17_extra')], ['db18_extra', safe('db18_extra')],
     ['db19_hotel', safe('db19_hotel')],
-    ['db20_clientes', safe('db20_clientes')]
+    ['db20_clientes', safe('db20_clientes')],
+    ['db21_pmr', safe('db21_pmr')]
   ];
   const collected = [];
   const seen = new Set();
