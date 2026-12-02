@@ -1,8167 +1,5 @@
 const db_master = [
   {
-    "e": "El equipo de buceo está incluido en su tour.",
-    "n": "The diving equipment is included in your tour.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le enseñaremos cómo usar el equipo antes de entrar al agua.",
-    "n": "We will show you how to use the equipment before entering the water.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Respire tranquilo y natural a través del regulador.",
-    "n": "Breathe calmly and naturally through the regulator.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mire hacia abajo, verá peces de muchos colores.",
-    "n": "Look down, you will see fish of many colors.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesita ayuda, levante el pulgar hacia arriba.",
-    "n": "If you need help, raise your thumb upward.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No toque los corales, son frágiles y vivos.",
-    "n": "Do not touch the corals, they are fragile and alive.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La visibilidad hoy es excelente, hasta 25 metros.",
-    "n": "Visibility today is excellent, up to 25 meters.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El agua del mar Caribe está a 27 grados centígrados.",
-    "n": "The Caribbean Sea water is at 27 degrees Celsius.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se aleje del guía durante la inmersión.",
-    "n": "Do not stray from the guide during the dive.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Alguna vez ha hecho snorkel o buceo antes?",
-    "n": "Have you ever done snorkeling or diving before?",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nadaremos a una profundidad máxima de cinco metros.",
-    "n": "We will swim to a maximum depth of five meters.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si siente presión en los oídos, suba un poco a la superficie.",
-    "n": "If you feel ear pressure, go up a little toward the surface.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vea los arrecifes de coral que albergan miles de especies.",
-    "n": "See the coral reefs that are home to thousands of species.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use bloqueador biodegradable para proteger el arrecife.",
-    "n": "Use biodegradable sunscreen to protect the reef.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le tomaremos fotografías submarinas como recuerdo.",
-    "n": "We will take underwater photos for you as a souvenir.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tour dura aproximadamente una hora y media.",
-    "n": "The tour lasts about an hour and a half.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No necesita saber nadar perfectamente para hacer snorkel.",
-    "n": "You don",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El chaleco salvavidas le mantendrá a flote sin esfuerzo.",
-    "n": "The life vest will keep you afloat effortlessly.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, no alimente a los peces con comida humana.",
-    "n": "Please do not feed the fish with human food.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Prepárese para descubrir un mundo bajo el agua!",
-    "n": "Get ready to discover a world underwater!",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga la calma si algo sucede bajo el agua, el guía está ahí con usted.",
-    "n": "Stay calm if something happens underwater — your guide is right there with you.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El mundo submarino del Caribe es uno de los más diversos del planeta.",
-    "n": "The underwater world of the Caribbean is one of the most diverse on the planet.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ajuste su asiento y espejos antes de arrancar.",
-    "n": "Adjust your seat and mirrors before starting.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use siempre su casco durante todo el recorrido.",
-    "n": "Always wear your helmet throughout the tour.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Conduzca despacio en las curvas, el camino puede resbalar.",
-    "n": "Drive slowly on curves, the trail can be slippery.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Siga siempre al guía, no se adelante ni se pierda.",
-    "n": "Always follow the guide, do not pass or get lost.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Freno a la izquierda, acelerador a la derecha.",
-    "n": "Brake on the left, accelerator on the right.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga ambas manos en el manubrio.",
-    "n": "Keep both hands on the handlebars.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El recorrido atraviesa caminos de tierra y paisajes selváticos.",
-    "n": "The route crosses dirt roads and jungle landscapes.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede llevar pasajero si lo desea.",
-    "n": "You can take a passenger with you if you wish.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Evite conducir sobre rocas grandes o raíces expuestas.",
-    "n": "Avoid driving over large rocks or exposed roots.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene experiencia conduciendo cuatrimotos?",
-    "n": "Do you have experience driving ATVs?",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Siéntese con la espalda recta y disfrute el paseo.",
-    "n": "Sit with your back straight and enjoy the ride.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No acelere de golpe, hágalo suavemente.",
-    "n": "Don",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El guía se detendrá para fotos en los mejores puntos.",
-    "n": "The guide will stop for photos at the best spots.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use ropa cómoda que no le importe ensuciar.",
-    "n": "Wear comfortable clothes you don",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El recorrido completo dura unos 45 minutos.",
-    "n": "The full route takes about 45 minutes.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga distancia con el vehículo de adelante.",
-    "n": "Keep a safe distance from the vehicle ahead.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesita parar, levante la mano izquierda.",
-    "n": "If you need to stop, raise your left hand.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Listos? Enciendan sus motores y síganme!",
-    "n": "Ready? Start your engines and follow me!",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los caminos son seguros, respete los límites de velocidad.",
-    "n": "The trails are safe, respect the speed limits.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Conducir por la selva es una experiencia inolvidable!",
-    "n": "Driving through the jungle is an unforgettable experience!",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por su cuidado al conducir, ¡lo hicieron excelente!",
-    "n": "Thank you for driving carefully — you did great!",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La adrenalina de recorrer la selva en cuatrimoto es única.",
-    "n": "The adrenaline of riding through the jungle on an ATV is one-of-a-kind.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este paquete le ahorra un 15% comparado con comprar los tours por separado.",
-    "n": "This package saves you 15% compared to buying the tours separately.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete VIP incluye transporte privado y bebidas ilimitadas.",
-    "n": "The VIP package includes private transportation and unlimited drinks.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere un paquete de un día completo o algo más relajado de medio día?",
-    "n": "Do you prefer a full-day package or something more relaxed for a half-day?",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La promoción es válida solo si reserva hoy mismo.",
-    "n": "The promotion is valid only if you book today.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede personalizar su paquete añadiendo transporte desde el hotel.",
-    "n": "You can customize your package by adding hotel transportation.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este combo incluye la comida buffet y dos bebidas por persona.",
-    "n": "This combo includes the buffet meal and two drinks per person.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si viaja con niños, tenemos un paquete familiar con actividades para ellos.",
-    "n": "If you are traveling with kids, we have a family package with activities for them.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete todo incluido cubre desde que llega hasta que se va.",
-    "n": "The all-inclusive package covers everything from arrival to departure.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le recomiendo el paquete premium porque evita las filas y esperas.",
-    "n": "I recommend the premium package because it skips the lines and waiting times.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría agregar el seguro de viaje a su paquete?",
-    "n": "Would you like to add travel insurance to your package?",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete de aventura es el más popular entre nuestros clientes.",
-    "n": "The adventure package is the most popular among our clients.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una oferta especial por reserva anticipada de 3 días.",
-    "n": "We have a special offer for booking 3 days in advance.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le muestre un comparativo de lo que incluye cada paquete?",
-    "n": "Would you like me to show you a comparison of what each package includes?",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El costo del paquete ya incluye los impuestos y propinas.",
-    "n": "The package cost already includes taxes and gratuities.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede pagar el paquete a meses sin intereses con su tarjeta.",
-    "n": "You can pay for the package in interest-free installments with your card.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este paquete es ideal para parejas que buscan privacidad.",
-    "n": "This package is ideal for couples looking for privacy.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el clima empeora, el paquete se reprograma sin costo.",
-    "n": "If the weather worsens, the package can be rescheduled at no cost.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete de lujo incluye fotógrafo profesional durante el tour.",
-    "n": "The luxury package includes a professional photographer during the tour.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aproveche el descuento por grupo; a partir de 4 personas baja el precio.",
-    "n": "Take advantage of the group discount; the price drops for 4 or more people.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que le aparte el paquete con un pequeño anticipo?",
-    "n": "Would you like me to reserve the package for you with a small deposit?",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nunca bucee si tiene congestión nasal o problemas de oído.",
-    "n": "Never dive if you have nasal congestion or ear problems.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el regulador se sale de su boca, simplemente sople o muévalo.",
-    "n": "If the regulator comes out of your mouth, just blow or move it back.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde compensar la presión en los oídos pellizcándose la nariz y soplando.",
-    "n": "Remember to equalize ear pressure by pinching your nose and blowing.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No toque los corales, son seres vivos y muy frágiles.",
-    "n": "Do not touch the corals, they are living and very fragile beings.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La señal de",
-    "n": "The",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga siempre una respiración lenta y profunda.",
-    "n": "Always maintain slow and deep breathing.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bajo el agua, el sonido viaja más rápido, así que no se asuste.",
-    "n": "Underwater, sound travels faster, so don",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No ascienda más rápido que las burbujas más pequeñas.",
-    "n": "Do not ascend faster than the smallest bubbles.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para limpiar su máscara bajo el agua, inhale y exhale por la nariz.",
-    "n": "To clear your mask underwater, inhale and exhale through your nose.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estaremos en aguas de 12 metros de profundidad como máximo.",
-    "n": "We will be in waters of 12 meters deep at most.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Utilice el chaleco hidrostático para flotar en la superficie.",
-    "n": "Use the BCD to float on the surface.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se siente incómodo, haga la señal de pulgar hacia abajo para subir.",
-    "n": "If you feel uncomfortable, give the thumbs-down signal to go up.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nade con movimientos suaves para no ahuyentar a los peces.",
-    "n": "Swim with gentle movements so you don",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Revise que su tanque esté bien sujeto antes de saltar.",
-    "n": "Check that your tank is securely fastened before jumping.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay una morena en esa cueva, por favor no meta la mano.",
-    "n": "There is a moray eel in that cave, please do not put your hand in.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El instructor siempre irá al frente marcando el camino.",
-    "n": "The instructor will always lead the way marking the path.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene alguna condición cardíaca o asma que debamos saber?",
-    "n": "Do you have any heart condition or asthma we should know about?",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El traje de neopreno le protegerá del frío y de raspones.",
-    "n": "The wetsuit will protect you from the cold and scrapes.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se quite las aletas hasta llegar a la orilla o al bote.",
-    "n": "Do not take off your fins until you reach the shore or the boat.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Al final del tour, le tomaremos fotos bajo el agua.",
-    "n": "At the end of the tour, we will take underwater photos of you.",
-    "c": "buceo",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga una distancia mínima de 5 metros del vehículo de adelante.",
-    "n": "Keep a minimum distance of 5 meters from the vehicle in front of you.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nunca frene bruscamente en la arena o grava suelta.",
-    "n": "Never brake abruptly on sand or loose gravel.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si escucha un ruido extraño, deténgase y levante la mano.",
-    "n": "If you hear a strange noise, stop and raise your hand.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En las curvas, reduzca la velocidad antes de girar.",
-    "n": "On curves, reduce speed before turning.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No intente subir pendientes pronunciadas a alta velocidad.",
-    "n": "Do not attempt steep inclines at high speed.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El acelerador está en el manillar derecho; acelere poco a poco.",
-    "n": "The throttle is on the right handlebar; accelerate slowly.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga los dos pies siempre sobre los reposapiés.",
-    "n": "Keep both feet on the footrests at all times.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use gafas de sol o goggles para proteger sus ojos del polvo.",
-    "n": "Use sunglasses or goggles to protect your eyes from the dust.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el vehículo se atasca, no acelere a fondo, avísenos.",
-    "n": "If the vehicle gets stuck, don",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El recorrido dura 2 horas, incluyendo paradas para fotos.",
-    "n": "The ride lasts 2 hours, including stops for photos.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se incluye la ropa, así que prepárese para ensuciarse.",
-    "n": "Clothing is not included, so be prepared to get dirty.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay una zona de barro, es opcional pasar por ella.",
-    "n": "There is a mud zone, going through it is optional.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Asegúrese de que su casco esté bien abrochado.",
-    "n": "Make sure your helmet is securely fastened.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En caso de volcadura, suelte el manillar y aléjese.",
-    "n": "In case of a rollover, let go of the handlebars and move away.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se permite llevar pasajeros en este modelo individual.",
-    "n": "Passengers are not allowed on this single model.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Siga siempre las huellas del guía, no se salga del camino.",
-    "n": "Always follow the guide",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si siente que va muy rápido, póngase a un lado y pare.",
-    "n": "If you feel you are going too fast, pull over and stop.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Usamos vehículos automáticos, muy fáciles de manejar.",
-    "n": "We use automatic vehicles, very easy to drive.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La selva es hábitat de animales, no los moleste.",
-    "n": "The jungle is an animal habitat, do not disturb them.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, respete la naturaleza y no tire basura.",
-    "n": "Please respect nature and do not litter.",
-    "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se detenga en medio de la tirolesa, mantenga las piernas arriba.",
-    "n": "Do not stop in the middle of the zip line, keep your legs up.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El frenado lo hacemos nosotros desde la plataforma final.",
-    "n": "We do the braking from the final platform.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Sujete las asas del arnés hasta que le demos la señal.",
-    "n": "Hold the harness handles until we give you the signal.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En la plataforma, camine hacia atrás hasta el borde.",
-    "n": "On the platform, walk backward to the edge.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El arnés debe quedar bien ajustado en las piernas y la cintura.",
-    "n": "The harness must be snug around the legs and waist.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se recomienda para personas con vértigo extremo.",
-    "n": "It is not recommended for people with extreme vertigo.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Grite si quiere, es parte de la diversión.",
-    "n": "Scream if you want, it",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No lleve objetos sueltos como celulares o gorras.",
-    "n": "Do not carry loose objects like phones or caps.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El recorrido completo tiene 5 líneas de diferentes alturas.",
-    "n": "The full tour has 5 lines of different heights.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mire hacia el horizonte, no directamente hacia abajo.",
-    "n": "Look at the horizon, not directly down.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se marea, cierre los ojos y respire profundo.",
-    "n": "If you get dizzy, close your eyes and breathe deeply.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestros guías están certificados y revisan el equipo dos veces.",
-    "n": "Our guides are certified and check the equipment twice.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Máximo peso permitido: 120 kilos. Es por su seguridad.",
-    "n": "Maximum weight allowed: 120 kilos. It",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga los brazos pegados al cuerpo durante el vuelo.",
-    "n": "Keep your arms close to your body during the flight.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En la llegada, levante las piernas para que no rocen el suelo.",
-    "n": "On arrival, lift your legs so they don",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Está listo para dar el primer paso al vacío?",
-    "n": "Are you ready to take the first step into the void?",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No intente sentarse en el aire, deje que el arnés lo sostenga.",
-    "n": "Do not try to sit in the air, let the harness support you.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede llevar su cámara si usa el soporte para casco.",
-    "n": "You can bring your camera if you use the helmet mount.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El viento puede hacerlo girar, es normal, no se asuste.",
-    "n": "The wind might make you spin, it",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Al final, puede comprar las fotos en nuestra tienda.",
-    "n": "At the end, you can buy the photos at our shop.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede quitarse los zapatos antes de subir a la cubierta.",
-    "n": "You can take off your shoes before stepping onto the deck.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, no arroje papel higiénico al inodoro, use el bote de basura.",
-    "n": "Please do not throw toilet paper in the toilet, use the trash can.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El capitán le dará la bienvenida y las instrucciones de seguridad.",
-    "n": "The captain will welcome you and give the safety instructions.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede nadar alrededor del yate cuando estemos anclados.",
-    "n": "You can swim around the yacht when we are anchored.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si no sabe nadar, use el chaleco salvavidas en todo momento.",
-    "n": "If you can",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tripulación preparará bebidas y bocadillos más tarde.",
-    "n": "The crew will prepare drinks and snacks later.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se asome demasiado por la borda, podría caer.",
-    "n": "Do not lean too far over the edge, you could fall.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El sol es fuerte, le recomiendo usar protector solar.",
-    "n": "The sun is strong, I recommend using sunscreen.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos equipo de snorkel disponible para su uso.",
-    "n": "We have snorkeling gear available for your use.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, mantenga las toallas húmedas en la parte trasera.",
-    "n": "Please keep wet towels at the back.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El viaje dura 4 horas, regresaremos antes del atardecer.",
-    "n": "The trip lasts 4 hours, we will return before sunset.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El baño está abajo, a mano derecha.",
-    "n": "The bathroom is downstairs, to the right.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si ve basura flotando en el mar, avísenos para recogerla.",
-    "n": "If you see trash floating in the sea, let us know to pick it up.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Está prohibido fumar dentro de la cabina.",
-    "n": "Smoking inside the cabin is prohibited.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede conectar su música por Bluetooth al sistema de sonido.",
-    "n": "You can connect your music via Bluetooth to the sound system.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El hielo y las bebidas están en la hielera principal.",
-    "n": "Ice and drinks are in the main cooler.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En caso de emergencia, los chalecos están bajo su asiento.",
-    "n": "In case of emergency, life jackets are under your seat.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El agua está muy cristalina hoy, ideal para nadar.",
-    "n": "The water is very clear today, ideal for swimming.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se permite encender velas por seguridad.",
-    "n": "Lighting candles is not allowed for safety reasons.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Al desembarcar, asegúrese de no olvidar sus pertenencias.",
-    "n": "When disembarking, make sure not to forget your belongings.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestro guía hablará en español e inglés durante todo el recorrido.",
-    "n": "Our guide will speak in Spanish and English throughout the tour.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La mejor hora para tomar fotos es por la mañana.",
-    "n": "The best time to take photos is in the morning.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, manténgase junto al grupo, no se separe.",
-    "n": "Please stay with the group, do not separate.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesita ir al baño, háganoslo saber para hacer una parada.",
-    "n": "If you need to use the restroom, let us know to make a stop.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La caminata requiere calzado cómodo y cerrado.",
-    "n": "The hike requires comfortable, closed-toe shoes.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Está prohibido alimentar a los animales del lugar.",
-    "n": "Feeding the local animals is prohibited.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde hidratarse, el clima es bastante húmedo.",
-    "n": "Remember to stay hydrated, the weather is quite humid.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede dejar sus cosas en el camión, está seguro y con aire.",
-    "n": "You can leave your things on the bus, it is safe and air-conditioned.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Al final del tour, el autobús lo dejará en el centro.",
-    "n": "At the end of the tour, the bus will drop you off downtown.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede tomar fotografías, pero sin usar flash en los museos.",
-    "n": "You can take pictures, but without using flash in the museums.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tengan cuidado con sus pertenencias en las zonas concurridas.",
-    "n": "Be careful with your belongings in crowded areas.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La entrada a la zona arqueológica está incluida en el precio.",
-    "n": "Entrance to the archaeological zone is included in the price.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si tiene alguna discapacidad, tenemos rutas accesibles.",
-    "n": "If you have a disability, we have accessible routes.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tour termina con una degustación de bebidas típicas.",
-    "n": "The tour ends with a tasting of typical drinks.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, llegue 15 minutos antes de la hora de salida.",
-    "n": "Please arrive 15 minutes before departure time.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Usaremos este hilo de color para identificarnos como grupo.",
-    "n": "We will use this colored thread to identify ourselves as a group.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenga cuidado al caminar por las piedras, pueden estar resbaladizas.",
-    "n": "Be careful when walking on the stones, they can be slippery.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El guía lleva un botiquín de primeros auxilios.",
-    "n": "The guide carries a first-aid kit.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se recomienda la caminata para mujeres embarazadas.",
-    "n": "The hike is not recommended for pregnant women.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cualquier duda, estoy a su disposición en todo momento.",
-    "n": "Any questions, I am at your disposal at all times.",
-    "c": "tour",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cómo calificaría su experiencia del 1 al 10?",
-    "n": "How would you rate your experience from 1 to 10?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su opinión nos ayuda a mejorar nuestros servicios.",
-    "n": "Your feedback helps us improve our services.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué fue lo que más le gustó de su visita?",
-    "n": "What did you like most about your visit?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hubo algo que no cumpliera sus expectativas?",
-    "n": "Was there anything that didn",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nos encantaría que nos deje una reseña en Google Maps.",
-    "n": "We would love for you to leave us a review on Google Maps.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Recomendaría este tour a sus amigos y familiares?",
-    "n": "Would you recommend this tour to your friends and family?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamento mucho que no haya sido perfecto, lo revisaremos.",
-    "n": "I am very sorry it was not perfect, we will look into it.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El guía fue claro y amable durante el recorrido?",
-    "n": "Was the guide clear and friendly during the tour?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Valoramos mucho su honestidad para poder mejorar.",
-    "n": "We highly value your honesty so we can improve.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿La relación calidad-precio le pareció justa?",
-    "n": "Did you find the price-quality ratio fair?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tómese un minuto para llenar esta pequeña encuesta.",
-    "n": "Take a minute to fill out this short survey.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si deja 5 estrellas, le regalamos un recuerdo en la tienda.",
-    "n": "If you leave 5 stars, we will give you a souvenir at the shop.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Se sintió seguro durante todas las actividades?",
-    "n": "Did you feel safe during all the activities?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por su tiempo, su opinión es muy valiosa.",
-    "n": "Thank you for your time, your opinion is very valuable.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hubo algún miembro del staff que destacara por su servicio?",
-    "n": "Was there any staff member who stood out for their service?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El proceso de reserva fue fácil y rápido?",
-    "n": "Was the booking process easy and fast?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿La comida y las bebidas estuvieron a la altura?",
-    "n": "Were the food and drinks up to standard?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué podríamos hacer para ganar sus 5 estrellas la próxima vez?",
-    "n": "What could we do to earn your 5 stars next time?",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su satisfacción es nuestra prioridad número uno.",
-    "n": "Your satisfaction is our number one priority.",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Esperamos volver a verlo pronto por aquí!",
-    "n": "We hope to see you again here soon!",
-    "c": "calificacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Buenos días, mi nombre es [Nombre] y seré su guía hoy.",
-    "n": "Good morning, my name is [Name] and I will be your guide today.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos a bordo, estamos felices de tenerlos aquí.",
-    "n": "Welcome aboard, we are happy to have you here.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Les presento a nuestro equipo de trabajo.",
-    "n": "Let me introduce you to our work team.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tengo 5 años de experiencia en este destino.",
-    "n": "I have 5 years of experience in this destination.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estoy aquí para asegurarme de que tengan un día increíble.",
-    "n": "I am here to make sure you have an amazing day.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Permítanme explicarles cómo funcionará el día de hoy.",
-    "n": "Let me explain how today is going to work.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, presten atención a las instrucciones de seguridad.",
-    "n": "Please pay attention to the safety instructions.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Alguien tiene alguna pregunta antes de comenzar?",
-    "n": "Does anyone have any questions before we start?",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesitan algo, no duden en llamarme.",
-    "n": "If you need anything, don",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hoy aprenderemos sobre la historia y la cultura local.",
-    "n": "Today we will learn about local history and culture.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos en contacto con la base por cualquier emergencia.",
-    "n": "We are in contact with the base for any emergency.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es el asistente que los acompañará en el bote.",
-    "n": "This is the assistant who will accompany you on the boat.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Somos un equipo certificado y apasionado por el servicio.",
-    "n": "We are a certified team, passionate about service.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mi objetivo es que se lleven un recuerdo inolvidable.",
-    "n": "My goal is for you to take away an unforgettable memory.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Antes de empezar, vamos a conocernos un poco.",
-    "n": "Before we start, let",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "A nombre de la empresa, les doy la más cordial bienvenida.",
-    "n": "On behalf of the company, I give you the warmest welcome.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Les agradezco su confianza al elegirnos.",
-    "n": "I thank you for your trust in choosing us.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estaremos divididos en dos grupos para mayor comodidad.",
-    "n": "We will be divided into two groups for greater comfort.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, revisen que tengan todo su equipo.",
-    "n": "Please check that you have all your gear.",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Vamos a pasarla muy bien!",
-    "n": "We are going to have a great time!",
-    "c": "presentacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio por persona es de [Cantidad] dólares.",
-    "n": "The price per person is [Amount] dollars.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si paga en efectivo, le damos un 5% de descuento.",
-    "n": "If you pay in cash, we give you a 5% discount.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aceptamos tarjetas de crédito y débito Visa y Mastercard.",
-    "n": "We accept Visa and Mastercard credit and debit cards.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El costo incluye todo el equipo necesario.",
-    "n": "The cost includes all necessary equipment.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es el precio final, no hay cargos ocultos.",
-    "n": "This is the final price, there are no hidden charges.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lleva a un niño menor de 10 años, paga mitad de precio.",
-    "n": "If you bring a child under 10, they pay half price.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por ese precio, obtiene acceso ilimitado a las instalaciones.",
-    "n": "For that price, you get unlimited access to the facilities.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le puedo ofrecer un paquete para que le salga más económico.",
-    "n": "I can offer you a package so it",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio varía según la temporada alta o baja.",
-    "n": "The price varies depending on high or low season.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los impuestos ya están incluidos en esta cantidad.",
-    "n": "Taxes are already included in this amount.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le parece justo el precio por la experiencia que incluye?",
-    "n": "Do you think the price is fair for the experience included?",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El depósito de garantía es de 50 dólares, se regresa al final.",
-    "n": "The security deposit is 50 dollars, returned at the end.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lleva a dos personas más, les hacemos un descuento grupal.",
-    "n": "If you bring two more people, we",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El costo de las fotos no está incluido en el tour.",
-    "n": "The cost of the photos is not included in the tour.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede pagar con transferencia bancaria también.",
-    "n": "You can also pay by bank transfer.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio está en dólares para mayor comodidad de los turistas.",
-    "n": "The price is in dollars for the convenience of tourists.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde que el precio puede cambiar si no se reserva hoy.",
-    "n": "Remember that the price may change if you don",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por un poco más, puede tener el paquete VIP.",
-    "n": "For a little more, you can have the VIP package.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una tarifa plana por grupo, ideal si son varios.",
-    "n": "We have a flat rate per group, ideal if there are several of you.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le entregaré su recibo al finalizar el pago.",
-    "n": "I will give you your receipt upon completing the payment.",
-    "c": "precio",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El horario de atención es de 8 de la mañana a 6 de la tarde.",
-    "n": "Our hours of operation are 8 AM to 6 PM.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los baños se encuentran al fondo a la derecha.",
-    "n": "The restrooms are located in the back on the right.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay una tienda de conveniencia a dos cuadras de aquí.",
-    "n": "There is a convenience store two blocks from here.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Contamos con servicio de wifi gratuito en el lobby.",
-    "n": "We have free Wi-Fi service in the lobby.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El transporte pasa cada 30 minutos por la entrada.",
-    "n": "The shuttle passes every 30 minutes by the entrance.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede dejar su equipaje en la recepción sin costo.",
-    "n": "You can leave your luggage at the reception at no cost.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En caso de extraviar algo, acuda a servicio al cliente.",
-    "n": "If you lose something, go to customer service.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No hay cajero automático dentro, pero sí en la plaza.",
-    "n": "There is no ATM inside, but there is one at the plaza.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La playa es de acceso público y muy segura.",
-    "n": "The beach is public access and very safe.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El hospital más cercano está a 10 minutos en taxi.",
-    "n": "The nearest hospital is 10 minutes away by taxi.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita un mapa de la zona? Se lo puedo dar.",
-    "n": "Do you need a map of the area? I can give you one.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los niños deben estar acompañados por un adulto.",
-    "n": "Children must be accompanied by an adult.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El agua de la llave es potable, puede tomarla.",
-    "n": "The tap water is potable, you can drink it.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para llamar a un taxi, marque este número.",
-    "n": "To call a taxi, dial this number.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La farmacia abre hasta las 10 de la noche.",
-    "n": "The pharmacy is open until 10 PM.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede rentar sillas y sombrillas en la playa.",
-    "n": "You can rent chairs and umbrellas on the beach.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La propina es opcional, pero muy agradecida.",
-    "n": "Tipping is optional but highly appreciated.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay estacionamiento gratuito para clientes.",
-    "n": "There is free parking for customers.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El restaurante principal abre a partir de la 1 PM.",
-    "n": "The main restaurant opens from 1 PM onwards.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede cargar su celular en las estaciones de la recepción.",
-    "n": "You can charge your phone at the reception stations.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenido a bordo, es un placer recibirles hoy.",
-    "n": "Welcome aboard, it",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este yate tiene capacidad para hasta 12 personas cómodamente.",
-    "n": "This yacht comfortably accommodates up to 12 people.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestro capitán cuenta con más de 15 años de experiencia navegando.",
-    "n": "Our captain has over 15 years of sailing experience.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El recorrido por la bahía dura aproximadamente cuatro horas.",
-    "n": "The bay tour lasts approximately four hours.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos zona de sombra y cubierta al sol para disfrutar.",
-    "n": "We have shaded areas and open deck space for sunbathing.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le mostraremos los rincones más bellos de nuestra costa.",
-    "n": "We will show you the most beautiful spots along our coast.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede nadar en aguas cristaleras durante nuestra parada.",
-    "n": "You can swim in crystal-clear waters during our stop.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, no se asome por los costados mientras navegamos.",
-    "n": "Please do not lean over the sides while underway.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Disponemos de bebidas, frutas frescas y hielo a su servicio.",
-    "n": "We have drinks, fresh fruit, and ice at your service.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Celebran algo especial hoy? ¡Que lo pasen increíble!",
-    "n": "Are you celebrating something special today? Have a wonderful time!",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio incluye capitán, combustible y equipo de seguridad.",
-    "n": "Price includes captain, fuel, and safety equipment.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Podemos personalizar el itinerario según sus gustos.",
-    "n": "We can customize the itinerary to your preferences.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Elija entre medio día o día completo a bordo.",
-    "n": "Choose between a half-day or full-day charter.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las fotos desde el mar quedan espectaculares.",
-    "n": "Photos taken from the sea come out spectacular.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Muévase con cuidado en cubierta, puede estar resbaloso.",
-    "n": "Move carefully on deck, surfaces may be slippery.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cada persona a bordo tiene su chaleco salvavidas asignado.",
-    "n": "Every person on board has an assigned life vest.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El atardecer desde el mar es simplemente mágico.",
-    "n": "Sunset viewed from the sea is simply magical.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría reservar para una ocasión especial?",
-    "n": "Would you like to book for a special occasion?",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ofrecemos tarifas preferenciales para grupos grandes.",
-    "n": "We offer preferential rates for large groups.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por elegirnos, ¡que tengan una navegación excelente!",
-    "n": "Thank you for choosing us — have a wonderful sail!",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede llevar su propia música a bordo, tenemos sistema de sonido.",
-    "n": "You can bring your own music on board — we have a sound system.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Navegaremos hacia una bahía tranquila para nadar y relajarnos.",
-    "n": "We",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vea el atardecer sobre el mar Caribe desde la cubierta del yate.",
-    "n": "Watch the sunset over the Caribbean Sea from the yacht deck.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ofrecemos servicio de bar a bordo con bebidas nacionales e internacionales.",
-    "n": "We offer bar service with national and international drinks.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El yate cuenta con sombra completa, baño interior y zona de descanso.",
-    "n": "The yacht has full shade, an onboard restroom, and a lounge area.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su seguridad a bordo es nuestra mayor prioridad, escuche siempre al capitán.",
-    "n": "Your safety on board is our top priority — always listen to the captain.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Navegar al atardecer es la experiencia más solicitada por nuestros visitantes.",
-    "n": "Sunset sailing is our most requested experience by visitors.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El yate es ideal para celebraciones: cumpleaños, aniversarios y propuestas.",
-    "n": "The yacht is perfect for celebrations: birthdays, anniversaries, and proposals.",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Listos para zarpar? ¡Vamos a navegar!",
-    "n": "Ready to cast off? Let",
-    "c": "yates",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos a nuestra cata, celebremos la tradición mexicana.",
-    "n": "Welcome to our tasting — let",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este tequila es 100% agave azul, cultivado en Los Altos de Jalisco.",
-    "n": "This tequila is 100% blue agave, grown in the Jalisco Highlands.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Primero observe el color: entre más añejo, más oscuro y profundo.",
-    "n": "First observe the color: the more aged, the darker and richer.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gírelo suavemente y respire su aroma antes de probarlo.",
-    "n": "Swirl it gently and breathe in the aroma before tasting.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tómelo en pequeños sorbos, déjelo recorrer su paladar despacio.",
-    "n": "Take small sips and let it glide across your palate slowly.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Un buen tequila no necesita limón ni sal, disfrútelo puro.",
-    "n": "A fine tequila needs no lime or salt — enjoy it neat.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Conozca nuestros tres tipos: Blanco, Reposado y Añejo.",
-    "n": "Discover our three types: Blanco, Reposado, and Añejo.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El Blanco es fresco, con notas dulces y de agave cocido.",
-    "n": "Blanco is fresh, with sweet notes and cooked agave.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El Reposado descansa mínimo dos meses en barricas de roble.",
-    "n": "Reposado rests at least two months in oak barrels.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El Añejo madura un año entero, con notas de madera y vainilla.",
-    "n": "Añejo matures a full year, with notes of wood and vanilla.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El agave azul tarda de 7 a 10 años en madurar antes de cosecharse.",
-    "n": "Blue agave takes 7 to 10 years to mature before harvesting.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Acompáñelo con sal de gusano y rodajas de naranja.",
-    "n": "Pair it with worm salt and slices of fresh orange.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestra destilería familiar mantiene la receta por tres generaciones.",
-    "n": "Our family distillery has kept the recipe for three generations.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría saber cómo se hace el tequila paso a paso?",
-    "n": "Would you like to know how tequila is made step by step?",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Beba despacio, aprecie la suavidad y calidez del destilado.",
-    "n": "Drink slowly, appreciate the smoothness and warmth of the spirit.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Sírvalo en copa pequeña o caballito, nunca en vaso ancho.",
-    "n": "Serve in a small glass or caballito, never in a wide tumbler.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le interesa llevarse una botella a casa? Tenemos para venta aquí.",
-    "n": "Interested in taking a bottle home? We have them for sale here.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Un brindis por su visita — ¡Salud!",
-    "n": "A toast to your visit — Cheers!",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La degustación incluye tres copitas y explicación completa.",
-    "n": "The tasting includes three samples and a full explanation.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tequila debe beberse con moderación y respeto.",
-    "n": "Tequila should be enjoyed with moderation and respect.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Visite nuestra área de degustación después de su tour en yate.",
-    "n": "Visit our tasting area after your yacht tour.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Combinamos lo mejor del mar con la tradición del agave.",
-    "n": "We combine the best of the sea with the tradition of agave.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cada botella que vendemos apoya a familias productoras de Jalisco.",
-    "n": "Every bottle we sell supports farming families in Jalisco.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El agave tarda años en madurar, respete cada gota que disfruta.",
-    "n": "Agave takes years to mature — respect every drop you enjoy.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El Reposado combina perfecto con mariscos, el Añejo con carnes.",
-    "n": "Reposado pairs beautifully with seafood — Añejo with meats.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Notas diferencias de sabor entre los tres? ¡Cada uno tiene su personalidad!",
-    "n": "Notice the flavor differences? Each one has its own personality!",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos paquetes todo incluido con descuento especial.",
-    "n": "We have all-inclusive packages with special discounts.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Combine tirolesas + buceo + yate en un solo día increíble.",
-    "n": "Combine zip lines + diving + yacht in one amazing day.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete estrella incluye cuatro actividades y almuerzo.",
-    "n": "Our star package includes four activities and lunch.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Reserve con anticipación y ahorre hasta un 20%.",
-    "n": "Book in advance and save up to 20%.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Viaja en grupo? Pregunte por nuestras tarifas para convenciones.",
-    "n": "Traveling with a group? Ask about our convention rates.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cada actividad tiene su propio horario, se lo organizamos todo.",
-    "n": "Each activity has its own schedule — we organize it all for you.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El transporte desde su hotel está incluido en nuestros paquetes.",
-    "n": "Transportation from your hotel is included in our packages.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede personalizar su itinerario según sus gustos y tiempo disponible.",
-    "n": "You can customize your itinerary to your tastes and available time.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Pregunte por nuestra tarifa de residentes locales.",
-    "n": "Ask about our local residents",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué le gustaría hacer primero? Le armamos el plan perfecto.",
-    "n": "What would you like to do first? We",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete de día completo incluye todas las actividades + almuerzo + tequila.",
-    "n": "The full-day package includes all activities + lunch + tequila tasting.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cada actividad está diseñada para disfrutar en familia o con amigos.",
-    "n": "Every activity is designed to enjoy with family or friends.",
-    "c": "paquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen alguna duda sobre horarios o precios?",
-    "n": "Do you have any questions about schedules or prices?",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestro parque abre todos los días de 8:00 a 18:00 horas.",
-    "n": "Our park is open daily from 8:00 AM to 6:00 PM.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use ropa cómoda y traiga su bloqueador solar.",
-    "n": "Wear comfortable clothing and bring your sunscreen.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos regaderas y vestuarios para que se refresquen después.",
-    "n": "We have showers and changing rooms so you can freshen up afterwards.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su seguridad es nuestra prioridad, siga siempre las indicaciones del personal.",
-    "n": "Your safety is our priority — always follow staff instructions.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las fotos oficiales las puede recoger en nuestra tienda de recuerdos.",
-    "n": "Official photos can be picked up at our souvenir shop.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aceptamos tarjetas de crédito, débito y efectivo en moneda local y dólares.",
-    "n": "We accept credit cards, debit cards, cash in local currency and USD.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen alguna condición médica que debamos conocer?",
-    "n": "Do you have any medical conditions we should be aware of?",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por visitarnos, ¡compartan sus fotos con nosotros!",
-    "n": "Thank you for visiting — please share your photos with us!",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Que tengan una experiencia inolvidable en nuestro paraíso!",
-    "n": "Wishing you an unforgettable experience in our paradise!",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Después de volar, relájese con una bebida refrescante en nuestra zona de descanso.",
-    "n": "After flying, relax with a refreshing drink in our lounge area.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Termine su recorrido con una vista panorámica desde lo alto.",
-    "n": "Finish your ride with a panoramic view from the highest point.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Siga nuestras redes sociales para ver fotos y promociones.",
-    "n": "Follow our social media for photos and promotions.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Reserve con tiempo, los yates se agotan rápido en temporada alta.",
-    "n": "Reserve early — yates book up fast in high season.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Recomendaría nuestro parque a sus amigos y familiares? ¡Gracias por su visita!",
-    "n": "Would you recommend our park to friends and family? Thank you for visiting!",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Todas nuestras actividades incluyen instructores certificados y equipo seguro.",
-    "n": "All our activities include certified instructors and safe equipment.",
-    "c": "informacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Está listo para volar sobre la selva?",
-    "n": "Are you ready to fly over the jungle?",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestra tirolesa principal tiene 300 metros de longitud.",
-    "n": "Our main zip line is 300 meters long.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le explicaremos cómo usar el arnés de seguridad.",
-    "n": "We will explain how to use the safety harness.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga los brazos cruzados y disfrute la vista.",
-    "n": "Keep your arms crossed and enjoy the view.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe, está completamente seguro.",
-    "n": "Don",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El guía le dará la señal para deslizarse.",
-    "n": "The guide will give you the signal to slide.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede abrir los brazos al final si lo desea.",
-    "n": "You can open your arms at the end if you wish.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene vértigo o miedo a las alturas?",
-    "n": "Do you suffer from vertigo or fear of heights?",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tirolesa ofrece vistas espectaculares de la selva.",
-    "n": "The zip line offers spectacular views of the jungle.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El límite de peso es de 110 kilogramos por persona.",
-    "n": "The weight limit is 110 kilograms per person.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los niños deben ir acompañados de un adulto.",
-    "n": "Children must be accompanied by an adult.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Sujete bien el carrito con ambas manos.",
-    "n": "Hold the trolley firmly with both hands.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay ocho líneas en total en nuestro recorrido.",
-    "n": "There are eight lines in total on our course.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Abrochese bien, comienza la aventura!",
-    "n": "Fasten up tight, the adventure begins!",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Siéntase libre de gritar o sonreír para la foto.",
-    "n": "Feel free to scream or smile for the photo.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use zapatos cerrados, no sandalias.",
-    "n": "Wear closed shoes, not sandals.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Guarde sus objetos sueltos antes de deslizarse.",
-    "n": "Store your loose items before sliding.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tirolesa se desliza suavemente sobre los árboles.",
-    "n": "The zip line glides smoothly above the trees.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustó la experiencia? ¡Vuelva pronto!",
-    "n": "Did you enjoy the experience? Come back soon!",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos paquetes con descuento para grupos de diez o más.",
-    "n": "We have discounted packages for groups of ten or more.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Felicidades! Ha completado el recorrido más alto de la selva.",
-    "n": "Congratulations! You",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mire hacia adelante, no hacia abajo — ¡se sentirá mucho mejor!",
-    "n": "Look forward, not down — you",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Entiendo que el precio le parezca alto, pero recuerde todo lo que incluye.",
-    "n": "I understand the price seems high, but remember everything it includes.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La calidad se paga sola, y este es un servicio de primera.",
-    "n": "Quality pays for itself, and this is a first-class service.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lo compra por separado, le saldrá mucho más caro.",
-    "n": "If you buy it separately, it will be much more expensive.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué es lo que no le convence? Podemos ajustarlo.",
-    "n": "What don",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe, no hay ningún compromiso en preguntar.",
-    "n": "Don",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es una inversión para su diversión y seguridad.",
-    "n": "It is an investment in your fun and safety.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Muchos clientes pensaron lo mismo y al final quedaron encantados.",
-    "n": "Many clients thought the same and ended up delighted.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No es un gasto, es un recuerdo que durará toda la vida.",
-    "n": "It",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si encuentra algo más barato, le igualamos el precio.",
-    "n": "If you find it cheaper elsewhere, we will match the price.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamentablemente no podemos bajar más el precio, es tarifa oficial.",
-    "n": "Unfortunately we cannot lower the price further, it",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Comprendo su punto, ¿qué tal si le hago un pequeño descuento?",
-    "n": "I understand your point, how about I give you a small discount?",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se arrepentirá, tenemos las mejores reseñas de la zona.",
-    "n": "You won",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro es obligatorio para protegerlo a usted y a nosotros.",
-    "n": "Insurance is mandatory to protect you and us.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es mejor prevenir; si algo pasa, el seguro lo cubre todo.",
-    "n": "It",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede pensarlo, pero las reservas se llenan rápido.",
-    "n": "You can think about it, but bookings fill up fast.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No necesita llevar nada, nosotros le damos todo el equipo.",
-    "n": "You don",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No hay problema si no sabe nadar, los chalecos son muy seguros.",
-    "n": "No problem if you can",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aceptamos pagos a meses sin intereses si le ayuda.",
-    "n": "We accept interest-free monthly payments if it helps.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si no le gusta, le devolvemos su dinero. Se lo garantizo.",
-    "n": "If you don",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es la opción más popular, no se lo digo solo por vender.",
-    "n": "It",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio es por persona, pero incluye los impuestos.",
-    "n": "The price is per person, but includes taxes.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué tal si se lleva el paquete básico y luego lo mejora?",
-    "n": "How about you take the basic package and upgrade later?",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El transporte desde su hotel ya está incluido, eso le ahorra dinero.",
-    "n": "Transportation from your hotel is included, saving you money.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Entiendo que está cansado, pero la experiencia vale la pena.",
-    "n": "I understand you are tired, but the experience is worth it.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No es necesario que decida ahora mismo, pero no se lo pierda.",
-    "n": "You don",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le puedo ofrecer una alternativa un poco más económica.",
-    "n": "I can offer you a slightly cheaper alternative.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este destino es famoso justamente por este tipo de tours.",
-    "n": "This destination is famous precisely for this type of tour.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La seguridad es nuestra prioridad, no escatimamos en eso.",
-    "n": "Safety is our priority, we don",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio refleja la alta calidad de nuestros guías.",
-    "n": "The price reflects the high quality of our guides.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si reserva ahora, se lleva una botella de cortesía.",
-    "n": "If you book now, you get a complimentary bottle.",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No encontrará otra agencia que le dé este trato personalizado.",
-    "n": "You won",
-    "c": "objeciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere pagar en efectivo o con tarjeta?",
-    "n": "Do you prefer to pay in cash or by card?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Perfecto, déjeme generar su recibo de reserva.",
-    "n": "Perfect, let me generate your booking receipt.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Me permite su identificación para registrar la reserva?",
-    "n": "May I have your ID to register the booking?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede pasar a la caja a realizar el pago, por favor.",
-    "n": "You can go to the register to make the payment, please.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tiene sus boletos, disfrute su experiencia.",
-    "n": "Here are your tickets, enjoy your experience.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Firmaría aquí para confirmar la compra?",
-    "n": "Would you sign here to confirm the purchase?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Todo listo, el guía los espera en la entrada.",
-    "n": "All set, the guide is waiting for you at the entrance.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero cerrar la venta ahora para asegurar su lugar.",
-    "n": "I suggest closing the sale now to secure your spot.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea agregar el paquete de fotos antes de cerrar?",
-    "n": "Would you like to add the photo package before closing?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Con esto queda confirmado, no hay nada más que pagar.",
-    "n": "This confirms it, there is nothing else to pay.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le envío el comprobante por correo o WhatsApp, ¿cuál prefiere?",
-    "n": "I",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es un pago grupal o individual?",
-    "n": "Is this a group or individual payment?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Pase por la tienda a recoger su equipo antes de subir.",
-    "n": "Stop by the shop to pick up your gear before boarding.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su reserva está garantizada. Llegue 15 minutos antes.",
-    "n": "Your reservation is guaranteed. Arrive 15 minutes early.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Trato hecho. Fue una excelente decisión.",
-    "n": "Deal done. It was an excellent decision.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le proporciono el código QR para acceder al tour.",
-    "n": "I",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tiene su cambio y su factura.",
-    "n": "Here is your change and your invoice.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le anoto en la lista para el horario de las 10 AM.",
-    "n": "I",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, guarde bien su boleto para el abordaje.",
-    "n": "Please keep your ticket safe for boarding.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ya está registrado en el sistema, que tenga buen viaje.",
-    "n": "You are registered in the system, have a good trip.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea dejar una propina para el guía?",
-    "n": "Would you like to leave a tip for the guide?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cualquier duda con el cobro, aquí estoy para ayudarlo.",
-    "n": "Any doubt with the charge, I am here to help.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Me da mucho gusto que haya elegido nuestra agencia.",
-    "n": "I am very glad you chose our agency.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esta es su pulsera de acceso, no se la quite.",
-    "n": "This is your access wristband, don",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le confirmo por teléfono cuando el transporte esté afuera.",
-    "n": "I will confirm by phone when the transport is outside.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El cargo aparecerá en su estado de cuenta, no se asuste.",
-    "n": "The charge will appear on your statement, don",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ya lo tengo anotado, solo firme aquí abajo.",
-    "n": "I have you noted, just sign down here.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si decide llevar a su familia, puedo extender el descuento.",
-    "n": "If you decide to bring your family, I can extend the discount.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El cupo está limitado, me alegra que se haya decidido.",
-    "n": "Capacity is limited, I",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le guarde el lugar mientras busca su tarjeta?",
-    "n": "Would you like me to save your spot while you get your card?",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Todo está pagado. Prepárese para la aventura.",
-    "n": "Everything is paid. Get ready for the adventure.",
-    "c": "cierre",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué tal le pareció el tour de ayer?",
-    "n": "How did you like yesterday",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Espero que haya disfrutado mucho su experiencia.",
-    "n": "I hope you enjoyed your experience very much.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí le dejo el número de la agencia por si necesita algo.",
-    "n": "Here is the agency",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Olvidó algún objeto en el vehículo?",
-    "n": "Did you forget any object in the vehicle?",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las fotos de su recorrido ya están listas para descargar.",
-    "n": "The photos of your tour are ready to download.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si tiene algún problema con las fotos, avíseme.",
-    "n": "If you have any problem with the photos, let me know.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le agradecería mucho si pudiera dejarnos una reseña.",
-    "n": "I would greatly appreciate it if you could leave us a review.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde que tiene un 10% de descuento en su próxima visita.",
-    "n": "Remember you have a 10% discount on your next visit.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nos encantaría verlo de vuelta en esta temporada.",
-    "n": "We would love to see you back this season.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Llegó bien a su hotel? Solo quería confirmar.",
-    "n": "Did you arrive safely at your hotel? Just wanted to check.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si algún amigo viene a la ciudad, pásenle nuestro contacto.",
-    "n": "If any friends come to town, pass them our contact.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por su confianza y por su preferencia.",
-    "n": "Thank you for your trust and your preference.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le dejé un correo de seguimiento con los detalles.",
-    "n": "I left you a follow-up email with the details.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hubo algo en el servicio que podamos mejorar?",
-    "n": "Was there anything in the service we can improve?",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su opinión nos ayuda a crecer, gracias por escribirnos.",
-    "n": "Your opinion helps us grow, thanks for writing.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamento mucho el inconveniente que tuvo, ya lo estamos revisando.",
-    "n": "I am very sorry for the inconvenience you had, we are looking into it.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le ofrecemos disculpas a nombre de todo el equipo.",
-    "n": "We offer our apologies on behalf of the entire team.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Como compensación, le regalamos una bebida en su próxima visita.",
-    "n": "As compensation, we give you a free drink on your next visit.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos muy contentos de que haya formado parte de este grupo.",
-    "n": "We are very happy that you were part of this group.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No olvide seguirnos en nuestras redes sociales.",
-    "n": "Don",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Recibió el certificado digital de su tour?",
-    "n": "Did you receive the digital certificate of your tour?",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El video del tour se lo envío en un momento.",
-    "n": "I",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Pudo compartir las fotos con su familia?",
-    "n": "Were you able to share the photos with your family?",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cualquier cosa que necesite, aquí tiene mi WhatsApp directo.",
-    "n": "Anything you need, here is my direct WhatsApp.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Fue un placer atenderlos, que tengan un excelente viaje de regreso.",
-    "n": "It was a pleasure serving you, have an excellent trip back.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si tiene problemas para abrir el enlace de las fotos, avíseme.",
-    "n": "If you have trouble opening the photo link, let me know.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le recuerdo que la garantía de satisfacción es válida por 30 días.",
-    "n": "I remind you that the satisfaction guarantee is valid for 30 days.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Ya vio las fotos? ¡Salieron muy bien!",
-    "n": "Have you seen the photos? They turned out great!",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos a la orden para cuando organice su próximo viaje.",
-    "n": "We are at your service for when you plan your next trip.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por tomarse el tiempo de calificarnos.",
-    "n": "Thank you for taking the time to rate us.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le mando un fuerte abrazo de parte de todo el equipo.",
-    "n": "I send you a big hug from the whole team.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede descargar su recibo desde el enlace que le envié.",
-    "n": "You can download your receipt from the link I sent you.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Fue un gusto conocerlos, esperamos verlos pronto.",
-    "n": "It was a pleasure meeting you, we hope to see you soon.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Bienvenidos a nuestro paraíso! ¿De dónde nos visitan?",
-    "n": "Welcome to our paradise! Where are you visiting from?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Espero que hayan tenido un excelente vuelo.",
-    "n": "I hope you had an excellent flight.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es su primera vez en la Riviera Maya?",
-    "n": "Is this your first time in the Riviera Maya?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos al hotel, estamos para servirles.",
-    "n": "Welcome to the hotel, we are here to serve you.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cómo se encuentran hoy? ¿Listos para la aventura?",
-    "n": "How are you today? Ready for the adventure?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Qué gusto recibirlos, pasen por favor.",
-    "n": "So nice to receive you, please come in.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tienen una bebida de bienvenida.",
-    "n": "Here is a welcome drink for you.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos encantados de tenerlos en nuestro resort.",
-    "n": "We are delighted to have you at our resort.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Siéntanse como en casa, cualquier cosa estamos aquí.",
-    "n": "Make yourselves at home, we are here for anything.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mucho gusto, mi nombre es Ángel y los atenderé hoy.",
-    "n": "Nice to meet you, my name is Angel and I will assist you today.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen alguna preferencia en particular para su viaje?",
-    "n": "Do you have any particular preference for your trip?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos a nuestra tienda, ¿buscaban algo en especial?",
-    "n": "Welcome to our store, were you looking for something special?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es un placer tenerlos con nosotros este día.",
-    "n": "It is a pleasure to have you with us today.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Vienen solos o con la familia?",
-    "n": "Are you coming alone or with family?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Pasen, pasen, aquí encontrarán las mejores ofertas.",
-    "n": "Come in, come in, here you will find the best offers.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Hola! ¿Cómo están? Bienvenidos a nuestro club.",
-    "n": "Hello! How are you? Welcome to our club.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Déjenme ayudarles con su equipaje, por favor.",
-    "n": "Let me help you with your luggage, please.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Qué alegría tener visitantes nuevos hoy.",
-    "n": "What a joy to have new visitors today.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Acompáñenme, les mostraré las instalaciones.",
-    "n": "Follow me, I will show you the facilities.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos al tour, prepárense para divertirse.",
-    "n": "Welcome to the tour, get ready to have fun.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esperamos que su estancia sea inolvidable.",
-    "n": "We hope your stay is unforgettable.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesitan algo para refrescarse antes de comenzar?",
-    "n": "Do you need anything to refresh before starting?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hola, buenas tardes, bienvenidos a la actividad.",
-    "n": "Hello, good afternoon, welcome to the activity.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Han llegado al mejor lugar para vacacionar.",
-    "n": "You have arrived at the best place for a vacation.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Les puedo ofrecer un mapa de la zona?",
-    "n": "Can I offer you a map of the area?",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos a bordo, relájense y disfruten.",
-    "n": "Welcome aboard, relax and enjoy.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestro equipo está listo para consentirlos.",
-    "n": "Our team is ready to pamper you.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por elegirnos para pasar sus vacaciones.",
-    "n": "Thank you for choosing us to spend your vacation.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Qué buen día para disfrutar del mar!",
-    "n": "What a great day to enjoy the sea!",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a comenzar, síganme por aquí.",
-    "n": "Let",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estoy seguro de que se llevarán un gran recuerdo.",
-    "n": "I am sure you will take away a great memory.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos, estamos a sus órdenes para cualquier cosa.",
-    "n": "Welcome, we are at your service for anything.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Que tengan un excelente inicio de tour.",
-    "n": "Have an excellent start to the tour.",
-    "c": "bienvenida",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro básico cubre daños a terceros.",
-    "n": "Basic insurance covers third-party damage.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Con el seguro premium, el deducible es cero.",
-    "n": "With premium insurance, the deductible is zero.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si rechaza el seguro, usted cubre cualquier daño.",
-    "n": "If you decline insurance, you cover any damage.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro a todo riesgo cuesta solo 15 dólares al día.",
-    "n": "Full coverage insurance costs only 15 dollars a day.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le recomiendo fuertemente tomar el seguro de llantas y cristales.",
-    "n": "I strongly recommend taking tire and glass insurance.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro cubre robo parcial y total del vehículo.",
-    "n": "The insurance covers partial and total theft of the vehicle.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La cobertura médica a ocupantes está incluida.",
-    "n": "Medical coverage for occupants is included.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Su tarjeta de crédito cubre el seguro de renta?",
-    "n": "Does your credit card cover rental insurance?",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Debe presentar una carta de cobertura de su banco.",
-    "n": "You must present a coverage letter from your bank.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro no cubre daños por manejar en estado de ebriedad.",
-    "n": "Insurance does not cover damage from drunk driving.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El costo del seguro se cobra al momento de la renta.",
-    "n": "The cost of insurance is charged at the time of rental.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro de responsabilidad civil es obligatorio por ley.",
-    "n": "Liability insurance is mandatory by law.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cubre los daños a la infraestructura de la agencia.",
-    "n": "It covers damage to the agency",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe, el seguro cubre cualquier rayonazo.",
-    "n": "Don",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Sin seguro, el deducible podría ser de hasta 2,000 dólares.",
-    "n": "Without insurance, the deductible could be up to 2,000 dollars.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro cubre asistencia en carretera 24/7.",
-    "n": "Insurance covers 24/7 roadside assistance.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro de ocupantes cubre a todos los pasajeros.",
-    "n": "Occupant insurance covers all passengers.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea agregar el seguro de pérdida de llaves?",
-    "n": "Would you like to add key loss insurance?",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro no cubre daños causados por manejar fuera de carretera.",
-    "n": "Insurance does not cover damage caused by off-road driving.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La cobertura es válida en todo el país.",
-    "n": "Coverage is valid throughout the country.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si tiene otro seguro, necesitamos el comprobante.",
-    "n": "If you have other insurance, we need the proof.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro de cristales es muy popular por las piedras en la vía.",
-    "n": "Glass insurance is very popular due to stones on the road.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro no cubre multas de tránsito.",
-    "n": "Insurance does not cover traffic fines.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por solo 5 dólares más, proteja su equipaje.",
-    "n": "For just 5 dollars more, protect your luggage.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El contrato especifica exactamente qué cubre el seguro.",
-    "n": "The contract specifies exactly what the insurance covers.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le entregaré una copia de la póliza de seguro.",
-    "n": "I will give you a copy of the insurance policy.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro incluye grúa en caso de falla mecánica.",
-    "n": "Insurance includes towing in case of mechanical failure.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si acepta el seguro, no necesita dejar depósito en garantía.",
-    "n": "If you accept insurance, you don",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El deducible aplica solo si el daño es su responsabilidad.",
-    "n": "The deductible applies only if the damage is your responsibility.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestros vehículos cuentan con seguro vigente.",
-    "n": "Our vehicles have valid insurance.",
-    "c": "renta_seguros",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No estacione en zona de carga, la grúa se lo lleva.",
-    "n": "Do not park in the loading zone, the tow truck will take it.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El límite de velocidad es de 80 km/h en carretera.",
-    "n": "The speed limit is 80 km/h on the highway.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Use siempre el cinturón de seguridad.",
-    "n": "Always use your seatbelt.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Está prohibido usar el celular al conducir.",
-    "n": "Using your cell phone while driving is prohibited.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La multa por no llevar casco en moto es alta.",
-    "n": "The fine for not wearing a helmet on a motorcycle is high.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lo paran los policías, muestre su licencia y contrato.",
-    "n": "If the police stop you, show your license and contract.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No dé dinero a los policías, exija su boleta oficial.",
-    "n": "Do not give money to the police, demand an official ticket.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se pase los altos ni los semáforos en rojo.",
-    "n": "Do not run stop signs or red lights.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las multas de tránsito son responsabilidad del conductor.",
-    "n": "Traffic fines are the responsibility of the driver.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Respete las señales de tránsito, son para su seguridad.",
-    "n": "Respect traffic signs, they are for your safety.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si recibe una multa, no intente pagarla en efectivo en la calle.",
-    "n": "If you get a fine, don",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los límites de alcohol en sangre son muy estrictos.",
-    "n": "The blood alcohol limits are very strict.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No estacione en las líneas amarillas.",
-    "n": "Do not park on yellow lines.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro no cubre las multas, tendrá que pagarlas aparte.",
-    "n": "Insurance doesn",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En caso de infracción, deberá cubrir el monto antes de irse.",
-    "n": "In case of a violation, you must cover the amount before leaving.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cuidado con los topes, pueden dañar la suspensión.",
-    "n": "Watch out for speed bumps, they can damage the suspension.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No maneje a exceso de velocidad, hay radares en la zona.",
-    "n": "Do not speed, there are radars in the area.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En rotondas, ceda el paso al vehículo que ya está circulando.",
-    "n": "At roundabouts, yield to the vehicle already circulating.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si la grúa se lleva el auto, el costo es por su cuenta.",
-    "n": "If the tow truck takes the car, the cost is on your own.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Debe respetar los carriles exclusivos de bicicletas.",
-    "n": "You must respect exclusive bike lanes.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La policía puede retener el vehículo si no tiene papeles.",
-    "n": "The police can retain the vehicle if you don",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se estacione en doble fila, es una infracción grave.",
-    "n": "Do not double park, it",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestro contrato especifica que las multas son del cliente.",
-    "n": "Our contract specifies that fines are the client",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lleve siempre su licencia de conducir consigo.",
-    "n": "Always carry your driver",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No cruce las líneas continuas en la carretera.",
-    "n": "Do not cross continuous lines on the highway.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lo multan, avísenos para asesorarlo.",
-    "n": "If you get fined, let us know to advise you.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las luces deben estar encendidas al entrar a túneles.",
-    "n": "Lights must be on when entering tunnels.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No permita que menores de edad manejen el vehículo.",
-    "n": "Do not allow minors to drive the vehicle.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El uso del cinturón es obligatorio para todos.",
-    "n": "Seatbelt use is mandatory for everyone.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Evite discusiones con las autoridades, muestre su documentación.",
-    "n": "Avoid arguments with the authorities, show your documentation.",
-    "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se poncha una llanta, llame al número de asistencia.",
-    "n": "If you get a flat tire, call the assistance number.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El gato y la llanta de refacción están en la cajuela.",
-    "n": "The jack and spare tire are in the trunk.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el motor se sobrecalienta, apague el aire acondicionado.",
-    "n": "If the engine overheats, turn off the AC.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No intente reparar el auto usted mismo, llame a la grúa.",
-    "n": "Do not try to repair the car yourself, call the tow truck.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En caso de choque, no mueva el vehículo hasta que llegue la policía.",
-    "n": "In case of a crash, do not move the vehicle until police arrive.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tome fotos de los daños y de la otra parte involucrada.",
-    "n": "Take photos of the damage and the other party involved.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si la batería se descarga, usaremos cables pasa-corriente.",
-    "n": "If the battery dies, we will use jumper cables.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No maneje si la luz de aceite está encendida.",
-    "n": "Do not drive if the oil light is on.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se queda sin gasolina, la asistencia puede llevarle.",
-    "n": "If you run out of gas, assistance can bring it to you.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si las llaves se quedan dentro, llame a un cerrajero.",
-    "n": "If the keys are locked inside, call a locksmith.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el auto empieza a echar humo, deténgase de inmediato.",
-    "n": "If the car starts smoking, stop immediately.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Reporte cualquier ruido extraño al momento de la entrega.",
-    "n": "Report any strange noise at the time of delivery.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestra grúa está disponible las 24 horas del día.",
-    "n": "Our tow truck is available 24 hours a day.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En caso de accidente, priorice la salud de los pasajeros.",
-    "n": "In case of an accident, prioritize the health of passengers.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si un neumático explota, sujete bien el volante y no frene de golpe.",
-    "n": "If a tire blows out, hold the steering wheel tight and don",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el auto se inunda, no intente encenderlo.",
-    "n": "If the car floods, do not try to start it.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si la transmisión falla, oríllese a un lado seguro.",
-    "n": "If the transmission fails, pull over to a safe side.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe, el seguro cubre la grúa en caso de falla.",
-    "n": "Don",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si choca contra un animal, repórtelo a la aseguradora.",
-    "n": "If you hit an animal, report it to the insurer.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga la calma, la asistencia ya va en camino.",
-    "n": "Keep calm, assistance is on its way.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se rompe el parabrisas, no lo toque y llame al seguro.",
-    "n": "If the windshield breaks, don",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El auto tiene sensores, si pitan mucho, revíselos.",
-    "n": "The car has sensors, if they beep a lot, check them.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se le poncha una llanta en la carretera, ponga los triángulos.",
-    "n": "If you get a flat on the highway, put out the warning triangles.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le enviaré un taxi de reemplazo mientras reparamos el auto.",
-    "n": "I will send you a replacement taxi while we repair the car.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se queda atascado en la arena, no acelere de más.",
-    "n": "If you get stuck in the sand, don",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se le acaba el líquido limpiaparabrisas, use agua.",
-    "n": "If you run out of windshield washer fluid, use water.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde revisar la presión de las llantas antes de viajar.",
-    "n": "Remember to check tire pressure before traveling.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si se queda sin frenos, use el freno de mano poco a poco.",
-    "n": "If you lose brakes, use the handbrake slowly.",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el auto no enciende, revise que esté en Park.",
-    "n": "If the car won",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe por el rayón, el seguro lo cubrirá.",
-    "n": "Don",
-    "c": "renta_percances",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Entiendo su frustración, permítame resolverlo.",
-    "n": "I understand your frustration, let me resolve it.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamento mucho los inconvenientes que esto le ha causado.",
-    "n": "I am very sorry for the inconvenience this has caused you.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El auto que le entregamos no debió haber salido así.",
-    "n": "The car we delivered should not have gone out like that.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tiene toda la razón, el aire acondicionado debía funcionar.",
-    "n": "You are absolutely right, the AC should have worked.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le ofrezco una disculpa a nombre de la empresa.",
-    "n": "I offer you an apology on behalf of the company.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Voy a llamar al gerente para que lo atienda personalmente.",
-    "n": "I will call the manager to assist you personally.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a cambiarle el vehículo ahora mismo.",
-    "n": "We are going to change your vehicle right now.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe por el cargo extra, lo eliminaremos.",
-    "n": "Don",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si el auto está sucio, mandaré lavarlo de inmediato.",
-    "n": "If the car is dirty, I will have it washed immediately.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tomaré nota de su queja para mejorar el servicio.",
-    "n": "I will take note of your complaint to improve the service.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es la primera vez que pasa algo así, le aseguro que lo arreglaremos.",
-    "n": "This is the first time something like this happens, I assure you we will fix it.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué podemos hacer para compensarlo por la molestia?",
-    "n": "What can we do to compensate you for the trouble?",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le devolveremos el dinero correspondiente a la falla.",
-    "n": "We will refund the money corresponding to the failure.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El seguro no cubre esto, pero nosotros lo asumiremos.",
-    "n": "Insurance doesn",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le aseguro que hablaremos con el encargado de limpieza.",
-    "n": "I assure you we will talk to the cleaning manager.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Comprendo que estaba esperando otro modelo de auto.",
-    "n": "I understand you were expecting another car model.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No hay problema, podemos hacer la cancelación sin penalización.",
-    "n": "No problem, we can make the cancellation without penalty.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Voy a escalar su caso a atención a clientes.",
-    "n": "I will escalate your case to customer service.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamento que nuestro servicio no haya estado a la altura.",
-    "n": "I regret that our service was not up to par.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El cargo doble fue un error del sistema, ya lo estamos corrigiendo.",
-    "n": "The double charge was a system error, we are already correcting it.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le entregaremos un auto de categoría superior sin costo extra.",
-    "n": "We will give you a higher category car at no extra cost.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El gerente revisará su caso y le dará una respuesta hoy.",
-    "n": "The manager will review your case and give you an answer today.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El auto no encendió? Envío a un mecánico de inmediato.",
-    "n": "The car didn",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tiene razón, el tapizado estaba roto, no lo notamos.",
-    "n": "You are right, the upholstery was torn, we didn",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le pido una disculpa por la tardanza en la entrega.",
-    "n": "I apologize for the delay in delivery.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El depósito de garantía se le regresará en su totalidad.",
-    "n": "The security deposit will be returned to you in full.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a documentar esto para que no vuelva a suceder.",
-    "n": "We will document this so it doesn",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Entiendo que su tiempo es valioso, gracias por esperar.",
-    "n": "I understand your time is valuable, thanks for waiting.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tiene el número de atención a clientes para cualquier aclaración.",
-    "n": "Here is the customer service number for any clarification.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esperamos que nos dé otra oportunidad de servirle.",
-    "n": "We hope you give us another chance to serve you.",
-    "c": "renta_quejas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este tequila es reposado, tiene un sabor más suave y dulce.",
-    "n": "This tequila is reposado, it has a smoother and sweeter flavor.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tequila blanco es ideal para cócteles como la margarita.",
-    "n": "Silver tequila is ideal for cocktails like the margarita.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El añejo pasa al menos un año en barricas de roble.",
-    "n": "Añejo ages for at least one year in oak barrels.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Se toma en pequeños sorbos, no se debe tomar de golpe.",
-    "n": "It is sipped in small amounts, it should not be taken as a shot.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Acompañe su tequila con limón y sal para resaltar el sabor.",
-    "n": "Pair your tequila with lime and salt to enhance the flavor.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere un tequila 100% de agave o uno mixto?",
-    "n": "Do you prefer a 100% agave tequila or a mixed one?",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este tequila tiene notas de vainilla y madera.",
-    "n": "This tequila has notes of vanilla and wood.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le recomiendo este para regalo, viene en una caja de madera.",
-    "n": "I recommend this one for a gift, it comes in a wooden box.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tequila cristalino es filtrado para quitarle el color del roble.",
-    "n": "Cristalino tequila is filtered to remove the color from the oak.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede llevar hasta 3 litros de alcohol en su equipaje.",
-    "n": "You can carry up to 3 liters of alcohol in your luggage.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La cata de tequila incluye 3 muestras y una explicación.",
-    "n": "The tequila tasting includes 3 samples and an explanation.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No necesita escupirlo, este es un tequila de alta calidad.",
-    "n": "You don",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos botellas personalizadas con el nombre de su empresa.",
-    "n": "We have custom bottles with your company",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere probar el tequila de la casa antes de comprarlo?",
-    "n": "Would you like to try the house tequila before buying it?",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La marca es famosa por usar agave de los Altos de Jalisco.",
-    "n": "The brand is famous for using agave from the Jalisco Highlands.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Guarde su botella en un lugar fresco y sin luz solar directa.",
-    "n": "Store your bottle in a cool place away from direct sunlight.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este tequila ha ganado medallas de oro internacionales.",
-    "n": "This tequila has won international gold medals.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tequila no caduca, pero pierde fuerza una vez abierto.",
-    "n": "Tequila does not expire, but it loses strength once opened.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lo lleva en su equipaje de mano, debe documentarlo.",
-    "n": "If you take it in your carry-on, you must check it.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Sabía que el tequila solo se puede producir en ciertas regiones?",
-    "n": "Did you know that tequila can only be produced in certain regions?",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Pruebe este bañado en chocolate, es una delicia.",
-    "n": "Try this one dipped in chocolate, it",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tequila de mezcal tiene un sabor ahumado único.",
-    "n": "Mezcal tequila has a unique smoky flavor.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para la margarita, use siempre tequila blanco.",
-    "n": "For the margarita, always use silver tequila.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero comprar dos botellas, la segunda tiene descuento.",
-    "n": "I suggest buying two bottles, the second one is discounted.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tapón de corcho debe quedar bien apretado.",
-    "n": "The cork cap must be tight.",
-    "c": "tequila",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué tipo de regalo está buscando para esa persona especial?",
-    "n": "What kind of gift are you looking for for that special person?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esta artesanía es hecha a mano por locales de la comunidad.",
-    "n": "This handicraft is handmade by locals from the community.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si es para un hombre, le sugiero estos accesorios de cuero.",
-    "n": "If it",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para un niño, estos juguetes de madera son seguros y divertidos.",
-    "n": "For a child, these wooden toys are safe and fun.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le podemos envolver el regalo sin costo adicional.",
-    "n": "We can gift-wrap it for you at no additional cost.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le incluyamos una tarjeta con dedicatoria?",
-    "n": "Would you like us to include a card with a dedication?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El chocolate local es un excelente regalo comestible.",
-    "n": "The local chocolate is an excellent edible gift.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esta pieza es única, no hay dos iguales.",
-    "n": "This piece is unique, there are no two alike.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estas joyas tienen piedras semi-preciosas de la región.",
-    "n": "These jewels have semi-precious stones from the region.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Busca algo tradicional o algo más moderno?",
-    "n": "Are you looking for something traditional or something more modern?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los textiles son muy populares entre los turistas.",
-    "n": "Textiles are very popular among tourists.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le recomiendo este vino para acompañar la cena.",
-    "n": "I recommend this wine to accompany dinner.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cuál es su presupuesto para el regalo? Tengo opciones.",
-    "n": "What is your budget for the gift? I have options.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este set de tazas de cerámica es muy elegante.",
-    "n": "This ceramic mug set is very elegant.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para los amantes del café, este grano local es perfecto.",
-    "n": "For coffee lovers, this local bean is perfect.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita que el regalo llegue a otro país? Podemos enviarlo.",
-    "n": "Do you need the gift to arrive in another country? We can ship it.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este aroma para casa le recordará sus vacaciones.",
-    "n": "This home fragrance will remind you of your vacation.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es un regalo original y apoya a los artesanos locales.",
-    "n": "It is an original gift and supports local artisans.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las velas aromáticas son de cera de abeja natural.",
-    "n": "The scented candles are made of natural beeswax.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si no está seguro, le puedo dar un certificado de regalo.",
-    "n": "If you are not sure, I can give you a gift certificate.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para su mamá, esta joyería es la favorita de las visitantes.",
-    "n": "For your mom, this jewelry is a favorite among visitors.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos recuerdos para todos los gustos y edades.",
-    "n": "We have souvenirs for all tastes and ages.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría llevarse un recuerdo de nuestra tierra?",
-    "n": "Would you like to take a memory of our land with you?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este plato decorativo puede ir en el equipaje de mano.",
-    "n": "This decorative plate can go in your carry-on.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es un regalo que se ve mucho más caro de lo que cuesta.",
-    "n": "It",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero estos aretes, son ligeros y elegantes.",
-    "n": "I suggest these earrings, they are light and elegant.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos empaque especial para que llegue en buen estado.",
-    "n": "We have special packaging so it arrives in good condition.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría que le pusiéramos sus iniciales grabadas?",
-    "n": "Would you like us to engrave their initials on it?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El sombrero es un clásico, útil para el sol y como recuerdo.",
-    "n": "The hat is a classic, useful for the sun and as a souvenir.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Para quién es el regalo? Así le ayudo a elegir mejor.",
-    "n": "Who is the gift for? So I can help you choose better.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este libro de fotos de la región es un gran detalle.",
-    "n": "This photo book of the region is a great detail.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las hamacas son muy solicitadas, tenemos en varios colores.",
-    "n": "Hammocks are highly requested, we have them in various colors.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lleve este imán para el refrigerador como un recuerdo pequeño.",
-    "n": "Take this fridge magnet as a small souvenir.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita una bolsa de regalo? Se la regalamos.",
-    "n": "Do you need a gift bag? We",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La talla de esta playera es estándar, ¿qué talla usa?",
-    "n": "The size of this t-shirt is standard, what size do you wear?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es un recuerdo auténtico, no hecho en China.",
-    "n": "This is an authentic souvenir, not made in China.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Asegúrese de que su regalo no sea de material restringido en aduana.",
-    "n": "Make sure your gift is not made of restricted material at customs.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los alebrijes son figuras coloridas y llenas de tradición.",
-    "n": "Alebrijes are colorful figures full of tradition.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le puedo mostrar el catálogo completo si lo desea.",
-    "n": "I can show you the full catalog if you wish.",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le separe algo para más tarde?",
-    "n": "Would you like me to set something aside for you for later?",
-    "c": "regalos",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos llaveros, imanes y playeras de recuerdo.",
-    "n": "We have keychains, magnets, and souvenir t-shirts.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este imán tiene la foto del monumento principal.",
-    "n": "This magnet has a picture of the main monument.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Llévese esta pulsera de recuerdo, está a mitad de precio.",
-    "n": "Take this souvenir bracelet, it",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las postales son un clásico para enviar a la familia.",
-    "n": "Postcards are a classic to send to family.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos el nombre de la ciudad en diferentes idiomas.",
-    "n": "We have the city name in different languages.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este bolígrafo con arena es un recuerdo muy original.",
-    "n": "This pen with sand is a very original souvenir.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría llevar un recuerdo de nuestro destino?",
-    "n": "Would you like to take a souvenir of our destination?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los souvenirs pequeños caben fácil en la maleta.",
-    "n": "Small souvenirs easily fit in your suitcase.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si compra 3 souvenirs, le regalamos un llavero.",
-    "n": "If you buy 3 souvenirs, we give you a keychain for free.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estas miniaturas están pintadas a mano.",
-    "n": "These miniatures are hand-painted.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es el souvenir más vendido en la tienda.",
-    "n": "This is the best-selling souvenir in the store.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No ocupe mucho espacio, son artículos ligeros.",
-    "n": "It doesn",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que se lo empachemos para que no se rompa?",
-    "n": "Would you like us to pack it so it doesn",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El estampado del mapa lo hace ideal para decorar.",
-    "n": "The map print makes it ideal for decoration.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos opciones de recuerdo para todas las edades.",
-    "n": "We have souvenir options for all ages.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Llévese este abanico, es útil en el clima cálido.",
-    "n": "Take this fan, it",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La artesanía local es famosa por sus colores.",
-    "n": "Local crafts are famous for their colors.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Busca algo para regalar a un compañero de trabajo?",
-    "n": "Are you looking for something to give to a coworker?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una bolsa para souvenirs de diferentes tamaños.",
-    "n": "We have a souvenir bag in different sizes.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si le gusta la fotografía, este libro le encantará.",
-    "n": "If you like photography, you will love this book.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es un recuerdo que no pesa nada.",
-    "n": "This is a souvenir that weighs nothing.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las calcomanías son muy populares entre los niños.",
-    "n": "Stickers are very popular among children.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El monedero de cuero es un regalo práctico y bonito.",
-    "n": "The leather coin purse is a practical and nice gift.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea probarse la gorra de recuerdo?",
-    "n": "Would you like to try on the souvenir cap?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Todos nuestros productos son de comercio justo.",
-    "n": "All our products are fair trade.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La arena de esta botella es de la playa local.",
-    "n": "The sand in this bottle is from the local beach.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita más bolsas para sus compras?",
-    "n": "Do you need more bags for your purchases?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este juego de posavasos está hecho de madera de la región.",
-    "n": "This coaster set is made of regional wood.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El diseño es exclusivo de nuestra tienda.",
-    "n": "The design is exclusive to our store.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría una muestra de nuestro café local?",
-    "n": "Would you like a sample of our local coffee?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los juguetes tradicionales son muy apreciados.",
-    "n": "Traditional toys are highly appreciated.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esta bufanda es ideal para el avión, por el aire acondicionado.",
-    "n": "This scarf is ideal for the plane, because of the AC.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si compra al mayoreo, le damos un mejor precio.",
-    "n": "If you buy wholesale, we give you a better price.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las pulseras tejidas son un éxito entre los jóvenes.",
-    "n": "Woven bracelets are a hit among young people.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Eche un vistazo a nuestra vitrina de ofertas.",
-    "n": "Take a look at our offers showcase.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le envuelvo los souvenirs por separado?",
-    "n": "Shall I wrap the souvenirs separately?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los recuerdos son la mejor forma de revivir el viaje.",
-    "n": "Souvenirs are the best way to relive the trip.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Esta alcancía de barro es típica de la región.",
-    "n": "This clay piggy bank is typical of the region.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere colores vivos o tonos más neutros?",
-    "n": "Do you prefer bright colors or more neutral tones?",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero este imán porque es el más resistente.",
-    "n": "I suggest this magnet because it is the most durable.",
-    "c": "souvenirs",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es usted extranjero? Puede solicitar la devolución de impuestos.",
-    "n": "Are you a foreigner? You can request a tax refund.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Para el tax free, necesita su pasaporte y su boleto de avión.",
-    "n": "For tax-free, you need your passport and your plane ticket.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El formato de devolución de impuestos está en la caja.",
-    "n": "The tax refund form is at the register.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Debe gastar un mínimo de 1,200 pesos para aplicar al tax free.",
-    "n": "You must spend a minimum of 1,200 pesos to qualify for tax-free.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La devolución se hace en el aeropuerto antes de abordar.",
-    "n": "The refund is done at the airport before boarding.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lleve sus facturas y el formulario a la oficina de aduanas.",
-    "n": "Take your invoices and the form to the customs office.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El impuesto al valor agregado es del 16% en México.",
-    "n": "The value-added tax is 16% in Mexico.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le puedo emitir la factura para que solicite su reembolso.",
-    "n": "I can issue the invoice for you to request your refund.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tax free solo aplica para compras que salen del país.",
-    "n": "Tax-free only applies to purchases leaving the country.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No olvide sellar su formulario antes de documentar su equipaje.",
-    "n": "Don",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La devolución se puede dar en efectivo o a su tarjeta.",
-    "n": "The refund can be given in cash or to your card.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El proceso en el aeropuerto toma unos 20 minutos.",
-    "n": "The process at the airport takes about 20 minutes.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Solo los turistas internacionales pueden usar este beneficio.",
-    "n": "Only international tourists can use this benefit.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Asegúrese de que su factura tenga su nombre exacto como en el pasaporte.",
-    "n": "Make sure your invoice has your exact name as in the passport.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este establecimiento está autorizado para tax free.",
-    "n": "This establishment is authorized for tax-free.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero hacer su trámite de tax free con tiempo.",
-    "n": "I suggest doing your tax-free procedure with time.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La compra debe realizarse máximo 30 días antes de su salida.",
-    "n": "The purchase must be made at most 30 days before your departure.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede descargar el formulario en línea si lo prefiere.",
-    "n": "You can download the form online if you prefer.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El dinero se le regresa en dólares o en moneda local.",
-    "n": "The money is returned to you in dollars or local currency.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Requiere ayuda para llenar el formato de tax free?",
-    "n": "Do you need help filling out the tax-free form?",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si no sella el papel, no podrá recuperar sus impuestos.",
-    "n": "If you don",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Guarde sus compras en el equipaje de mano para la revisión.",
-    "n": "Keep your purchases in your carry-on for the inspection.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este beneficio es válido para compras en tiendas afiliadas.",
-    "n": "This benefit is valid for purchases in affiliated stores.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Ya tiene su factura con su RFC o pasaporte?",
-    "n": "Do you already have your invoice with your ID or passport?",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede recibir su reembolso vía transferencia bancaria.",
-    "n": "You can receive your refund via bank transfer.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las autoridades fiscales a veces piden ver los productos.",
-    "n": "Tax authorities sometimes ask to see the products.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El impuesto que le devuelven es un porcentaje del total.",
-    "n": "The tax they return is a percentage of the total.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se olvide de su pasaporte, es indispensable.",
-    "n": "Don",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le entregaré la factura impresa y por correo.",
-    "n": "I will give you the printed invoice and by email.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El formulario debe ir firmado por usted.",
-    "n": "The form must be signed by you.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La ventanilla de tax free está en la terminal 2.",
-    "n": "The tax-free window is in terminal 2.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si viaja a otro país de la UE, aplique el tax free allí.",
-    "n": "If you travel to another EU country, apply for tax-free there.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El monto de devolución depende del tipo de cambio.",
-    "n": "The refund amount depends on the exchange rate.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le ayude a calcular su devolución?",
-    "n": "Would you like me to help you calculate your refund?",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las compras de alimentos no aplican para tax free.",
-    "n": "Food purchases do not apply for tax-free.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Conserve el sello de la aduana en su factura.",
-    "n": "Keep the customs stamp on your invoice.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El reembolso tarda de 3 a 5 días hábiles en tarjeta.",
-    "n": "The refund takes 3 to 5 business days on the card.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede obtener hasta un 8.9% de devolución del IVA.",
-    "n": "You can get up to an 8.9% VAT refund.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tax free aplica para compras mínimas de 1,200 pesos.",
-    "n": "Tax-free applies to minimum purchases of 1,200 pesos.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, asegúrese de que su nombre esté bien escrito.",
-    "n": "Please make sure your name is spelled correctly.",
-    "c": "taxfree",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le parece un precio justo por la calidad que recibe?",
-    "n": "Does this seem like a fair price for the quality you receive?",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos opciones desde los 20 hasta los 100 dólares.",
-    "n": "We have options from 20 to 100 dollars.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio ya incluye los impuestos, no hay sorpresas.",
-    "n": "The price already includes taxes, there are no surprises.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si compra dos, le hacemos un 10% de descuento.",
-    "n": "If you buy two, we give you a 10% discount.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede apartar con el 20% y pagar el resto después.",
-    "n": "You can reserve with 20% and pay the rest later.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La oferta termina hoy a las 6 de la tarde.",
-    "n": "The offer ends today at 6 PM.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio es un poco más alto por la garantía que ofrecemos.",
-    "n": "The price is slightly higher because of the guarantee we offer.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "En temporada alta, los precios tienden a subir.",
-    "n": "In high season, prices tend to rise.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es nuestro precio de temporada baja, una ganga.",
-    "n": "This is our low season price, a bargain.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le puedo ofrecer un plan de pagos si lo necesita.",
-    "n": "I can offer you a payment plan if you need it.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los precios están en dólares para evitar confusión.",
-    "n": "Prices are in dollars to avoid confusion.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio de lista es 50, pero a usted le dejo 40.",
-    "n": "The list price is 50, but I",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No podemos igualar el precio de internet, pero incluimos envío.",
-    "n": "We cannot match the internet price, but we include shipping.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El costo extra es por el seguro, es un cargo adicional.",
-    "n": "The extra cost is for insurance, it",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría conocer nuestras opciones de financiamiento?",
-    "n": "Would you like to know our financing options?",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tarifa de fin de semana es un poco más alta.",
-    "n": "The weekend rate is a bit higher.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le hago un descuento especial por ser su primera compra.",
-    "n": "I",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio de los niños es la mitad del de adulto.",
-    "n": "The price for children is half of the adult price.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Con su tarjeta de crédito, puede pagar a meses sin intereses.",
-    "n": "With your credit card, you can pay in interest-free installments.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ese es el precio final con el descuento aplicado.",
-    "n": "That is the final price with the discount applied.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lleva el paquete completo, el precio baja.",
-    "n": "If you take the complete package, the price goes down.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No cobramos por el cambio de talla o color.",
-    "n": "We don",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La propina es un extra opcional, no está en el precio.",
-    "n": "The tip is an optional extra, it",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene algún cupón de descuento que quiera usar?",
-    "n": "Do you have a discount coupon you want to use?",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio varía según el tipo de cambio del día.",
-    "n": "The price varies depending on the day",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le ofrezco una rebaja si se lleva 3 piezas.",
-    "n": "I offer you a discount if you take 3 pieces.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este precio es exclusivo para turistas.",
-    "n": "This price is exclusive for tourists.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si lo encuentra más barato, le devolvemos la diferencia.",
-    "n": "If you find it cheaper, we refund the difference.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio incluye el envío a su hotel.",
-    "n": "The price includes delivery to your hotel.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero este otro modelo, es más económico y de buena calidad.",
-    "n": "I suggest this other model, it",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El costo por persona es de 45 dólares.",
-    "n": "The cost per person is 45 dollars.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los precios son fijos, no regateamos.",
-    "n": "Prices are fixed, we don",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le puedo dar un descuento si me paga en efectivo.",
-    "n": "I can give you a discount if you pay me in cash.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aceptamos cupones de descuento de la agencia.",
-    "n": "We accept agency discount coupons.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio por hora es de 15 dólares.",
-    "n": "The price per hour is 15 dollars.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El cargo de servicio se agrega al final.",
-    "n": "The service charge is added at the end.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una tarifa especial para grupos familiares.",
-    "n": "We have a special rate for family groups.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El descuento no es acumulable con otras promociones.",
-    "n": "The discount cannot be combined with other promotions.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El precio incluye la renta de equipo.",
-    "n": "The price includes equipment rental.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por un poco más, se lleva la versión premium.",
-    "n": "For a little more, you get the premium version.",
-    "c": "precios",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este producto está hecho de materiales de alta calidad.",
-    "n": "This product is made of high-quality materials.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es a prueba de agua y resistente a los golpes.",
-    "n": "It is waterproof and shock-resistant.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El producto tiene una garantía de un año.",
-    "n": "The product has a one-year warranty.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este modelo es el más nuevo de la marca.",
-    "n": "This model is the newest from the brand.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es muy ligero, ideal para llevar de viaje.",
-    "n": "It is very light, ideal for traveling.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El material es 100% algodón orgánico.",
-    "n": "The material is 100% organic cotton.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este producto no contiene químicos dañinos.",
-    "n": "This product does not contain harmful chemicals.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es fácil de usar, solo presione el botón.",
-    "n": "It is easy to use, just press the button.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La duración de la batería es de 12 horas.",
-    "n": "The battery life is 12 hours.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este producto es recargable por USB.",
-    "n": "This product is USB rechargeable.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tela es suave y no irrita la piel.",
-    "n": "The fabric is soft and does not irritate the skin.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es un producto artesanal, cada pieza es única.",
-    "n": "It is an artisan product, each piece is unique.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El diseño es elegante y moderno.",
-    "n": "The design is elegant and modern.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este producto es perfecto para regalar.",
-    "n": "This product is perfect for gifting.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La garantía cubre defectos de fábrica.",
-    "n": "The warranty covers manufacturing defects.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es muy resistente, puede durar años.",
-    "n": "It is very durable, it can last for years.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este modelo tiene función de apagado automático.",
-    "n": "This model has an auto-off function.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El color no se destiñe con el lavado.",
-    "n": "The color does not fade with washing.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El empaque es 100% reciclable.",
-    "n": "The packaging is 100% recyclable.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es ideal para personas con piel sensible.",
-    "n": "It is ideal for people with sensitive skin.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La textura es cremosa y de rápida absorción.",
-    "n": "The texture is creamy and fast-absorbing.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este producto es libre de crueldad animal.",
-    "n": "This product is cruelty-free.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tamaño es perfecto para el equipaje de mano.",
-    "n": "The size is perfect for carry-on luggage.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tiene un aroma fresco y cítrico.",
-    "n": "It has a fresh and citrusy scent.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es muy fácil de limpiar, solo use un paño húmedo.",
-    "n": "It is very easy to clean, just use a damp cloth.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este producto ayuda a reducir el estrés.",
-    "n": "This product helps reduce stress.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Es el más vendido porque es muy práctico.",
-    "n": "It is the best seller because it is very practical.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El producto viene con todos los accesorios.",
-    "n": "The product comes with all accessories.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Este es un producto de edición limitada.",
-    "n": "This is a limited edition product.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede usarlo en interiores y exteriores.",
-    "n": "You can use it indoors and outdoors.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Buenos días, soy del departamento de ama de llaves. ¿Puedo pasar a limpiar?",
-    "n": "Good morning, I",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que regrese más tarde para hacer la habitación?",
-    "n": "Would you like me to come back later to make up the room?",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita más toallas o amenidades para el baño?",
-    "n": "Do you need more towels or bathroom amenities?",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Dejé su habitación limpia y con toallas frescas.",
-    "n": "I left your room clean and with fresh towels.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El servicio de lavandería se recoge a las 9 de la mañana.",
-    "n": "Laundry service is picked up at 9 AM.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesita algo extra, marque el 0 a recepción.",
-    "n": "If you need anything extra, dial 0 for the front desk.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, deje la tarjeta de",
-    "n": "Please leave the",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea cambiar las sábanas hoy o mañana?",
-    "n": "Would you like the sheets changed today or tomorrow?",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las toallas de playa se piden en el área de la piscina.",
-    "n": "Beach towels are requested at the pool area.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamento las molestias, enviaré a alguien a aspirar ahora.",
-    "n": "I apologize for the inconvenience, I will send someone to vacuum now.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Requiere algún artículo de higiene personal adicional?",
-    "n": "Do you require any additional personal hygiene items?",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La minibar se rellena todos los días a las 2 de la tarde.",
-    "n": "The minibar is restocked every day at 2 PM.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si olvidó su cepillo de dientes, se lo podemos proporcionar.",
-    "n": "If you forgot your toothbrush, we can provide one.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos haciendo mantenimiento en el pasillo, disculpe el ruido.",
-    "n": "We are doing maintenance in the hallway, excuse the noise.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría que le dejáramos hielo en la habitación?",
-    "n": "Would you like us to leave ice in your room?",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El servicio nocturno (turndown) empieza a las 7 PM.",
-    "n": "Nightly turndown service starts at 7 PM.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las cobijas extra están en el clóset superior.",
-    "n": "Extra blankets are in the top closet.",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita una cuna o cama extra para niño?",
-    "n": "Do you need a crib or extra bed for a child?",
-    "c": "housekeeping",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El área de la piscina cierra a las 10 de la noche.",
-    "n": "The pool area closes at 10 PM.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Dónde puedo conseguir toallas para la alberca?",
-    "n": "Where can I get towels for the pool?",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los baños públicos están junto al lobby principal.",
-    "n": "The public restrooms are next to the main lobby.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El gimnasio está abierto las 24 horas con su llave.",
-    "n": "The gym is open 24 hours with your key.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos limpiando la playa, por favor use el otro acceso.",
-    "n": "We are cleaning the beach, please use the other access.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita una sombrilla? El encargado se la puede colocar.",
-    "n": "Do you need an umbrella? The attendant can set it up for you.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, no deje sus pertenencias solas en las camastros.",
-    "n": "Please do not leave your belongings unattended on the loungers.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La zona de jacuzzi está en mantenimiento esta mañana.",
-    "n": "The jacuzzi area is under maintenance this morning.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El jardín está abierto para caminar hasta las 11 PM.",
-    "n": "The garden is open for walking until 11 PM.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se permite el acceso a la alberca con alimentos.",
-    "n": "Access to the pool with food is not allowed.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay un bar junto a la alberca que sirve hasta las 6 PM.",
-    "n": "There is a poolside bar that serves until 6 PM.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El servicio de toallas cierra a las 7 de la tarde.",
-    "n": "Towel service closes at 7 PM.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cuidado, el piso está mojado, camine con precaución.",
-    "n": "Careful, the floor is wet, walk with caution.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El lobby bar tiene música en vivo a partir de las 8 PM.",
-    "n": "The lobby bar has live music starting at 8 PM.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede usar el área de camastros sin costo adicional.",
-    "n": "You can use the lounger area at no additional cost.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Las áreas comunes son libres de humo de tabaco.",
-    "n": "Common areas are smoke-free.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos regando el pasto, evite pasar por esa zona.",
-    "n": "We are watering the grass, avoid walking through that area.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los ascensores del ala norte están fuera de servicio.",
-    "n": "The north wing elevators are out of service.",
-    "c": "areas_publicas",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenidos a su evento, ¿tienen una mesa asignada?",
-    "n": "Welcome to your event, do you have an assigned table?",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El menú de banquete tiene opción vegetariana.",
-    "n": "The banquet menu has a vegetarian option.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Alguien de su grupo tiene alergias alimentarias?",
-    "n": "Does anyone in your group have food allergies?",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El brindis se servirá en 15 minutos.",
-    "n": "The toast will be served in 15 minutes.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La barra libre incluye bebidas nacionales e internacionales.",
-    "n": "The open bar includes national and international drinks.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El micrófono inalámbrico está listo para el discurso.",
-    "n": "The wireless microphone is ready for the speech.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La mesa de dulces está al fondo del salón.",
-    "n": "The dessert table is at the back of the room.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesitan proyectar algo en la pantalla?",
-    "n": "Do you need to project something on the screen?",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El servicio de meseros será cada 10 minutos.",
-    "n": "Waiter service will be every 10 minutes.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La pista de baile abrirá después del brindis.",
-    "n": "The dance floor will open after the toast.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesitan sillas adicionales, me avisan.",
-    "n": "If you need additional chairs, let me know.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El salón tiene capacidad máxima para 150 personas.",
-    "n": "The room has a maximum capacity of 150 people.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desean que les guardemos el pastel para después?",
-    "n": "Would you like us to save the cake for later?",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El aire acondicionado está a una temperatura cómoda.",
-    "n": "The air conditioning is at a comfortable temperature.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los baños del salón de eventos están al final del pasillo.",
-    "n": "The event hall restrooms are at the end of the hallway.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Serviremos el café y el postre afuera en la terraza.",
-    "n": "We will serve coffee and dessert outside on the terrace.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El personal de logística está desmontando el escenario.",
-    "n": "The logistics staff is dismantling the stage.",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El pastel se corta y se reparte todo a la vez?",
-    "n": "Should the cake be cut and served all at once?",
-    "c": "banquetes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Buenas noches, room service, ¿en qué puedo servirle?",
-    "n": "Good evening, room service, how can I help you?",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su pedido llegará a la habitación en 30 minutos.",
-    "n": "Your order will arrive at your room in 30 minutes.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que le llevemos el cargo a la cuenta de la habitación?",
-    "n": "Would you like us to charge it to the room account?",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El cargo por servicio de habitación es del 10%.",
-    "n": "The room service charge is 10%.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamentablemente la cocina cierra en 20 minutos.",
-    "n": "Unfortunately, the kitchen closes in 20 minutes.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cómo desea su carne, término medio o tres cuartos?",
-    "n": "How would you like your meat, medium or medium well?",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede dejar la charola afuera de la puerta y la recogemos.",
-    "n": "You can leave the tray outside the door and we will pick it up.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El menú de desayuno se sirve a partir de las 6 de la mañana.",
-    "n": "The breakfast menu is served starting at 6 AM.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos opciones sin gluten en el menú.",
-    "n": "We have gluten-free options on the menu.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le sugiero el platillo del día, es muy popular.",
-    "n": "I suggest the dish of the day, it is very popular.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea alguna bebida fría con su comida?",
-    "n": "Would you like a cold drink with your meal?",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El desayuno continental incluye jugo y café.",
-    "n": "The continental breakfast includes juice and coffee.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le lleve cubiertos para dos personas?",
-    "n": "Would you like me to bring cutlery for two people?",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El menú infantil está disponible en room service.",
-    "n": "The kids",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Discúlpenos, hubo un retraso por alta demanda.",
-    "n": "We apologize, there was a delay due to high demand.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su botella de vino ya va en camino a la habitación.",
-    "n": "Your bottle of wine is on its way to the room.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El minibar no tiene costo extra, ya está incluido.",
-    "n": "The minibar has no extra cost, it is already included.",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Los huevos los prefiere revueltos, estrellados o tibios?",
-    "n": "Do you prefer your eggs scrambled, fried, or soft-boiled?",
-    "c": "room_service",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenido al hotel, ¿me permite su equipaje?",
-    "n": "Welcome to the hotel, may I take your luggage?",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su habitación es en el edificio B, los acompaño.",
-    "n": "Your room is in building B, I will escort you.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le explico cómo usar la llave electrónica de la puerta.",
-    "n": "Let me explain how to use the electronic door key.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La conexión Wi-Fi es gratis, la contraseña está en el escritorio.",
-    "n": "The Wi-Fi connection is free, the password is on the desk.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo llamarle un taxi o un transporte privado?",
-    "n": "Can I call you a taxi or a private transport?",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El desayuno se sirve en el restaurante de la planta baja.",
-    "n": "Breakfast is served in the ground floor restaurant.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El hotel cuenta con servicio de playa, el tren pasa cada 15 min.",
-    "n": "The hotel has beach service, the train passes every 15 min.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita ayuda con sus maletas para salir?",
-    "n": "Do you need help with your luggage on the way out?",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede dejar el equipaje en custodia si su vuelo es tarde.",
-    "n": "You can leave your luggage in storage if your flight is late.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le entrego las llaves, que tenga una excelente estancia.",
-    "n": "I",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El carrito de golf lo lleva al área de la playa.",
-    "n": "The golf cart will take you to the beach area.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen algunas recomendaciones para cenar fuera del hotel?",
-    "n": "Do you have any recommendations for dinner outside the hotel?",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los viernes hay una fiesta mexicana en la terraza, no se la pierdan.",
-    "n": "On Fridays there is a Mexican party on the terrace, don",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tiene el mapa del hotel y las instalaciones.",
-    "n": "Here is the map of the hotel and the facilities.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que activemos el servicio de despertador?",
-    "n": "Would you like us to activate the wake-up call service?",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede rentar un auto con nuestro socio comercial en el lobby.",
-    "n": "You can rent a car with our business partner in the lobby.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lo llevamos a su habitación, sígame por el ascensor.",
-    "n": "We",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesita algo más, solo marque la extensión de botones.",
-    "n": "If you need anything else, just dial the bellboy extension.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El hotel es un paraíso seguro, no se preocupe por sus cosas.",
-    "n": "The hotel is a safe paradise, don",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le agradezco su preferencia y esperamos que disfrute Cancún.",
-    "n": "I thank you for choosing us and hope you enjoy Cancun.",
-    "c": "botones",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenido, ¿a nombre de quién es la reservación?",
-    "n": "Welcome, under what name is the reservation?",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Podría darme su pasaporte o identificación para el check-in?",
-    "n": "Could you give me your passport or ID for check-in?",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El check-in es a las 3 PM, ¿gusta esperar en el lobby bar?",
-    "n": "Check-in is at 3 PM, would you like to wait at the lobby bar?",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tarjeta se le devuelve al hacer el check-out.",
-    "n": "The card will be returned to you at check-out.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde que el check-out es a las 12 del mediodía.",
-    "n": "Remember that check-out is at 12 noon.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea una habitación con vista al mar o a la piscina?",
-    "n": "Would you like a room with an ocean or pool view?",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamentablemente no tenemos habitaciones disponibles en este momento.",
-    "n": "Unfortunately we don",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una política de cero tolerancia con el ruido después de las 11 PM.",
-    "n": "We have a zero-tolerance noise policy after 11 PM.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere el paquete con desayuno incluido o solo la habitación?",
-    "n": "Do you prefer the package with breakfast included or just the room?",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su reservación está confirmada para 3 noches, todo listo.",
-    "n": "Your reservation is confirmed for 3 nights, everything is ready.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El hotel ofrece un descuento si extiende una noche más.",
-    "n": "The hotel offers a discount if you extend one more night.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cualquier cargo extra en el minibar se cobra al salir.",
-    "n": "Any extra minibar charges are billed upon departure.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Lamento el inconveniente, la reservación estaba a nombre de otra persona.",
-    "n": "I",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Permítame verificar en el sistema si su habitación está lista.",
-    "n": "Let me check the system to see if your room is ready.",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su tarjeta no pasó, ¿tiene otra forma de pago?",
-    "n": "Your card didn",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede enviar sus maletas y le avisamos cuando esté lista.",
-    "n": "You can send your luggage and we",
-    "c": "recepcion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¡Buenos días! ¿Listos para el torneo de voleibol playa?",
-    "n": "Good morning! Ready for the beach volleyball tournament?",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La clase de zumba comienza en 10 minutos en la alberca.",
-    "n": "Zumba class starts in 10 minutes at the pool.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por la noche hay show de fuego en la playa.",
-    "n": "At night there is a fire show on the beach.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere participar en el concurso de karaoke?",
-    "n": "Would you like to participate in the karaoke contest?",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El mini-club para niños abre a las 9 AM.",
-    "n": "The kids",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una clase de yoga al amanecer mañana.",
-    "n": "We have a sunrise yoga class tomorrow.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La fiesta temática es esta noche, el código de vestimenta es casual.",
-    "n": "The theme party is tonight, the dress code is casual.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gane premios en nuestro juego de trivia en el lobby.",
-    "n": "Win prizes at our trivia game in the lobby.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El show de esta noche es un homenaje a los años 80.",
-    "n": "Tonight",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Los niños quieren pintarse la cara? Vamos a hacer eso.",
-    "n": "Do the kids want to get their faces painted? Let",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos una caminata guiada por la selva a las 8 AM.",
-    "n": "We have a guided jungle walk at 8 AM.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El instructor de buceo está dando una demostración en la piscina.",
-    "n": "The diving instructor is giving a demo in the pool.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El torneo de dominó es para adultos, en el área del bar.",
-    "n": "The domino tournament is for adults, in the bar area.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La clase de baile es a las 4 PM, no se la pierdan.",
-    "n": "The dance class is at 4 PM, don",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Alguien quiere aprender a hacer margaritas? Vengan al bar.",
-    "n": "Does anyone want to learn to make margaritas? Come to the bar.",
-    "c": "animacion",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenido al spa, ¿tiene alguna cita reservada?",
-    "n": "Welcome to the spa, do you have an appointment booked?",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué tipo de masaje prefiere, relajante o descontracturante?",
-    "n": "What type of massage do you prefer, relaxing or deep tissue?",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El masaje incluye acceso al jacuzzi y sauna.",
-    "n": "The massage includes access to the jacuzzi and sauna.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, deseche su ropa y use esta bata y pantuflas.",
-    "n": "Please undress and use this robe and slippers.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El paquete de pareja incluye una copa de vino espumoso.",
-    "n": "The couples package includes a glass of sparkling wine.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El tratamiento facial es ideal para después del sol.",
-    "n": "The facial treatment is ideal after sun exposure.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los masajes tienen una duración de 60 minutos.",
-    "n": "Massages last 60 minutes.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La presión del masaje es la adecuada, ¿sí?",
-    "n": "The massage pressure is adequate, right?",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le ofrecemos agua de jamaica o té de manzanilla.",
-    "n": "We offer you hibiscus water or chamomile tea.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nuestros aceites son 100% naturales y aromáticos.",
-    "n": "Our oils are 100% natural and aromatic.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La sauna está a 80 grados, no exceda los 15 minutos.",
-    "n": "The sauna is at 80 degrees, do not exceed 15 minutes.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea agendar su próximo masaje para mañana?",
-    "n": "Would you like to schedule your next massage for tomorrow?",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, apague su celular para una experiencia más relajante.",
-    "n": "Please turn off your cell phone for a more relaxing experience.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tenemos promoción 2x1 en masajes relajantes hoy.",
-    "n": "We have a 2-for-1 promotion on relaxing massages today.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El masaje de piedras calientes es el más solicitado.",
-    "n": "The hot stone massage is the most requested.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, llegue 10 minutos antes para su registro.",
-    "n": "Please arrive 10 minutes early for registration.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita que le quitemos el esmalte de uñas antes de la pedicura?",
-    "n": "Do you need us to remove your nail polish before the pedicure?",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los vestidores están a la derecha, aquí le dejo su llave.",
-    "n": "The locker rooms are to the right, here is your key.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El spa cuenta con una terraza con vista al mar.",
-    "n": "The spa has a terrace with an ocean view.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cualquier producto que vea aquí, lo puede comprar en la recepción.",
-    "n": "Any product you see here can be purchased at the reception.",
-    "c": "spa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Disculpe, ¿dónde está el baño?",
-    "n": "Excuse me, where is the bathroom?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cuánto cuesta esto?",
-    "n": "How much does this cost?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Aceptan tarjeta de crédito?",
-    "n": "Do you accept credit cards?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo pagar con dólares?",
-    "n": "Can I pay with dollars?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen cambio para cien dólares?",
-    "n": "Do you have change for a hundred dollars?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hay algún descuento disponible?",
-    "n": "Is there any discount available?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cuánto tiempo dura el recorrido?",
-    "n": "How long does the tour last?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿A qué hora es la salida?",
-    "n": "What time is the departure?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Dónde nos recogen?",
-    "n": "Where do you pick us up?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El transporte está incluido?",
-    "n": "Is transportation included?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El agua de la llave es potable?",
-    "n": "Is the tap water safe to drink?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es seguro caminar por aquí de noche?",
-    "n": "Is it safe to walk around here at night?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué pasa si llueve o hay mal tiempo?",
-    "n": "What happens if it rains or the weather is bad?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesito saber nadar para hacer esto?",
-    "n": "Do I need to know how to swim to do this?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Dónde puedo comprar protector solar?",
-    "n": "Where can I buy sunscreen?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen un botiquín de primeros auxilios?",
-    "n": "Do you have a first-aid kit?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hay un hospital o doctor cerca?",
-    "n": "Is there a hospital or doctor nearby?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es peligroso nadar en esta playa?",
-    "n": "Is it dangerous to swim at this beach?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cuál es la contraseña del Wi-Fi?",
-    "n": "What is the Wi-Fi password?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿A qué hora es el desayuno?",
-    "n": "What time is breakfast?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hasta qué hora está abierta la piscina?",
-    "n": "Until what time is the pool open?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo pedir servicio a la habitación?",
-    "n": "Can I order room service?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿A qué hora es el check-out?",
-    "n": "What time is check-out?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo dejar mi equipaje después del check-out?",
-    "n": "Can I leave my luggage after check-out?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El hotel tiene transporte al aeropuerto?",
-    "n": "Does the hotel have airport transportation?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cómo puedo llamar a un taxi?",
-    "n": "How can I call a taxi?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es 100% agave este tequila?",
-    "n": "Is this tequila 100% agave?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo probar antes de comprar?",
-    "n": "Can I try it before buying?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen este producto en otra talla o color?",
-    "n": "Do you have this product in another size or color?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿La artesanía es hecha a mano?",
-    "n": "Is the handicraft handmade?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo llevar esto en mi equipaje de mano?",
-    "n": "Can I take this in my carry-on luggage?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Me pueden enviar esto a mi país?",
-    "n": "Can you ship this to my country?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿El tour incluye comida y bebidas?",
-    "n": "Does the tour include food and drinks?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Podemos tomar fotos durante el tour?",
-    "n": "Can we take photos during the tour?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Las fotos están incluidas o se compran aparte?",
-    "n": "Are the photos included or bought separately?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cuál es la edad mínima para este tour?",
-    "n": "What is the minimum age for this tour?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo cancelar mi reserva y obtener un reembolso?",
-    "n": "Can I cancel my reservation and get a refund?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hay algún cargo extra que deba saber?",
-    "n": "Are there any extra charges I should know about?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tienen un mapa de la zona?",
-    "n": "Do you have a map of the area?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Qué me recomienda hacer si tengo un día libre?",
-    "n": "What do you recommend I do if I have a free day?",
-    "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Buenos días, soy su asistente PMR hoy.",
-    "n": "Good morning, I am your wheelchair assistant today.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿A qué vuelo viaja hoy?",
-    "n": "What flight are you traveling on today?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Me permite ver su pase de abordar?",
-    "n": "May I see your boarding pass?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita ayuda con su equipaje de mano?",
-    "n": "Do you need help with your carry-on luggage?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, siéntese, yo me encargo de todo.",
-    "n": "Please take a seat, I will take care of everything.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Viaja solo o con algún acompañante?",
-    "n": "Are you traveling alone or with a companion?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenido al aeropuerto, estoy aquí para ayudarle.",
-    "n": "Welcome to the airport, I am here to help you.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le llevaré a la zona de facturación.",
-    "n": "I will take you to the check-in area.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Cómo se encuentra hoy?",
-    "n": "How are you feeling today?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se preocupe, vamos con tiempo.",
-    "n": "Don",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es la primera vez que usa este servicio?",
-    "n": "Is this your first time using this service?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mi nombre es [Nombre], seré su guía hoy.",
-    "n": "My name is [Name], I will be your guide today.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estoy a su disposición para cualquier cosa.",
-    "n": "I am at your disposal for anything.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que le lleve la silla de ruedas o prefiere caminar un poco?",
-    "n": "Would you like me to push the wheelchair or do you prefer to walk a bit?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a iniciar su recorrido por el aeropuerto.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Ya tiene su pase de abordar impreso o en el celular?",
-    "n": "Do you already have your boarding pass printed or on your phone?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le ayudaré a facturar su equipaje.",
-    "n": "I will help you check your luggage.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Dónde está el mostrador de su aerolínea?",
-    "n": "Where is your airline",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, tenga su pasaporte a la mano.",
-    "n": "Please have your passport handy.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita ayuda para llenar algún formulario?",
-    "n": "Do you need help filling out any forms?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a pasar por el control de seguridad.",
-    "n": "We are going through the security checkpoint.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, ponga sus objetos metálicos en la bandeja.",
-    "n": "Please put your metal objects in the tray.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que lo acompañe a la máquina de rayos X?",
-    "n": "Would you like me to accompany you to the X-ray machine?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El personal de seguridad le revisará ahora.",
-    "n": "The security staff will check you now.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita que le ayude a quitarse los zapatos o el cinturón?",
-    "n": "Do you need help taking off your shoes or belt?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede esperar aquí mientras yo recojo sus cosas.",
-    "n": "You can wait here while I collect your things.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a pasar al área de revisión especial.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Todo está en orden con su documentación.",
-    "n": "Everything is in order with your documentation.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ya hemos terminado con los trámites.",
-    "n": "We are done with the paperwork.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere revisar que tenga todo?",
-    "n": "Do you want to check that you have everything?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su vuelo sale de la puerta B12.",
-    "n": "Your flight departs from gate B12.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El control de seguridad está un poco lleno, pero avanzamos.",
-    "n": "Security is a bit crowded, but we are moving forward.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene algún objeto de valor en su bolsa?",
-    "n": "Do you have any valuables in your bag?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a pasar juntos por el escáner.",
-    "n": "We will go through the scanner together.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le entregaré su equipaje al salir del control.",
-    "n": "I will hand you your luggage when we exit security.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ahora nos dirigimos a su puerta de embarque.",
-    "n": "We are now heading to your boarding gate.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere ir por el camino rápido o por la zona comercial?",
-    "n": "Do you prefer the fast route or the shopping area?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El aeropuerto tiene ascensores accesibles.",
-    "n": "The airport has accessible elevators.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Cuidado con el escalón.",
-    "n": "Careful with the step.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a tomar el ascensor para bajar.",
-    "n": "We are taking the elevator down.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría detenerse a comprar algo?",
-    "n": "Would you like to stop and buy something?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay una cafetería cerca, ¿desea un café o agua?",
-    "n": "There is a coffee shop nearby, would you like a coffee or water?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita ir al baño?",
-    "n": "Do you need to use the restroom?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El baño accesible está a la vuelta de la esquina.",
-    "n": "The accessible restroom is around the corner.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Tómese su tiempo, no hay prisa.",
-    "n": "Take your time, there is no rush.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le lleve a una sala VIP?",
-    "n": "Would you like me to take you to a VIP lounge?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí hay una zona de descanso.",
-    "n": "Here is a rest area.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a buscar un lugar tranquilo para esperar.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su puerta de embarque queda un poco lejos.",
-    "n": "Your boarding gate is a bit far.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos por el camino con menos gente.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hemos llegado a su puerta de embarque.",
-    "n": "We have arrived at your boarding gate.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su vuelo está programado a las 3 PM.",
-    "n": "Your flight is scheduled for 3 PM.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita cargar su celular? Hay enchufes aquí.",
-    "n": "Do you need to charge your phone? There are outlets here.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le avise cuando empiece el abordaje?",
-    "n": "Would you like me to let you know when boarding starts?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Voy a estar cerca, no se preocupe.",
-    "n": "I will be nearby, don",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si necesita algo, hágame una señal.",
-    "n": "If you need anything, give me a sign.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea algo de comer mientras espera?",
-    "n": "Would you like something to eat while you wait?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La aerolínea ha informado que hay un ligero retraso.",
-    "n": "The airline has informed that there is a slight delay.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a esperar unos minutos más.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene alguna conexión después de este vuelo?",
-    "n": "Do you have any connections after this flight?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le ayudaré a estar atento a las pantallas de información.",
-    "n": "I will help you keep an eye on the information screens.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El abordaje será por grupos.",
-    "n": "Boarding will be by groups.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Sabía que puede abordar primero?",
-    "n": "Did you know you can board first?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tiene su pase de abordar para revisión.",
-    "n": "Here is your boarding pass for review.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos esperando el anuncio de la tripulación.",
-    "n": "We are waiting for the crew",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Ha llegado el momento de abordar.",
-    "n": "It is time to board.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, muéstreme su pase.",
-    "n": "Please show me your pass.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a usar el pasillo preferente.",
-    "n": "We will use the priority lane.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Voy a llevarle por la rampa.",
-    "n": "I will take you up the ramp.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Se siente cómodo con la silla?",
-    "n": "Are you comfortable in the chair?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El abordaje especial está a la derecha.",
-    "n": "Special boarding is on the right.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puede caminar hasta su asiento o necesita una silla de transferencia?",
-    "n": "Can you walk to your seat or do you need an aisle chair?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Voy a ayudarle a transferirse al asiento.",
-    "n": "I will help you transfer to the seat.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Dónde prefiere sentarse?",
-    "n": "Where do you prefer to sit?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita que le abroche el cinturón?",
-    "n": "Do you need me to fasten your seatbelt?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su silla de ruedas será documentada en la bodega.",
-    "n": "Your wheelchair will be checked in the cargo hold.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí tiene su etiqueta para la silla.",
-    "n": "Here is your tag for the wheelchair.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La tripulación de vuelo se hará cargo ahora.",
-    "n": "The flight crew will take over now.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Que tenga un excelente vuelo.",
-    "n": "Have an excellent flight.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita algo antes de que me vaya?",
-    "n": "Do you need anything before I go?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Voy a avisar a la tripulación de su llegada.",
-    "n": "I will let the crew know of your arrival.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere ventana o pasillo?",
-    "n": "Do you prefer window or aisle?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El asiento es amplio y cómodo.",
-    "n": "The seat is spacious and comfortable.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Recuerde que su silla estará lista al aterrizar.",
-    "n": "Remember your wheelchair will be ready upon landing.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Buen viaje, aquí estaremos a su regreso.",
-    "n": "Have a good trip, we will be here upon your return.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Es usted el acompañante del pasajero?",
-    "n": "Are you the passenger",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Puede acompañarnos hasta la puerta de embarque.",
-    "n": "You can accompany us to the boarding gate.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los acompañantes deben esperar en la zona designada.",
-    "n": "Companions must wait in the designated area.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene alguna preferencia para el traslado?",
-    "n": "Do you have any preference for the transfer?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nos aseguraremos de que el pasajero esté cómodo.",
-    "n": "We will make sure the passenger is comfortable.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita que le explique cómo funciona el servicio?",
-    "n": "Do you need me to explain how the service works?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El pasajero está en buenas manos.",
-    "n": "The passenger is in good hands.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere esperar aquí hasta que regresemos?",
-    "n": "Do you want to wait here until we return?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, mantenga su equipaje cerca.",
-    "n": "Please keep your luggage close.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hay algún requisito especial que deba saber?",
-    "n": "Is there any special requirement I should know about?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su familiar abordará primero.",
-    "n": "Your family member will board first.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Si hay algún cambio, le avisaremos.",
-    "n": "If there is any change, we will let you know.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le gustaría ir con él hasta el avión?",
-    "n": "Would you like to go with him to the plane?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Gracias por su paciencia y ayuda.",
-    "n": "Thank you for your patience and help.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Nos encargaremos de todo el proceso.",
-    "n": "We will take care of the whole process.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Bienvenido a su destino.",
-    "n": "Welcome to your destination.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le estamos esperando en la puerta del avión.",
-    "n": "We are waiting for you at the plane door.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tuvo un buen vuelo?",
-    "n": "Did you have a good flight?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su silla de ruedas está aquí.",
-    "n": "Your wheelchair is here.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a la zona de equipajes.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Su equipaje es de color azul?",
-    "n": "Is your luggage blue?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a buscar la banda de equipaje.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí está su maleta.",
-    "n": "Here is your suitcase.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita ayuda con el equipaje?",
-    "n": "Do you need help with the luggage?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hay alguien esperándole?",
-    "n": "Is someone waiting for you?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le acompañaremos a la salida.",
-    "n": "We will accompany you to the exit.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El transporte está en la puerta 4.",
-    "n": "The transport is at door 4.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Desea que le llame un taxi?",
-    "n": "Would you like me to call a taxi?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Aquí termina nuestro servicio.",
-    "n": "Here ends our service.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puedo ayudarle con algo más?",
-    "n": "Can I help you with anything else?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Se siente bien?",
-    "n": "Are you feeling okay?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita un médico o una enfermera?",
-    "n": "Do you need a doctor or a nurse?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Avíseme si se siente mareado.",
-    "n": "Let me know if you feel dizzy.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a buscar una silla de ruedas más cómoda.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "No se mueva, voy a pedir ayuda.",
-    "n": "Don",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Hay un punto de primeros auxilios cerca.",
-    "n": "There is a first aid station nearby.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene alguna condición médica que deba saber?",
-    "n": "Do you have any medical condition I should know about?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La ambulancia está en camino.",
-    "n": "The ambulance is on its way.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Mantenga la calma, estamos aquí.",
-    "n": "Keep calm, we are here.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita sus medicamentos?",
-    "n": "Do you need your medication?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El personal médico le atenderá ahora.",
-    "n": "The medical staff will see you now.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que llame a su familia?",
-    "n": "Do you want me to call your family?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Vamos a un lugar tranquilo a esperar.",
-    "n": "Let",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Puede respirar bien?",
-    "n": "Can you breathe well?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Respire profundo, todo está bajo control.",
-    "n": "Breathe deeply, everything is under control.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita un intérprete en otro idioma?",
-    "n": "Do you need an interpreter in another language?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene alguna alergia que deba saber?",
-    "n": "Do you have any allergies I should know about?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El baño adaptado tiene barras de apoyo.",
-    "n": "The accessible restroom has grab bars.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Prefiere la silla manual o eléctrica?",
-    "n": "Do you prefer a manual or electric wheelchair?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Le duele alguna parte del cuerpo?",
-    "n": "Does any part of your body hurt?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Por favor, no se levante sin ayuda.",
-    "n": "Please do not stand up without help.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita una manta?",
-    "n": "Do you need a blanket?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El camino hacia el avión está libre de obstáculos.",
-    "n": "The path to the plane is clear of obstacles.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Su equipaje será entregado en la puerta del avión.",
-    "n": "Your luggage will be delivered at the plane door.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita ayuda para leer el pase de abordar?",
-    "n": "Do you need help reading the boarding pass?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Quiere que le repita la información?",
-    "n": "Would you like me to repeat the information?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El aeropuerto cuenta con servicio de ambulancia.",
-    "n": "The airport has an ambulance service.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Hay algún detalle que deba mejorar en mi servicio?",
-    "n": "Is there any detail I should improve in my service?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Estamos en contacto con la torre de control.",
-    "n": "We are in contact with the control tower.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El vehículo de traslado está adaptado.",
-    "n": "The transfer vehicle is adapted.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Necesita una silla para la ducha en el hotel?",
-    "n": "Do you need a shower chair at the hotel?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "La rampa de acceso está al lado del mostrador.",
-    "n": "The access ramp is next to the counter.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Tiene alguna queja o sugerencia?",
-    "n": "Do you have any complaint or suggestion?",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Le agradezco su confianza en nuestro servicio.",
-    "n": "I thank you for trusting our service.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Fue un placer ayudarle, que tenga un feliz viaje.",
-    "n": "It was a pleasure helping you, have a happy trip.",
-    "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "¿Dónde está el baño?",
-    "n": "Where is the bathroom?",
-    "c": "dialogos",
-    "re": "Está al fondo a la derecha, junto al área de la piscina.",
-    "rn": "It is in the back to the right, next to the pool area."
-  },
-  {
-    "e": "¿Cuánto cuesta?",
-    "n": "How much does it cost?",
-    "c": "dialogos",
-    "re": "El precio es de 45 dólares por persona, con todo incluido.",
-    "rn": "The price is 45 dollars per person, all-inclusive."
-  },
-  {
-    "e": "¿Aceptan tarjeta?",
-    "n": "Do you accept credit cards?",
-    "c": "dialogos",
-    "re": "Sí, aceptamos Visa, Mastercard y American Express.",
-    "rn": "Yes, we accept Visa, Mastercard, and American Express."
-  },
-  {
-    "e": "¿Tienen cambio para 100 dólares?",
-    "n": "Do you have change for 100 dollars?",
-    "c": "dialogos",
-    "re": "Sí, permítame un momento para revisar la caja.",
-    "rn": "Yes, let me check the register for a moment."
-  },
-  {
-    "e": "¿A qué hora sale el tour?",
-    "n": "What time does the tour leave?",
-    "c": "dialogos",
-    "re": "La salida es a las 9:00 de la mañana en el lobby principal.",
-    "rn": "The departure is at 9:00 AM in the main lobby."
-  },
-  {
-    "e": "¿Qué pasa si llueve?",
-    "n": "What happens if it rains?",
-    "c": "dialogos",
-    "re": "El tour se reprograma sin costo o le devolvemos su dinero.",
-    "rn": "The tour is rescheduled at no cost or we refund your money."
-  },
-  {
-    "e": "¿Necesito saber nadar?",
-    "n": "Do I need to know how to swim?",
-    "c": "dialogos",
-    "re": "No se preocupe, usamos chalecos salvavidas y hay guías en el agua.",
-    "rn": "Don"
-  },
-  {
-    "e": "¿Cómo llamo a un taxi?",
-    "n": "How do I call a taxi?",
-    "c": "dialogos",
-    "re": "Puedo llamarlo por usted, o hay un módulo de taxis en la entrada.",
-    "rn": "I can call one for you, or there is a taxi stand at the entrance."
-  },
-  {
-    "e": "¿Tienen esto en otra talla?",
-    "n": "Do you have this in another size?",
-    "c": "dialogos",
-    "re": "Déjeme revisar el almacén, ¿qué talla necesita?",
-    "rn": "Let me check the stockroom, what size do you need?"
-  },
-  {
-    "e": "¿Puedo llevar esto en el avión?",
-    "n": "Can I take this on the plane?",
-    "c": "dialogos",
-    "re": "Sí, pero debe ir en su equipaje documentado por el líquido.",
-    "rn": "Yes, but it must go in your checked luggage because of the liquid."
-  },
-  {
-    "e": "¿El tour incluye comida?",
-    "n": "Does the tour include food?",
-    "c": "dialogos",
-    "re": "Sí, incluye un buffet y bebidas ilimitadas durante el recorrido.",
-    "rn": "Yes, it includes a buffet and unlimited drinks during the tour."
-  },
-  {
-    "e": "¿Me pueden tomar una foto?",
-    "n": "Can you take a picture of me?",
-    "c": "dialogos",
-    "re": "¡Con mucho gusto! Póngase junto a la fuente, por favor.",
-    "rn": "With pleasure! Please stand next to the fountain."
-  },
-  {
-    "e": "¿Hay un doctor cerca?",
-    "n": "Is there a doctor nearby?",
-    "c": "dialogos",
-    "re": "Sí, el hotel cuenta con servicio médico 24 horas.",
-    "rn": "Yes, the hotel has a 24-hour medical service."
-  },
-  {
-    "e": "¿Es seguro caminar de noche?",
-    "n": "Is it safe to walk at night?",
-    "c": "dialogos",
-    "re": "Sí, la zona turística es muy segura y está bien iluminada.",
-    "rn": "Yes, the tourist area is very safe and well-lit."
-  },
-  {
-    "e": "¿Dónde está la playa?",
-    "n": "Where is the beach?",
-    "c": "dialogos",
-    "re": "Saliendo del lobby, cruce el jardín y llegará directo.",
-    "rn": "Exit the lobby, cross the garden, and you will arrive directly."
-  },
-  {
-    "e": "¿Tienen toallas para la alberca?",
-    "n": "Do you have pool towels?",
-    "c": "dialogos",
-    "re": "Sí, el encargado de la alberca se las proporcionará.",
-    "rn": "Yes, the pool attendant will provide them to you."
-  },
-  {
-    "e": "¿Puedo dejar mi equipaje?",
-    "n": "Can I leave my luggage?",
-    "c": "dialogos",
-    "re": "Sí, en recepción se lo guardamos sin costo hasta su vuelo.",
-    "rn": "Yes, we can store it at the front desk at no cost until your flight."
-  },
-  {
-    "e": "¿Hacen envíos a mi país?",
-    "n": "Do you ship to my country?",
-    "c": "dialogos",
-    "re": "Sí, tenemos envío internacional por paquetería exprés.",
-    "rn": "Yes, we have international shipping via express courier."
-  },
-  {
-    "e": "¿El agua de la llave es potable?",
-    "n": "Is the tap water drinkable?",
-    "c": "dialogos",
-    "re": "Le recomendamos tomar agua embotellada, se la llevamos a su mesa.",
-    "rn": "We recommend drinking bottled water, we will bring it to your table."
-  },
-  {
-    "e": "¿Hay descuento para niños?",
-    "n": "Is there a discount for children?",
-    "c": "dialogos",
-    "re": "Sí, los niños menores de 10 años pagan el 50%.",
-    "rn": "Yes, children under 10 pay 50%."
-  },
-  {
-    "e": "¿Las fotos están incluidas?",
-    "n": "Are the photos included?",
-    "c": "dialogos",
-    "re": "Las fotos se venden por separado, el paquete digital cuesta 30 dólares.",
-    "rn": "Photos are sold separately, the digital package costs 30 dollars."
-  },
-  {
     "e": "Este whisky tiene un acabado ahumado perfecto para después de la cena.",
     "n": "This whisky has a smoky finish perfect for after dinner.",
     "c": "licores",
@@ -8310,7 +148,7 @@ const db_master = [
   },
   {
     "e": "Le incluyo una bolsa de regalo sin costo extra.",
-    "n": "I",
+    "n": "I'll include a gift bag at no extra cost.",
     "c": "licores",
     "re": "",
     "rn": ""
@@ -8366,7 +204,7 @@ const db_master = [
   },
   {
     "e": "La cosecha de este año fue excepcional.",
-    "n": "This year",
+    "n": "This year's harvest was exceptional.",
     "c": "licores",
     "re": "",
     "rn": ""
@@ -8667,7 +505,7 @@ const db_master = [
   },
   {
     "e": "Le incluyo muestras gratis para probar en casa.",
-    "n": "I",
+    "n": "I'll include free samples to try at home.",
     "c": "perfumes",
     "re": "",
     "rn": ""
@@ -8953,8 +791,8 @@ const db_master = [
     "rn": ""
   },
   {
-    "e": "Este iluminador da un efecto",
-    "n": "This highlighter gives a",
+    "e": "Este iluminador da un efecto 'glow' sin brillantina.",
+    "n": "This highlighter gives a 'glow' effect without glitter.",
     "c": "cosmeticos",
     "re": "",
     "rn": ""
@@ -9248,7 +1086,7 @@ const db_master = [
   },
   {
     "e": "Este tónico equilibra el pH de la piel.",
-    "n": "This toner balances the skin",
+    "n": "This toner balances the skin's pH.",
     "c": "skincare",
     "re": "",
     "rn": ""
@@ -9548,8 +1386,8 @@ const db_master = [
     "rn": ""
   },
   {
-    "e": "Esta crema aporta un efecto",
-    "n": "This cream provides a natural",
+    "e": "Esta crema aporta un efecto 'glow' natural.",
+    "n": "This cream provides a natural 'glow' effect.",
     "c": "skincare",
     "re": "",
     "rn": ""
@@ -9878,7 +1716,7 @@ const db_master = [
   },
   {
     "e": "Este diseño es único, no lo encontrará en otro lado.",
-    "n": "This design is unique, you won",
+    "n": "This design is unique, you won't find it elsewhere.",
     "c": "moda",
     "re": "",
     "rn": ""
@@ -9955,7 +1793,7 @@ const db_master = [
   },
   {
     "e": "El tacón es estable, no se siente la altura.",
-    "n": "The heel is stable, you don",
+    "n": "The heel is stable, you don't feel the height.",
     "c": "calzado",
     "re": "",
     "rn": ""
@@ -12440,7 +4278,7 @@ const db_master = [
   },
   {
     "e": "¿Le gustaría aprovechar la promoción de hoy?",
-    "n": "Would you like to take advantage of today",
+    "n": "Would you like to take advantage of today's promotion?",
     "c": "cierre",
     "re": "",
     "rn": ""
@@ -12762,7 +4600,7 @@ const db_master = [
   },
   {
     "e": "Este complemento mejora el rendimiento del producto.",
-    "n": "This complement improves the product",
+    "n": "This complement improves the product's performance.",
     "c": "upselling",
     "re": "",
     "rn": ""
@@ -12825,7 +4663,7 @@ const db_master = [
   },
   {
     "e": "¿Le gustaría llevar el modelo del año pasado con descuento?",
-    "n": "Would you like to get last year",
+    "n": "Would you like to get last year's model at a discount?",
     "c": "upselling",
     "re": "",
     "rn": ""
@@ -13875,7 +5713,7 @@ const db_master = [
   },
   {
     "e": "Vengo de vacaciones y me quedo dos semanas.",
-    "n": "I",
+    "n": "I'm here on vacation and staying for two weeks.",
     "c": "aeropuerto",
     "re": "",
     "rn": ""
@@ -13889,7 +5727,7 @@ const db_master = [
   },
   {
     "e": "Me alojo en un hotel en la zona turística.",
-    "n": "I",
+    "n": "I'm staying at a hotel in the tourist area.",
     "c": "aeropuerto",
     "re": "",
     "rn": ""
@@ -13910,7 +5748,7 @@ const db_master = [
   },
   {
     "e": "Viajo solo, por turismo.",
-    "n": "I",
+    "n": "I'm traveling alone, for tourism.",
     "c": "aeropuerto",
     "re": "",
     "rn": ""
@@ -14246,7 +6084,7 @@ const db_master = [
   },
   {
     "e": "Es para uso personal, no para reventa.",
-    "n": "It",
+    "n": "It's for personal use, not for resale.",
     "c": "aeropuerto",
     "re": "",
     "rn": ""
@@ -14358,7 +6196,7 @@ const db_master = [
   },
   {
     "e": "He perdido mi pasaporte, ¿qué debo hacer?",
-    "n": "I",
+    "n": "I've lost my passport; what should I do?",
     "c": "aeropuerto",
     "re": "",
     "rn": ""
@@ -14428,7 +6266,7 @@ const db_master = [
   },
   {
     "e": "Busco un regalo típico de este país, ¿qué me recomienda?",
-    "n": "I",
+    "n": "I'm looking for a typical gift from this country; what do you recommend?",
     "c": "regalos",
     "re": "",
     "rn": ""
@@ -14525,6 +6363,13 @@ const db_master = [
     "rn": ""
   },
   {
+    "e": "¿Puedo llevar esto en el avión?",
+    "n": "Can I take this on the plane?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
     "e": "¿Tienen bolsas de regalo?",
     "n": "Do you have gift bags?",
     "c": "regalos",
@@ -14540,7 +6385,7 @@ const db_master = [
   },
   {
     "e": "¿Tienen algo con el nombre del país?",
-    "n": "Do you have something with the country",
+    "n": "Do you have something with the country's name?",
     "c": "regalos",
     "re": "",
     "rn": ""
@@ -14568,7 +6413,7 @@ const db_master = [
   },
   {
     "e": "Busco algo elegante para regalar.",
-    "n": "I",
+    "n": "I'm looking for something elegant as a gift.",
     "c": "regalos",
     "re": "",
     "rn": ""
@@ -14582,7 +6427,7 @@ const db_master = [
   },
   {
     "e": "¿Tienen algo para alguien que no bebe alcohol?",
-    "n": "Do you have something for someone who doesn",
+    "n": "Do you have something for someone who doesn't drink alcohol?",
     "c": "regalos",
     "re": "",
     "rn": ""
@@ -14666,7 +6511,7 @@ const db_master = [
   },
   {
     "e": "Busco algo que no se encuentre en mi país.",
-    "n": "I",
+    "n": "I'm looking for something I can't find in my country.",
     "c": "souvenirs",
     "re": "",
     "rn": ""
@@ -14694,7 +6539,7 @@ const db_master = [
   },
   {
     "e": "¿Tienen algo con el escudo o la bandera del país?",
-    "n": "Do you have something with the country",
+    "n": "Do you have something with the country's crest or flag?",
     "c": "souvenirs",
     "re": "",
     "rn": ""
@@ -14750,7 +6595,7 @@ const db_master = [
   },
   {
     "e": "¿Me puede decir dónde hay un mercado de artesanías?",
-    "n": "Can you tell me where there",
+    "n": "Can you tell me where there's a craft market?",
     "c": "souvenirs",
     "re": "",
     "rn": ""
@@ -14785,7 +6630,7 @@ const db_master = [
   },
   {
     "e": "Busco algo para decorar mi casa.",
-    "n": "I",
+    "n": "I'm looking for something to decorate my home.",
     "c": "souvenirs",
     "re": "",
     "rn": ""
@@ -15002,7 +6847,7 @@ const db_master = [
   },
   {
     "e": "¿Puedo usar tax free si soy residente?",
-    "n": "Can I use tax-free if I",
+    "n": "Can I use tax-free if I'm a resident?",
     "c": "taxfree",
     "re": "",
     "rn": ""
@@ -15050,6 +6895,13 @@ const db_master = [
     "rn": ""
   },
   {
+    "e": "¿Cuánto cuesta esto?",
+    "n": "How much does this cost?",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
     "e": "¿Este es el precio final?",
     "n": "Is this the final price?",
     "c": "precios",
@@ -15059,6 +6911,13 @@ const db_master = [
   {
     "e": "¿El precio incluye impuestos?",
     "n": "Does the price include taxes?",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Aceptan tarjeta de crédito?",
+    "n": "Do you accept credit cards?",
     "c": "precios",
     "re": "",
     "rn": ""
@@ -15345,7 +7204,7 @@ const db_master = [
   },
   {
     "e": "¿Puedo devolverlo si no me gusta?",
-    "n": "Can I return it if I don",
+    "n": "Can I return it if I don't like it?",
     "c": "producto",
     "re": "",
     "rn": ""
@@ -15485,14 +7344,14 @@ const db_master = [
   },
   {
     "e": "Nos encantaría invitarles a conocer nuestro club residencial.",
-    "n": "We",
+    "n": "We'd love to invite you to discover our residential club.",
     "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Permítanme presentarme, soy parte del equipo de experiencias.",
-    "n": "Allow me to introduce myself; I",
+    "n": "Allow me to introduce myself; I'm part of the experiences team.",
     "c": "bienvenida",
     "re": "",
     "rn": ""
@@ -15562,7 +7421,7 @@ const db_master = [
   },
   {
     "e": "En unos minutos les explicaré todo con calma.",
-    "n": "In a few minutes I",
+    "n": "In a few minutes I'll explain everything calmly.",
     "c": "bienvenida",
     "re": "",
     "rn": ""
@@ -15576,7 +7435,7 @@ const db_master = [
   },
   {
     "e": "Estamos muy contentos de tenerles aquí.",
-    "n": "We",
+    "n": "We're very happy to have you here.",
     "c": "bienvenida",
     "re": "",
     "rn": ""
@@ -15723,7 +7582,7 @@ const db_master = [
   },
   {
     "e": "No somos un timeshare; somos un club residencial con puntos.",
-    "n": "We",
+    "n": "We're not a timeshare; we're a residential club with points.",
     "c": "presentacion",
     "re": "",
     "rn": ""
@@ -15744,7 +7603,7 @@ const db_master = [
   },
   {
     "e": "Los puntos son flexibles y no caducan tan rápido.",
-    "n": "The points are flexible and don",
+    "n": "The points are flexible and don't expire so quickly.",
     "c": "presentacion",
     "re": "",
     "rn": ""
@@ -15772,7 +7631,7 @@ const db_master = [
   },
   {
     "e": "La diferencia es que no están atados a una sola semana.",
-    "n": "The difference is that you",
+    "n": "The difference is that you're not tied to a single week.",
     "c": "presentacion",
     "re": "",
     "rn": ""
@@ -15863,14 +7722,14 @@ const db_master = [
   },
   {
     "e": "Durante el tour les explicaremos los beneficios del club.",
-    "n": "During the tour we",
+    "n": "During the tour we'll explain the club's benefits.",
     "c": "tour",
     "re": "",
     "rn": ""
   },
   {
     "e": "El tour es informativo y no requiere compra.",
-    "n": "The tour is informative and doesn",
+    "n": "The tour is informative and doesn't require a purchase.",
     "c": "tour",
     "re": "",
     "rn": ""
@@ -15891,14 +7750,14 @@ const db_master = [
   },
   {
     "e": "¿Les gustaría conocer las suites del club?",
-    "n": "Would you like to see the club",
+    "n": "Would you like to see the club's suites?",
     "c": "tour",
     "re": "",
     "rn": ""
   },
   {
     "e": "Podrán ver las áreas comunes y la playa privada.",
-    "n": "You",
+    "n": "You'll see the common areas and the private beach.",
     "c": "tour",
     "re": "",
     "rn": ""
@@ -15926,14 +7785,14 @@ const db_master = [
   },
   {
     "e": "Al final del tour recibirán un obsequio por su tiempo.",
-    "n": "At the end of the tour you",
+    "n": "At the end of the tour you'll receive a gift for your time.",
     "c": "tour",
     "re": "",
     "rn": ""
   },
   {
     "e": "Les recogeremos en su hotel o aquí mismo.",
-    "n": "We",
+    "n": "We'll pick you up at your hotel or right here.",
     "c": "tour",
     "re": "",
     "rn": ""
@@ -15968,7 +7827,7 @@ const db_master = [
   },
   {
     "e": "Les ofreceremos bebidas y snacks durante el tour.",
-    "n": "We",
+    "n": "We'll offer drinks and snacks during the tour.",
     "c": "tour",
     "re": "",
     "rn": ""
@@ -16122,14 +7981,14 @@ const db_master = [
   },
   {
     "e": "No es un gasto, es una inversión en experiencias.",
-    "n": "It",
+    "n": "It's not an expense; it's an investment in experiences.",
     "c": "objeciones",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si no viajan un año, los puntos no se pierden.",
-    "n": "If you don",
+    "n": "If you don't travel one year, the points don't disappear.",
     "c": "objeciones",
     "re": "",
     "rn": ""
@@ -16150,7 +8009,7 @@ const db_master = [
   },
   {
     "e": "Entiendo que quieran pensarlo; no hay presión.",
-    "n": "I understand you want to think about it; there",
+    "n": "I understand you want to think about it; there's no pressure.",
     "c": "objeciones",
     "re": "",
     "rn": ""
@@ -16178,7 +8037,7 @@ const db_master = [
   },
   {
     "e": "Pueden cancelar la membresía si no la usan.",
-    "n": "You can cancel the membership if you don",
+    "n": "You can cancel the membership if you don't use it.",
     "c": "objeciones",
     "re": "",
     "rn": ""
@@ -16192,14 +8051,14 @@ const db_master = [
   },
   {
     "e": "No importa si viajan una o cinco veces al año.",
-    "n": "It doesn",
+    "n": "It doesn't matter if you travel once or five times a year.",
     "c": "objeciones",
     "re": "",
     "rn": ""
   },
   {
     "e": "Entiendo que es una decisión importante.",
-    "n": "I understand it",
+    "n": "I understand it's an important decision.",
     "c": "objeciones",
     "re": "",
     "rn": ""
@@ -16297,7 +8156,7 @@ const db_master = [
   },
   {
     "e": "La promoción de hoy vence en unos días.",
-    "n": "Today",
+    "n": "Today's promotion expires in a few days.",
     "c": "cierre",
     "re": "",
     "rn": ""
@@ -16332,28 +8191,28 @@ const db_master = [
   },
   {
     "e": "Aquí tiene la copia de su contrato.",
-    "n": "Here",
+    "n": "Here's your copy of the contract.",
     "c": "cierre",
     "re": "",
     "rn": ""
   },
   {
     "e": "Recibirá un correo con todos los detalles.",
-    "n": "You",
+    "n": "You'll receive an email with all the details.",
     "c": "cierre",
     "re": "",
     "rn": ""
   },
   {
     "e": "Enhorabuena, ya son parte del club.",
-    "n": "Congratulations, you",
+    "n": "Congratulations, you're now part of the club.",
     "c": "cierre",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le presentaré a su asesor de membresía.",
-    "n": "I",
+    "n": "I'll introduce you to your membership advisor.",
     "c": "cierre",
     "re": "",
     "rn": ""
@@ -16367,7 +8226,7 @@ const db_master = [
   },
   {
     "e": "Le entregaremos su tarjeta de miembro digital.",
-    "n": "We",
+    "n": "We'll give you your digital member card.",
     "c": "cierre",
     "re": "",
     "rn": ""
@@ -16395,7 +8254,7 @@ const db_master = [
   },
   {
     "e": "Le enviaremos un correo con sus credenciales.",
-    "n": "We",
+    "n": "We'll send you an email with your credentials.",
     "c": "postventa",
     "re": "",
     "rn": ""
@@ -16437,7 +8296,7 @@ const db_master = [
   },
   {
     "e": "Le explicaré cómo usar sus puntos en otros destinos.",
-    "n": "I",
+    "n": "I'll explain how to use your points in other destinations.",
     "c": "postventa",
     "re": "",
     "rn": ""
@@ -16486,7 +8345,7 @@ const db_master = [
   },
   {
     "e": "Le avisaremos cuando haya promociones exclusivas.",
-    "n": "We",
+    "n": "We'll notify you when there are exclusive promotions.",
     "c": "postventa",
     "re": "",
     "rn": ""
@@ -16500,7 +8359,7 @@ const db_master = [
   },
   {
     "e": "Estamos aquí para que su experiencia sea inolvidable.",
-    "n": "We",
+    "n": "We're here to make your experience unforgettable.",
     "c": "postventa",
     "re": "",
     "rn": ""
@@ -16640,7 +8499,7 @@ const db_master = [
   },
   {
     "e": "¿Viaja con niños? Tenemos un club infantil.",
-    "n": "Are you traveling with children? We have a kids",
+    "n": "Are you traveling with children? We have a kids' club.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -16682,7 +8541,7 @@ const db_master = [
   },
   {
     "e": "Aquí tiene el horario de las actividades del día.",
-    "n": "Here is the schedule of today",
+    "n": "Here is the schedule of today's activities.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -16815,7 +8674,7 @@ const db_master = [
   },
   {
     "e": "Disculpe las molestias, es por una mejora.",
-    "n": "We apologize for the inconvenience; it",
+    "n": "We apologize for the inconvenience; it's for an improvement.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -16899,7 +8758,7 @@ const db_master = [
   },
   {
     "e": "Si el aire no funciona, envíe un técnico enseguida.",
-    "n": "If the AC is not working, I",
+    "n": "If the AC is not working, I'll send a technician right away.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -16921,6 +8780,13 @@ const db_master = [
   {
     "e": "El show nocturno es a las 9 en el teatro.",
     "n": "The evening show is at 9 PM in the theater.",
+    "c": "hostes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene alguna queja o sugerencia?",
+    "n": "Do you have any complaint or suggestion?",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -16990,7 +8856,7 @@ const db_master = [
   },
   {
     "e": "¿Está seguro de que no desea el seguro de viaje?",
-    "n": "Are you sure you don",
+    "n": "Are you sure you don't want travel insurance?",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -17004,7 +8870,7 @@ const db_master = [
   },
   {
     "e": "Si requiere una ambulancia, la llamamos.",
-    "n": "If you require an ambulance, we",
+    "n": "If you require an ambulance, we'll call one.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -17123,7 +8989,7 @@ const db_master = [
   },
   {
     "e": "Le enviamos una plancha a su habitación.",
-    "n": "We",
+    "n": "We'll send an iron to your room.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -17143,8 +9009,8 @@ const db_master = [
     "rn": ""
   },
   {
-    "e": "Puede colgar el letrero de",
-    "n": "You can hang the",
+    "e": "Puede colgar el letrero de 'No molestar'.",
+    "n": "You can hang the 'Do Not Disturb' sign.",
     "c": "hostes",
     "re": "",
     "rn": ""
@@ -17270,7 +9136,7 @@ const db_master = [
   },
   {
     "e": "Las entradas están agotadas, pero buscaré opciones.",
-    "n": "Tickets are sold out, but I",
+    "n": "Tickets are sold out, but I'll look for options.",
     "c": "concierge",
     "re": "",
     "rn": ""
@@ -17725,7 +9591,7 @@ const db_master = [
   },
   {
     "e": "Le enviamos hielo a la habitación.",
-    "n": "We",
+    "n": "We'll send ice to your room.",
     "c": "concierge",
     "re": "",
     "rn": ""
@@ -17809,7 +9675,7 @@ const db_master = [
   },
   {
     "e": "Cancelamos sin cargo si es antes de 48 horas.",
-    "n": "We cancel without charge if it",
+    "n": "We cancel without charge if it's before 48 hours.",
     "c": "concierge",
     "re": "",
     "rn": ""
@@ -17928,7 +9794,7 @@ const db_master = [
   },
   {
     "e": "¿Aceptan licencia de conducir internacional?",
-    "n": "Do you accept an international driver",
+    "n": "Do you accept an international driver's license?",
     "c": "renta_reserva",
     "re": "",
     "rn": ""
@@ -18257,7 +10123,7 @@ const db_master = [
   },
   {
     "e": "¿Qué pasa si no pago la multa antes de irme?",
-    "n": "What happens if I don",
+    "n": "What happens if I don't pay the ticket before I leave?",
     "c": "renta_infracciones",
     "re": "",
     "rn": ""
@@ -18390,7 +10256,7 @@ const db_master = [
   },
   {
     "e": "¿La empresa cubre los daños del otro auto?",
-    "n": "Does the company cover the other car",
+    "n": "Does the company cover the other car's damage?",
     "c": "renta_percances",
     "re": "",
     "rn": ""
@@ -18453,7 +10319,7 @@ const db_master = [
   },
   {
     "e": "El aire acondicionado no funciona.",
-    "n": "The air conditioning doesn",
+    "n": "The air conditioning doesn't work.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
@@ -18467,21 +10333,21 @@ const db_master = [
   },
   {
     "e": "El tanque no estaba lleno cuando lo recogí.",
-    "n": "The tank wasn",
+    "n": "The tank wasn't full when I picked it up.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
   },
   {
     "e": "Me cobraron un cargo que no reconocí.",
-    "n": "I was charged a fee I didn",
+    "n": "I was charged a fee I didn't recognize.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
   },
   {
     "e": "El auto no tenía las llantas en buen estado.",
-    "n": "The car didn",
+    "n": "The car didn't have the tires in good condition.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
@@ -18495,7 +10361,7 @@ const db_master = [
   },
   {
     "e": "El seguro que me vendieron no cubre lo que prometieron.",
-    "n": "The insurance they sold me doesn",
+    "n": "The insurance they sold me doesn't cover what they promised.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
@@ -18530,7 +10396,7 @@ const db_master = [
   },
   {
     "e": "No estoy de acuerdo con el cargo por daños.",
-    "n": "I don",
+    "n": "I don't agree with the damage charge.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
@@ -18565,14 +10431,14 @@ const db_master = [
   },
   {
     "e": "Me prometieron un reembolso y no ha llegado.",
-    "n": "They promised me a refund and it hasn",
+    "n": "They promised me a refund and it hasn't arrived.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
   },
   {
     "e": "Voy a poner una reseña negativa en internet.",
-    "n": "I",
+    "n": "I'm going to leave a negative review online.",
     "c": "renta_quejas",
     "re": "",
     "rn": ""
@@ -18583,5 +10449,8146 @@ const db_master = [
     "c": "renta_quejas",
     "re": "",
     "rn": ""
+  },
+  {
+    "e": "¿Está listo para volar sobre la selva?",
+    "n": "Are you ready to fly over the jungle?",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestra tirolesa principal tiene 300 metros de longitud.",
+    "n": "Our main zip line is 300 meters long.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le explicaremos cómo usar el arnés de seguridad.",
+    "n": "We will explain how to use the safety harness.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga los brazos cruzados y disfrute la vista.",
+    "n": "Keep your arms crossed and enjoy the view.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe, está completamente seguro.",
+    "n": "Don't worry, it's completely safe.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El guía le dará la señal para deslizarse.",
+    "n": "The guide will give you the signal to slide.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede abrir los brazos al final si lo desea.",
+    "n": "You can open your arms at the end if you wish.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene vértigo o miedo a las alturas?",
+    "n": "Do you suffer from vertigo or fear of heights?",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tirolesa ofrece vistas espectaculares de la selva.",
+    "n": "The zip line offers spectacular views of the jungle.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El límite de peso es de 110 kilogramos por persona.",
+    "n": "The weight limit is 110 kilograms per person.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los niños deben ir acompañados de un adulto.",
+    "n": "Children must be accompanied by an adult.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Sujete bien el carrito con ambas manos.",
+    "n": "Hold the trolley firmly with both hands.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay ocho líneas en total en nuestro recorrido.",
+    "n": "There are eight lines in total on our course.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Abrochese bien, comienza la aventura!",
+    "n": "Fasten up tight, the adventure begins!",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Siéntase libre de gritar o sonreír para la foto.",
+    "n": "Feel free to scream or smile for the photo.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use zapatos cerrados, no sandalias.",
+    "n": "Wear closed shoes, not sandals.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Guarde sus objetos sueltos antes de deslizarse.",
+    "n": "Store your loose items before sliding.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tirolesa se desliza suavemente sobre los árboles.",
+    "n": "The zip line glides smoothly above the trees.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustó la experiencia? ¡Vuelva pronto!",
+    "n": "Did you enjoy the experience? Come back soon!",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos paquetes con descuento para grupos de diez o más.",
+    "n": "We have discounted packages for groups of ten or more.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El equipo de buceo está incluido en su tour.",
+    "n": "The diving equipment is included in your tour.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le enseñaremos cómo usar el equipo antes de entrar al agua.",
+    "n": "We will show you how to use the equipment before entering the water.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Respire tranquilo y natural a través del regulador.",
+    "n": "Breathe calmly and naturally through the regulator.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mire hacia abajo, verá peces de muchos colores.",
+    "n": "Look down, you will see fish of many colors.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita ayuda, levante el pulgar hacia arriba.",
+    "n": "If you need help, raise your thumb upward.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No toque los corales, son frágiles y vivos.",
+    "n": "Do not touch the corals, they are fragile and alive.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La visibilidad hoy es excelente, hasta 25 metros.",
+    "n": "Visibility today is excellent, up to 25 meters.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El agua del mar Caribe está a 27 grados centígrados.",
+    "n": "The Caribbean Sea water is at 27 degrees Celsius.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se aleje del guía durante la inmersión.",
+    "n": "Do not stray from the guide during the dive.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Alguna vez ha hecho snorkel o buceo antes?",
+    "n": "Have you ever done snorkeling or diving before?",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nadaremos a una profundidad máxima de cinco metros.",
+    "n": "We will swim to a maximum depth of five meters.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si siente presión en los oídos, suba un poco a la superficie.",
+    "n": "If you feel ear pressure, go up a little toward the surface.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vea los arrecifes de coral que albergan miles de especies.",
+    "n": "See the coral reefs that are home to thousands of species.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use bloqueador biodegradable para proteger el arrecife.",
+    "n": "Use biodegradable sunscreen to protect the reef.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le tomaremos fotografías submarinas como recuerdo.",
+    "n": "We will take underwater photos for you as a souvenir.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tour dura aproximadamente una hora y media.",
+    "n": "The tour lasts about an hour and a half.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No necesita saber nadar perfectamente para hacer snorkel.",
+    "n": "You don't need to swim perfectly to go snorkeling.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El chaleco salvavidas le mantendrá a flote sin esfuerzo.",
+    "n": "The life vest will keep you afloat effortlessly.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no alimente a los peces con comida humana.",
+    "n": "Please do not feed the fish with human food.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Prepárese para descubrir un mundo bajo el agua!",
+    "n": "Get ready to discover a world underwater!",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ajuste su asiento y espejos antes de arrancar.",
+    "n": "Adjust your seat and mirrors before starting.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use siempre su casco durante todo el recorrido.",
+    "n": "Always wear your helmet throughout the tour.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Conduzca despacio en las curvas, el camino puede resbalar.",
+    "n": "Drive slowly on curves, the trail can be slippery.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Siga siempre al guía, no se adelante ni se pierda.",
+    "n": "Always follow the guide, do not pass or get lost.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Freno a la izquierda, acelerador a la derecha.",
+    "n": "Brake on the left, accelerator on the right.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga ambas manos en el manubrio.",
+    "n": "Keep both hands on the handlebars.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El recorrido atraviesa caminos de tierra y paisajes selváticos.",
+    "n": "The route crosses dirt roads and jungle landscapes.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede llevar pasajero si lo desea.",
+    "n": "You can take a passenger with you if you wish.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Evite conducir sobre rocas grandes o raíces expuestas.",
+    "n": "Avoid driving over large rocks or exposed roots.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene experiencia conduciendo cuatrimotos?",
+    "n": "Do you have experience driving ATVs?",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Siéntese con la espalda recta y disfrute el paseo.",
+    "n": "Sit with your back straight and enjoy the ride.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No acelere de golpe, hágalo suavemente.",
+    "n": "Don't jerk forward, accelerate smoothly.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El guía se detendrá para fotos en los mejores puntos.",
+    "n": "The guide will stop for photos at the best spots.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use ropa cómoda que no le importe ensuciar.",
+    "n": "Wear comfortable clothes you don't mind getting dirty.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El recorrido completo dura unos 45 minutos.",
+    "n": "The full route takes about 45 minutes.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga distancia con el vehículo de adelante.",
+    "n": "Keep a safe distance from the vehicle ahead.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita parar, levante la mano izquierda.",
+    "n": "If you need to stop, raise your left hand.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Listos? Enciendan sus motores y síganme!",
+    "n": "Ready? Start your engines and follow me!",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los caminos son seguros, respete los límites de velocidad.",
+    "n": "The trails are safe, respect the speed limits.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Conducir por la selva es una experiencia inolvidable!",
+    "n": "Driving through the jungle is an unforgettable experience!",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenido a bordo, es un placer recibirles hoy.",
+    "n": "Welcome aboard, it's a pleasure to have you today.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este yate tiene capacidad para hasta 12 personas cómodamente.",
+    "n": "This yacht comfortably accommodates up to 12 people.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestro capitán cuenta con más de 15 años de experiencia navegando.",
+    "n": "Our captain has over 15 years of sailing experience.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El recorrido por la bahía dura aproximadamente cuatro horas.",
+    "n": "The bay tour lasts approximately four hours.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos zona de sombra y cubierta al sol para disfrutar.",
+    "n": "We have shaded areas and open deck space for sunbathing.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le mostraremos los rincones más bellos de nuestra costa.",
+    "n": "We will show you the most beautiful spots along our coast.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede nadar en aguas cristaleras durante nuestra parada.",
+    "n": "You can swim in crystal-clear waters during our stop.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no se asome por los costados mientras navegamos.",
+    "n": "Please do not lean over the sides while underway.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Disponemos de bebidas, frutas frescas y hielo a su servicio.",
+    "n": "We have drinks, fresh fruit, and ice at your service.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Celebran algo especial hoy? ¡Que lo pasen increíble!",
+    "n": "Are you celebrating something special today? Have a wonderful time!",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio incluye capitán, combustible y equipo de seguridad.",
+    "n": "Price includes captain, fuel, and safety equipment.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Podemos personalizar el itinerario según sus gustos.",
+    "n": "We can customize the itinerary to your preferences.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Elija entre medio día o día completo a bordo.",
+    "n": "Choose between a half-day or full-day charter.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las fotos desde el mar quedan espectaculares.",
+    "n": "Photos taken from the sea come out spectacular.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Muévase con cuidado en cubierta, puede estar resbaloso.",
+    "n": "Move carefully on deck, surfaces may be slippery.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cada persona a bordo tiene su chaleco salvavidas asignado.",
+    "n": "Every person on board has an assigned life vest.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El atardecer desde el mar es simplemente mágico.",
+    "n": "Sunset viewed from the sea is simply magical.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría reservar para una ocasión especial?",
+    "n": "Would you like to book for a special occasion?",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ofrecemos tarifas preferenciales para grupos grandes.",
+    "n": "We offer preferential rates for large groups.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por elegirnos, ¡que tengan una navegación excelente!",
+    "n": "Thank you for choosing us — have a wonderful sail!",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos a nuestra cata, celebremos la tradición mexicana.",
+    "n": "Welcome to our tasting — let's celebrate Mexican tradition.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este tequila es 100% agave azul, cultivado en Los Altos de Jalisco.",
+    "n": "This tequila is 100% blue agave, grown in the Jalisco Highlands.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Primero observe el color: entre más añejo, más oscuro y profundo.",
+    "n": "First observe the color: the more aged, the darker and richer.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gírelo suavemente y respire su aroma antes de probarlo.",
+    "n": "Swirl it gently and breathe in the aroma before tasting.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tómelo en pequeños sorbos, déjelo recorrer su paladar despacio.",
+    "n": "Take small sips and let it glide across your palate slowly.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Un buen tequila no necesita limón ni sal, disfrútelo puro.",
+    "n": "A fine tequila needs no lime or salt — enjoy it neat.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Conozca nuestros tres tipos: Blanco, Reposado y Añejo.",
+    "n": "Discover our three types: Blanco, Reposado, and Añejo.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El Blanco es fresco, con notas dulces y de agave cocido.",
+    "n": "Blanco is fresh, with sweet notes and cooked agave.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El Reposado descansa mínimo dos meses en barricas de roble.",
+    "n": "Reposado rests at least two months in oak barrels.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El Añejo madura un año entero, con notas de madera y vainilla.",
+    "n": "Añejo matures a full year, with notes of wood and vanilla.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El agave azul tarda de 7 a 10 años en madurar antes de cosecharse.",
+    "n": "Blue agave takes 7 to 10 years to mature before harvesting.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Acompáñelo con sal de gusano y rodajas de naranja.",
+    "n": "Pair it with worm salt and slices of fresh orange.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestra destilería familiar mantiene la receta por tres generaciones.",
+    "n": "Our family distillery has kept the recipe for three generations.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría saber cómo se hace el tequila paso a paso?",
+    "n": "Would you like to know how tequila is made step by step?",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Beba despacio, aprecie la suavidad y calidez del destilado.",
+    "n": "Drink slowly, appreciate the smoothness and warmth of the spirit.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Sírvalo en copa pequeña o caballito, nunca en vaso ancho.",
+    "n": "Serve in a small glass or caballito, never in a wide tumbler.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le interesa llevarse una botella a casa? Tenemos para venta aquí.",
+    "n": "Interested in taking a bottle home? We have them for sale here.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Un brindis por su visita — ¡Salud!",
+    "n": "A toast to your visit — Cheers!",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La degustación incluye tres copitas y explicación completa.",
+    "n": "The tasting includes three samples and a full explanation.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tequila debe beberse con moderación y respeto.",
+    "n": "Tequila should be enjoyed with moderation and respect.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos paquetes todo incluido con descuento especial.",
+    "n": "We have all-inclusive packages with special discounts.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Combine tirolesas + buceo + yate en un solo día increíble.",
+    "n": "Combine zip lines + diving + yacht in one amazing day.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete estrella incluye cuatro actividades y almuerzo.",
+    "n": "Our star package includes four activities and lunch.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Reserve con anticipación y ahorre hasta un 20%.",
+    "n": "Book in advance and save up to 20%.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Viaja en grupo? Pregunte por nuestras tarifas para convenciones.",
+    "n": "Traveling with a group? Ask about our convention rates.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cada actividad tiene su propio horario, se lo organizamos todo.",
+    "n": "Each activity has its own schedule — we organize it all for you.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El transporte desde su hotel está incluido en nuestros paquetes.",
+    "n": "Transportation from your hotel is included in our packages.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede personalizar su itinerario según sus gustos y tiempo disponible.",
+    "n": "You can customize your itinerary to your tastes and available time.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pregunte por nuestra tarifa de residentes locales.",
+    "n": "Ask about our local residents' rate.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué le gustaría hacer primero? Le armamos el plan perfecto.",
+    "n": "What would you like to do first? We'll build the perfect plan for you.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen alguna duda sobre horarios o precios?",
+    "n": "Do you have any questions about schedules or prices?",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestro parque abre todos los días de 8:00 a 18:00 horas.",
+    "n": "Our park is open daily from 8:00 AM to 6:00 PM.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use ropa cómoda y traiga su bloqueador solar.",
+    "n": "Wear comfortable clothing and bring your sunscreen.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos regaderas y vestuarios para que se refresquen después.",
+    "n": "We have showers and changing rooms so you can freshen up afterwards.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su seguridad es nuestra prioridad, siga siempre las indicaciones del personal.",
+    "n": "Your safety is our priority — always follow staff instructions.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las fotos oficiales las puede recoger en nuestra tienda de recuerdos.",
+    "n": "Official photos can be picked up at our souvenir shop.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aceptamos tarjetas de crédito, débito y efectivo en moneda local y dólares.",
+    "n": "We accept credit cards, debit cards, cash in local currency and USD.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen alguna condición médica que debamos conocer?",
+    "n": "Do you have any medical conditions we should be aware of?",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por visitarnos, ¡compartan sus fotos con nosotros!",
+    "n": "Thank you for visiting — please share your photos with us!",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Que tengan una experiencia inolvidable en nuestro paraíso!",
+    "n": "Wishing you an unforgettable experience in our paradise!",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede llevar su propia música a bordo, tenemos sistema de sonido.",
+    "n": "You can bring your own music on board — we have a sound system.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Navegaremos hacia una bahía tranquila para nadar y relajarnos.",
+    "n": "We'll sail to a calm bay for swimming and relaxation.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vea el atardecer sobre el mar Caribe desde la cubierta del yate.",
+    "n": "Watch the sunset over the Caribbean Sea from the yacht deck.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ofrecemos servicio de bar a bordo con bebidas nacionales e internacionales.",
+    "n": "We offer bar service with national and international drinks.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El yate cuenta con sombra completa, baño interior y zona de descanso.",
+    "n": "The yacht has full shade, an onboard restroom, and a lounge area.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Visite nuestra área de degustación después de su tour en yate.",
+    "n": "Visit our tasting area after your yacht tour.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Combinamos lo mejor del mar con la tradición del agave.",
+    "n": "We combine the best of the sea with the tradition of agave.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Después de volar, relájese con una bebida refrescante en nuestra zona de descanso.",
+    "n": "After flying, relax with a refreshing drink in our lounge area.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Termine su recorrido con una vista panorámica desde lo alto.",
+    "n": "Finish your ride with a panoramic view from the highest point.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Descubra la belleza del arrecife, una experiencia que recordará siempre.",
+    "n": "Discover the beauty of the reef — an experience you'll always remember.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete de día completo incluye todas las actividades + almuerzo + tequila.",
+    "n": "The full-day package includes all activities + lunch + tequila tasting.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Siga nuestras redes sociales para ver fotos y promociones.",
+    "n": "Follow our social media for photos and promotions.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Reserve con tiempo, los yates se agotan rápido en temporada alta.",
+    "n": "Reserve early — yates book up fast in high season.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cada botella que vendemos apoya a familias productoras de Jalisco.",
+    "n": "Every bottle we sell supports farming families in Jalisco.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Felicidades! Ha completado el recorrido más alto de la selva.",
+    "n": "Congratulations! You've completed the highest course in the jungle.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por su cuidado al conducir, ¡lo hicieron excelente!",
+    "n": "Thank you for driving carefully — you did great!",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga la calma si algo sucede bajo el agua, el guía está ahí con usted.",
+    "n": "Stay calm if something happens underwater — your guide is right there with you.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su seguridad a bordo es nuestra mayor prioridad, escuche siempre al capitán.",
+    "n": "Your safety on board is our top priority — always listen to the captain.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El agave tarda años en madurar, respete cada gota que disfruta.",
+    "n": "Agave takes years to mature — respect every drop you enjoy.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Recomendaría nuestro parque a sus amigos y familiares? ¡Gracias por su visita!",
+    "n": "Would you recommend our park to friends and family? Thank you for visiting!",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Navegar al atardecer es la experiencia más solicitada por nuestros visitantes.",
+    "n": "Sunset sailing is our most requested experience by visitors.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El yate es ideal para celebraciones: cumpleaños, aniversarios y propuestas.",
+    "n": "The yacht is perfect for celebrations: birthdays, anniversaries, and proposals.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El Reposado combina perfecto con mariscos, el Añejo con carnes.",
+    "n": "Reposado pairs beautifully with seafood — Añejo with meats.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Notas diferencias de sabor entre los tres? ¡Cada uno tiene su personalidad!",
+    "n": "Notice the flavor differences? Each one has its own personality!",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mire hacia adelante, no hacia abajo — ¡se sentirá mucho mejor!",
+    "n": "Look forward, not down — you'll feel much better!",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La adrenalina de recorrer la selva en cuatrimoto es única.",
+    "n": "The adrenaline of riding through the jungle on an ATV is one-of-a-kind.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El mundo submarino del Caribe es uno de los más diversos del planeta.",
+    "n": "The underwater world of the Caribbean is one of the most diverse on the planet.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cada actividad está diseñada para disfrutar en familia o con amigos.",
+    "n": "Every activity is designed to enjoy with family or friends.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Todas nuestras actividades incluyen instructores certificados y equipo seguro.",
+    "n": "All our activities include certified instructors and safe equipment.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Listos para zarpar? ¡Vamos a navegar!",
+    "n": "Ready to cast off? Let's go sailing!",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este paquete le ahorra un 15% comparado con comprar los tours por separado.",
+    "n": "This package saves you 15% compared to buying the tours separately.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete VIP incluye transporte privado y bebidas ilimitadas.",
+    "n": "The VIP package includes private transportation and unlimited drinks.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere un paquete de un día completo o algo más relajado de medio día?",
+    "n": "Do you prefer a full-day package or something more relaxed for a half-day?",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La promoción es válida solo si reserva hoy mismo.",
+    "n": "The promotion is valid only if you book today.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede personalizar su paquete añadiendo transporte desde el hotel.",
+    "n": "You can customize your package by adding hotel transportation.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este combo incluye la comida buffet y dos bebidas por persona.",
+    "n": "This combo includes the buffet meal and two drinks per person.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si viaja con niños, tenemos un paquete familiar con actividades para ellos.",
+    "n": "If you are traveling with kids, we have a family package with activities for them.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete todo incluido cubre desde que llega hasta que se va.",
+    "n": "The all-inclusive package covers everything from arrival to departure.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le recomiendo el paquete premium porque evita las filas y esperas.",
+    "n": "I recommend the premium package because it skips the lines and waiting times.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría agregar el seguro de viaje a su paquete?",
+    "n": "Would you like to add travel insurance to your package?",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete de aventura es el más popular entre nuestros clientes.",
+    "n": "The adventure package is the most popular among our clients.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una oferta especial por reserva anticipada de 3 días.",
+    "n": "We have a special offer for booking 3 days in advance.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le muestre un comparativo de lo que incluye cada paquete?",
+    "n": "Would you like me to show you a comparison of what each package includes?",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El costo del paquete ya incluye los impuestos y propinas.",
+    "n": "The package cost already includes taxes and gratuities.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede pagar el paquete a meses sin intereses con su tarjeta.",
+    "n": "You can pay for the package in interest-free installments with your card.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este paquete es ideal para parejas que buscan privacidad.",
+    "n": "This package is ideal for couples looking for privacy.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el clima empeora, el paquete se reprograma sin costo.",
+    "n": "If the weather worsens, the package can be rescheduled at no cost.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete de lujo incluye fotógrafo profesional durante el tour.",
+    "n": "The luxury package includes a professional photographer during the tour.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aproveche el descuento por grupo; a partir de 4 personas baja el precio.",
+    "n": "Take advantage of the group discount; the price drops for 4 or more people.",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que le aparte el paquete con un pequeño anticipo?",
+    "n": "Would you like me to reserve the package for you with a small deposit?",
+    "c": "paquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nunca bucee si tiene congestión nasal o problemas de oído.",
+    "n": "Never dive if you have nasal congestion or ear problems.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el regulador se sale de su boca, simplemente sople o muévalo.",
+    "n": "If the regulator comes out of your mouth, just blow or move it back.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde compensar la presión en los oídos pellizcándose la nariz y soplando.",
+    "n": "Remember to equalize ear pressure by pinching your nose and blowing.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No toque los corales, son seres vivos y muy frágiles.",
+    "n": "Do not touch the corals, they are living and very fragile beings.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La señal de 'OK' significa que todo está bien, úsela para comunicarse.",
+    "n": "The 'OK' sign means everything is fine, use it to communicate.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga siempre una respiración lenta y profunda.",
+    "n": "Always maintain slow and deep breathing.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bajo el agua, el sonido viaja más rápido, así que no se asuste.",
+    "n": "Underwater, sound travels faster, so don't be alarmed.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No ascienda más rápido que las burbujas más pequeñas.",
+    "n": "Do not ascend faster than the smallest bubbles.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para limpiar su máscara bajo el agua, inhale y exhale por la nariz.",
+    "n": "To clear your mask underwater, inhale and exhale through your nose.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estaremos en aguas de 12 metros de profundidad como máximo.",
+    "n": "We will be in waters of 12 meters deep at most.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Utilice el chaleco hidrostático para flotar en la superficie.",
+    "n": "Use the BCD to float on the surface.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se siente incómodo, haga la señal de pulgar hacia abajo para subir.",
+    "n": "If you feel uncomfortable, give the thumbs-down signal to go up.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nade con movimientos suaves para no ahuyentar a los peces.",
+    "n": "Swim with gentle movements so you don't scare the fish away.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Revise que su tanque esté bien sujeto antes de saltar.",
+    "n": "Check that your tank is securely fastened before jumping.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay una morena en esa cueva, por favor no meta la mano.",
+    "n": "There is a moray eel in that cave, please do not put your hand in.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El instructor siempre irá al frente marcando el camino.",
+    "n": "The instructor will always lead the way marking the path.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene alguna condición cardíaca o asma que debamos saber?",
+    "n": "Do you have any heart condition or asthma we should know about?",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El traje de neopreno le protegerá del frío y de raspones.",
+    "n": "The wetsuit will protect you from the cold and scrapes.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se quite las aletas hasta llegar a la orilla o al bote.",
+    "n": "Do not take off your fins until you reach the shore or the boat.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Al final del tour, le tomaremos fotos bajo el agua.",
+    "n": "At the end of the tour, we will take underwater photos of you.",
+    "c": "buceo",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga una distancia mínima de 5 metros del vehículo de adelante.",
+    "n": "Keep a minimum distance of 5 meters from the vehicle in front of you.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nunca frene bruscamente en la arena o grava suelta.",
+    "n": "Never brake abruptly on sand or loose gravel.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si escucha un ruido extraño, deténgase y levante la mano.",
+    "n": "If you hear a strange noise, stop and raise your hand.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En las curvas, reduzca la velocidad antes de girar.",
+    "n": "On curves, reduce speed before turning.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No intente subir pendientes pronunciadas a alta velocidad.",
+    "n": "Do not attempt steep inclines at high speed.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El acelerador está en el manillar derecho; acelere poco a poco.",
+    "n": "The throttle is on the right handlebar; accelerate slowly.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga los dos pies siempre sobre los reposapiés.",
+    "n": "Keep both feet on the footrests at all times.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use gafas de sol o goggles para proteger sus ojos del polvo.",
+    "n": "Use sunglasses or goggles to protect your eyes from the dust.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el vehículo se atasca, no acelere a fondo, avísenos.",
+    "n": "If the vehicle gets stuck, don't floor the gas, let us know.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El recorrido dura 2 horas, incluyendo paradas para fotos.",
+    "n": "The ride lasts 2 hours, including stops for photos.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se incluye la ropa, así que prepárese para ensuciarse.",
+    "n": "Clothing is not included, so be prepared to get dirty.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay una zona de barro, es opcional pasar por ella.",
+    "n": "There is a mud zone, going through it is optional.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Asegúrese de que su casco esté bien abrochado.",
+    "n": "Make sure your helmet is securely fastened.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En caso de volcadura, suelte el manillar y aléjese.",
+    "n": "In case of a rollover, let go of the handlebars and move away.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se permite llevar pasajeros en este modelo individual.",
+    "n": "Passengers are not allowed on this single model.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Siga siempre las huellas del guía, no se salga del camino.",
+    "n": "Always follow the guide's tracks, do not go off the path.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si siente que va muy rápido, póngase a un lado y pare.",
+    "n": "If you feel you are going too fast, pull over and stop.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Usamos vehículos automáticos, muy fáciles de manejar.",
+    "n": "We use automatic vehicles, very easy to drive.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La selva es hábitat de animales, no los moleste.",
+    "n": "The jungle is an animal habitat, do not disturb them.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, respete la naturaleza y no tire basura.",
+    "n": "Please respect nature and do not litter.",
+    "c": "cuatrimotos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se detenga en medio de la tirolesa, mantenga las piernas arriba.",
+    "n": "Do not stop in the middle of the zip line, keep your legs up.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El frenado lo hacemos nosotros desde la plataforma final.",
+    "n": "We do the braking from the final platform.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Sujete las asas del arnés hasta que le demos la señal.",
+    "n": "Hold the harness handles until we give you the signal.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En la plataforma, camine hacia atrás hasta el borde.",
+    "n": "On the platform, walk backward to the edge.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El arnés debe quedar bien ajustado en las piernas y la cintura.",
+    "n": "The harness must be snug around the legs and waist.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se recomienda para personas con vértigo extremo.",
+    "n": "It is not recommended for people with extreme vertigo.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Grite si quiere, es parte de la diversión.",
+    "n": "Scream if you want, it's part of the fun.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No lleve objetos sueltos como celulares o gorras.",
+    "n": "Do not carry loose objects like phones or caps.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El recorrido completo tiene 5 líneas de diferentes alturas.",
+    "n": "The full tour has 5 lines of different heights.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mire hacia el horizonte, no directamente hacia abajo.",
+    "n": "Look at the horizon, not directly down.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se marea, cierre los ojos y respire profundo.",
+    "n": "If you get dizzy, close your eyes and breathe deeply.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestros guías están certificados y revisan el equipo dos veces.",
+    "n": "Our guides are certified and check the equipment twice.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Máximo peso permitido: 120 kilos. Es por su seguridad.",
+    "n": "Maximum weight allowed: 120 kilos. It's for your safety.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga los brazos pegados al cuerpo durante el vuelo.",
+    "n": "Keep your arms close to your body during the flight.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En la llegada, levante las piernas para que no rocen el suelo.",
+    "n": "On arrival, lift your legs so they don't scrape the ground.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Está listo para dar el primer paso al vacío?",
+    "n": "Are you ready to take the first step into the void?",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No intente sentarse en el aire, deje que el arnés lo sostenga.",
+    "n": "Do not try to sit in the air, let the harness support you.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede llevar su cámara si usa el soporte para casco.",
+    "n": "You can bring your camera if you use the helmet mount.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El viento puede hacerlo girar, es normal, no se asuste.",
+    "n": "The wind might make you spin, it's normal, don't panic.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Al final, puede comprar las fotos en nuestra tienda.",
+    "n": "At the end, you can buy the photos at our shop.",
+    "c": "tirolesa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede quitarse los zapatos antes de subir a la cubierta.",
+    "n": "You can take off your shoes before stepping onto the deck.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no arroje papel higiénico al inodoro, use el bote de basura.",
+    "n": "Please do not throw toilet paper in the toilet, use the trash can.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El capitán le dará la bienvenida y las instrucciones de seguridad.",
+    "n": "The captain will welcome you and give the safety instructions.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede nadar alrededor del yate cuando estemos anclados.",
+    "n": "You can swim around the yacht when we are anchored.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si no sabe nadar, use el chaleco salvavidas en todo momento.",
+    "n": "If you can't swim, wear the life jacket at all times.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tripulación preparará bebidas y bocadillos más tarde.",
+    "n": "The crew will prepare drinks and snacks later.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se asome demasiado por la borda, podría caer.",
+    "n": "Do not lean too far over the edge, you could fall.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El sol es fuerte, le recomiendo usar protector solar.",
+    "n": "The sun is strong, I recommend using sunscreen.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos equipo de snorkel disponible para su uso.",
+    "n": "We have snorkeling gear available for your use.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, mantenga las toallas húmedas en la parte trasera.",
+    "n": "Please keep wet towels at the back.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El viaje dura 4 horas, regresaremos antes del atardecer.",
+    "n": "The trip lasts 4 hours, we will return before sunset.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El baño está abajo, a mano derecha.",
+    "n": "The bathroom is downstairs, to the right.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si ve basura flotando en el mar, avísenos para recogerla.",
+    "n": "If you see trash floating in the sea, let us know to pick it up.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Está prohibido fumar dentro de la cabina.",
+    "n": "Smoking inside the cabin is prohibited.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede conectar su música por Bluetooth al sistema de sonido.",
+    "n": "You can connect your music via Bluetooth to the sound system.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El hielo y las bebidas están en la hielera principal.",
+    "n": "Ice and drinks are in the main cooler.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En caso de emergencia, los chalecos están bajo su asiento.",
+    "n": "In case of emergency, life jackets are under your seat.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El agua está muy cristalina hoy, ideal para nadar.",
+    "n": "The water is very clear today, ideal for swimming.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se permite encender velas por seguridad.",
+    "n": "Lighting candles is not allowed for safety reasons.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Al desembarcar, asegúrese de no olvidar sus pertenencias.",
+    "n": "When disembarking, make sure not to forget your belongings.",
+    "c": "yates",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestro guía hablará en español e inglés durante todo el recorrido.",
+    "n": "Our guide will speak in Spanish and English throughout the tour.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La mejor hora para tomar fotos es por la mañana.",
+    "n": "The best time to take photos is in the morning.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, manténgase junto al grupo, no se separe.",
+    "n": "Please stay with the group, do not separate.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita ir al baño, háganoslo saber para hacer una parada.",
+    "n": "If you need to use the restroom, let us know to make a stop.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La caminata requiere calzado cómodo y cerrado.",
+    "n": "The hike requires comfortable, closed-toe shoes.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Está prohibido alimentar a los animales del lugar.",
+    "n": "Feeding the local animals is prohibited.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde hidratarse, el clima es bastante húmedo.",
+    "n": "Remember to stay hydrated, the weather is quite humid.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede dejar sus cosas en el camión, está seguro y con aire.",
+    "n": "You can leave your things on the bus, it is safe and air-conditioned.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Al final del tour, el autobús lo dejará en el centro.",
+    "n": "At the end of the tour, the bus will drop you off downtown.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede tomar fotografías, pero sin usar flash en los museos.",
+    "n": "You can take pictures, but without using flash in the museums.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tengan cuidado con sus pertenencias en las zonas concurridas.",
+    "n": "Be careful with your belongings in crowded areas.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La entrada a la zona arqueológica está incluida en el precio.",
+    "n": "Entrance to the archaeological zone is included in the price.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si tiene alguna discapacidad, tenemos rutas accesibles.",
+    "n": "If you have a disability, we have accessible routes.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tour termina con una degustación de bebidas típicas.",
+    "n": "The tour ends with a tasting of typical drinks.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, llegue 15 minutos antes de la hora de salida.",
+    "n": "Please arrive 15 minutes before departure time.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Usaremos este hilo de color para identificarnos como grupo.",
+    "n": "We will use this colored thread to identify ourselves as a group.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenga cuidado al caminar por las piedras, pueden estar resbaladizas.",
+    "n": "Be careful when walking on the stones, they can be slippery.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El guía lleva un botiquín de primeros auxilios.",
+    "n": "The guide carries a first-aid kit.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se recomienda la caminata para mujeres embarazadas.",
+    "n": "The hike is not recommended for pregnant women.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cualquier duda, estoy a su disposición en todo momento.",
+    "n": "Any questions, I am at your disposal at all times.",
+    "c": "tour",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cómo calificaría su experiencia del 1 al 10?",
+    "n": "How would you rate your experience from 1 to 10?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su opinión nos ayuda a mejorar nuestros servicios.",
+    "n": "Your feedback helps us improve our services.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué fue lo que más le gustó de su visita?",
+    "n": "What did you like most about your visit?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hubo algo que no cumpliera sus expectativas?",
+    "n": "Was there anything that didn't meet your expectations?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nos encantaría que nos deje una reseña en Google Maps.",
+    "n": "We would love for you to leave us a review on Google Maps.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Recomendaría este tour a sus amigos y familiares?",
+    "n": "Would you recommend this tour to your friends and family?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamento mucho que no haya sido perfecto, lo revisaremos.",
+    "n": "I am very sorry it was not perfect, we will look into it.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El guía fue claro y amable durante el recorrido?",
+    "n": "Was the guide clear and friendly during the tour?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Valoramos mucho su honestidad para poder mejorar.",
+    "n": "We highly value your honesty so we can improve.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿La relación calidad-precio le pareció justa?",
+    "n": "Did you find the price-quality ratio fair?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tómese un minuto para llenar esta pequeña encuesta.",
+    "n": "Take a minute to fill out this short survey.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si deja 5 estrellas, le regalamos un recuerdo en la tienda.",
+    "n": "If you leave 5 stars, we will give you a souvenir at the shop.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Se sintió seguro durante todas las actividades?",
+    "n": "Did you feel safe during all the activities?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por su tiempo, su opinión es muy valiosa.",
+    "n": "Thank you for your time, your opinion is very valuable.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hubo algún miembro del staff que destacara por su servicio?",
+    "n": "Was there any staff member who stood out for their service?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El proceso de reserva fue fácil y rápido?",
+    "n": "Was the booking process easy and fast?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿La comida y las bebidas estuvieron a la altura?",
+    "n": "Were the food and drinks up to standard?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué podríamos hacer para ganar sus 5 estrellas la próxima vez?",
+    "n": "What could we do to earn your 5 stars next time?",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su satisfacción es nuestra prioridad número uno.",
+    "n": "Your satisfaction is our number one priority.",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Esperamos volver a verlo pronto por aquí!",
+    "n": "We hope to see you again here soon!",
+    "c": "calificacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Buenos días, mi nombre es [Nombre] y seré su guía hoy.",
+    "n": "Good morning, my name is [Name] and I will be your guide today.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos a bordo, estamos felices de tenerlos aquí.",
+    "n": "Welcome aboard, we are happy to have you here.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Les presento a nuestro equipo de trabajo.",
+    "n": "Let me introduce you to our work team.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tengo 5 años de experiencia en este destino.",
+    "n": "I have 5 years of experience in this destination.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estoy aquí para asegurarme de que tengan un día increíble.",
+    "n": "I am here to make sure you have an amazing day.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Permítanme explicarles cómo funcionará el día de hoy.",
+    "n": "Let me explain how today is going to work.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, presten atención a las instrucciones de seguridad.",
+    "n": "Please pay attention to the safety instructions.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Alguien tiene alguna pregunta antes de comenzar?",
+    "n": "Does anyone have any questions before we start?",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesitan algo, no duden en llamarme.",
+    "n": "If you need anything, don't hesitate to call me.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hoy aprenderemos sobre la historia y la cultura local.",
+    "n": "Today we will learn about local history and culture.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos en contacto con la base por cualquier emergencia.",
+    "n": "We are in contact with the base for any emergency.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es el asistente que los acompañará en el bote.",
+    "n": "This is the assistant who will accompany you on the boat.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Somos un equipo certificado y apasionado por el servicio.",
+    "n": "We are a certified team, passionate about service.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mi objetivo es que se lleven un recuerdo inolvidable.",
+    "n": "My goal is for you to take away an unforgettable memory.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Antes de empezar, vamos a conocernos un poco.",
+    "n": "Before we start, let's get to know each other a bit.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "A nombre de la empresa, les doy la más cordial bienvenida.",
+    "n": "On behalf of the company, I give you the warmest welcome.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Les agradezco su confianza al elegirnos.",
+    "n": "I thank you for your trust in choosing us.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estaremos divididos en dos grupos para mayor comodidad.",
+    "n": "We will be divided into two groups for greater comfort.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, revisen que tengan todo su equipo.",
+    "n": "Please check that you have all your gear.",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Vamos a pasarla muy bien!",
+    "n": "We are going to have a great time!",
+    "c": "presentacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio por persona es de [Cantidad] dólares.",
+    "n": "The price per person is [Amount] dollars.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si paga en efectivo, le damos un 5% de descuento.",
+    "n": "If you pay in cash, we give you a 5% discount.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aceptamos tarjetas de crédito y débito Visa y Mastercard.",
+    "n": "We accept Visa and Mastercard credit and debit cards.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El costo incluye todo el equipo necesario.",
+    "n": "The cost includes all necessary equipment.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es el precio final, no hay cargos ocultos.",
+    "n": "This is the final price, there are no hidden charges.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lleva a un niño menor de 10 años, paga mitad de precio.",
+    "n": "If you bring a child under 10, they pay half price.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por ese precio, obtiene acceso ilimitado a las instalaciones.",
+    "n": "For that price, you get unlimited access to the facilities.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le puedo ofrecer un paquete para que le salga más económico.",
+    "n": "I can offer you a package so it's cheaper for you.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio varía según la temporada alta o baja.",
+    "n": "The price varies depending on high or low season.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los impuestos ya están incluidos en esta cantidad.",
+    "n": "Taxes are already included in this amount.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le parece justo el precio por la experiencia que incluye?",
+    "n": "Do you think the price is fair for the experience included?",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El depósito de garantía es de 50 dólares, se regresa al final.",
+    "n": "The security deposit is 50 dollars, returned at the end.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lleva a dos personas más, les hacemos un descuento grupal.",
+    "n": "If you bring two more people, we'll give you a group discount.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El costo de las fotos no está incluido en el tour.",
+    "n": "The cost of the photos is not included in the tour.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede pagar con transferencia bancaria también.",
+    "n": "You can also pay by bank transfer.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio está en dólares para mayor comodidad de los turistas.",
+    "n": "The price is in dollars for the convenience of tourists.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde que el precio puede cambiar si no se reserva hoy.",
+    "n": "Remember that the price may change if you don't book today.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por un poco más, puede tener el paquete VIP.",
+    "n": "For a little more, you can have the VIP package.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una tarifa plana por grupo, ideal si son varios.",
+    "n": "We have a flat rate per group, ideal if there are several of you.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le entregaré su recibo al finalizar el pago.",
+    "n": "I will give you your receipt upon completing the payment.",
+    "c": "precio",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El horario de atención es de 8 de la mañana a 6 de la tarde.",
+    "n": "Our hours of operation are 8 AM to 6 PM.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los baños se encuentran al fondo a la derecha.",
+    "n": "The restrooms are located in the back on the right.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay una tienda de conveniencia a dos cuadras de aquí.",
+    "n": "There is a convenience store two blocks from here.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Contamos con servicio de wifi gratuito en el lobby.",
+    "n": "We have free Wi-Fi service in the lobby.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El transporte pasa cada 30 minutos por la entrada.",
+    "n": "The shuttle passes every 30 minutes by the entrance.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede dejar su equipaje en la recepción sin costo.",
+    "n": "You can leave your luggage at the reception at no cost.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En caso de extraviar algo, acuda a servicio al cliente.",
+    "n": "If you lose something, go to customer service.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No hay cajero automático dentro, pero sí en la plaza.",
+    "n": "There is no ATM inside, but there is one at the plaza.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La playa es de acceso público y muy segura.",
+    "n": "The beach is public access and very safe.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El hospital más cercano está a 10 minutos en taxi.",
+    "n": "The nearest hospital is 10 minutes away by taxi.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita un mapa de la zona? Se lo puedo dar.",
+    "n": "Do you need a map of the area? I can give you one.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los niños deben estar acompañados por un adulto.",
+    "n": "Children must be accompanied by an adult.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El agua de la llave es potable, puede tomarla.",
+    "n": "The tap water is potable, you can drink it.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para llamar a un taxi, marque este número.",
+    "n": "To call a taxi, dial this number.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La farmacia abre hasta las 10 de la noche.",
+    "n": "The pharmacy is open until 10 PM.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede rentar sillas y sombrillas en la playa.",
+    "n": "You can rent chairs and umbrellas on the beach.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La propina es opcional, pero muy agradecida.",
+    "n": "Tipping is optional but highly appreciated.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay estacionamiento gratuito para clientes.",
+    "n": "There is free parking for customers.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El restaurante principal abre a partir de la 1 PM.",
+    "n": "The main restaurant opens from 1 PM onwards.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede cargar su celular en las estaciones de la recepción.",
+    "n": "You can charge your phone at the reception stations.",
+    "c": "informacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Entiendo que el precio le parezca alto, pero recuerde todo lo que incluye.",
+    "n": "I understand the price seems high, but remember everything it includes.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La calidad se paga sola, y este es un servicio de primera.",
+    "n": "Quality pays for itself, and this is a first-class service.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lo compra por separado, le saldrá mucho más caro.",
+    "n": "If you buy it separately, it will be much more expensive.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué es lo que no le convence? Podemos ajustarlo.",
+    "n": "What don't you like about it? We can adjust it.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe, no hay ningún compromiso en preguntar.",
+    "n": "Don't worry, there is no commitment in asking.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es una inversión para su diversión y seguridad.",
+    "n": "It is an investment in your fun and safety.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Muchos clientes pensaron lo mismo y al final quedaron encantados.",
+    "n": "Many clients thought the same and ended up delighted.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No es un gasto, es un recuerdo que durará toda la vida.",
+    "n": "It's not an expense, it's a memory that will last a lifetime.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si encuentra algo más barato, le igualamos el precio.",
+    "n": "If you find it cheaper elsewhere, we will match the price.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamentablemente no podemos bajar más el precio, es tarifa oficial.",
+    "n": "Unfortunately we cannot lower the price further, it's an official rate.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Comprendo su punto, ¿qué tal si le hago un pequeño descuento?",
+    "n": "I understand your point, how about I give you a small discount?",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se arrepentirá, tenemos las mejores reseñas de la zona.",
+    "n": "You won't regret it, we have the best reviews in the area.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro es obligatorio para protegerlo a usted y a nosotros.",
+    "n": "Insurance is mandatory to protect you and us.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es mejor prevenir; si algo pasa, el seguro lo cubre todo.",
+    "n": "It's better to be safe; if something happens, insurance covers it all.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede pensarlo, pero las reservas se llenan rápido.",
+    "n": "You can think about it, but bookings fill up fast.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No necesita llevar nada, nosotros le damos todo el equipo.",
+    "n": "You don't need to bring anything, we give you all the equipment.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No hay problema si no sabe nadar, los chalecos son muy seguros.",
+    "n": "No problem if you can't swim, the life jackets are very safe.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aceptamos pagos a meses sin intereses si le ayuda.",
+    "n": "We accept interest-free monthly payments if it helps.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si no le gusta, le devolvemos su dinero. Se lo garantizo.",
+    "n": "If you don't like it, we'll refund your money. I guarantee it.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es la opción más popular, no se lo digo solo por vender.",
+    "n": "It's the most popular option, I'm not just telling you this to sell.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio es por persona, pero incluye los impuestos.",
+    "n": "The price is per person, but includes taxes.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué tal si se lleva el paquete básico y luego lo mejora?",
+    "n": "How about you take the basic package and upgrade later?",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El transporte desde su hotel ya está incluido, eso le ahorra dinero.",
+    "n": "Transportation from your hotel is included, saving you money.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Entiendo que está cansado, pero la experiencia vale la pena.",
+    "n": "I understand you are tired, but the experience is worth it.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No es necesario que decida ahora mismo, pero no se lo pierda.",
+    "n": "You don't have to decide right now, but don't miss out.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le puedo ofrecer una alternativa un poco más económica.",
+    "n": "I can offer you a slightly cheaper alternative.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este destino es famoso justamente por este tipo de tours.",
+    "n": "This destination is famous precisely for this type of tour.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La seguridad es nuestra prioridad, no escatimamos en eso.",
+    "n": "Safety is our priority, we don't skimp on it.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio refleja la alta calidad de nuestros guías.",
+    "n": "The price reflects the high quality of our guides.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si reserva ahora, se lleva una botella de cortesía.",
+    "n": "If you book now, you get a complimentary bottle.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No encontrará otra agencia que le dé este trato personalizado.",
+    "n": "You won't find another agency that gives you this personalized treatment.",
+    "c": "objeciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere pagar en efectivo o con tarjeta?",
+    "n": "Do you prefer to pay in cash or by card?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Perfecto, déjeme generar su recibo de reserva.",
+    "n": "Perfect, let me generate your booking receipt.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Me permite su identificación para registrar la reserva?",
+    "n": "May I have your ID to register the booking?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede pasar a la caja a realizar el pago, por favor.",
+    "n": "You can go to the register to make the payment, please.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tiene sus boletos, disfrute su experiencia.",
+    "n": "Here are your tickets, enjoy your experience.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Firmaría aquí para confirmar la compra?",
+    "n": "Would you sign here to confirm the purchase?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Todo listo, el guía los espera en la entrada.",
+    "n": "All set, the guide is waiting for you at the entrance.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero cerrar la venta ahora para asegurar su lugar.",
+    "n": "I suggest closing the sale now to secure your spot.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea agregar el paquete de fotos antes de cerrar?",
+    "n": "Would you like to add the photo package before closing?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Con esto queda confirmado, no hay nada más que pagar.",
+    "n": "This confirms it, there is nothing else to pay.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le envío el comprobante por correo o WhatsApp, ¿cuál prefiere?",
+    "n": "I'll send you the voucher by email or WhatsApp, which do you prefer?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es un pago grupal o individual?",
+    "n": "Is this a group or individual payment?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pase por la tienda a recoger su equipo antes de subir.",
+    "n": "Stop by the shop to pick up your gear before boarding.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su reserva está garantizada. Llegue 15 minutos antes.",
+    "n": "Your reservation is guaranteed. Arrive 15 minutes early.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Trato hecho. Fue una excelente decisión.",
+    "n": "Deal done. It was an excellent decision.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le proporciono el código QR para acceder al tour.",
+    "n": "I'll provide you with the QR code to access the tour.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tiene su cambio y su factura.",
+    "n": "Here is your change and your invoice.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le anoto en la lista para el horario de las 10 AM.",
+    "n": "I'll write you down for the 10 AM slot.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, guarde bien su boleto para el abordaje.",
+    "n": "Please keep your ticket safe for boarding.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ya está registrado en el sistema, que tenga buen viaje.",
+    "n": "You are registered in the system, have a good trip.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea dejar una propina para el guía?",
+    "n": "Would you like to leave a tip for the guide?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cualquier duda con el cobro, aquí estoy para ayudarlo.",
+    "n": "Any doubt with the charge, I am here to help.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Me da mucho gusto que haya elegido nuestra agencia.",
+    "n": "I am very glad you chose our agency.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esta es su pulsera de acceso, no se la quite.",
+    "n": "This is your access wristband, don't take it off.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le confirmo por teléfono cuando el transporte esté afuera.",
+    "n": "I will confirm by phone when the transport is outside.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El cargo aparecerá en su estado de cuenta, no se asuste.",
+    "n": "The charge will appear on your statement, don't be alarmed.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ya lo tengo anotado, solo firme aquí abajo.",
+    "n": "I have you noted, just sign down here.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si decide llevar a su familia, puedo extender el descuento.",
+    "n": "If you decide to bring your family, I can extend the discount.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El cupo está limitado, me alegra que se haya decidido.",
+    "n": "Capacity is limited, I'm glad you made up your mind.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le guarde el lugar mientras busca su tarjeta?",
+    "n": "Would you like me to save your spot while you get your card?",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Todo está pagado. Prepárese para la aventura.",
+    "n": "Everything is paid. Get ready for the adventure.",
+    "c": "cierre",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué tal le pareció el tour de ayer?",
+    "n": "How did you like yesterday's tour?",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Espero que haya disfrutado mucho su experiencia.",
+    "n": "I hope you enjoyed your experience very much.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí le dejo el número de la agencia por si necesita algo.",
+    "n": "Here is the agency's number in case you need anything.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Olvidó algún objeto en el vehículo?",
+    "n": "Did you forget any object in the vehicle?",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las fotos de su recorrido ya están listas para descargar.",
+    "n": "The photos of your tour are ready to download.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si tiene algún problema con las fotos, avíseme.",
+    "n": "If you have any problem with the photos, let me know.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le agradecería mucho si pudiera dejarnos una reseña.",
+    "n": "I would greatly appreciate it if you could leave us a review.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde que tiene un 10% de descuento en su próxima visita.",
+    "n": "Remember you have a 10% discount on your next visit.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nos encantaría verlo de vuelta en esta temporada.",
+    "n": "We would love to see you back this season.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Llegó bien a su hotel? Solo quería confirmar.",
+    "n": "Did you arrive safely at your hotel? Just wanted to check.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si algún amigo viene a la ciudad, pásenle nuestro contacto.",
+    "n": "If any friends come to town, pass them our contact.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por su confianza y por su preferencia.",
+    "n": "Thank you for your trust and your preference.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le dejé un correo de seguimiento con los detalles.",
+    "n": "I left you a follow-up email with the details.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hubo algo en el servicio que podamos mejorar?",
+    "n": "Was there anything in the service we can improve?",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su opinión nos ayuda a crecer, gracias por escribirnos.",
+    "n": "Your opinion helps us grow, thanks for writing.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamento mucho el inconveniente que tuvo, ya lo estamos revisando.",
+    "n": "I am very sorry for the inconvenience you had, we are looking into it.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le ofrecemos disculpas a nombre de todo el equipo.",
+    "n": "We offer our apologies on behalf of the entire team.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Como compensación, le regalamos una bebida en su próxima visita.",
+    "n": "As compensation, we give you a free drink on your next visit.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos muy contentos de que haya formado parte de este grupo.",
+    "n": "We are very happy that you were part of this group.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No olvide seguirnos en nuestras redes sociales.",
+    "n": "Don't forget to follow us on our social media.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Recibió el certificado digital de su tour?",
+    "n": "Did you receive the digital certificate of your tour?",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El video del tour se lo envío en un momento.",
+    "n": "I'll send you the tour video in a moment.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Pudo compartir las fotos con su familia?",
+    "n": "Were you able to share the photos with your family?",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cualquier cosa que necesite, aquí tiene mi WhatsApp directo.",
+    "n": "Anything you need, here is my direct WhatsApp.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Fue un placer atenderlos, que tengan un excelente viaje de regreso.",
+    "n": "It was a pleasure serving you, have an excellent trip back.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si tiene problemas para abrir el enlace de las fotos, avíseme.",
+    "n": "If you have trouble opening the photo link, let me know.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le recuerdo que la garantía de satisfacción es válida por 30 días.",
+    "n": "I remind you that the satisfaction guarantee is valid for 30 days.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Ya vio las fotos? ¡Salieron muy bien!",
+    "n": "Have you seen the photos? They turned out great!",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos a la orden para cuando organice su próximo viaje.",
+    "n": "We are at your service for when you plan your next trip.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por tomarse el tiempo de calificarnos.",
+    "n": "Thank you for taking the time to rate us.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le mando un fuerte abrazo de parte de todo el equipo.",
+    "n": "I send you a big hug from the whole team.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede descargar su recibo desde el enlace que le envié.",
+    "n": "You can download your receipt from the link I sent you.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Fue un gusto conocerlos, esperamos verlos pronto.",
+    "n": "It was a pleasure meeting you, we hope to see you soon.",
+    "c": "postventa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Bienvenidos a nuestro paraíso! ¿De dónde nos visitan?",
+    "n": "Welcome to our paradise! Where are you visiting from?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Espero que hayan tenido un excelente vuelo.",
+    "n": "I hope you had an excellent flight.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es su primera vez en la Riviera Maya?",
+    "n": "Is this your first time in the Riviera Maya?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos al hotel, estamos para servirles.",
+    "n": "Welcome to the hotel, we are here to serve you.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cómo se encuentran hoy? ¿Listos para la aventura?",
+    "n": "How are you today? Ready for the adventure?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Qué gusto recibirlos, pasen por favor.",
+    "n": "So nice to receive you, please come in.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tienen una bebida de bienvenida.",
+    "n": "Here is a welcome drink for you.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos encantados de tenerlos en nuestro resort.",
+    "n": "We are delighted to have you at our resort.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Siéntanse como en casa, cualquier cosa estamos aquí.",
+    "n": "Make yourselves at home, we are here for anything.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mucho gusto, mi nombre es Ángel y los atenderé hoy.",
+    "n": "Nice to meet you, my name is Angel and I will assist you today.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen alguna preferencia en particular para su viaje?",
+    "n": "Do you have any particular preference for your trip?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos a nuestra tienda, ¿buscaban algo en especial?",
+    "n": "Welcome to our store, were you looking for something special?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es un placer tenerlos con nosotros este día.",
+    "n": "It is a pleasure to have you with us today.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Vienen solos o con la familia?",
+    "n": "Are you coming alone or with family?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pasen, pasen, aquí encontrarán las mejores ofertas.",
+    "n": "Come in, come in, here you will find the best offers.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Hola! ¿Cómo están? Bienvenidos a nuestro club.",
+    "n": "Hello! How are you? Welcome to our club.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Déjenme ayudarles con su equipaje, por favor.",
+    "n": "Let me help you with your luggage, please.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Qué alegría tener visitantes nuevos hoy.",
+    "n": "What a joy to have new visitors today.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Acompáñenme, les mostraré las instalaciones.",
+    "n": "Follow me, I will show you the facilities.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos al tour, prepárense para divertirse.",
+    "n": "Welcome to the tour, get ready to have fun.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esperamos que su estancia sea inolvidable.",
+    "n": "We hope your stay is unforgettable.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesitan algo para refrescarse antes de comenzar?",
+    "n": "Do you need anything to refresh before starting?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hola, buenas tardes, bienvenidos a la actividad.",
+    "n": "Hello, good afternoon, welcome to the activity.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Han llegado al mejor lugar para vacacionar.",
+    "n": "You have arrived at the best place for a vacation.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Les puedo ofrecer un mapa de la zona?",
+    "n": "Can I offer you a map of the area?",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos a bordo, relájense y disfruten.",
+    "n": "Welcome aboard, relax and enjoy.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestro equipo está listo para consentirlos.",
+    "n": "Our team is ready to pamper you.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por elegirnos para pasar sus vacaciones.",
+    "n": "Thank you for choosing us to spend your vacation.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Qué buen día para disfrutar del mar!",
+    "n": "What a great day to enjoy the sea!",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a comenzar, síganme por aquí.",
+    "n": "Let's get started, follow me this way.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estoy seguro de que se llevarán un gran recuerdo.",
+    "n": "I am sure you will take away a great memory.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos, estamos a sus órdenes para cualquier cosa.",
+    "n": "Welcome, we are at your service for anything.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Que tengan un excelente inicio de tour.",
+    "n": "Have an excellent start to the tour.",
+    "c": "bienvenida",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro básico cubre daños a terceros.",
+    "n": "Basic insurance covers third-party damage.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Con el seguro premium, el deducible es cero.",
+    "n": "With premium insurance, the deductible is zero.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si rechaza el seguro, usted cubre cualquier daño.",
+    "n": "If you decline insurance, you cover any damage.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro a todo riesgo cuesta solo 15 dólares al día.",
+    "n": "Full coverage insurance costs only 15 dollars a day.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le recomiendo fuertemente tomar el seguro de llantas y cristales.",
+    "n": "I strongly recommend taking tire and glass insurance.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro cubre robo parcial y total del vehículo.",
+    "n": "The insurance covers partial and total theft of the vehicle.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La cobertura médica a ocupantes está incluida.",
+    "n": "Medical coverage for occupants is included.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Su tarjeta de crédito cubre el seguro de renta?",
+    "n": "Does your credit card cover rental insurance?",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Debe presentar una carta de cobertura de su banco.",
+    "n": "You must present a coverage letter from your bank.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro no cubre daños por manejar en estado de ebriedad.",
+    "n": "Insurance does not cover damage from drunk driving.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El costo del seguro se cobra al momento de la renta.",
+    "n": "The cost of insurance is charged at the time of rental.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro de responsabilidad civil es obligatorio por ley.",
+    "n": "Liability insurance is mandatory by law.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cubre los daños a la infraestructura de la agencia.",
+    "n": "It covers damage to the agency's infrastructure.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe, el seguro cubre cualquier rayonazo.",
+    "n": "Don't worry, insurance covers any scratch.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Sin seguro, el deducible podría ser de hasta 2,000 dólares.",
+    "n": "Without insurance, the deductible could be up to 2,000 dollars.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro cubre asistencia en carretera 24/7.",
+    "n": "Insurance covers 24/7 roadside assistance.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro de ocupantes cubre a todos los pasajeros.",
+    "n": "Occupant insurance covers all passengers.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea agregar el seguro de pérdida de llaves?",
+    "n": "Would you like to add key loss insurance?",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro no cubre daños causados por manejar fuera de carretera.",
+    "n": "Insurance does not cover damage caused by off-road driving.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La cobertura es válida en todo el país.",
+    "n": "Coverage is valid throughout the country.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si tiene otro seguro, necesitamos el comprobante.",
+    "n": "If you have other insurance, we need the proof.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro de cristales es muy popular por las piedras en la vía.",
+    "n": "Glass insurance is very popular due to stones on the road.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro no cubre multas de tránsito.",
+    "n": "Insurance does not cover traffic fines.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por solo 5 dólares más, proteja su equipaje.",
+    "n": "For just 5 dollars more, protect your luggage.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El contrato especifica exactamente qué cubre el seguro.",
+    "n": "The contract specifies exactly what the insurance covers.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le entregaré una copia de la póliza de seguro.",
+    "n": "I will give you a copy of the insurance policy.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro incluye grúa en caso de falla mecánica.",
+    "n": "Insurance includes towing in case of mechanical failure.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si acepta el seguro, no necesita dejar depósito en garantía.",
+    "n": "If you accept insurance, you don't need a security deposit.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El deducible aplica solo si el daño es su responsabilidad.",
+    "n": "The deductible applies only if the damage is your responsibility.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestros vehículos cuentan con seguro vigente.",
+    "n": "Our vehicles have valid insurance.",
+    "c": "renta_seguros",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No estacione en zona de carga, la grúa se lo lleva.",
+    "n": "Do not park in the loading zone, the tow truck will take it.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El límite de velocidad es de 80 km/h en carretera.",
+    "n": "The speed limit is 80 km/h on the highway.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Use siempre el cinturón de seguridad.",
+    "n": "Always use your seatbelt.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Está prohibido usar el celular al conducir.",
+    "n": "Using your cell phone while driving is prohibited.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La multa por no llevar casco en moto es alta.",
+    "n": "The fine for not wearing a helmet on a motorcycle is high.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lo paran los policías, muestre su licencia y contrato.",
+    "n": "If the police stop you, show your license and contract.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No dé dinero a los policías, exija su boleta oficial.",
+    "n": "Do not give money to the police, demand an official ticket.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se pase los altos ni los semáforos en rojo.",
+    "n": "Do not run stop signs or red lights.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las multas de tránsito son responsabilidad del conductor.",
+    "n": "Traffic fines are the responsibility of the driver.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Respete las señales de tránsito, son para su seguridad.",
+    "n": "Respect traffic signs, they are for your safety.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si recibe una multa, no intente pagarla en efectivo en la calle.",
+    "n": "If you get a fine, don't try to pay it in cash on the street.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los límites de alcohol en sangre son muy estrictos.",
+    "n": "The blood alcohol limits are very strict.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No estacione en las líneas amarillas.",
+    "n": "Do not park on yellow lines.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro no cubre las multas, tendrá que pagarlas aparte.",
+    "n": "Insurance doesn't cover fines, you will have to pay them separately.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En caso de infracción, deberá cubrir el monto antes de irse.",
+    "n": "In case of a violation, you must cover the amount before leaving.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cuidado con los topes, pueden dañar la suspensión.",
+    "n": "Watch out for speed bumps, they can damage the suspension.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No maneje a exceso de velocidad, hay radares en la zona.",
+    "n": "Do not speed, there are radars in the area.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En rotondas, ceda el paso al vehículo que ya está circulando.",
+    "n": "At roundabouts, yield to the vehicle already circulating.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si la grúa se lleva el auto, el costo es por su cuenta.",
+    "n": "If the tow truck takes the car, the cost is on your own.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Debe respetar los carriles exclusivos de bicicletas.",
+    "n": "You must respect exclusive bike lanes.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La policía puede retener el vehículo si no tiene papeles.",
+    "n": "The police can retain the vehicle if you don't have papers.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se estacione en doble fila, es una infracción grave.",
+    "n": "Do not double park, it's a serious offense.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestro contrato especifica que las multas son del cliente.",
+    "n": "Our contract specifies that fines are the client's responsibility.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lleve siempre su licencia de conducir consigo.",
+    "n": "Always carry your driver's license with you.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No cruce las líneas continuas en la carretera.",
+    "n": "Do not cross continuous lines on the highway.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lo multan, avísenos para asesorarlo.",
+    "n": "If you get fined, let us know to advise you.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las luces deben estar encendidas al entrar a túneles.",
+    "n": "Lights must be on when entering tunnels.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No permita que menores de edad manejen el vehículo.",
+    "n": "Do not allow minors to drive the vehicle.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El uso del cinturón es obligatorio para todos.",
+    "n": "Seatbelt use is mandatory for everyone.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Evite discusiones con las autoridades, muestre su documentación.",
+    "n": "Avoid arguments with the authorities, show your documentation.",
+    "c": "renta_infracciones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se poncha una llanta, llame al número de asistencia.",
+    "n": "If you get a flat tire, call the assistance number.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El gato y la llanta de refacción están en la cajuela.",
+    "n": "The jack and spare tire are in the trunk.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el motor se sobrecalienta, apague el aire acondicionado.",
+    "n": "If the engine overheats, turn off the AC.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No intente reparar el auto usted mismo, llame a la grúa.",
+    "n": "Do not try to repair the car yourself, call the tow truck.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En caso de choque, no mueva el vehículo hasta que llegue la policía.",
+    "n": "In case of a crash, do not move the vehicle until police arrive.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tome fotos de los daños y de la otra parte involucrada.",
+    "n": "Take photos of the damage and the other party involved.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si la batería se descarga, usaremos cables pasa-corriente.",
+    "n": "If the battery dies, we will use jumper cables.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No maneje si la luz de aceite está encendida.",
+    "n": "Do not drive if the oil light is on.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se queda sin gasolina, la asistencia puede llevarle.",
+    "n": "If you run out of gas, assistance can bring it to you.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si las llaves se quedan dentro, llame a un cerrajero.",
+    "n": "If the keys are locked inside, call a locksmith.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el auto empieza a echar humo, deténgase de inmediato.",
+    "n": "If the car starts smoking, stop immediately.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Reporte cualquier ruido extraño al momento de la entrega.",
+    "n": "Report any strange noise at the time of delivery.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestra grúa está disponible las 24 horas del día.",
+    "n": "Our tow truck is available 24 hours a day.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En caso de accidente, priorice la salud de los pasajeros.",
+    "n": "In case of an accident, prioritize the health of passengers.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si un neumático explota, sujete bien el volante y no frene de golpe.",
+    "n": "If a tire blows out, hold the steering wheel tight and don't brake hard.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el auto se inunda, no intente encenderlo.",
+    "n": "If the car floods, do not try to start it.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si la transmisión falla, oríllese a un lado seguro.",
+    "n": "If the transmission fails, pull over to a safe side.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe, el seguro cubre la grúa en caso de falla.",
+    "n": "Don't worry, insurance covers towing in case of failure.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si choca contra un animal, repórtelo a la aseguradora.",
+    "n": "If you hit an animal, report it to the insurer.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga la calma, la asistencia ya va en camino.",
+    "n": "Keep calm, assistance is on its way.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se rompe el parabrisas, no lo toque y llame al seguro.",
+    "n": "If the windshield breaks, don't touch it and call the insurance.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El auto tiene sensores, si pitan mucho, revíselos.",
+    "n": "The car has sensors, if they beep a lot, check them.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se le poncha una llanta en la carretera, ponga los triángulos.",
+    "n": "If you get a flat on the highway, put out the warning triangles.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le enviaré un taxi de reemplazo mientras reparamos el auto.",
+    "n": "I will send you a replacement taxi while we repair the car.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se queda atascado en la arena, no acelere de más.",
+    "n": "If you get stuck in the sand, don't accelerate too much.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se le acaba el líquido limpiaparabrisas, use agua.",
+    "n": "If you run out of windshield washer fluid, use water.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde revisar la presión de las llantas antes de viajar.",
+    "n": "Remember to check tire pressure before traveling.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se queda sin frenos, use el freno de mano poco a poco.",
+    "n": "If you lose brakes, use the handbrake slowly.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el auto no enciende, revise que esté en Park.",
+    "n": "If the car won't start, check that it's in Park.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe por el rayón, el seguro lo cubrirá.",
+    "n": "Don't worry about the scratch, insurance will cover it.",
+    "c": "renta_percances",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Entiendo su frustración, permítame resolverlo.",
+    "n": "I understand your frustration, let me resolve it.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamento mucho los inconvenientes que esto le ha causado.",
+    "n": "I am very sorry for the inconvenience this has caused you.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El auto que le entregamos no debió haber salido así.",
+    "n": "The car we delivered should not have gone out like that.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tiene toda la razón, el aire acondicionado debía funcionar.",
+    "n": "You are absolutely right, the AC should have worked.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le ofrezco una disculpa a nombre de la empresa.",
+    "n": "I offer you an apology on behalf of the company.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Voy a llamar al gerente para que lo atienda personalmente.",
+    "n": "I will call the manager to assist you personally.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a cambiarle el vehículo ahora mismo.",
+    "n": "We are going to change your vehicle right now.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe por el cargo extra, lo eliminaremos.",
+    "n": "Don't worry about the extra charge, we will remove it.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si el auto está sucio, mandaré lavarlo de inmediato.",
+    "n": "If the car is dirty, I will have it washed immediately.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tomaré nota de su queja para mejorar el servicio.",
+    "n": "I will take note of your complaint to improve the service.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es la primera vez que pasa algo así, le aseguro que lo arreglaremos.",
+    "n": "This is the first time something like this happens, I assure you we will fix it.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué podemos hacer para compensarlo por la molestia?",
+    "n": "What can we do to compensate you for the trouble?",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le devolveremos el dinero correspondiente a la falla.",
+    "n": "We will refund the money corresponding to the failure.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El seguro no cubre esto, pero nosotros lo asumiremos.",
+    "n": "Insurance doesn't cover this, but we will assume it.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le aseguro que hablaremos con el encargado de limpieza.",
+    "n": "I assure you we will talk to the cleaning manager.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Comprendo que estaba esperando otro modelo de auto.",
+    "n": "I understand you were expecting another car model.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No hay problema, podemos hacer la cancelación sin penalización.",
+    "n": "No problem, we can make the cancellation without penalty.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Voy a escalar su caso a atención a clientes.",
+    "n": "I will escalate your case to customer service.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamento que nuestro servicio no haya estado a la altura.",
+    "n": "I regret that our service was not up to par.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El cargo doble fue un error del sistema, ya lo estamos corrigiendo.",
+    "n": "The double charge was a system error, we are already correcting it.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le entregaremos un auto de categoría superior sin costo extra.",
+    "n": "We will give you a higher category car at no extra cost.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El gerente revisará su caso y le dará una respuesta hoy.",
+    "n": "The manager will review your case and give you an answer today.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El auto no encendió? Envío a un mecánico de inmediato.",
+    "n": "The car didn't start? I'm sending a mechanic immediately.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tiene razón, el tapizado estaba roto, no lo notamos.",
+    "n": "You are right, the upholstery was torn, we didn't notice.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le pido una disculpa por la tardanza en la entrega.",
+    "n": "I apologize for the delay in delivery.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El depósito de garantía se le regresará en su totalidad.",
+    "n": "The security deposit will be returned to you in full.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a documentar esto para que no vuelva a suceder.",
+    "n": "We will document this so it doesn't happen again.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Entiendo que su tiempo es valioso, gracias por esperar.",
+    "n": "I understand your time is valuable, thanks for waiting.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tiene el número de atención a clientes para cualquier aclaración.",
+    "n": "Here is the customer service number for any clarification.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esperamos que nos dé otra oportunidad de servirle.",
+    "n": "We hope you give us another chance to serve you.",
+    "c": "renta_quejas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este tequila es reposado, tiene un sabor más suave y dulce.",
+    "n": "This tequila is reposado, it has a smoother and sweeter flavor.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tequila blanco es ideal para cócteles como la margarita.",
+    "n": "Silver tequila is ideal for cocktails like the margarita.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El añejo pasa al menos un año en barricas de roble.",
+    "n": "Añejo ages for at least one year in oak barrels.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Se toma en pequeños sorbos, no se debe tomar de golpe.",
+    "n": "It is sipped in small amounts, it should not be taken as a shot.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Acompañe su tequila con limón y sal para resaltar el sabor.",
+    "n": "Pair your tequila with lime and salt to enhance the flavor.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere un tequila 100% de agave o uno mixto?",
+    "n": "Do you prefer a 100% agave tequila or a mixed one?",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este tequila tiene notas de vainilla y madera.",
+    "n": "This tequila has notes of vanilla and wood.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le recomiendo este para regalo, viene en una caja de madera.",
+    "n": "I recommend this one for a gift, it comes in a wooden box.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tequila cristalino es filtrado para quitarle el color del roble.",
+    "n": "Cristalino tequila is filtered to remove the color from the oak.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede llevar hasta 3 litros de alcohol en su equipaje.",
+    "n": "You can carry up to 3 liters of alcohol in your luggage.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La cata de tequila incluye 3 muestras y una explicación.",
+    "n": "The tequila tasting includes 3 samples and an explanation.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No necesita escupirlo, este es un tequila de alta calidad.",
+    "n": "You don't need to spit it out, this is a high-quality tequila.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos botellas personalizadas con el nombre de su empresa.",
+    "n": "We have custom bottles with your company's name.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere probar el tequila de la casa antes de comprarlo?",
+    "n": "Would you like to try the house tequila before buying it?",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La marca es famosa por usar agave de los Altos de Jalisco.",
+    "n": "The brand is famous for using agave from the Jalisco Highlands.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Guarde su botella en un lugar fresco y sin luz solar directa.",
+    "n": "Store your bottle in a cool place away from direct sunlight.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este tequila ha ganado medallas de oro internacionales.",
+    "n": "This tequila has won international gold medals.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tequila no caduca, pero pierde fuerza una vez abierto.",
+    "n": "Tequila does not expire, but it loses strength once opened.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lo lleva en su equipaje de mano, debe documentarlo.",
+    "n": "If you take it in your carry-on, you must check it.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Sabía que el tequila solo se puede producir en ciertas regiones?",
+    "n": "Did you know that tequila can only be produced in certain regions?",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pruebe este bañado en chocolate, es una delicia.",
+    "n": "Try this one dipped in chocolate, it's a delight.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tequila de mezcal tiene un sabor ahumado único.",
+    "n": "Mezcal tequila has a unique smoky flavor.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para la margarita, use siempre tequila blanco.",
+    "n": "For the margarita, always use silver tequila.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero comprar dos botellas, la segunda tiene descuento.",
+    "n": "I suggest buying two bottles, the second one is discounted.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tapón de corcho debe quedar bien apretado.",
+    "n": "The cork cap must be tight.",
+    "c": "tequila",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué tipo de regalo está buscando para esa persona especial?",
+    "n": "What kind of gift are you looking for for that special person?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esta artesanía es hecha a mano por locales de la comunidad.",
+    "n": "This handicraft is handmade by locals from the community.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si es para un hombre, le sugiero estos accesorios de cuero.",
+    "n": "If it's for a man, I suggest these leather accessories.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para un niño, estos juguetes de madera son seguros y divertidos.",
+    "n": "For a child, these wooden toys are safe and fun.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le podemos envolver el regalo sin costo adicional.",
+    "n": "We can gift-wrap it for you at no additional cost.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le incluyamos una tarjeta con dedicatoria?",
+    "n": "Would you like us to include a card with a dedication?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El chocolate local es un excelente regalo comestible.",
+    "n": "The local chocolate is an excellent edible gift.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esta pieza es única, no hay dos iguales.",
+    "n": "This piece is unique, there are no two alike.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estas joyas tienen piedras semi-preciosas de la región.",
+    "n": "These jewels have semi-precious stones from the region.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Busca algo tradicional o algo más moderno?",
+    "n": "Are you looking for something traditional or something more modern?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los textiles son muy populares entre los turistas.",
+    "n": "Textiles are very popular among tourists.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le recomiendo este vino para acompañar la cena.",
+    "n": "I recommend this wine to accompany dinner.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cuál es su presupuesto para el regalo? Tengo opciones.",
+    "n": "What is your budget for the gift? I have options.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este set de tazas de cerámica es muy elegante.",
+    "n": "This ceramic mug set is very elegant.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para los amantes del café, este grano local es perfecto.",
+    "n": "For coffee lovers, this local bean is perfect.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita que el regalo llegue a otro país? Podemos enviarlo.",
+    "n": "Do you need the gift to arrive in another country? We can ship it.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este aroma para casa le recordará sus vacaciones.",
+    "n": "This home fragrance will remind you of your vacation.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es un regalo original y apoya a los artesanos locales.",
+    "n": "It is an original gift and supports local artisans.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las velas aromáticas son de cera de abeja natural.",
+    "n": "The scented candles are made of natural beeswax.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si no está seguro, le puedo dar un certificado de regalo.",
+    "n": "If you are not sure, I can give you a gift certificate.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para su mamá, esta joyería es la favorita de las visitantes.",
+    "n": "For your mom, this jewelry is a favorite among visitors.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos recuerdos para todos los gustos y edades.",
+    "n": "We have souvenirs for all tastes and ages.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría llevarse un recuerdo de nuestra tierra?",
+    "n": "Would you like to take a memory of our land with you?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este plato decorativo puede ir en el equipaje de mano.",
+    "n": "This decorative plate can go in your carry-on.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es un regalo que se ve mucho más caro de lo que cuesta.",
+    "n": "It's a gift that looks much more expensive than it costs.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero estos aretes, son ligeros y elegantes.",
+    "n": "I suggest these earrings, they are light and elegant.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos empaque especial para que llegue en buen estado.",
+    "n": "We have special packaging so it arrives in good condition.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría que le pusiéramos sus iniciales grabadas?",
+    "n": "Would you like us to engrave their initials on it?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El sombrero es un clásico, útil para el sol y como recuerdo.",
+    "n": "The hat is a classic, useful for the sun and as a souvenir.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Para quién es el regalo? Así le ayudo a elegir mejor.",
+    "n": "Who is the gift for? So I can help you choose better.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este libro de fotos de la región es un gran detalle.",
+    "n": "This photo book of the region is a great detail.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las hamacas son muy solicitadas, tenemos en varios colores.",
+    "n": "Hammocks are highly requested, we have them in various colors.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lleve este imán para el refrigerador como un recuerdo pequeño.",
+    "n": "Take this fridge magnet as a small souvenir.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita una bolsa de regalo? Se la regalamos.",
+    "n": "Do you need a gift bag? We'll give it to you.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La talla de esta playera es estándar, ¿qué talla usa?",
+    "n": "The size of this t-shirt is standard, what size do you wear?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es un recuerdo auténtico, no hecho en China.",
+    "n": "This is an authentic souvenir, not made in China.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Asegúrese de que su regalo no sea de material restringido en aduana.",
+    "n": "Make sure your gift is not made of restricted material at customs.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los alebrijes son figuras coloridas y llenas de tradición.",
+    "n": "Alebrijes are colorful figures full of tradition.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le puedo mostrar el catálogo completo si lo desea.",
+    "n": "I can show you the full catalog if you wish.",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le separe algo para más tarde?",
+    "n": "Would you like me to set something aside for you for later?",
+    "c": "regalos",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos llaveros, imanes y playeras de recuerdo.",
+    "n": "We have keychains, magnets, and souvenir t-shirts.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este imán tiene la foto del monumento principal.",
+    "n": "This magnet has a picture of the main monument.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Llévese esta pulsera de recuerdo, está a mitad de precio.",
+    "n": "Take this souvenir bracelet, it's half price.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las postales son un clásico para enviar a la familia.",
+    "n": "Postcards are a classic to send to family.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos el nombre de la ciudad en diferentes idiomas.",
+    "n": "We have the city name in different languages.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este bolígrafo con arena es un recuerdo muy original.",
+    "n": "This pen with sand is a very original souvenir.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría llevar un recuerdo de nuestro destino?",
+    "n": "Would you like to take a souvenir of our destination?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los souvenirs pequeños caben fácil en la maleta.",
+    "n": "Small souvenirs easily fit in your suitcase.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si compra 3 souvenirs, le regalamos un llavero.",
+    "n": "If you buy 3 souvenirs, we give you a keychain for free.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estas miniaturas están pintadas a mano.",
+    "n": "These miniatures are hand-painted.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es el souvenir más vendido en la tienda.",
+    "n": "This is the best-selling souvenir in the store.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No ocupe mucho espacio, son artículos ligeros.",
+    "n": "It doesn't take up much space, they are light items.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que se lo empachemos para que no se rompa?",
+    "n": "Would you like us to pack it so it doesn't break?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El estampado del mapa lo hace ideal para decorar.",
+    "n": "The map print makes it ideal for decoration.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos opciones de recuerdo para todas las edades.",
+    "n": "We have souvenir options for all ages.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Llévese este abanico, es útil en el clima cálido.",
+    "n": "Take this fan, it's useful in hot weather.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La artesanía local es famosa por sus colores.",
+    "n": "Local crafts are famous for their colors.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Busca algo para regalar a un compañero de trabajo?",
+    "n": "Are you looking for something to give to a coworker?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una bolsa para souvenirs de diferentes tamaños.",
+    "n": "We have a souvenir bag in different sizes.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si le gusta la fotografía, este libro le encantará.",
+    "n": "If you like photography, you will love this book.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es un recuerdo que no pesa nada.",
+    "n": "This is a souvenir that weighs nothing.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las calcomanías son muy populares entre los niños.",
+    "n": "Stickers are very popular among children.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El monedero de cuero es un regalo práctico y bonito.",
+    "n": "The leather coin purse is a practical and nice gift.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea probarse la gorra de recuerdo?",
+    "n": "Would you like to try on the souvenir cap?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Todos nuestros productos son de comercio justo.",
+    "n": "All our products are fair trade.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La arena de esta botella es de la playa local.",
+    "n": "The sand in this bottle is from the local beach.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita más bolsas para sus compras?",
+    "n": "Do you need more bags for your purchases?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este juego de posavasos está hecho de madera de la región.",
+    "n": "This coaster set is made of regional wood.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El diseño es exclusivo de nuestra tienda.",
+    "n": "The design is exclusive to our store.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría una muestra de nuestro café local?",
+    "n": "Would you like a sample of our local coffee?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los juguetes tradicionales son muy apreciados.",
+    "n": "Traditional toys are highly appreciated.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esta bufanda es ideal para el avión, por el aire acondicionado.",
+    "n": "This scarf is ideal for the plane, because of the AC.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si compra al mayoreo, le damos un mejor precio.",
+    "n": "If you buy wholesale, we give you a better price.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las pulseras tejidas son un éxito entre los jóvenes.",
+    "n": "Woven bracelets are a hit among young people.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Eche un vistazo a nuestra vitrina de ofertas.",
+    "n": "Take a look at our offers showcase.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le envuelvo los souvenirs por separado?",
+    "n": "Shall I wrap the souvenirs separately?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los recuerdos son la mejor forma de revivir el viaje.",
+    "n": "Souvenirs are the best way to relive the trip.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Esta alcancía de barro es típica de la región.",
+    "n": "This clay piggy bank is typical of the region.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere colores vivos o tonos más neutros?",
+    "n": "Do you prefer bright colors or more neutral tones?",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero este imán porque es el más resistente.",
+    "n": "I suggest this magnet because it is the most durable.",
+    "c": "souvenirs",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es usted extranjero? Puede solicitar la devolución de impuestos.",
+    "n": "Are you a foreigner? You can request a tax refund.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Para el tax free, necesita su pasaporte y su boleto de avión.",
+    "n": "For tax-free, you need your passport and your plane ticket.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El formato de devolución de impuestos está en la caja.",
+    "n": "The tax refund form is at the register.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Debe gastar un mínimo de 1,200 pesos para aplicar al tax free.",
+    "n": "You must spend a minimum of 1,200 pesos to qualify for tax-free.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La devolución se hace en el aeropuerto antes de abordar.",
+    "n": "The refund is done at the airport before boarding.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lleve sus facturas y el formulario a la oficina de aduanas.",
+    "n": "Take your invoices and the form to the customs office.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El impuesto al valor agregado es del 16% en México.",
+    "n": "The value-added tax is 16% in Mexico.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le puedo emitir la factura para que solicite su reembolso.",
+    "n": "I can issue the invoice for you to request your refund.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tax free solo aplica para compras que salen del país.",
+    "n": "Tax-free only applies to purchases leaving the country.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No olvide sellar su formulario antes de documentar su equipaje.",
+    "n": "Don't forget to stamp your form before checking your luggage.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La devolución se puede dar en efectivo o a su tarjeta.",
+    "n": "The refund can be given in cash or to your card.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El proceso en el aeropuerto toma unos 20 minutos.",
+    "n": "The process at the airport takes about 20 minutes.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Solo los turistas internacionales pueden usar este beneficio.",
+    "n": "Only international tourists can use this benefit.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Asegúrese de que su factura tenga su nombre exacto como en el pasaporte.",
+    "n": "Make sure your invoice has your exact name as in the passport.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este establecimiento está autorizado para tax free.",
+    "n": "This establishment is authorized for tax-free.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero hacer su trámite de tax free con tiempo.",
+    "n": "I suggest doing your tax-free procedure with time.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La compra debe realizarse máximo 30 días antes de su salida.",
+    "n": "The purchase must be made at most 30 days before your departure.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede descargar el formulario en línea si lo prefiere.",
+    "n": "You can download the form online if you prefer.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El dinero se le regresa en dólares o en moneda local.",
+    "n": "The money is returned to you in dollars or local currency.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Requiere ayuda para llenar el formato de tax free?",
+    "n": "Do you need help filling out the tax-free form?",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si no sella el papel, no podrá recuperar sus impuestos.",
+    "n": "If you don't stamp the paper, you won't be able to get your taxes back.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Guarde sus compras en el equipaje de mano para la revisión.",
+    "n": "Keep your purchases in your carry-on for the inspection.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este beneficio es válido para compras en tiendas afiliadas.",
+    "n": "This benefit is valid for purchases in affiliated stores.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Ya tiene su factura con su RFC o pasaporte?",
+    "n": "Do you already have your invoice with your ID or passport?",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede recibir su reembolso vía transferencia bancaria.",
+    "n": "You can receive your refund via bank transfer.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las autoridades fiscales a veces piden ver los productos.",
+    "n": "Tax authorities sometimes ask to see the products.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El impuesto que le devuelven es un porcentaje del total.",
+    "n": "The tax they return is a percentage of the total.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se olvide de su pasaporte, es indispensable.",
+    "n": "Don't forget your passport, it is essential.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le entregaré la factura impresa y por correo.",
+    "n": "I will give you the printed invoice and by email.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El formulario debe ir firmado por usted.",
+    "n": "The form must be signed by you.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La ventanilla de tax free está en la terminal 2.",
+    "n": "The tax-free window is in terminal 2.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si viaja a otro país de la UE, aplique el tax free allí.",
+    "n": "If you travel to another EU country, apply for tax-free there.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El monto de devolución depende del tipo de cambio.",
+    "n": "The refund amount depends on the exchange rate.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le ayude a calcular su devolución?",
+    "n": "Would you like me to help you calculate your refund?",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las compras de alimentos no aplican para tax free.",
+    "n": "Food purchases do not apply for tax-free.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Conserve el sello de la aduana en su factura.",
+    "n": "Keep the customs stamp on your invoice.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El reembolso tarda de 3 a 5 días hábiles en tarjeta.",
+    "n": "The refund takes 3 to 5 business days on the card.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede obtener hasta un 8.9% de devolución del IVA.",
+    "n": "You can get up to an 8.9% VAT refund.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tax free aplica para compras mínimas de 1,200 pesos.",
+    "n": "Tax-free applies to minimum purchases of 1,200 pesos.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, asegúrese de que su nombre esté bien escrito.",
+    "n": "Please make sure your name is spelled correctly.",
+    "c": "taxfree",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le parece un precio justo por la calidad que recibe?",
+    "n": "Does this seem like a fair price for the quality you receive?",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos opciones desde los 20 hasta los 100 dólares.",
+    "n": "We have options from 20 to 100 dollars.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio ya incluye los impuestos, no hay sorpresas.",
+    "n": "The price already includes taxes, there are no surprises.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si compra dos, le hacemos un 10% de descuento.",
+    "n": "If you buy two, we give you a 10% discount.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede apartar con el 20% y pagar el resto después.",
+    "n": "You can reserve with 20% and pay the rest later.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La oferta termina hoy a las 6 de la tarde.",
+    "n": "The offer ends today at 6 PM.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio es un poco más alto por la garantía que ofrecemos.",
+    "n": "The price is slightly higher because of the guarantee we offer.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En temporada alta, los precios tienden a subir.",
+    "n": "In high season, prices tend to rise.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es nuestro precio de temporada baja, una ganga.",
+    "n": "This is our low season price, a bargain.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le puedo ofrecer un plan de pagos si lo necesita.",
+    "n": "I can offer you a payment plan if you need it.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los precios están en dólares para evitar confusión.",
+    "n": "Prices are in dollars to avoid confusion.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio de lista es 50, pero a usted le dejo 40.",
+    "n": "The list price is 50, but I'll give it to you for 40.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No podemos igualar el precio de internet, pero incluimos envío.",
+    "n": "We cannot match the internet price, but we include shipping.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El costo extra es por el seguro, es un cargo adicional.",
+    "n": "The extra cost is for insurance, it's an additional charge.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría conocer nuestras opciones de financiamiento?",
+    "n": "Would you like to know our financing options?",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tarifa de fin de semana es un poco más alta.",
+    "n": "The weekend rate is a bit higher.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le hago un descuento especial por ser su primera compra.",
+    "n": "I'll give you a special discount for being your first purchase.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio de los niños es la mitad del de adulto.",
+    "n": "The price for children is half of the adult price.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Con su tarjeta de crédito, puede pagar a meses sin intereses.",
+    "n": "With your credit card, you can pay in interest-free installments.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ese es el precio final con el descuento aplicado.",
+    "n": "That is the final price with the discount applied.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lleva el paquete completo, el precio baja.",
+    "n": "If you take the complete package, the price goes down.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No cobramos por el cambio de talla o color.",
+    "n": "We don't charge for size or color exchanges.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La propina es un extra opcional, no está en el precio.",
+    "n": "The tip is an optional extra, it's not in the price.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene algún cupón de descuento que quiera usar?",
+    "n": "Do you have a discount coupon you want to use?",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio varía según el tipo de cambio del día.",
+    "n": "The price varies depending on the day's exchange rate.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le ofrezco una rebaja si se lleva 3 piezas.",
+    "n": "I offer you a discount if you take 3 pieces.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este precio es exclusivo para turistas.",
+    "n": "This price is exclusive for tourists.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si lo encuentra más barato, le devolvemos la diferencia.",
+    "n": "If you find it cheaper, we refund the difference.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio incluye el envío a su hotel.",
+    "n": "The price includes delivery to your hotel.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero este otro modelo, es más económico y de buena calidad.",
+    "n": "I suggest this other model, it's cheaper and good quality.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El costo por persona es de 45 dólares.",
+    "n": "The cost per person is 45 dollars.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los precios son fijos, no regateamos.",
+    "n": "Prices are fixed, we don't haggle.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le puedo dar un descuento si me paga en efectivo.",
+    "n": "I can give you a discount if you pay me in cash.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aceptamos cupones de descuento de la agencia.",
+    "n": "We accept agency discount coupons.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio por hora es de 15 dólares.",
+    "n": "The price per hour is 15 dollars.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El cargo de servicio se agrega al final.",
+    "n": "The service charge is added at the end.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una tarifa especial para grupos familiares.",
+    "n": "We have a special rate for family groups.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El descuento no es acumulable con otras promociones.",
+    "n": "The discount cannot be combined with other promotions.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El precio incluye la renta de equipo.",
+    "n": "The price includes equipment rental.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por un poco más, se lleva la versión premium.",
+    "n": "For a little more, you get the premium version.",
+    "c": "precios",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este producto está hecho de materiales de alta calidad.",
+    "n": "This product is made of high-quality materials.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es a prueba de agua y resistente a los golpes.",
+    "n": "It is waterproof and shock-resistant.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El producto tiene una garantía de un año.",
+    "n": "The product has a one-year warranty.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este modelo es el más nuevo de la marca.",
+    "n": "This model is the newest from the brand.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es muy ligero, ideal para llevar de viaje.",
+    "n": "It is very light, ideal for traveling.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El material es 100% algodón orgánico.",
+    "n": "The material is 100% organic cotton.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este producto no contiene químicos dañinos.",
+    "n": "This product does not contain harmful chemicals.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es fácil de usar, solo presione el botón.",
+    "n": "It is easy to use, just press the button.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La duración de la batería es de 12 horas.",
+    "n": "The battery life is 12 hours.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este producto es recargable por USB.",
+    "n": "This product is USB rechargeable.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tela es suave y no irrita la piel.",
+    "n": "The fabric is soft and does not irritate the skin.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es un producto artesanal, cada pieza es única.",
+    "n": "It is an artisan product, each piece is unique.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El diseño es elegante y moderno.",
+    "n": "The design is elegant and modern.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este producto es perfecto para regalar.",
+    "n": "This product is perfect for gifting.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La garantía cubre defectos de fábrica.",
+    "n": "The warranty covers manufacturing defects.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es muy resistente, puede durar años.",
+    "n": "It is very durable, it can last for years.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este modelo tiene función de apagado automático.",
+    "n": "This model has an auto-off function.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El color no se destiñe con el lavado.",
+    "n": "The color does not fade with washing.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El empaque es 100% reciclable.",
+    "n": "The packaging is 100% recyclable.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es ideal para personas con piel sensible.",
+    "n": "It is ideal for people with sensitive skin.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La textura es cremosa y de rápida absorción.",
+    "n": "The texture is creamy and fast-absorbing.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este producto es libre de crueldad animal.",
+    "n": "This product is cruelty-free.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tamaño es perfecto para el equipaje de mano.",
+    "n": "The size is perfect for carry-on luggage.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tiene un aroma fresco y cítrico.",
+    "n": "It has a fresh and citrusy scent.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es muy fácil de limpiar, solo use un paño húmedo.",
+    "n": "It is very easy to clean, just use a damp cloth.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este producto ayuda a reducir el estrés.",
+    "n": "This product helps reduce stress.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es el más vendido porque es muy práctico.",
+    "n": "It is the best seller because it is very practical.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El producto viene con todos los accesorios.",
+    "n": "The product comes with all accessories.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Este es un producto de edición limitada.",
+    "n": "This is a limited edition product.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede usarlo en interiores y exteriores.",
+    "n": "You can use it indoors and outdoors.",
+    "c": "producto",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Buenos días, soy del departamento de ama de llaves. ¿Puedo pasar a limpiar?",
+    "n": "Good morning, I'm from housekeeping. May I come in to clean?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que regrese más tarde para hacer la habitación?",
+    "n": "Would you like me to come back later to make up the room?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita más toallas o amenidades para el baño?",
+    "n": "Do you need more towels or bathroom amenities?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Dejé su habitación limpia y con toallas frescas.",
+    "n": "I left your room clean and with fresh towels.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El servicio de lavandería se recoge a las 9 de la mañana.",
+    "n": "Laundry service is picked up at 9 AM.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita algo extra, marque el 0 a recepción.",
+    "n": "If you need anything extra, dial 0 for the front desk.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, deje la tarjeta de 'No molestar' si no quiere servicio.",
+    "n": "Please leave the 'Do Not Disturb' sign out if you don't want service.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea cambiar las sábanas hoy o mañana?",
+    "n": "Would you like the sheets changed today or tomorrow?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las toallas de playa se piden en el área de la piscina.",
+    "n": "Beach towels are requested at the pool area.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamento las molestias, enviaré a alguien a aspirar ahora.",
+    "n": "I apologize for the inconvenience, I will send someone to vacuum now.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Requiere algún artículo de higiene personal adicional?",
+    "n": "Do you require any additional personal hygiene items?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La minibar se rellena todos los días a las 2 de la tarde.",
+    "n": "The minibar is restocked every day at 2 PM.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si olvidó su cepillo de dientes, se lo podemos proporcionar.",
+    "n": "If you forgot your toothbrush, we can provide one.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos haciendo mantenimiento en el pasillo, disculpe el ruido.",
+    "n": "We are doing maintenance in the hallway, excuse the noise.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría que le dejáramos hielo en la habitación?",
+    "n": "Would you like us to leave ice in your room?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El servicio nocturno (turndown) empieza a las 7 PM.",
+    "n": "Nightly turndown service starts at 7 PM.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las cobijas extra están en el clóset superior.",
+    "n": "Extra blankets are in the top closet.",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita una cuna o cama extra para niño?",
+    "n": "Do you need a crib or extra bed for a child?",
+    "c": "housekeeping",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El área de la piscina cierra a las 10 de la noche.",
+    "n": "The pool area closes at 10 PM.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Dónde puedo conseguir toallas para la alberca?",
+    "n": "Where can I get towels for the pool?",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los baños públicos están junto al lobby principal.",
+    "n": "The public restrooms are next to the main lobby.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El gimnasio está abierto las 24 horas con su llave.",
+    "n": "The gym is open 24 hours with your key.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos limpiando la playa, por favor use el otro acceso.",
+    "n": "We are cleaning the beach, please use the other access.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita una sombrilla? El encargado se la puede colocar.",
+    "n": "Do you need an umbrella? The attendant can set it up for you.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no deje sus pertenencias solas en las camastros.",
+    "n": "Please do not leave your belongings unattended on the loungers.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La zona de jacuzzi está en mantenimiento esta mañana.",
+    "n": "The jacuzzi area is under maintenance this morning.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El jardín está abierto para caminar hasta las 11 PM.",
+    "n": "The garden is open for walking until 11 PM.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se permite el acceso a la alberca con alimentos.",
+    "n": "Access to the pool with food is not allowed.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay un bar junto a la alberca que sirve hasta las 6 PM.",
+    "n": "There is a poolside bar that serves until 6 PM.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El servicio de toallas cierra a las 7 de la tarde.",
+    "n": "Towel service closes at 7 PM.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cuidado, el piso está mojado, camine con precaución.",
+    "n": "Careful, the floor is wet, walk with caution.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El lobby bar tiene música en vivo a partir de las 8 PM.",
+    "n": "The lobby bar has live music starting at 8 PM.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede usar el área de camastros sin costo adicional.",
+    "n": "You can use the lounger area at no additional cost.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Las áreas comunes son libres de humo de tabaco.",
+    "n": "Common areas are smoke-free.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos regando el pasto, evite pasar por esa zona.",
+    "n": "We are watering the grass, avoid walking through that area.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los ascensores del ala norte están fuera de servicio.",
+    "n": "The north wing elevators are out of service.",
+    "c": "areas_publicas",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos a su evento, ¿tienen una mesa asignada?",
+    "n": "Welcome to your event, do you have an assigned table?",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El menú de banquete tiene opción vegetariana.",
+    "n": "The banquet menu has a vegetarian option.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Alguien de su grupo tiene alergias alimentarias?",
+    "n": "Does anyone in your group have food allergies?",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El brindis se servirá en 15 minutos.",
+    "n": "The toast will be served in 15 minutes.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La barra libre incluye bebidas nacionales e internacionales.",
+    "n": "The open bar includes national and international drinks.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El micrófono inalámbrico está listo para el discurso.",
+    "n": "The wireless microphone is ready for the speech.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La mesa de dulces está al fondo del salón.",
+    "n": "The dessert table is at the back of the room.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesitan proyectar algo en la pantalla?",
+    "n": "Do you need to project something on the screen?",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El servicio de meseros será cada 10 minutos.",
+    "n": "Waiter service will be every 10 minutes.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La pista de baile abrirá después del brindis.",
+    "n": "The dance floor will open after the toast.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesitan sillas adicionales, me avisan.",
+    "n": "If you need additional chairs, let me know.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El salón tiene capacidad máxima para 150 personas.",
+    "n": "The room has a maximum capacity of 150 people.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desean que les guardemos el pastel para después?",
+    "n": "Would you like us to save the cake for later?",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El aire acondicionado está a una temperatura cómoda.",
+    "n": "The air conditioning is at a comfortable temperature.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los baños del salón de eventos están al final del pasillo.",
+    "n": "The event hall restrooms are at the end of the hallway.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Serviremos el café y el postre afuera en la terraza.",
+    "n": "We will serve coffee and dessert outside on the terrace.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El personal de logística está desmontando el escenario.",
+    "n": "The logistics staff is dismantling the stage.",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El pastel se corta y se reparte todo a la vez?",
+    "n": "Should the cake be cut and served all at once?",
+    "c": "banquetes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Buenas noches, room service, ¿en qué puedo servirle?",
+    "n": "Good evening, room service, how can I help you?",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su pedido llegará a la habitación en 30 minutos.",
+    "n": "Your order will arrive at your room in 30 minutes.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que le llevemos el cargo a la cuenta de la habitación?",
+    "n": "Would you like us to charge it to the room account?",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El cargo por servicio de habitación es del 10%.",
+    "n": "The room service charge is 10%.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamentablemente la cocina cierra en 20 minutos.",
+    "n": "Unfortunately, the kitchen closes in 20 minutes.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cómo desea su carne, término medio o tres cuartos?",
+    "n": "How would you like your meat, medium or medium well?",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede dejar la charola afuera de la puerta y la recogemos.",
+    "n": "You can leave the tray outside the door and we will pick it up.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El menú de desayuno se sirve a partir de las 6 de la mañana.",
+    "n": "The breakfast menu is served starting at 6 AM.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos opciones sin gluten en el menú.",
+    "n": "We have gluten-free options on the menu.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le sugiero el platillo del día, es muy popular.",
+    "n": "I suggest the dish of the day, it is very popular.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea alguna bebida fría con su comida?",
+    "n": "Would you like a cold drink with your meal?",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El desayuno continental incluye jugo y café.",
+    "n": "The continental breakfast includes juice and coffee.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le lleve cubiertos para dos personas?",
+    "n": "Would you like me to bring cutlery for two people?",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El menú infantil está disponible en room service.",
+    "n": "The kids' menu is available in room service.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Discúlpenos, hubo un retraso por alta demanda.",
+    "n": "We apologize, there was a delay due to high demand.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su botella de vino ya va en camino a la habitación.",
+    "n": "Your bottle of wine is on its way to the room.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El minibar no tiene costo extra, ya está incluido.",
+    "n": "The minibar has no extra cost, it is already included.",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Los huevos los prefiere revueltos, estrellados o tibios?",
+    "n": "Do you prefer your eggs scrambled, fried, or soft-boiled?",
+    "c": "room_service",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenido al hotel, ¿me permite su equipaje?",
+    "n": "Welcome to the hotel, may I take your luggage?",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su habitación es en el edificio B, los acompaño.",
+    "n": "Your room is in building B, I will escort you.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le explico cómo usar la llave electrónica de la puerta.",
+    "n": "Let me explain how to use the electronic door key.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La conexión Wi-Fi es gratis, la contraseña está en el escritorio.",
+    "n": "The Wi-Fi connection is free, the password is on the desk.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo llamarle un taxi o un transporte privado?",
+    "n": "Can I call you a taxi or a private transport?",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El desayuno se sirve en el restaurante de la planta baja.",
+    "n": "Breakfast is served in the ground floor restaurant.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El hotel cuenta con servicio de playa, el tren pasa cada 15 min.",
+    "n": "The hotel has beach service, the train passes every 15 min.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita ayuda con sus maletas para salir?",
+    "n": "Do you need help with your luggage on the way out?",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede dejar el equipaje en custodia si su vuelo es tarde.",
+    "n": "You can leave your luggage in storage if your flight is late.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le entrego las llaves, que tenga una excelente estancia.",
+    "n": "I'll give you the keys, have an excellent stay.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El carrito de golf lo lleva al área de la playa.",
+    "n": "The golf cart will take you to the beach area.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen algunas recomendaciones para cenar fuera del hotel?",
+    "n": "Do you have any recommendations for dinner outside the hotel?",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los viernes hay una fiesta mexicana en la terraza, no se la pierdan.",
+    "n": "On Fridays there is a Mexican party on the terrace, don't miss it.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tiene el mapa del hotel y las instalaciones.",
+    "n": "Here is the map of the hotel and the facilities.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que activemos el servicio de despertador?",
+    "n": "Would you like us to activate the wake-up call service?",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede rentar un auto con nuestro socio comercial en el lobby.",
+    "n": "You can rent a car with our business partner in the lobby.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lo llevamos a su habitación, sígame por el ascensor.",
+    "n": "We'll take you to your room, follow me to the elevator.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita algo más, solo marque la extensión de botones.",
+    "n": "If you need anything else, just dial the bellboy extension.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El hotel es un paraíso seguro, no se preocupe por sus cosas.",
+    "n": "The hotel is a safe paradise, don't worry about your things.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le agradezco su preferencia y esperamos que disfrute Cancún.",
+    "n": "I thank you for choosing us and hope you enjoy Cancun.",
+    "c": "botones",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenido, ¿a nombre de quién es la reservación?",
+    "n": "Welcome, under what name is the reservation?",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Podría darme su pasaporte o identificación para el check-in?",
+    "n": "Could you give me your passport or ID for check-in?",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El check-in es a las 3 PM, ¿gusta esperar en el lobby bar?",
+    "n": "Check-in is at 3 PM, would you like to wait at the lobby bar?",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tarjeta se le devuelve al hacer el check-out.",
+    "n": "The card will be returned to you at check-out.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde que el check-out es a las 12 del mediodía.",
+    "n": "Remember that check-out is at 12 noon.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea una habitación con vista al mar o a la piscina?",
+    "n": "Would you like a room with an ocean or pool view?",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamentablemente no tenemos habitaciones disponibles en este momento.",
+    "n": "Unfortunately we don't have rooms available at this moment.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una política de cero tolerancia con el ruido después de las 11 PM.",
+    "n": "We have a zero-tolerance noise policy after 11 PM.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere el paquete con desayuno incluido o solo la habitación?",
+    "n": "Do you prefer the package with breakfast included or just the room?",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su reservación está confirmada para 3 noches, todo listo.",
+    "n": "Your reservation is confirmed for 3 nights, everything is ready.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El hotel ofrece un descuento si extiende una noche más.",
+    "n": "The hotel offers a discount if you extend one more night.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cualquier cargo extra en el minibar se cobra al salir.",
+    "n": "Any extra minibar charges are billed upon departure.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Lamento el inconveniente, la reservación estaba a nombre de otra persona.",
+    "n": "I'm sorry for the inconvenience, the reservation was under another name.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Permítame verificar en el sistema si su habitación está lista.",
+    "n": "Let me check the system to see if your room is ready.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su tarjeta no pasó, ¿tiene otra forma de pago?",
+    "n": "Your card didn't go through, do you have another payment method?",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede enviar sus maletas y le avisamos cuando esté lista.",
+    "n": "You can send your luggage and we'll let you know when it's ready.",
+    "c": "recepcion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Buenos días! ¿Listos para el torneo de voleibol playa?",
+    "n": "Good morning! Ready for the beach volleyball tournament?",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La clase de zumba comienza en 10 minutos en la alberca.",
+    "n": "Zumba class starts in 10 minutes at the pool.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por la noche hay show de fuego en la playa.",
+    "n": "At night there is a fire show on the beach.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere participar en el concurso de karaoke?",
+    "n": "Would you like to participate in the karaoke contest?",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El mini-club para niños abre a las 9 AM.",
+    "n": "The kids' club opens at 9 AM.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una clase de yoga al amanecer mañana.",
+    "n": "We have a sunrise yoga class tomorrow.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La fiesta temática es esta noche, el código de vestimenta es casual.",
+    "n": "The theme party is tonight, the dress code is casual.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gane premios en nuestro juego de trivia en el lobby.",
+    "n": "Win prizes at our trivia game in the lobby.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El show de esta noche es un homenaje a los años 80.",
+    "n": "Tonight's show is a tribute to the 80s.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Los niños quieren pintarse la cara? Vamos a hacer eso.",
+    "n": "Do the kids want to get their faces painted? Let's do that.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos una caminata guiada por la selva a las 8 AM.",
+    "n": "We have a guided jungle walk at 8 AM.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El instructor de buceo está dando una demostración en la piscina.",
+    "n": "The diving instructor is giving a demo in the pool.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El torneo de dominó es para adultos, en el área del bar.",
+    "n": "The domino tournament is for adults, in the bar area.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La clase de baile es a las 4 PM, no se la pierdan.",
+    "n": "The dance class is at 4 PM, don't miss it.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Alguien quiere aprender a hacer margaritas? Vengan al bar.",
+    "n": "Does anyone want to learn to make margaritas? Come to the bar.",
+    "c": "animacion",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenido al spa, ¿tiene alguna cita reservada?",
+    "n": "Welcome to the spa, do you have an appointment booked?",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué tipo de masaje prefiere, relajante o descontracturante?",
+    "n": "What type of massage do you prefer, relaxing or deep tissue?",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El masaje incluye acceso al jacuzzi y sauna.",
+    "n": "The massage includes access to the jacuzzi and sauna.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, deseche su ropa y use esta bata y pantuflas.",
+    "n": "Please undress and use this robe and slippers.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El paquete de pareja incluye una copa de vino espumoso.",
+    "n": "The couples package includes a glass of sparkling wine.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tratamiento facial es ideal para después del sol.",
+    "n": "The facial treatment is ideal after sun exposure.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los masajes tienen una duración de 60 minutos.",
+    "n": "Massages last 60 minutes.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La presión del masaje es la adecuada, ¿sí?",
+    "n": "The massage pressure is adequate, right?",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le ofrecemos agua de jamaica o té de manzanilla.",
+    "n": "We offer you hibiscus water or chamomile tea.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nuestros aceites son 100% naturales y aromáticos.",
+    "n": "Our oils are 100% natural and aromatic.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La sauna está a 80 grados, no exceda los 15 minutos.",
+    "n": "The sauna is at 80 degrees, do not exceed 15 minutes.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea agendar su próximo masaje para mañana?",
+    "n": "Would you like to schedule your next massage for tomorrow?",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, apague su celular para una experiencia más relajante.",
+    "n": "Please turn off your cell phone for a more relaxing experience.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tenemos promoción 2x1 en masajes relajantes hoy.",
+    "n": "We have a 2-for-1 promotion on relaxing massages today.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El masaje de piedras calientes es el más solicitado.",
+    "n": "The hot stone massage is the most requested.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, llegue 10 minutos antes para su registro.",
+    "n": "Please arrive 10 minutes early for registration.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita que le quitemos el esmalte de uñas antes de la pedicura?",
+    "n": "Do you need us to remove your nail polish before the pedicure?",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los vestidores están a la derecha, aquí le dejo su llave.",
+    "n": "The locker rooms are to the right, here is your key.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El spa cuenta con una terraza con vista al mar.",
+    "n": "The spa has a terrace with an ocean view.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cualquier producto que vea aquí, lo puede comprar en la recepción.",
+    "n": "Any product you see here can be purchased at the reception.",
+    "c": "spa",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Disculpe, ¿dónde está el baño?",
+    "n": "Excuse me, where is the bathroom?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo pagar con dólares?",
+    "n": "Can I pay with dollars?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen cambio para cien dólares?",
+    "n": "Do you have change for a hundred dollars?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hay algún descuento disponible?",
+    "n": "Is there any discount available?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cuánto tiempo dura el recorrido?",
+    "n": "How long does the tour last?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿A qué hora es la salida?",
+    "n": "What time is the departure?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Dónde nos recogen?",
+    "n": "Where do you pick us up?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El transporte está incluido?",
+    "n": "Is transportation included?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El agua de la llave es potable?",
+    "n": "Is the tap water safe to drink?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es seguro caminar por aquí de noche?",
+    "n": "Is it safe to walk around here at night?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué pasa si llueve o hay mal tiempo?",
+    "n": "What happens if it rains or the weather is bad?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesito saber nadar para hacer esto?",
+    "n": "Do I need to know how to swim to do this?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Dónde puedo comprar protector solar?",
+    "n": "Where can I buy sunscreen?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen un botiquín de primeros auxilios?",
+    "n": "Do you have a first-aid kit?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hay un hospital o doctor cerca?",
+    "n": "Is there a hospital or doctor nearby?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es peligroso nadar en esta playa?",
+    "n": "Is it dangerous to swim at this beach?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cuál es la contraseña del Wi-Fi?",
+    "n": "What is the Wi-Fi password?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿A qué hora es el desayuno?",
+    "n": "What time is breakfast?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hasta qué hora está abierta la piscina?",
+    "n": "Until what time is the pool open?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo pedir servicio a la habitación?",
+    "n": "Can I order room service?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿A qué hora es el check-out?",
+    "n": "What time is check-out?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo dejar mi equipaje después del check-out?",
+    "n": "Can I leave my luggage after check-out?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El hotel tiene transporte al aeropuerto?",
+    "n": "Does the hotel have airport transportation?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cómo puedo llamar a un taxi?",
+    "n": "How can I call a taxi?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es 100% agave este tequila?",
+    "n": "Is this tequila 100% agave?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo probar antes de comprar?",
+    "n": "Can I try it before buying?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen este producto en otra talla o color?",
+    "n": "Do you have this product in another size or color?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿La artesanía es hecha a mano?",
+    "n": "Is the handicraft handmade?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo llevar esto en mi equipaje de mano?",
+    "n": "Can I take this in my carry-on luggage?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Me pueden enviar esto a mi país?",
+    "n": "Can you ship this to my country?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿El tour incluye comida y bebidas?",
+    "n": "Does the tour include food and drinks?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Podemos tomar fotos durante el tour?",
+    "n": "Can we take photos during the tour?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Las fotos están incluidas o se compran aparte?",
+    "n": "Are the photos included or bought separately?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cuál es la edad mínima para este tour?",
+    "n": "What is the minimum age for this tour?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo cancelar mi reserva y obtener un reembolso?",
+    "n": "Can I cancel my reservation and get a refund?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hay algún cargo extra que deba saber?",
+    "n": "Are there any extra charges I should know about?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen un mapa de la zona?",
+    "n": "Do you have a map of the area?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Qué me recomienda hacer si tengo un día libre?",
+    "n": "What do you recommend I do if I have a free day?",
+    "c": "preguntas_clientes",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Buenos días, soy su asistente PMR hoy.",
+    "n": "Good morning, I am your wheelchair assistant today.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿A qué vuelo viaja hoy?",
+    "n": "What flight are you traveling on today?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Me permite ver su pase de abordar?",
+    "n": "May I see your boarding pass?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita ayuda con su equipaje de mano?",
+    "n": "Do you need help with your carry-on luggage?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, siéntese, yo me encargo de todo.",
+    "n": "Please take a seat, I will take care of everything.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Viaja solo o con algún acompañante?",
+    "n": "Are you traveling alone or with a companion?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenido al aeropuerto, estoy aquí para ayudarle.",
+    "n": "Welcome to the airport, I am here to help you.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le llevaré a la zona de facturación.",
+    "n": "I will take you to the check-in area.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Cómo se encuentra hoy?",
+    "n": "How are you feeling today?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se preocupe, vamos con tiempo.",
+    "n": "Don't worry, we have plenty of time.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es la primera vez que usa este servicio?",
+    "n": "Is this your first time using this service?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mi nombre es [Nombre], seré su guía hoy.",
+    "n": "My name is [Name], I will be your guide today.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estoy a su disposición para cualquier cosa.",
+    "n": "I am at your disposal for anything.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que le lleve la silla de ruedas o prefiere caminar un poco?",
+    "n": "Would you like me to push the wheelchair or do you prefer to walk a bit?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a iniciar su recorrido por el aeropuerto.",
+    "n": "Let's start your journey through the airport.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Ya tiene su pase de abordar impreso o en el celular?",
+    "n": "Do you already have your boarding pass printed or on your phone?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le ayudaré a facturar su equipaje.",
+    "n": "I will help you check your luggage.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Dónde está el mostrador de su aerolínea?",
+    "n": "Where is your airline's counter?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, tenga su pasaporte a la mano.",
+    "n": "Please have your passport handy.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita ayuda para llenar algún formulario?",
+    "n": "Do you need help filling out any forms?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a pasar por el control de seguridad.",
+    "n": "We are going through the security checkpoint.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, ponga sus objetos metálicos en la bandeja.",
+    "n": "Please put your metal objects in the tray.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que lo acompañe a la máquina de rayos X?",
+    "n": "Would you like me to accompany you to the X-ray machine?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El personal de seguridad le revisará ahora.",
+    "n": "The security staff will check you now.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita que le ayude a quitarse los zapatos o el cinturón?",
+    "n": "Do you need help taking off your shoes or belt?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede esperar aquí mientras yo recojo sus cosas.",
+    "n": "You can wait here while I collect your things.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a pasar al área de revisión especial.",
+    "n": "Let's go to the special screening area.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Todo está en orden con su documentación.",
+    "n": "Everything is in order with your documentation.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ya hemos terminado con los trámites.",
+    "n": "We are done with the paperwork.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere revisar que tenga todo?",
+    "n": "Do you want to check that you have everything?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su vuelo sale de la puerta B12.",
+    "n": "Your flight departs from gate B12.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El control de seguridad está un poco lleno, pero avanzamos.",
+    "n": "Security is a bit crowded, but we are moving forward.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene algún objeto de valor en su bolsa?",
+    "n": "Do you have any valuables in your bag?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a pasar juntos por el escáner.",
+    "n": "We will go through the scanner together.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le entregaré su equipaje al salir del control.",
+    "n": "I will hand you your luggage when we exit security.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ahora nos dirigimos a su puerta de embarque.",
+    "n": "We are now heading to your boarding gate.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere ir por el camino rápido o por la zona comercial?",
+    "n": "Do you prefer the fast route or the shopping area?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El aeropuerto tiene ascensores accesibles.",
+    "n": "The airport has accessible elevators.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cuidado con el escalón.",
+    "n": "Careful with the step.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a tomar el ascensor para bajar.",
+    "n": "We are taking the elevator down.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría detenerse a comprar algo?",
+    "n": "Would you like to stop and buy something?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay una cafetería cerca, ¿desea un café o agua?",
+    "n": "There is a coffee shop nearby, would you like a coffee or water?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita ir al baño?",
+    "n": "Do you need to use the restroom?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El baño accesible está a la vuelta de la esquina.",
+    "n": "The accessible restroom is around the corner.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tómese su tiempo, no hay prisa.",
+    "n": "Take your time, there is no rush.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le lleve a una sala VIP?",
+    "n": "Would you like me to take you to a VIP lounge?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí hay una zona de descanso.",
+    "n": "Here is a rest area.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a buscar un lugar tranquilo para esperar.",
+    "n": "Let's find a quiet place to wait.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su puerta de embarque queda un poco lejos.",
+    "n": "Your boarding gate is a bit far.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos por el camino con menos gente.",
+    "n": "Let's take the path with fewer people.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hemos llegado a su puerta de embarque.",
+    "n": "We have arrived at your boarding gate.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su vuelo está programado a las 3 PM.",
+    "n": "Your flight is scheduled for 3 PM.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita cargar su celular? Hay enchufes aquí.",
+    "n": "Do you need to charge your phone? There are outlets here.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le avise cuando empiece el abordaje?",
+    "n": "Would you like me to let you know when boarding starts?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Voy a estar cerca, no se preocupe.",
+    "n": "I will be nearby, don't worry.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita algo, hágame una señal.",
+    "n": "If you need anything, give me a sign.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea algo de comer mientras espera?",
+    "n": "Would you like something to eat while you wait?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La aerolínea ha informado que hay un ligero retraso.",
+    "n": "The airline has informed that there is a slight delay.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a esperar unos minutos más.",
+    "n": "Let's wait a few more minutes.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene alguna conexión después de este vuelo?",
+    "n": "Do you have any connections after this flight?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le ayudaré a estar atento a las pantallas de información.",
+    "n": "I will help you keep an eye on the information screens.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El abordaje será por grupos.",
+    "n": "Boarding will be by groups.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Sabía que puede abordar primero?",
+    "n": "Did you know you can board first?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tiene su pase de abordar para revisión.",
+    "n": "Here is your boarding pass for review.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos esperando el anuncio de la tripulación.",
+    "n": "We are waiting for the crew's announcement.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ha llegado el momento de abordar.",
+    "n": "It is time to board.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, muéstreme su pase.",
+    "n": "Please show me your pass.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a usar el pasillo preferente.",
+    "n": "We will use the priority lane.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Voy a llevarle por la rampa.",
+    "n": "I will take you up the ramp.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Se siente cómodo con la silla?",
+    "n": "Are you comfortable in the chair?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El abordaje especial está a la derecha.",
+    "n": "Special boarding is on the right.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puede caminar hasta su asiento o necesita una silla de transferencia?",
+    "n": "Can you walk to your seat or do you need an aisle chair?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Voy a ayudarle a transferirse al asiento.",
+    "n": "I will help you transfer to the seat.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Dónde prefiere sentarse?",
+    "n": "Where do you prefer to sit?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita que le abroche el cinturón?",
+    "n": "Do you need me to fasten your seatbelt?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su silla de ruedas será documentada en la bodega.",
+    "n": "Your wheelchair will be checked in the cargo hold.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí tiene su etiqueta para la silla.",
+    "n": "Here is your tag for the wheelchair.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La tripulación de vuelo se hará cargo ahora.",
+    "n": "The flight crew will take over now.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Que tenga un excelente vuelo.",
+    "n": "Have an excellent flight.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita algo antes de que me vaya?",
+    "n": "Do you need anything before I go?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Voy a avisar a la tripulación de su llegada.",
+    "n": "I will let the crew know of your arrival.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere ventana o pasillo?",
+    "n": "Do you prefer window or aisle?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El asiento es amplio y cómodo.",
+    "n": "The seat is spacious and comfortable.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerde que su silla estará lista al aterrizar.",
+    "n": "Remember your wheelchair will be ready upon landing.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Buen viaje, aquí estaremos a su regreso.",
+    "n": "Have a good trip, we will be here upon your return.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Es usted el acompañante del pasajero?",
+    "n": "Are you the passenger's companion?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede acompañarnos hasta la puerta de embarque.",
+    "n": "You can accompany us to the boarding gate.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los acompañantes deben esperar en la zona designada.",
+    "n": "Companions must wait in the designated area.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene alguna preferencia para el traslado?",
+    "n": "Do you have any preference for the transfer?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nos aseguraremos de que el pasajero esté cómodo.",
+    "n": "We will make sure the passenger is comfortable.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita que le explique cómo funciona el servicio?",
+    "n": "Do you need me to explain how the service works?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El pasajero está en buenas manos.",
+    "n": "The passenger is in good hands.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere esperar aquí hasta que regresemos?",
+    "n": "Do you want to wait here until we return?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, mantenga su equipaje cerca.",
+    "n": "Please keep your luggage close.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hay algún requisito especial que deba saber?",
+    "n": "Is there any special requirement I should know about?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su familiar abordará primero.",
+    "n": "Your family member will board first.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si hay algún cambio, le avisaremos.",
+    "n": "If there is any change, we will let you know.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le gustaría ir con él hasta el avión?",
+    "n": "Would you like to go with him to the plane?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por su paciencia y ayuda.",
+    "n": "Thank you for your patience and help.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nos encargaremos de todo el proceso.",
+    "n": "We will take care of the whole process.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenido a su destino.",
+    "n": "Welcome to your destination.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le estamos esperando en la puerta del avión.",
+    "n": "We are waiting for you at the plane door.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tuvo un buen vuelo?",
+    "n": "Did you have a good flight?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su silla de ruedas está aquí.",
+    "n": "Your wheelchair is here.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a la zona de equipajes.",
+    "n": "Let's go to the baggage claim area.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Su equipaje es de color azul?",
+    "n": "Is your luggage blue?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a buscar la banda de equipaje.",
+    "n": "Let's find the baggage carousel.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí está su maleta.",
+    "n": "Here is your suitcase.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita ayuda con el equipaje?",
+    "n": "Do you need help with the luggage?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hay alguien esperándole?",
+    "n": "Is someone waiting for you?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le acompañaremos a la salida.",
+    "n": "We will accompany you to the exit.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El transporte está en la puerta 4.",
+    "n": "The transport is at door 4.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desea que le llame un taxi?",
+    "n": "Would you like me to call a taxi?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Aquí termina nuestro servicio.",
+    "n": "Here ends our service.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo ayudarle con algo más?",
+    "n": "Can I help you with anything else?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Se siente bien?",
+    "n": "Are you feeling okay?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita un médico o una enfermera?",
+    "n": "Do you need a doctor or a nurse?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Avíseme si se siente mareado.",
+    "n": "Let me know if you feel dizzy.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a buscar una silla de ruedas más cómoda.",
+    "n": "Let's find a more comfortable wheelchair.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se mueva, voy a pedir ayuda.",
+    "n": "Don't move, I'll call for help.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay un punto de primeros auxilios cerca.",
+    "n": "There is a first aid station nearby.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene alguna condición médica que deba saber?",
+    "n": "Do you have any medical condition I should know about?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La ambulancia está en camino.",
+    "n": "The ambulance is on its way.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Mantenga la calma, estamos aquí.",
+    "n": "Keep calm, we are here.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita sus medicamentos?",
+    "n": "Do you need your medication?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El personal médico le atenderá ahora.",
+    "n": "The medical staff will see you now.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que llame a su familia?",
+    "n": "Do you want me to call your family?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a un lugar tranquilo a esperar.",
+    "n": "Let's go to a quiet place to wait.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puede respirar bien?",
+    "n": "Can you breathe well?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Respire profundo, todo está bajo control.",
+    "n": "Breathe deeply, everything is under control.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita un intérprete en otro idioma?",
+    "n": "Do you need an interpreter in another language?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tiene alguna alergia que deba saber?",
+    "n": "Do you have any allergies I should know about?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El baño adaptado tiene barras de apoyo.",
+    "n": "The accessible restroom has grab bars.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Prefiere la silla manual o eléctrica?",
+    "n": "Do you prefer a manual or electric wheelchair?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Le duele alguna parte del cuerpo?",
+    "n": "Does any part of your body hurt?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no se levante sin ayuda.",
+    "n": "Please do not stand up without help.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita una manta?",
+    "n": "Do you need a blanket?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El camino hacia el avión está libre de obstáculos.",
+    "n": "The path to the plane is clear of obstacles.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Su equipaje será entregado en la puerta del avión.",
+    "n": "Your luggage will be delivered at the plane door.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita ayuda para leer el pase de abordar?",
+    "n": "Do you need help reading the boarding pass?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Quiere que le repita la información?",
+    "n": "Would you like me to repeat the information?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El aeropuerto cuenta con servicio de ambulancia.",
+    "n": "The airport has an ambulance service.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Hay algún detalle que deba mejorar en mi servicio?",
+    "n": "Is there any detail I should improve in my service?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos en contacto con la torre de control.",
+    "n": "We are in contact with the control tower.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El vehículo de traslado está adaptado.",
+    "n": "The transfer vehicle is adapted.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita una silla para la ducha en el hotel?",
+    "n": "Do you need a shower chair at the hotel?",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La rampa de acceso está al lado del mostrador.",
+    "n": "The access ramp is next to the counter.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Le agradezco su confianza en nuestro servicio.",
+    "n": "I thank you for trusting our service.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Fue un placer ayudarle, que tenga un feliz viaje.",
+    "n": "It was a pleasure helping you, have a happy trip.",
+    "c": "asistencia_pmr",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Dónde está el baño?",
+    "n": "Where is the bathroom?",
+    "c": "dialogos",
+    "re": "Está al fondo a la derecha, junto al área de la piscina.",
+    "rn": "It is in the back to the right, next to the pool area."
+  },
+  {
+    "e": "¿Cuánto cuesta?",
+    "n": "How much does it cost?",
+    "c": "dialogos",
+    "re": "El precio es de 45 dólares por persona, con todo incluido.",
+    "rn": "The price is 45 dollars per person, all-inclusive."
+  },
+  {
+    "e": "¿Aceptan tarjeta?",
+    "n": "Do you accept credit cards?",
+    "c": "dialogos",
+    "re": "Sí, aceptamos Visa, Mastercard y American Express.",
+    "rn": "Yes, we accept Visa, Mastercard, and American Express."
+  },
+  {
+    "e": "¿Tienen cambio para 100 dólares?",
+    "n": "Do you have change for 100 dollars?",
+    "c": "dialogos",
+    "re": "Sí, permítame un momento para revisar la caja.",
+    "rn": "Yes, let me check the register for a moment."
+  },
+  {
+    "e": "¿A qué hora sale el tour?",
+    "n": "What time does the tour leave?",
+    "c": "dialogos",
+    "re": "La salida es a las 9:00 de la mañana en el lobby principal.",
+    "rn": "The departure is at 9:00 AM in the main lobby."
+  },
+  {
+    "e": "¿Qué pasa si llueve?",
+    "n": "What happens if it rains?",
+    "c": "dialogos",
+    "re": "El tour se reprograma sin costo o le devolvemos su dinero.",
+    "rn": "The tour is rescheduled at no cost or we refund your money."
+  },
+  {
+    "e": "¿Necesito saber nadar?",
+    "n": "Do I need to know how to swim?",
+    "c": "dialogos",
+    "re": "No se preocupe, usamos chalecos salvavidas y hay guías en el agua.",
+    "rn": "Don't worry, we use life jackets and there are guides in the water."
+  },
+  {
+    "e": "¿Cómo llamo a un taxi?",
+    "n": "How do I call a taxi?",
+    "c": "dialogos",
+    "re": "Puedo llamarlo por usted, o hay un módulo de taxis en la entrada.",
+    "rn": "I can call one for you, or there is a taxi stand at the entrance."
+  },
+  {
+    "e": "¿Tienen esto en otra talla?",
+    "n": "Do you have this in another size?",
+    "c": "dialogos",
+    "re": "Déjeme revisar el almacén, ¿qué talla necesita?",
+    "rn": "Let me check the stockroom, what size do you need?"
+  },
+  {
+    "e": "¿El tour incluye comida?",
+    "n": "Does the tour include food?",
+    "c": "dialogos",
+    "re": "Sí, incluye un buffet y bebidas ilimitadas durante el recorrido.",
+    "rn": "Yes, it includes a buffet and unlimited drinks during the tour."
+  },
+  {
+    "e": "¿Me pueden tomar una foto?",
+    "n": "Can you take a picture of me?",
+    "c": "dialogos",
+    "re": "¡Con mucho gusto! Póngase junto a la fuente, por favor.",
+    "rn": "With pleasure! Please stand next to the fountain."
+  },
+  {
+    "e": "¿Hay un doctor cerca?",
+    "n": "Is there a doctor nearby?",
+    "c": "dialogos",
+    "re": "Sí, el hotel cuenta con servicio médico 24 horas.",
+    "rn": "Yes, the hotel has a 24-hour medical service."
+  },
+  {
+    "e": "¿Es seguro caminar de noche?",
+    "n": "Is it safe to walk at night?",
+    "c": "dialogos",
+    "re": "Sí, la zona turística es muy segura y está bien iluminada.",
+    "rn": "Yes, the tourist area is very safe and well-lit."
+  },
+  {
+    "e": "¿Dónde está la playa?",
+    "n": "Where is the beach?",
+    "c": "dialogos",
+    "re": "Saliendo del lobby, cruce el jardín y llegará directo.",
+    "rn": "Exit the lobby, cross the garden, and you will arrive directly."
+  },
+  {
+    "e": "¿Tienen toallas para la alberca?",
+    "n": "Do you have pool towels?",
+    "c": "dialogos",
+    "re": "Sí, el encargado de la alberca se las proporcionará.",
+    "rn": "Yes, the pool attendant will provide them to you."
+  },
+  {
+    "e": "¿Puedo dejar mi equipaje?",
+    "n": "Can I leave my luggage?",
+    "c": "dialogos",
+    "re": "Sí, en recepción se lo guardamos sin costo hasta su vuelo.",
+    "rn": "Yes, we can store it at the front desk at no cost until your flight."
+  },
+  {
+    "e": "¿Hacen envíos a mi país?",
+    "n": "Do you ship to my country?",
+    "c": "dialogos",
+    "re": "Sí, tenemos envío internacional por paquetería exprés.",
+    "rn": "Yes, we have international shipping via express courier."
+  },
+  {
+    "e": "¿El agua de la llave es potable?",
+    "n": "Is the tap water drinkable?",
+    "c": "dialogos",
+    "re": "Le recomendamos tomar agua embotellada, se la llevamos a su mesa.",
+    "rn": "We recommend drinking bottled water, we will bring it to your table."
+  },
+  {
+    "e": "¿Hay descuento para niños?",
+    "n": "Is there a discount for children?",
+    "c": "dialogos",
+    "re": "Sí, los niños menores de 10 años pagan el 50%.",
+    "rn": "Yes, children under 10 pay 50%."
+  },
+  {
+    "e": "¿Las fotos están incluidas?",
+    "n": "Are the photos included?",
+    "c": "dialogos",
+    "re": "Las fotos se venden por separado, el paquete digital cuesta 30 dólares.",
+    "rn": "Photos are sold separately, the digital package costs 30 dollars."
   }
 ];
