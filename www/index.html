@@ -235,32 +235,7 @@ textarea{width:100%;border:none;background:transparent;font-size:16px;resize:non
 </div>
 
 <!-- db9.js NO se carga (colisiona con data9.js: ambos declaran const db9). -->
-<script src="data1.js"></script>
-<script src="data2.js"></script>
-<script src="data3.js"></script>
-<script src="data4.js"></script>
-<script src="data5.js"></script>
-<script src="data6.js"></script>
-<script src="data7.js"></script>
-<script src="data8.js"></script>
-<script src="data9.js"></script>
-<script src="data10.js"></script>
-<script src="data11.js"></script>
-<script src="db9-tirolesa.js"></script>
-<script src="db10-buceo.js"></script>
-<script src="db11-cuatrimotos.js"></script>
-<script src="db12-yates.js"></script>
-<script src="db13-tequila.js"></script>
-<script src="db14-paquetes.js"></script>
-<script src="db15-informacion.js"></script>
-<script src="db16-extra.js"></script>
-<script src="db17-extra.js"></script>
-<script src="db18-extra.js"></script>
-<script src="db19-hotel.js"></script>
-<script src="db20-clientes.js"></script>
-<script src="db21-pmr.js"></script>
-<script src="db22-dialogos.js"></script>
-
+<script src="db-master.js"></script>
 <script>
 const PROFILES = {
   deli: { name: '🛒 Deli / Tienda', cats: ['bienvenida', 'producto', 'precios', 'objeciones', 'cierre'] },
@@ -346,23 +321,11 @@ const Plugins = (window.Capacitor && window.Capacitor.Plugins) || {};
 function safe(name){ try { return typeof eval(name) !== 'undefined' ? eval(name) : null; } catch(e){ return null; } }
 
 function loadAllData(){
-  const sources = [
-    ['db1', safe('db1')], ['db2', safe('db2')], ['db3', safe('db3')], ['db4', safe('db4')],
-    ['db5', safe('db5')], ['db6', safe('db6')], ['db7', safe('db7')], ['db8', safe('db8')],
-    ['db9', safe('db9')], ['db10', safe('db10')], ['db11', safe('db11')],
-    ['db9_tirolesa', safe('db9_tirolesa')], ['db10_buceo', safe('db10_buceo')],
-    ['db11_cuatrimotos', safe('db11_cuatrimotos')], ['db12_yates', safe('db12_yates')],
-    ['db13_tequila', safe('db13_tequila')], ['db14_paquetes', safe('db14_paquetes')],
-    ['db15_informacion', safe('db15_informacion')], ['db16_extra', safe('db16_extra')],
-    ['db17_extra', safe('db17_extra')], ['db18_extra', safe('db18_extra')],
-    ['db19_hotel', safe('db19_hotel')],
-    ['db20_clientes', safe('db20_clientes')],
-    ['db21_pmr', safe('db21_pmr')],
-    ['db22_dialogos', safe('db22_dialogos')]
-  ];
+  const sources = [['db_master', safe('db_master')]];
   const collected = [];
   const seen = new Set();
   let activeSources = 0;
+
   sources.forEach(([name, arr]) => {
     if(!Array.isArray(arr) || arr.length === 0) return;
     activeSources++;
@@ -373,6 +336,7 @@ function loadAllData(){
       const category = (item.c || item.categoria || item.category || 'todas').toString().toLowerCase().trim();
       const reply_es = (item.re || '').toString().trim();
       const reply_en = (item.rn || '').toString().trim();
+      
       if(text) {
         const dedupKey = text.toLowerCase() + '|' + translation.toLowerCase();
         if (!seen.has(dedupKey)) {
@@ -392,15 +356,7 @@ function loadAllData(){
     }
   } catch(e) { console.warn('Error cargando frases personalizadas', e); }
 
-  el.audioStatus.textContent = '✅ ' + state.phrases.length + ' frases · ' + activeSources + ' fuentes';
-}
-
-function saveCustomPhrases(phrases) {
-  try {
-    // Solo guardamos las frases que el usuario agregó
-    const custom = phrases.filter(p => p.src === 'user');
-    localStorage.setItem('tvp_custom_phrases', JSON.stringify(custom));
-  } catch(e) { console.warn('Error guardando frases personalizadas', e); }
+  el.audioStatus.textContent = '✅ ' + state.phrases.length + ' frases · 1 Fuente Maestra';
 }
 
 function allCategories(){
