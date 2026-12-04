@@ -92,9 +92,33 @@ textarea{width:100%;border:none;background:transparent;font-size:16px;resize:non
 
 /* Hacer las etiquetas de categorías/perfiles más chicas */
 .category-tag { font-size: 13px; padding: 6px 10px; }
+
+/* Pantalla de Bloqueo de Licencia */
+.license-blocker { position: fixed; inset: 0; background: #fdfbf7; z-index: 99999; display: none; flex-direction: column; justify-content: center; align-items: center; padding: 24px; text-align: center; }
+.license-blocker.active { display: flex; }
+.license-box { background: #fff; border: 2px solid #d4af37; border-radius: 20px; padding: 30px 20px; max-width: 400px; width: 100%; box-shadow: 0 10px 30px rgba(212,175,55,0.2); }
+.license-box h2 { color: #b8860b; font-size: 22px; margin-bottom: 10px; }
+.license-box p { color: #64748b; font-size: 14px; margin-bottom: 20px; line-height: 1.5; }
+.license-input { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 14px; margin-bottom: 16px; outline: none; }
+.license-input:focus { border-color: #d4af37; box-shadow: 0 0 0 3px rgba(212,175,55,0.2); }
+.license-btn { width: 100%; background: #d4af37; color: #fff; border: none; padding: 14px; border-radius: 10px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.2s; }
+.license-btn:hover { background: #b8860b; }
+.license-error { color: #ef4444; font-size: 13px; margin-top: 10px; font-weight: 600; display: none; }
 </style>
 </head>
 <body>
+<!-- PANTALLA DE BLOQUEO POR LICENCIA -->
+<div id="licenseBlocker" class="license-blocker">
+  <div class="license-box">
+    <div style="font-size: 48px; margin-bottom: 10px;">🔒</div>
+    <h2>Licencia Requerida</h2>
+    <p>Tu período de prueba ha expirado o la licencia no es válida. Por favor, ingresa tu código de activación (JWT) para continuar usando <strong>Asistente Ventas/Servicio</strong>.</p>
+    <input type="text" id="licenseInput" class="license-input" placeholder="Pega tu código de activación aquí...">
+    <button id="activateLicenseBtn" class="license-btn">Activar Licencia</button>
+    <div id="licenseError" class="license-error">Código inválido o expirado. Intenta de nuevo.</div>
+  </div>
+</div>
+
 <div class="app-container">
   <div style="text-align:center; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid #e2e8f0;">
     <span style="font-size:11px; color:#64748b; font-weight:700; letter-spacing:0.8px; text-transform:uppercase;">
@@ -236,6 +260,9 @@ textarea{width:100%;border:none;background:transparent;font-size:16px;resize:non
 
 <!-- db9.js NO se carga (colisiona con data9.js: ambos declaran const db9). -->
 <script src="db-master.js"></script>
+<script src="license/vendor/jose.js"></script>
+<script src="license/validator.js"></script>
+<script src="license/license-manager.js"></script>
 <script>
 const PROFILES = {
   deli: { name: '🛒 Deli / Tienda', cats: ['bienvenida', 'producto', 'precios', 'objeciones', 'cierre'] },
@@ -939,7 +966,75 @@ function closeAccordions() {
     }
   });
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
+  // === INICIALIZACIÓN DEL SISTEMA DE LICENCIAS ===
+  if (typeof checkLicenseStatus === 'function') {
+    try {
+      const status = await checkLicenseStatus();
+      console.log('Estado de licencia:', status);
+      
+      if (status === 'EXPIRED') {
+        document.getElementById('licenseBlocker').classList.add('active');
+      } else if (status === 'TRIAL') {
+        // Opcional: Mostrar un pequeño banner o alerta con los días restantes
+        // alert('Estás en período de prueba. Quedan X días.');
+      }
+      // Si es 'LICENSED', no hace nada y deja pasar.
+      
+    } catch (e) {
+      console.error('Error al verificar licencia:', e);
+    }
+  }
+
+  // Botón de activación
+  const activateBtn = document.getElementById('activateLicenseBtn');
+  if (activateBtn) {
+    activateBtn.addEventListener('click', async () => {
+      const jwt = document.getElementById('licenseInput').value.trim();
+      const errorDiv = document.getElementById('licenseError');
+      
+      if (!jwt) {
+        errorDiv.textContent = 'Por favor, ingresa un código.';
+        errorDiv.style.display = 'block';
+        return;
+      }
+
+      errorDiv.style.display = 'none';
+      activateBtn.textContent = 'Validando...';
+      
+      try {
+        // Asumimos que license-manager.js expone una función 'activateLicense' o 'saveLicense'
+        // Si tu función se llama distinto, cámbiala aquí:
+        if (typeof activateLicense === 'function') {
+          const isValid = await activateLicense(jwt);
+          if (isValid) {
+            document.getElementById('licenseBlocker').classList.remove('active');
+            alert('¡Licencia activada con éxito!');
+          } else {
+            errorDiv.textContent = 'Código inválido o expirado.';
+            errorDiv.style.display = 'block';
+          }
+        } else {
+          // Plan B si la función tiene otro nombre
+          localStorage.setItem('license_jwt', jwt);
+          const isValid = await validateLicense(jwt);
+          if (isValid) {
+             document.getElementById('licenseBlocker').classList.remove('active');
+          } else {
+             errorDiv.textContent = 'Código inválido.';
+             errorDiv.style.display = 'block';
+          }
+        }
+      } catch (err) {
+        errorDiv.textContent = 'Error de validación. Revisa el código.';
+        errorDiv.style.display = 'block';
+      }
+      activateBtn.textContent = 'Activar Licencia';
+    });
+  }
+
+  // === EL RESTO DE TU LÓGICA DE LA APP ===
+  el.audioStatus.textContent = hasCap ? '✅ Capacitor nativo' : '✅ Modo web';
   el.audioStatus.textContent = hasCap ? '✅ Capacitor nativo' : '✅ Modo web';
   loadAllData();
   try { state.history = JSON.parse(localStorage.getItem('tvp_history') || '[]'); } catch(e){ state.history = []; }
