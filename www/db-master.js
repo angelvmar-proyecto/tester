@@ -5694,22 +5694,22 @@ const db_master = [
     "e": "¿Puedo pasar con esta comida?",
     "n": "Can I bring this food through?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que sea comida sólida y esté sellada.",
+    "rn": "Yes, as long as it's solid food and sealed."
   },
   {
     "e": "¿Dónde recojo mis pertenencias después del escáner?",
     "n": "Where do I collect my belongings after the scanner?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Justo aquí al final de la banda transportadora.",
+    "rn": "Right here at the end of the conveyor belt."
   },
   {
     "e": "¿Cuál es el motivo de su visita al país?",
     "n": "What is the purpose of your visit to the country?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Estoy aquí de vacaciones por unos días.",
+    "rn": "I am here on vacation for a few days."
   },
   {
     "e": "Vengo de vacaciones y me quedo dos semanas.",
@@ -5722,8 +5722,8 @@ const db_master = [
     "e": "¿Dónde se va a alojar durante su estancia?",
     "n": "Where will you be staying during your visit?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Me hospedaré en el Grand Cancun Resort.",
+    "rn": "I will be staying at the Grand Cancun Resort."
   },
   {
     "e": "Me alojo en un hotel en la zona turística.",
@@ -5736,15 +5736,15 @@ const db_master = [
     "e": "¿Cuánto tiempo piensa quedarse en el país?",
     "n": "How long do you plan to stay in the country?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Planeo quedarme por dos semanas.",
+    "rn": "I plan to stay for two weeks."
   },
   {
     "e": "¿Es su primera vez en este país?",
     "n": "Is this your first time in this country?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es mi primera vez aquí.",
+    "rn": "Yes, it is my very first time here."
   },
   {
     "e": "Viajo solo, por turismo.",
@@ -5757,8 +5757,8 @@ const db_master = [
     "e": "¿Tiene boleto de regreso?",
     "n": "Do you have a return ticket?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi boleto de regreso en mi celular.",
+    "rn": "Yes, here is my return ticket on my phone."
   },
   {
     "e": "Aquí está mi reserva de hotel y mi itinerario.",
@@ -5771,106 +5771,106 @@ const db_master = [
     "e": "¿Necesito visa para entrar al país?",
     "n": "Do I need a visa to enter the country?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "No, su pasaporte es suficiente para turismo.",
+    "rn": "No, your passport is enough for tourism."
   },
   {
     "e": "¿A qué hora empieza el embarque?",
     "n": "What time does boarding start?",
     "c": "aeropuerto",
-    "re": "El abordaje empieza a las 2:30 PM en la puerta 12.",
-    "rn": "Boarding starts at 2:30 PM at gate 12."
+    "re": "El abordaje empieza a las 3:30 PM en la puerta 12.",
+    "rn": "Boarding starts at 3:30 PM at gate 12."
   },
   {
     "e": "¿Está lejos la puerta de embarque B12?",
     "n": "Is gate B12 far from here?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está a unos 10 minutos caminando de aquí.",
+    "rn": "It is about a 10-minute walk from here."
   },
   {
     "e": "¿Han anunciado ya el vuelo a Madrid?",
     "n": "Have they announced the flight to Madrid yet?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Todavía no, esté atento a la pantalla de información.",
+    "rn": "Not yet, keep an eye on the information screen."
   },
   {
     "e": "¿Cuánto tardo en llegar a la puerta caminando?",
     "n": "How long does it take to walk to the gate?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Toma unos 15 minutos a paso normal.",
+    "rn": "It takes about 15 minutes at a normal pace."
   },
   {
     "e": "¿Hay una sala VIP cerca de esta puerta?",
     "n": "Is there a VIP lounge near this gate?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay una justo a la vuelta de la esquina.",
+    "rn": "Yes, there is one just around the corner."
   },
   {
     "e": "¿Puedo abordar con mi hijo pequeño primero?",
     "n": "Can I board first with my small child?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, las familias con niños pequeños pueden abordar primero.",
+    "rn": "Yes, families with small children can board first."
   },
   {
     "e": "¿El vuelo hace escala o es directo?",
     "n": "Is the flight direct or does it have a stopover?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Es un vuelo directo a su destino.",
+    "rn": "It is a direct flight to your destination."
   },
   {
     "e": "¿Dónde puedo ver la pantalla de salidas?",
     "n": "Where can I see the departures screen?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Justo arriba de la entrada al área de seguridad.",
+    "rn": "Right above the entrance to the security area."
   },
   {
     "e": "¿Esta puerta es para el vuelo a Cancún?",
     "n": "Is this gate for the flight to Cancun?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, esta es la puerta correcta para Cancún.",
+    "rn": "Yes, this is the correct gate for Cancun."
   },
   {
     "e": "¿Me avisa cuando llamen a mi grupo de embarque?",
     "n": "Could you let me know when my boarding group is called?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Claro, se lo haré saber de inmediato.",
+    "rn": "Of course, I will let you know right away."
   },
   {
     "e": "Mi vuelo está retrasado, ¿qué puedo hacer?",
     "n": "My flight is delayed; what can I do?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Por favor vaya al mostrador de la aerolínea para recibir asistencia.",
+    "rn": "Please go to the airline counter for assistance."
   },
   {
     "e": "¿Me pueden reprogramar para el siguiente vuelo?",
     "n": "Can you rebook me on the next flight?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, déjeme revisar la disponibilidad para el próximo vuelo.",
+    "rn": "Yes, let me check availability for the next flight."
   },
   {
     "e": "¿Me corresponde hotel y comida por el retraso?",
     "n": "Am I entitled to a hotel and meals due to the delay?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la aerolínea le proporcionará un voucher.",
+    "rn": "Yes, the airline will provide a voucher for you."
   },
   {
     "e": "¿Dónde reclamo la compensación por el retraso?",
     "n": "Where do I claim compensation for the delay?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En el mostrador de servicio al cliente cerca de la salida.",
+    "rn": "At the customer service desk near the exit."
   },
   {
     "e": "¿Han cancelado el vuelo? Necesito una alternativa.",
@@ -5883,36 +5883,36 @@ const db_master = [
     "e": "¿Puedo cambiar la fecha de mi boleto sin penalización?",
     "n": "Can I change my ticket date without a penalty?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Depende del tipo de tarifa que haya comprado.",
+    "rn": "It depends on the type of fare you purchased."
   },
   {
     "e": "¿Hay otro vuelo hoy a mi destino?",
     "n": "Is there another flight to my destination today?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay otro vuelo a las 8 PM.",
+    "rn": "Yes, there is another flight at 8 PM."
   },
   {
     "e": "¿Me puede dar un comprobante del retraso para el seguro?",
     "n": "Could you give me written proof of the delay for my insurance?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, le imprimiré un certificado de retraso.",
+    "rn": "Yes, I will print a delay certificate for you."
   },
   {
     "e": "¿A qué mostrador debo ir por el cambio de vuelo?",
     "n": "Which counter should I go to for the flight change?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Por favor vaya al mostrador principal de boletos 14.",
+    "rn": "Please go to the main ticket counter 14."
   },
   {
     "e": "¿La aerolínea cubre el transporte al hotel?",
     "n": "Does the airline cover transportation to the hotel?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ellos proporcionarán el servicio de transporte.",
+    "rn": "Yes, they will provide a shuttle service."
   },
   {
     "e": "Mi maleta no llegó en la banda de equipaje.",
@@ -5925,8 +5925,8 @@ const db_master = [
     "e": "¿Dónde está la oficina de equipajes perdidos?",
     "n": "Where is the lost luggage office?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está junto a la banda de equipaje número 3.",
+    "rn": "It is next to baggage carousel number 3."
   },
   {
     "e": "Necesito reportar la pérdida de mi equipaje.",
@@ -5939,15 +5939,15 @@ const db_master = [
     "e": "¿Cuánto tarda el proceso de reclamo?",
     "n": "How long does the claim process take?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Generalmente toma de 24 a 48 horas resolverlo.",
+    "rn": "It usually takes 24 to 48 hours to resolve."
   },
   {
     "e": "¿Me pueden entregar la maleta en el hotel?",
     "n": "Can you deliver the suitcase to my hotel?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos entregarla en su hotel una vez encontrada.",
+    "rn": "Yes, we can deliver it to your hotel once found."
   },
   {
     "e": "Aquí está mi comprobante de equipaje.",
@@ -5960,15 +5960,15 @@ const db_master = [
     "e": "¿Puedo comprar artículos de primera necesidad mientras llega mi maleta?",
     "n": "Can I buy essentials while waiting for my bag?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, y puede guardar los recibos para el reembolso.",
+    "rn": "Yes, and you can keep the receipts for reimbursement."
   },
   {
     "e": "¿La aerolínea reembolsa estos gastos?",
     "n": "Does the airline reimburse these expenses?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor guarde todos sus recibos originales.",
+    "rn": "Yes, please keep all your original receipts."
   },
   {
     "e": "Necesito un número de reporte para dar seguimiento.",
@@ -5981,85 +5981,85 @@ const db_master = [
     "e": "¿Dónde recojo el equipaje sobredimensionado?",
     "n": "Where do I pick up oversized luggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En el área de equipaje especial cerca de la banda 5.",
+    "rn": "At the special baggage area near carousel 5."
   },
   {
     "e": "Tengo una conexión, ¿debo recoger mi maleta?",
     "n": "I have a connection; do I need to pick up my bag?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "No, está documentada hasta su destino final.",
+    "rn": "No, it is checked through to your final destination."
   },
   {
     "e": "¿Cuánto tiempo tengo entre un vuelo y otro?",
     "n": "How much time do I have between flights?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Tiene cerca de 2 horas antes de su próximo vuelo.",
+    "rn": "You have about 2 hours before your next flight."
   },
   {
     "e": "¿Es suficiente una hora de escala?",
     "n": "Is a one-hour layover enough?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Es un poco justo, pero posible si se dirige directo.",
+    "rn": "It is a bit tight, but possible if you go directly."
   },
   {
     "e": "¿Voy a perder mi conexión si el primer vuelo se retrasa?",
     "n": "Will I miss my connection if the first flight is delayed?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "La aerolínea lo reubicará si llega a perderlo.",
+    "rn": "The airline will rebook you if you miss it."
   },
   {
     "e": "¿Debo volver a pasar por seguridad para la conexión?",
     "n": "Do I have to go through security again for the connection?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, debe pasar por seguridad nuevamente.",
+    "rn": "Yes, you must go through security again."
   },
   {
     "e": "¿En qué terminal sale mi siguiente vuelo?",
     "n": "Which terminal is my next flight from?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Su próximo vuelo sale de la terminal 2.",
+    "rn": "Your next flight departs from terminal 2."
   },
   {
     "e": "¿Hay un tren o bus entre terminales?",
     "n": "Is there a train or bus between terminals?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay un tren de traslado gratuito cada 5 minutos.",
+    "rn": "Yes, there is a free shuttle train every 5 minutes."
   },
   {
     "e": "Me perdí la conexión, ¿qué hago ahora?",
     "n": "I missed my connection; what do I do now?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Vaya al mostrador de la aerolínea, ellos le ayudarán a reubicarse.",
+    "rn": "Go to the airline desk, they will help you rebook."
   },
   {
     "e": "¿Me pueden ayudar a llegar a la puerta de conexión?",
     "n": "Could you help me get to the connection gate?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, sígame, yo lo llevaré hasta allá.",
+    "rn": "Yes, follow me, I will take you there."
   },
   {
     "e": "¿Mi equipaje va directo al destino final?",
     "n": "Is my luggage checked through to the final destination?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, su maleta va directo a la parada final.",
+    "rn": "Yes, your bag goes directly to the final stop."
   },
   {
     "e": "¿Tengo que declarar algo en la aduana?",
     "n": "Do I have anything to declare at customs?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "No, solo tengo artículos personales.",
+    "rn": "No, I only have personal items."
   },
   {
     "e": "No tengo nada que declarar.",
@@ -6072,15 +6072,15 @@ const db_master = [
     "e": "¿Cuánto tabaco y alcohol puedo pasar?",
     "n": "How much tobacco and alcohol can I bring in?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Hasta 3 litros de alcohol y 10 cajetillas de cigarros.",
+    "rn": "Up to 3 liters of alcohol and 10 packs of cigarettes."
   },
   {
     "e": "¿Dónde está el mostrador de la aduana?",
     "n": "Where is the customs counter?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está justo después del reclamo de equipaje.",
+    "rn": "It is right after baggage claim."
   },
   {
     "e": "Es para uso personal, no para reventa.",
@@ -6093,15 +6093,15 @@ const db_master = [
     "e": "¿Debo pagar impuestos por estos artículos?",
     "n": "Do I have to pay duties on these items?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesita pagar un impuesto por estos artículos.",
+    "rn": "Yes, you need to pay a tax for these items."
   },
   {
     "e": "¿Puedo traer alimentos envasados?",
     "n": "Can I bring packaged food?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que esté sellado y no sea producto fresco.",
+    "rn": "Yes, as long as it is sealed and not fresh produce."
   },
   {
     "e": "Aquí está la factura de lo que compré.",
@@ -6114,15 +6114,15 @@ const db_master = [
     "e": "¿Dónde reclamo el equipaje después de la aduana?",
     "n": "Where do I claim my luggage after customs?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Afuera, en la banda principal.",
+    "rn": "Outside, at the main carousel."
   },
   {
     "e": "¿Hay una fila rápida para conexiones?",
     "n": "Is there a fast lane for connections?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor use la fila prioritaria de la izquierda.",
+    "rn": "Yes, please use the priority lane on the left."
   },
   {
     "e": "¿Cuánto cuesta un taxi al centro de la ciudad?",
