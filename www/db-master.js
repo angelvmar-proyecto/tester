@@ -6527,36 +6527,36 @@ const db_master = [
     "e": "¿Tienen camisetas con el nombre de la ciudad?",
     "n": "Do you have T-shirts with the city name?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos camisetas en todas las tallas.",
+    "rn": "Yes, we have T-shirts in all sizes."
   },
   {
     "e": "¿Tienen tazas típicas del lugar?",
     "n": "Do you have typical local mugs?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos hermosas tazas de cerámica hechas a mano.",
+    "rn": "Yes, we have beautiful handmade ceramic mugs."
   },
   {
     "e": "¿Tienen algo con el escudo o la bandera del país?",
     "n": "Do you have something with the country's crest or flag?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos parches de bandera, tazas y llaveros.",
+    "rn": "Yes, we have flag patches, mugs, and keychains."
   },
   {
     "e": "¿Este souvenir es único o se vende en todas partes?",
     "n": "Is this souvenir unique or is it sold everywhere?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Es único, hecho a mano por una familia local.",
+    "rn": "It is unique, handmade by a local family."
   },
   {
     "e": "¿Venden artesanía hecha por indígenas locales?",
     "n": "Do you sell crafts made by local indigenous people?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, trabajamos directamente con comunidades indígenas.",
+    "rn": "Yes, we work directly with indigenous communities."
   },
   {
     "e": "Quiero un recuerdo pequeño que quepa en la mochila.",
@@ -6569,64 +6569,64 @@ const db_master = [
     "e": "¿Tienen algo de la gastronomía local?",
     "n": "Do you have something related to local gastronomy?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos vainilla, chocolate y chile en polvo.",
+    "rn": "Yes, we have vanilla, chocolate, and chilli powder."
   },
   {
     "e": "¿Tienen café, cacao o especias típicas?",
     "n": "Do you have typical coffee, cocoa, or spices?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos café local orgánico y cacao.",
+    "rn": "Yes, we have organic local coffee and cocoa."
   },
   {
     "e": "¿Cuál es el souvenir más vendido?",
     "n": "Which is your best-selling souvenir?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Los caballitos de tequila y los imanes son nuestros más vendidos.",
+    "rn": "The tequila shot glasses and magnets are our best sellers."
   },
   {
     "e": "¿Este es un recuerdo típico de esta región?",
     "n": "Is this a typical souvenir from this region?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es típico de la península de Yucatán.",
+    "rn": "Yes, it is typical from the Yucatan peninsula."
   },
   {
     "e": "¿Me puede decir dónde hay un mercado de artesanías?",
     "n": "Can you tell me where there's a craft market?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Hay un famoso mercado de artesanías en el centro llamado Mercado 28.",
+    "rn": "There is a famous craft market downtown called Mercado 28."
   },
   {
     "e": "¿Tienen recuerdos de playa o mar?",
     "n": "Do you have beach or sea souvenirs?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos artesanías de conchas y botellas de arena.",
+    "rn": "Yes, we have seashell crafts and sand bottles."
   },
   {
     "e": "¿Es apto para llevar en el equipaje de mano?",
     "n": "Is it allowed in carry-on luggage?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que no sea líquido ni punzocortante.",
+    "rn": "Yes, as long as it's not liquid or sharp."
   },
   {
     "e": "¿Tienen algo típico de la cultura local?",
     "n": "Do you have something typical of the local culture?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos calaveras del Día de Muertos y alebrijes.",
+    "rn": "Yes, we have Day of the Dead skulls and alebrijes."
   },
   {
     "e": "¿Tienen música o instrumentos típicos?",
     "n": "Do you have typical music or instruments?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos maracas y pequeñas guitarras de madera.",
+    "rn": "Yes, we have maracas and small wooden guitars."
   },
   {
     "e": "Busco algo para decorar mi casa.",
@@ -6639,253 +6639,253 @@ const db_master = [
     "e": "¿Tienen textiles o tejidos típicos?",
     "n": "Do you have typical textiles or weavings?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos hamacas y blusas bordadas.",
+    "rn": "Yes, we have hammocks and embroidered blouses."
   },
   {
     "e": "¿Tienen cerámica o alfarería local?",
     "n": "Do you have local pottery or ceramics?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos cerámica de Talavera y figuras de barro.",
+    "rn": "Yes, we have Talavera pottery and clay figures."
   },
   {
     "e": "¿Tienen joyería típica del país?",
     "n": "Do you have typical jewelry from the country?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos hermosa joyería de plata de Taxco.",
+    "rn": "Yes, we have beautiful silver jewelry from Taxco."
   },
   {
     "e": "¿Tienen souvenirs de madera tallada?",
     "n": "Do you have carved wooden souvenirs?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos máscaras de madera tallada y alebrijes.",
+    "rn": "Yes, we have carved wooden masks and alebrijes."
   },
   {
     "e": "¿Este recuerdo es ecológico?",
     "n": "Is this souvenir eco-friendly?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está hecho de madera reciclada y fibras naturales.",
+    "rn": "Yes, it is made from recycled wood and natural fibers."
   },
   {
     "e": "¿Tienen algo típico que se pueda comer?",
     "n": "Do you have something typical that can be eaten?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos miel local, chocolate y dulces.",
+    "rn": "Yes, we have local honey, chocolate, and candies."
   },
   {
     "e": "¿Puedo llevar este recuerdo en el avión sin problema?",
     "n": "Can I take this souvenir on the plane without a problem?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, solo póngalo en su equipaje documentado si es frágil.",
+    "rn": "Yes, just put it in your checked bag if it's fragile."
   },
   {
     "e": "¿Hacen tax free?",
     "n": "Do you offer tax-free shopping?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, somos una tienda tax-free para turistas internacionales.",
+    "rn": "Yes, we are a tax-free store for international tourists."
   },
   {
     "e": "¿Cuál es el mínimo de compra para tax free?",
     "n": "What is the minimum purchase for tax-free?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "La compra mínima es de 1,200 pesos.",
+    "rn": "The minimum purchase is 1,200 pesos."
   },
   {
     "e": "¿Me pueden dar el formulario de tax free?",
     "n": "Can you give me the tax-free form?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, le imprimiré el formulario ahora mismo.",
+    "rn": "Yes, I will print the form for you right now."
   },
   {
     "e": "¿Cómo funciona el reembolso de impuestos?",
     "n": "How does the tax refund work?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Le devuelven un porcentaje en el aeropuerto antes de su vuelo.",
+    "rn": "You get a percentage back at the airport before your flight."
   },
   {
     "e": "¿Dónde reclamo el tax free en el aeropuerto?",
     "n": "Where do I claim tax-free at the airport?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "En los kioscos de tax-free antes del punto de seguridad.",
+    "rn": "At the tax-free kiosks before the security checkpoint."
   },
   {
     "e": "¿Necesito mostrar los productos en la aduana?",
     "n": "Do I need to show the products at customs?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "A veces, así que manténgalos en su equipaje de mano.",
+    "rn": "Sometimes, so keep them in your carry-on."
   },
   {
     "e": "¿Cuánto porcentaje devuelven del IVA?",
     "n": "What percentage of VAT do they refund?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Puede recuperar hasta el 8.9% del 16% de IVA.",
+    "rn": "You can get up to 8.9% of the 16% VAT back."
   },
   {
     "e": "¿Aceptan tax free con tarjeta de crédito?",
     "n": "Do you accept tax-free with a credit card?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el reembolso se puede enviar directamente a su tarjeta.",
+    "rn": "Yes, the refund can be sent directly to your card."
   },
   {
     "e": "¿El reembolso es inmediato o tarda?",
     "n": "Is the refund immediate or does it take time?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Toma alrededor de 3 a 5 días hábiles.",
+    "rn": "It takes about 3 to 5 business days."
   },
   {
     "e": "¿Necesito el pasaporte para el tax free?",
     "n": "Do I need my passport for tax-free?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, su pasaporte es obligatorio.",
+    "rn": "Yes, your passport is mandatory."
   },
   {
     "e": "¿Puedo pedir tax free si pago en efectivo?",
     "n": "Can I request tax-free if I pay in cash?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aún necesita el pasaporte y la factura.",
+    "rn": "Yes, you still need the passport and invoice."
   },
   {
     "e": "¿Este producto está exento de impuestos?",
     "n": "Is this product tax-exempt?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Solo para turistas internacionales.",
+    "rn": "Only for international tourists."
   },
   {
     "e": "¿La tienda tiene el sello de tax free?",
     "n": "Does the store have the tax-free stamp?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos el sello oficial de tax-free.",
+    "rn": "Yes, we have the official tax-free stamp."
   },
   {
     "e": "¿Qué documentos necesito para el reembolso?",
     "n": "What documents do I need for the refund?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Pasaporte, pase de abordar y factura original.",
+    "rn": "Passport, boarding pass, and original invoice."
   },
   {
     "e": "¿Puedo hacer tax free por internet?",
     "n": "Can I do tax-free online?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "No, debe hacerse en persona en el aeropuerto.",
+    "rn": "No, it must be done in person at the airport."
   },
   {
     "e": "¿El tax free aplica a todos los productos?",
     "n": "Does tax-free apply to all products?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "No, solo a bienes, no a servicios ni alimentos.",
+    "rn": "No, only to goods, not services or food."
   },
   {
     "e": "¿Hay un plazo para reclamar el tax free?",
     "n": "Is there a deadline to claim tax-free?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, dentro de los 30 días posteriores a la compra.",
+    "rn": "Yes, within 30 days from the purchase date."
   },
   {
     "e": "¿Me pueden ayudar a llenar el formulario?",
     "n": "Can you help me fill out the form?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puedo ayudarle a llenarlo ahora mismo.",
+    "rn": "Yes, I can help you fill it out right now."
   },
   {
     "e": "¿Este recibo sirve para el tax free?",
     "n": "Is this receipt valid for tax-free?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, este es el recibo oficial de tax-free.",
+    "rn": "Yes, this is the official tax-free receipt."
   },
   {
     "e": "¿Dónde está la oficina de tax free en el aeropuerto?",
     "n": "Where is the tax-free office at the airport?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "En la terminal 2, cerca de los mostradores de facturación.",
+    "rn": "In terminal 2, near the check-in counters."
   },
   {
     "e": "¿Puedo combinar varias compras para llegar al mínimo?",
     "n": "Can I combine several purchases to reach the minimum?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que sean de la misma tienda.",
+    "rn": "Yes, as long as they are from the same store."
   },
   {
     "e": "¿El tax free incluye el envío?",
     "n": "Does tax-free include shipping?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "No, el envío no está incluido.",
+    "rn": "No, shipping is not included."
   },
   {
     "e": "¿Hay que declarar el tax free en mi país?",
     "n": "Do I have to declare tax-free in my country?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor revise las reglas de aduana de su país.",
+    "rn": "Yes, please check your country's customs rules."
   },
   {
     "e": "¿Puedo usar tax free si soy residente?",
     "n": "Can I use tax-free if I'm a resident?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "No, es solo para turistas extranjeros.",
+    "rn": "No, it is only for foreign tourists."
   },
   {
     "e": "¿Me devuelven el dinero en efectivo o en tarjeta?",
     "n": "Do they refund in cash or card?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Puede elegir efectivo o tarjeta de crédito.",
+    "rn": "You can choose cash or credit card."
   },
   {
     "e": "¿Cuánto descuentan de comisión por el reembolso?",
     "n": "How much commission do they charge for the refund?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Hay una pequeña comisión administrativa.",
+    "rn": "There is a small administrative fee."
   },
   {
     "e": "¿Este producto tiene sello tax free en la caja?",
     "n": "Does this product have the tax-free seal on the box?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, busque el logo de tax-free en la caja.",
+    "rn": "Yes, look for the tax-free logo on the box."
   },
   {
     "e": "¿Puedo solicitar tax free por una compra online?",
     "n": "Can I request tax-free for an online purchase?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "No, es solo para compras en tienda física.",
+    "rn": "No, it is only for in-store purchases."
   },
   {
     "e": "¿Necesito factura para el tax free?",
     "n": "Do I need an invoice for tax-free?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, se requiere una factura formal.",
+    "rn": "Yes, a formal invoice (factura) is required."
   },
   {
     "e": "¿El tax free aplica a compras de regalo?",
