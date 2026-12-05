@@ -10,8 +10,8 @@ const db_master = [
     "e": "¿Busca algo suave o con más carácter para su paladar?",
     "n": "Are you looking for something smooth or with more character for your palate?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Le recomiendo este si quiere algo suave, o este otro si prefiere un sabor más fuerte.",
+    "rn": "I recommend this one if you want smooth, or this one if you prefer a stronger character."
   },
   {
     "e": "Esta edición limitada es ideal para regalar en ocasiones especiales.",
@@ -59,8 +59,8 @@ const db_master = [
     "e": "¿Lo va a disfrutar solo o le sugiero un mezclador?",
     "n": "Will you enjoy it neat, or shall I suggest a mixer?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Lo tomaré solo, pero por favor traiga un mezclador por si acaso.",
+    "rn": "I will enjoy it neat, but please bring a mixer just in case."
   },
   {
     "e": "Tiene un cuerpo robusto, ideal para sabores intensos.",
@@ -122,8 +122,8 @@ const db_master = [
     "e": "¿Es para consumo personal o un regalo corporativo?",
     "n": "Is it for personal consumption or a corporate gift?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Es para un regalo corporativo. ¿Tienen una caja premium?",
+    "rn": "It is for a corporate gift. Do you have a premium box?"
   },
   {
     "e": "Este coñac tiene más de 20 años en barrica de roble.",
@@ -171,8 +171,8 @@ const db_master = [
     "e": "¿Prefiere notas frutales o algo más especiado?",
     "n": "Do you prefer fruity notes or something more spiced?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero algo más especiado. Permítame mostrarle nuestros tequilas añejos.",
+    "rn": "I prefer something more spiced. Let me show you our aged tequilas."
   },
   {
     "e": "Esta botella viene con certificado de autenticidad.",
@@ -213,8 +213,8 @@ const db_master = [
     "e": "¿Le gustaría una caja de madera para mayor presentación?",
     "n": "Would you like a wooden box for better presentation?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la caja de madera sería perfecta para el regalo.",
+    "rn": "Yes, the wooden box would be perfect for the gift."
   },
   {
     "e": "Este sake es premium, se sirve ligeramente frío.",
@@ -248,8 +248,8 @@ const db_master = [
     "e": "¿Ha probado nuestra selección de vinos orgánicos?",
     "n": "Have you tried our selection of organic wines?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Todavía no. Me encantaría probar una muestra del tinto orgánico.",
+    "rn": "Not yet. I would love to try a sample of the organic red."
   },
   {
     "e": "Este tequila blanco es perfecto para margaritas premium.",
@@ -290,8 +290,8 @@ const db_master = [
     "e": "¿Desea que le separe unas botellas antes de que se agoten?",
     "n": "Would you like me to set aside bottles before they run out?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor apárteme dos botellas.",
+    "rn": "Yes, please set aside two bottles for me."
   },
   {
     "e": "Este whisky japonés es reconocido por su delicadeza.",
@@ -325,8 +325,8 @@ const db_master = [
     "e": "¿Busca algo para sorprender a un conocedor?",
     "n": "Are you looking to surprise a connoisseur?",
     "c": "licores",
-    "re": "",
-    "rn": ""
+    "re": "Sí, mi padre es un experto en tequila.",
+    "rn": "Yes, my father is an expert in tequila."
   },
   {
     "e": "Este vermú es el secreto de los mejores bartenders.",
@@ -388,8 +388,8 @@ const db_master = [
     "e": "¿Prefiere aromas dulces, florales o frescos?",
     "n": "Do you prefer sweet, floral, or fresh scents?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero los aromas florales. ¿Qué me recomienda?",
+    "rn": "I prefer floral scents. What do you recommend?"
   },
   {
     "e": "Este perfume evoca un jardín en primavera.",
@@ -451,8 +451,8 @@ const db_master = [
     "e": "¿Le gustaría probar la versión en aceite o spray?",
     "n": "Would you like to try the oil version or spray?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Me gustaría probar la versión en spray, por favor.",
+    "rn": "I would like to try the spray version, please."
   },
   {
     "e": "Tiene un toque de vainilla que lo hace adictivo.",
@@ -486,8 +486,8 @@ const db_master = [
     "e": "¿Busca algo clásico o una novedad moderna?",
     "n": "Looking for something classic or a modern novelty?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Estoy buscando algo clásico y elegante.",
+    "rn": "I am looking for something classic and elegant."
   },
   {
     "e": "Este aroma se intensifica con el calor corporal.",
@@ -535,8 +535,8 @@ const db_master = [
     "e": "¿Ha considerado el set con loción corporal?",
     "n": "Have you considered the set with body lotion?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el set es una gran idea para un regalo.",
+    "rn": "Yes, the set is a great idea for a gift."
   },
   {
     "e": "Esta fragancia es sinónimo de lujo.",
@@ -577,8 +577,8 @@ const db_master = [
     "e": "¿Desea que lo envuelva en caja premium?",
     "n": "Would you like it wrapped in a premium box?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envuélvalo en la caja premium.",
+    "rn": "Yes, please wrap it in the premium box."
   },
   {
     "e": "Es una fragancia que genera cumplidos constantemente.",
@@ -605,8 +605,8 @@ const db_master = [
     "e": "¿Le gustaría incluir una tarjeta de dedicatoria?",
     "n": "Would you like to include a dedication card?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría escribir un mensaje corto.",
+    "rn": "Yes, I would like to write a short message."
   },
   {
     "e": "Captura la esencia del mediterráneo.",
@@ -647,8 +647,8 @@ const db_master = [
     "e": "¿Busca algo para ocasión romántica o diaria?",
     "n": "Looking for something romantic or for everyday?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Es para una cena romántica, así que algo especial.",
+    "rn": "It is for a romantic dinner, so something special."
   },
   {
     "e": "Tiene una proyección moderada, muy elegante.",
@@ -689,8 +689,8 @@ const db_master = [
     "e": "¿Le gustaría sentir la diferencia en su muñeca?",
     "n": "Would you like to feel the difference on your wrist?",
     "c": "perfumes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría probarlo en mi piel.",
+    "rn": "Yes, I would like to test it on my skin."
   },
   {
     "e": "Gracias por permitirnos ser parte de su firma olfativa.",
@@ -3496,8 +3496,8 @@ const db_master = [
     "e": "¡Buenos días! ¿En qué puedo ayudarle hoy?",
     "n": "Good morning! How can I help you today?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Buenos días, solo estoy mirando por ahora, gracias.",
+    "rn": "Good morning, I am just looking around for now, thank you."
   },
   {
     "e": "Bienvenido, tome su tiempo para mirar.",
@@ -3510,8 +3510,8 @@ const db_master = [
     "e": "Hola, ¿es su primera vez con nosotros?",
     "n": "Hello, is this your first time with us?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es mi primera vez aquí en Cancún.",
+    "rn": "Yes, it is my first time here in Cancun."
   },
   {
     "e": "Es un placer atenderle, soy su asesor.",
@@ -3524,8 +3524,8 @@ const db_master = [
     "e": "¿Busca algo en particular o solo está mirando?",
     "n": "Are you looking for something specific or just browsing?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Estoy buscando un recuerdo para mi familia.",
+    "rn": "I am looking for a souvenir for my family."
   },
   {
     "e": "Gracias por visitarnos, estamos para servirle.",
@@ -3552,8 +3552,8 @@ const db_master = [
     "e": "¿Le gustaría una bolsa para sus pertenencias?",
     "n": "Would you like a bag for your belongings?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor, una bolsa me vendría bien.",
+    "rn": "Yes, please, a bag would be helpful."
   },
   {
     "e": "Estamos aquí para hacer su experiencia agradable.",
@@ -3566,8 +3566,8 @@ const db_master = [
     "e": "¡Bienvenido! ¿Le ofrezco algo de beber?",
     "n": "Welcome! May I offer you something to drink?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Un poco de agua sería genial, gracias.",
+    "rn": "Some water would be great, thank you."
   },
   {
     "e": "Es un gusto tenerle en nuestra tienda.",
@@ -3580,15 +3580,15 @@ const db_master = [
     "e": "¿Necesita ayuda para encontrar una talla?",
     "n": "Do you need help finding a size?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estoy buscando una talla mediana.",
+    "rn": "Yes, I am looking for a size medium."
   },
   {
     "e": "Hola, ¿ya conoce nuestro programa de lealtad?",
     "n": "Hello, are you familiar with our loyalty program?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "No, no lo conozco. ¿Podría explicarme cómo funciona?",
+    "rn": "No, I am not. Could you explain how it works?"
   },
   {
     "e": "Gracias por elegirnos, no se arrepentirá.",
@@ -3608,8 +3608,8 @@ const db_master = [
     "e": "¡Hola! ¿Viene recomendado por alguien?",
     "n": "Hello! Were you recommended by someone?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un amigo me habló de este lugar.",
+    "rn": "Yes, a friend told me about this place."
   },
   {
     "e": "Estamos encantados de atenderle.",
@@ -3622,8 +3622,8 @@ const db_master = [
     "e": "¿Busca un regalo o algo para usted?",
     "n": "Are you looking for a gift or something for yourself?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Es un regalo para mi esposa.",
+    "rn": "It is a gift for my wife."
   },
   {
     "e": "Tome su tiempo, estoy aquí si tiene dudas.",
@@ -3643,15 +3643,15 @@ const db_master = [
     "e": "Es un placer conocerle, ¿cómo le llamo?",
     "n": "It is a pleasure to meet you, what is your name?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Mucho gusto, mi nombre es John.",
+    "rn": "Nice to meet you too, my name is John."
   },
   {
     "e": "¿Le gustaría que le muestre lo más vendido?",
     "n": "Would you like me to show you our best-sellers?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor muéstreme lo más popular.",
+    "rn": "Yes, please show me what is most popular."
   },
   {
     "e": "Gracias por su visita, esperamos ayudarle.",
@@ -3664,8 +3664,8 @@ const db_master = [
     "e": "Hola, ¿en qué categoría le puedo orientar?",
     "n": "Hello, which category can I guide you in?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Estoy interesado en las artesanías locales.",
+    "rn": "I am interested in the local crafts."
   },
   {
     "e": "Estamos aquí para hacerle la vida más fácil.",
@@ -3678,15 +3678,15 @@ const db_master = [
     "e": "¡Bienvenido! ¿Le gustaría una demostración?",
     "n": "Welcome! Would you like a demonstration?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una demostración sería genial.",
+    "rn": "Yes, a demonstration would be great."
   },
   {
     "e": "Es un gusto atenderle, ¿qué le trae hoy?",
     "n": "It is a pleasure to assist you, what brings you today?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Estoy buscando una cata de tequila.",
+    "rn": "I am looking for a tequila tasting."
   },
   {
     "e": "Permítame ayudarle a encontrar lo que necesita.",
@@ -3699,8 +3699,8 @@ const db_master = [
     "e": "Hola, ¿tiene alguna preferencia de marca?",
     "n": "Hello, do you have any brand preferences?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Usualmente prefiero las marcas locales.",
+    "rn": "I usually prefer local brands."
   },
   {
     "e": "Gracias por venir, estamos para servirle.",
@@ -3720,15 +3720,15 @@ const db_master = [
     "e": "Es un placer tenerle, ¿en qué le ayudo?",
     "n": "It is a pleasure to have you, how can I help?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Necesito ayuda para elegir un regalo.",
+    "rn": "I need help choosing a gift."
   },
   {
     "e": "¿Le gustaría conocer nuestras ofertas del día?",
     "n": "Would you like to know our daily deals?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ¿cuáles son las ofertas de hoy?",
+    "rn": "Yes, what are the specials today?"
   },
   {
     "e": "Hola, estoy aquí para resolver sus dudas.",
@@ -3748,8 +3748,8 @@ const db_master = [
     "e": "¡Bienvenido! ¿Le ofrezco una silla para descansar?",
     "n": "Welcome! May I offer you a chair to rest?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, gracias, es muy amable.",
+    "rn": "Yes, thank you, that is very kind."
   },
   {
     "e": "Es un gusto atenderle, su satisfacción es primero.",
@@ -3769,8 +3769,8 @@ const db_master = [
     "e": "Hola, ¿busca algo para una ocasión especial?",
     "n": "Hello, are you looking for something for a special occasion?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es para nuestro aniversario.",
+    "rn": "Yes, it is for our anniversary."
   },
   {
     "e": "Gracias por visitarnos, esperamos sorprenderle.",
@@ -3783,15 +3783,15 @@ const db_master = [
     "e": "¡Bienvenido! ¿Le gustaría un café mientras mira?",
     "n": "Welcome! Would you like a coffee while you look?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Un café sería perfecto, gracias.",
+    "rn": "A coffee would be perfect, thank you."
   },
   {
     "e": "¿Le gustaría que le llame por su nombre?",
     "n": "Would you like me to call you by your name?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, mi nombre es Sarah.",
+    "rn": "Yes, my name is Sarah."
   },
   {
     "e": "Hola, estamos aquí para hacerle sentir como en casa.",
@@ -3811,15 +3811,15 @@ const db_master = [
     "e": "¡Bienvenido! ¿Le gustaría un recorrido rápido?",
     "n": "Welcome! Would you like a quick tour?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría un recorrido rápido por la tienda.",
+    "rn": "Yes, I would love a quick tour of the store."
   },
   {
     "e": "Es un gusto atenderle, ¿tiene alguna pregunta?",
     "n": "It is a pleasure to assist you, do you have any questions?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ¿hacen envíos internacionales?",
+    "rn": "Yes, do you ship internationally?"
   },
   {
     "e": "Permítame ser su guía de compras hoy.",
@@ -3846,8 +3846,8 @@ const db_master = [
     "e": "Comprendo que lo va a pensar, ¿hay algo específico que le preocupe?",
     "n": "I understand you will think about it, is there anything specific that concerns you?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "El precio es un poco alto para mi presupuesto.",
+    "rn": "The price is a little high for my budget."
   },
   {
     "e": "Es un poco más caro, pero le durará el doble que otras marcas.",
@@ -3860,8 +3860,8 @@ const db_master = [
     "e": "Respeto su decisión, ¿puedo preguntarle qué le hizo dudar?",
     "n": "I respect your decision, may I ask what made you hesitate?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "No estoy seguro de si el color combinará con mi decoración.",
+    "rn": "I am not sure if the color will match my decor."
   },
   {
     "e": "Si el presupuesto es un problema, tenemos opciones de pago.",
@@ -3874,8 +3874,8 @@ const db_master = [
     "e": "Entiendo que no es lo que buscaba, ¿qué le gustaría cambiar?",
     "n": "I understand it is not what you were looking for, what would you like to change?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Preferiría un tono más oscuro.",
+    "rn": "I would prefer a darker shade."
   },
   {
     "e": "Es normal tener dudas, por eso ofrecemos garantía de satisfacción.",
@@ -3902,8 +3902,8 @@ const db_master = [
     "e": "Entiendo que necesita consultarlo, ¿le gustaría que le envíe la información?",
     "n": "I understand you need to consult, would you like me to send you the information?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envíeme un folleto por correo.",
+    "rn": "Yes, please send me a brochure by email."
   },
   {
     "e": "Es una inversión en su salud, y eso no tiene precio.",
@@ -3916,8 +3916,8 @@ const db_master = [
     "e": "Comprendo que el color no le convence, ¿tenemos otras opciones?",
     "n": "I understand the color does not convince you, do we have other options?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "¿Lo tienen en negro o azul?",
+    "rn": "Do you have it in black or blue?"
   },
   {
     "e": "Si el tamaño es un problema, podemos hacer un cambio sin costo.",
@@ -3944,8 +3944,8 @@ const db_master = [
     "e": "Comprendo que no es el momento, ¿cuándo le gustaría que le contacte?",
     "n": "I understand it is not the time, when would you like me to contact you?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Por favor contácteme la próxima semana.",
+    "rn": "Please contact me next week."
   },
   {
     "e": "Es un poco más de lo que planeaba, pero incluye accesorios gratis.",
@@ -3986,8 +3986,8 @@ const db_master = [
     "e": "Entiendo que el sabor no le gustó, ¿le ofrezco otra opción?",
     "n": "I understand you did not like the taste, shall I offer another option?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quizás algo más dulce.",
+    "rn": "Yes, maybe something sweeter."
   },
   {
     "e": "Comprendo que es un regalo, podemos envolverlo para que luzca perfecto.",
@@ -4007,8 +4007,8 @@ const db_master = [
     "e": "Entiendo que no es su estilo, ¿le muestro algo más moderno?",
     "n": "I understand it is not your style, shall I show you something more modern?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, prefiero los diseños modernos.",
+    "rn": "Yes, I prefer modern designs."
   },
   {
     "e": "Respeto su opinión, su satisfacción es nuestra prioridad.",
@@ -4063,8 +4063,8 @@ const db_master = [
     "e": "Respeto que no le interesa, ¿puedo preguntarle por qué?",
     "n": "I respect that you are not interested, may I ask why?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Solo estoy buscando algo diferente.",
+    "rn": "I am just looking for something different."
   },
   {
     "e": "Es una inversión en su tiempo, y el tiempo es oro.",
@@ -4189,15 +4189,15 @@ const db_master = [
     "e": "¿Le gustaría que se lo envuelva para regalo?",
     "n": "Would you like me to gift-wrap it for you?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envuélvalo, es un regalo.",
+    "rn": "Yes, please wrap it, it is a gift."
   },
   {
     "e": "¿Prefiere pagar con tarjeta o efectivo?",
     "n": "Do you prefer to pay by card or cash?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Pagaré con tarjeta, por favor.",
+    "rn": "I will pay by card, please."
   },
   {
     "e": "¿Se lo llevo en una bolsa o prefiere caja?",
