@@ -4203,344 +4203,344 @@ const db_master = [
     "e": "¿Se lo llevo en una bolsa o prefiere caja?",
     "n": "Shall I put it in a bag or do you prefer a box?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Una bolsa está bien, gracias.",
+    "rn": "A bag is fine, thank you."
   },
   {
     "e": "¿Le parece bien si procedemos con la compra?",
     "n": "Does it seem good to you if we proceed with the purchase?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, procedamos con la compra.",
+    "rn": "Yes, let's proceed with the purchase."
   },
   {
     "e": "¿Desea que le envíe el recibo por correo?",
     "n": "Would you like me to email you the receipt?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envíemelo por correo.",
+    "rn": "Yes, please email it to me."
   },
   {
     "e": "¿Le gustaría agregar la garantía extendida?",
     "n": "Would you like to add the extended warranty?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría la protección extra.",
+    "rn": "Yes, I would like the extra protection."
   },
   {
     "e": "¿Es todo por hoy o le muestro algo más?",
     "n": "Is that all for today or shall I show you something else?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Eso es todo por hoy, gracias.",
+    "rn": "That's all for today, thank you."
   },
   {
     "e": "¿Le parece una excelente elección?",
     "n": "Does it seem like an excellent choice?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es exactamente lo que estaba buscando.",
+    "rn": "Yes, it is exactly what I was looking for."
   },
   {
     "e": "¿Desea que le separe este modelo?",
     "n": "Would you like me to set this model aside?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor apártelo para mí.",
+    "rn": "Yes, please set it aside for me."
   },
   {
     "e": "¿Le gustaría que le enviemos el producto a casa?",
     "n": "Would you like us to ship the product to your home?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, enviarlo a mi casa sería genial.",
+    "rn": "Yes, shipping it to my home would be great."
   },
   {
     "e": "¿Prefiere que le llame para confirmar el pedido?",
     "n": "Would you prefer I call you to confirm the order?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor llámeme para confirmar.",
+    "rn": "Yes, please call me to confirm."
   },
   {
     "e": "¿Le parece bien el precio final?",
     "n": "Does the final price seem good to you?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el precio es justo.",
+    "rn": "Yes, the price is fair."
   },
   {
     "e": "¿Desea que le incluya las instrucciones de uso?",
     "n": "Would you like me to include the usage instructions?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, las instrucciones serían útiles.",
+    "rn": "Yes, the instructions would be helpful."
   },
   {
     "e": "¿Le gustaría aprovechar la promoción de hoy?",
     "n": "Would you like to take advantage of today's promotion?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero aprovechar la promoción.",
+    "rn": "Yes, I want to take advantage of the promotion."
   },
   {
     "e": "¿Se lo llevo ya o prefiere pensarlo un minuto más?",
     "n": "Shall I take it now or do you prefer to think about it a minute more?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Me lo llevo ahora, gracias.",
+    "rn": "I will take it now, thank you."
   },
   {
     "e": "¿Le parece bien si lo registramos para la garantía?",
     "n": "Does it seem good to you if we register it for warranty?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor regístrelo para la garantía.",
+    "rn": "Yes, please register it for the warranty."
   },
   {
     "e": "¿Desea que le muestre cómo funciona antes de irse?",
     "n": "Would you like me to show you how it works before you leave?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una demostración rápida sería genial.",
+    "rn": "Yes, a quick demonstration would be great."
   },
   {
     "e": "¿Le gustaría que le enviemos una muestra gratis?",
     "n": "Would you like us to send you a free sample?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría una muestra gratis.",
+    "rn": "Yes, I would love a free sample."
   },
   {
     "e": "¿Prefiere que le cobremos en una sola exhibición?",
     "n": "Do you prefer we charge you in a single payment?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un solo pago está bien.",
+    "rn": "Yes, a single payment is fine."
   },
   {
     "e": "¿Le parece bien si le apartamos el producto?",
     "n": "Does it seem good to you if we set the product aside?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor guárdemelo.",
+    "rn": "Yes, please keep it for me."
   },
   {
     "e": "¿Desea que le incluya una tarjeta de dedicatoria?",
     "n": "Would you like me to include a dedication card?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría escribir un mensaje.",
+    "rn": "Yes, I would like to write a message."
   },
   {
     "e": "¿Le gustaría que le llamemos cuando llegue el nuevo modelo?",
     "n": "Would you like us to call you when the new model arrives?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor avísenme cuando llegue.",
+    "rn": "Yes, please let me know when it arrives."
   },
   {
     "e": "¿Se lo llevo en este color o prefiere otro?",
     "n": "Shall I take it in this color or do you prefer another?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Este color es perfecto, gracias.",
+    "rn": "This color is perfect, thank you."
   },
   {
     "e": "¿Le parece bien si le aplicamos el descuento ahora?",
     "n": "Does it seem good to you if we apply the discount now?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor apliquen el descuento.",
+    "rn": "Yes, please apply the discount."
   },
   {
     "e": "¿Desea que le enviemos el producto hoy mismo?",
     "n": "Would you like us to ship the product today?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hoy sería perfecto.",
+    "rn": "Yes, today would be perfect."
   },
   {
     "e": "¿Le gustaría que le mostrara las opciones de pago?",
     "n": "Would you like me to show you the payment options?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, muéstreme las opciones de pago, por favor.",
+    "rn": "Yes, show me the payment options, please."
   },
   {
     "e": "¿Prefiere que le enviemos el producto por mensajería?",
     "n": "Do you prefer we send the product by courier?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por mensajería está bien.",
+    "rn": "Yes, by courier is fine."
   },
   {
     "e": "¿Le parece bien si le damos un 10% adicional?",
     "n": "Does it seem good to you if we give you an additional 10%?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, eso sería excelente.",
+    "rn": "Yes, that would be excellent."
   },
   {
     "e": "¿Desea que le incluya el manual en español?",
     "n": "Would you like me to include the manual in Spanish?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el manual en español sería útil.",
+    "rn": "Yes, the Spanish manual would be helpful."
   },
   {
     "e": "¿Le gustaría que le llamemos para hacer seguimiento?",
     "n": "Would you like us to call you for follow-up?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor denme seguimiento.",
+    "rn": "Yes, please follow up with me."
   },
   {
     "e": "¿Se lo llevo ya o prefiere que se lo enviemos?",
     "n": "Shall I take it now or do you prefer we ship it?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Por favor envíenlo a mi dirección.",
+    "rn": "Please ship it to my address."
   },
   {
     "e": "¿Le parece bien si le registramos en el programa de lealtad?",
     "n": "Does it seem good to you if we register you in the loyalty program?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero unirme al programa de lealtad.",
+    "rn": "Yes, I want to join the loyalty program."
   },
   {
     "e": "¿Desea que le incluya una bolsa ecológica?",
     "n": "Would you like me to include an eco-friendly bag?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una bolsa ecológica es genial.",
+    "rn": "Yes, an eco-friendly bag is great."
   },
   {
     "e": "¿Le gustaría que le enviemos el producto con seguro?",
     "n": "Would you like us to ship the product with insurance?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero el seguro de envío.",
+    "rn": "Yes, I want the shipping insurance."
   },
   {
     "e": "¿Prefiere que le cobremos en su tarjeta de crédito?",
     "n": "Do you prefer we charge your credit card?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, cobren a mi tarjeta de crédito, por favor.",
+    "rn": "Yes, charge my credit card, please."
   },
   {
     "e": "¿Le parece bien si le damos una demostración rápida?",
     "n": "Does it seem good to you if we give a quick demonstration?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una demostración sería buena.",
+    "rn": "Yes, a demonstration would be nice."
   },
   {
     "e": "¿Desea que le incluya el accesorio de regalo?",
     "n": "Would you like me to include the free accessory?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría el accesorio gratis.",
+    "rn": "Yes, I would like the free accessory."
   },
   {
     "e": "¿Le gustaría que le llamemos para confirmar la entrega?",
     "n": "Would you like us to call you to confirm delivery?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor llámenme cuando se entregue.",
+    "rn": "Yes, please call me when it's delivered."
   },
   {
     "e": "¿Se lo llevo en esta talla o le traigo otra?",
     "n": "Shall I take it in this size or bring you another?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Esta talla es perfecta, gracias.",
+    "rn": "This size is perfect, thank you."
   },
   {
     "e": "¿Le parece bien si le aplicamos la promoción?",
     "n": "Does it seem good to you if we apply the promotion?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, apliquen la promoción, por favor.",
+    "rn": "Yes, apply the promotion, please."
   },
   {
     "e": "¿Desea que le enviemos el producto a su oficina?",
     "n": "Would you like us to ship the product to your office?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, envíenlo a mi oficina.",
+    "rn": "Yes, ship it to my office."
   },
   {
     "e": "¿Le gustaría que le mostrara el modelo superior?",
     "n": "Would you like me to show you the higher model?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, déjeme ver el modelo superior.",
+    "rn": "Yes, let me see the higher model."
   },
   {
     "e": "¿Prefiere que le enviemos el producto por correo?",
     "n": "Do you prefer we send the product by mail?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por correo está bien.",
+    "rn": "Yes, by mail is fine."
   },
   {
     "e": "¿Le parece bien si le damos un descuento por volumen?",
     "n": "Does it seem good to you if we give you a volume discount?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un descuento por volumen sería genial.",
+    "rn": "Yes, a volume discount would be great."
   },
   {
     "e": "¿Desea que le incluya la garantía de por vida?",
     "n": "Would you like me to include the lifetime warranty?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la garantía de por vida es importante para mí.",
+    "rn": "Yes, the lifetime warranty is important to me."
   },
   {
     "e": "¿Le gustaría que le llamemos para ofrecerle novedades?",
     "n": "Would you like us to call you to offer new arrivals?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, manténganme informado de las novedades.",
+    "rn": "Yes, keep me updated on new arrivals."
   },
   {
     "e": "¿Se lo llevo ya o prefiere que lo apartemos?",
     "n": "Shall I take it now or do you prefer we set it aside?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Me lo llevo ahora.",
+    "rn": "I will take it now."
   },
   {
     "e": "¿Le parece bien si le registramos para el sorteo?",
     "n": "Does it seem good to you if we register you for the raffle?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pongan mi nombre en la rifa.",
+    "rn": "Yes, enter my name in the raffle."
   },
   {
     "e": "¿Desea que le incluya el producto de muestra?",
     "n": "Would you like me to include the sample product?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, incluyan el producto de muestra.",
+    "rn": "Yes, include the sample product."
   },
   {
     "e": "¿Le gustaría que le ayudemos a llevarlo a su auto?",
     "n": "Would you like us to help you carry it to your car?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ayúdenme a llevarlo, por favor.",
+    "rn": "Yes, help me carry it, please."
   },
   {
     "e": "¿Le gustaría agregar la garantía extendida por un pequeño costo?",
     "n": "Would you like to add the extended warranty for a small cost?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, agreguen la garantía extendida.",
+    "rn": "Yes, add the extended warranty."
   },
   {
     "e": "Este accesorio complementa perfectamente su compra.",
@@ -4553,8 +4553,8 @@ const db_master = [
     "e": "¿Le gustaría llevar el set completo y ahorrar un 20%?",
     "n": "Would you like to get the complete set and save 20%?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero el set completo.",
+    "rn": "Yes, I want the complete set."
   },
   {
     "e": "Por solo un poco más, puede llevar el modelo superior.",
