@@ -5575,8 +5575,8 @@ const db_master = [
     "e": "¿Dónde está el mostrador de facturación de mi vuelo?",
     "n": "Where is the check-in counter for my flight?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está en la terminal 2, sección B.",
+    "rn": "It is in terminal 2, section B."
   },
   {
     "e": "¿Cuántas maletas puedo facturar sin costo?",
@@ -5624,8 +5624,8 @@ const db_master = [
     "e": "¿Mi vuelo sale a tiempo?",
     "n": "Is my flight on time?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está programado a tiempo.",
+    "rn": "Yes, it is scheduled on time."
   },
   {
     "e": "¿Me puede ayudar con el autoservicio de facturación?",
@@ -5778,8 +5778,8 @@ const db_master = [
     "e": "¿A qué hora empieza el embarque?",
     "n": "What time does boarding start?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "El abordaje empieza a las 2:30 PM en la puerta 12.",
+    "rn": "Boarding starts at 2:30 PM at gate 12."
   },
   {
     "e": "¿Está lejos la puerta de embarque B12?",
