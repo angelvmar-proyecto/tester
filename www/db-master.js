@@ -5288,8 +5288,8 @@ const db_master = [
     "e": "¿Cuánto tiempo tiene de escala?",
     "n": "How long is your layover?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Mi escala es de 3 horas, así que tengo tiempo.",
+    "rn": "My layover is 3 hours, so I have time."
   },
   {
     "e": "La sala VIP está en el segundo piso.",
@@ -5302,8 +5302,8 @@ const db_master = [
     "e": "¿Dónde puedo cambiar mi dinero?",
     "n": "Where can I exchange my money?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Puede cambiarlo en el mostrador de divisas cerca de la salida.",
+    "rn": "You can exchange it at the currency desk near the exit."
   },
   {
     "e": "El wifi gratuito está disponible por 2 horas.",
@@ -5323,8 +5323,8 @@ const db_master = [
     "e": "¿Necesita un carrito para su equipaje?",
     "n": "Do you need a cart for your luggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor, tengo muchas maletas.",
+    "rn": "Yes, please, I have a lot of bags."
   },
   {
     "e": "El vuelo con destino a Madrid sale de la puerta A5.",
@@ -5337,8 +5337,8 @@ const db_master = [
     "e": "¿Tiene su pasaporte y tarjeta de embarque?",
     "n": "Do you have your passport and boarding pass?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí están listos para la inspección.",
+    "rn": "Yes, here they are ready for inspection."
   },
   {
     "e": "La aduana está al final del pasillo.",
@@ -5351,99 +5351,99 @@ const db_master = [
     "e": "¿Dónde está la oficina de objetos perdidos?",
     "n": "Where is the lost and found office?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está en la planta baja, junto al reclamo de equipaje.",
+    "rn": "It is on the ground floor, next to baggage claim."
   },
   {
     "e": "¿Puedo llevar esta maleta como equipaje de mano?",
     "n": "Can I take this bag as carry-on?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que cumpla con las medidas permitidas.",
+    "rn": "Yes, as long as it fits the size limits."
   },
   {
     "e": "¿A qué hora es el embarque de mi vuelo?",
     "n": "What time is boarding for my flight?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "El abordaje comienza 45 minutos antes de la salida.",
+    "rn": "Boarding starts 45 minutes before departure."
   },
   {
     "e": "¿Hay vuelos directos a mi destino?",
     "n": "Are there direct flights to my destination?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Déjeme revisar, creo que hay uno a las 3 PM.",
+    "rn": "Let me check, I think there is one at 3 PM."
   },
   {
     "e": "¿Dónde puedo encontrar un carrito de equipaje?",
     "n": "Where can I find a luggage cart?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Están justo al lado de las puertas de entrada.",
+    "rn": "They are right next to the entrance doors."
   },
   {
     "e": "¿Cuánto cuesta el servicio de maletero?",
     "n": "How much does the porter service cost?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Cuesta alrededor de 5 dólares por maleta.",
+    "rn": "It costs about 5 dollars per bag."
   },
   {
     "e": "¿Hay una farmacia en la terminal?",
     "n": "Is there a pharmacy in the terminal?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay una en el pasillo principal.",
+    "rn": "Yes, there is one in the main hall."
   },
   {
     "e": "¿Dónde puedo comprar un adaptador de corriente?",
     "n": "Where can I buy a power adapter?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Hay una tienda de electrónica cerca de la puerta B.",
+    "rn": "There is an electronics store near gate B."
   },
   {
     "e": "¿A qué hora cierra la puerta de embarque?",
     "n": "What time does the boarding gate close?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "La puerta cierra 15 minutos antes de la salida.",
+    "rn": "The gate closes 15 minutes before departure."
   },
   {
     "e": "¿Puedo obtener un reembolso por el vuelo cancelado?",
     "n": "Can I get a refund for the canceled flight?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Por favor diríjase al mostrador de servicio al cliente de su aerolínea.",
+    "rn": "Please go to your airline's customer service desk."
   },
   {
     "e": "¿Dónde recojo mi equipaje facturado?",
     "n": "Where do I pick up my checked luggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En la banda de equipaje en el nivel inferior.",
+    "rn": "At the baggage carousel on the lower level."
   },
   {
     "e": "¿Hay un servicio de transporte al hotel?",
     "n": "Is there a shuttle service to the hotel?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, las camionetas salen cada 30 minutos de la puerta 4.",
+    "rn": "Yes, shuttles leave every 30 minutes from door 4."
   },
   {
     "e": "¿Dónde puedo imprimir mi tarjeta de embarque?",
     "n": "Where can I print my boarding pass?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Puede imprimirlo en los kioscos de autoservicio.",
+    "rn": "You can print it at the self-service kiosks."
   },
   {
     "e": "¿El aeropuerto tiene capilla o sala de oración?",
     "n": "Does the airport have a chapel or prayer room?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está ubicada en el tercer piso.",
+    "rn": "Yes, it is located on the third floor."
   },
   {
     "e": "Necesito asistencia para persona con movilidad reducida.",
@@ -5456,162 +5456,162 @@ const db_master = [
     "e": "¿Dónde puedo encontrar comida rápida en la terminal?",
     "n": "Where can I find fast food in the terminal?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Hay un área de comida en el segundo nivel.",
+    "rn": "There is a food court on the second level."
   },
   {
     "e": "¿Puedo dormir en el aeropuerto durante la noche?",
     "n": "Can I sleep at the airport overnight?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pero algunas áreas están restringidas después de medianoche.",
+    "rn": "Yes, but some areas are restricted after midnight."
   },
   {
     "e": "¿Hay habitaciones de descanso dentro del aeropuerto?",
     "n": "Are there rest pods inside the airport?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, están cerca de las puertas internacionales.",
+    "rn": "Yes, they are near the international gates."
   },
   {
     "e": "¿Cuánto cuesta la sala VIP por un día?",
     "n": "How much is the VIP lounge for one day?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Son 45 dólares por persona.",
+    "rn": "It is 45 dollars per person."
   },
   {
     "e": "¿Puedo llevar mi mascota en cabina?",
     "n": "Can I bring my pet in the cabin?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, si está en un transportador aprobado.",
+    "rn": "Yes, if it is in an approved carrier."
   },
   {
     "e": "¿Dónde está la zona de recogida de pasajeros?",
     "n": "Where is the passenger pick-up area?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está afuera de la salida principal, cruzando la calle.",
+    "rn": "It is outside the main exit, across the street."
   },
   {
     "e": "¿Hay cajeros automáticos en la terminal?",
     "n": "Are there ATMs in the terminal?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay cajeros automáticos cerca del reclamo de equipaje.",
+    "rn": "Yes, there are ATMs near the baggage claim."
   },
   {
     "e": "¿Dónde puedo recargar mi tarjeta de transporte?",
     "n": "Where can I top up my transit card?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En las máquinas expendedoras cerca de la entrada.",
+    "rn": "At the ticket machines near the entrance."
   },
   {
     "e": "¿Cuál es el límite de peso para el equipaje de mano?",
     "n": "What is the carry-on weight limit?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Generalmente es de 10 kilogramos por pasajero.",
+    "rn": "It is usually 10 kilograms per passenger."
   },
   {
     "e": "¿Puedo facturar este artículo como equipaje especial?",
     "n": "Can I check this item as special baggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, debe ir al mostrador de equipaje sobredimensionado.",
+    "rn": "Yes, you must go to the oversized baggage counter."
   },
   {
     "e": "¿Dónde recojo el equipaje de un vuelo nacional?",
     "n": "Where do I pick up luggage from a domestic flight?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En la banda número 2, justo a la vuelta de la esquina.",
+    "rn": "At carousel number 2, just around the corner."
   },
   {
     "e": "¿Cuál es el camino más rápido a la salida?",
     "n": "What is the fastest way to the exit?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Tome el elevador a la planta baja y siga las señales.",
+    "rn": "Take the elevator to the ground floor and follow the signs."
   },
   {
     "e": "¿Hay servicio de consigna de equipaje?",
     "n": "Is there a luggage storage service?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, cerca del área de llegadas.",
+    "rn": "Yes, near the arrivals area."
   },
   {
     "e": "¿Puedo dejar mi equipaje unas horas?",
     "n": "Can I leave my luggage for a few hours?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puede dejarlo hasta por 24 horas.",
+    "rn": "Yes, you can leave it for up to 24 hours."
   },
   {
     "e": "¿Dónde está la oficina de información turística?",
     "n": "Where is the tourist information office?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está en el pasillo principal, junto a la salida.",
+    "rn": "It is in the main hall, next to the exit."
   },
   {
     "e": "¿Hay mapas gratuitos de la ciudad?",
     "n": "Are there free city maps?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puede obtenerlos en el mostrador de información.",
+    "rn": "Yes, you can get them at the information desk."
   },
   {
     "e": "¿Dónde puedo contratar un tour desde el aeropuerto?",
     "n": "Where can I book a tour from the airport?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Hay mostradores de operadores turísticos justo después de aduanas.",
+    "rn": "There are tour operator desks right after customs."
   },
   {
     "e": "¿Dónde está el mostrador de facturación de mi vuelo?",
     "n": "Where is the check-in counter for my flight?",
     "c": "aeropuerto",
-    "re": "Está en la terminal 2, sección B.",
-    "rn": "It is in terminal 2, section B."
+    "re": "Está en la terminal principal, zona C.",
+    "rn": "It is in the main terminal, zone C."
   },
   {
     "e": "¿Cuántas maletas puedo facturar sin costo?",
     "n": "How many bags can I check for free?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Generalmente una maleta es gratis; la segunda tiene un costo.",
+    "rn": "One bag is usually free; the second has a fee."
   },
   {
     "e": "¿Prefiere asiento de ventana o de pasillo?",
     "n": "Do you prefer a window or aisle seat?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero un asiento de pasillo, por favor.",
+    "rn": "I prefer an aisle seat, please."
   },
   {
     "e": "Mi maleta pesa más de lo permitido, ¿cuánto debo pagar?",
     "n": "My bag is overweight; how much do I have to pay?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "La tarifa es de 50 dólares por el peso extra.",
+    "rn": "The fee is 50 dollars for the extra weight."
   },
   {
     "e": "¿Me puede imprimir la tarjeta de embarque?",
     "n": "Could you print my boarding pass?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor deme su identificación o pasaporte.",
+    "rn": "Yes, please give me your ID or passport."
   },
   {
     "e": "¿A qué hora cierra el mostrador de facturación?",
     "n": "What time does the check-in counter close?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Cierra 45 minutos antes del vuelo.",
+    "rn": "It closes 45 minutes before the flight."
   },
   {
     "e": "Quisiera solicitar un asiento junto a mi familia.",
@@ -5624,29 +5624,29 @@ const db_master = [
     "e": "¿Mi vuelo sale a tiempo?",
     "n": "Is my flight on time?",
     "c": "aeropuerto",
-    "re": "Sí, está programado a tiempo.",
-    "rn": "Yes, it is scheduled on time."
+    "re": "Sí, está a tiempo.",
+    "rn": "Yes, it is on schedule."
   },
   {
     "e": "¿Me puede ayudar con el autoservicio de facturación?",
     "n": "Could you help me with the self-check-in kiosk?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Claro, permítame ayudarle.",
+    "rn": "Of course, let me assist you."
   },
   {
     "e": "¿Tengo que quitarme los zapatos en el control de seguridad?",
     "n": "Do I have to take off my shoes at security?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor quítese los zapatos y el cinturón.",
+    "rn": "Yes, please remove your shoes and belt."
   },
   {
     "e": "¿Puedo llevar líquidos en el equipaje de mano?",
     "n": "Can I carry liquids in my hand luggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Solo en envases de 100 ml o menos.",
+    "rn": "Only in containers of 100ml or less."
   },
   {
     "e": "Por favor, coloque su computadora portátil en la bandeja.",
@@ -5659,36 +5659,36 @@ const db_master = [
     "e": "¿Necesito sacar el cinturón y el reloj?",
     "n": "Do I need to remove my belt and watch?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor póngalos en la bandeja.",
+    "rn": "Yes, please put them in the tray."
   },
   {
     "e": "¿Dónde dejo el carrito de equipaje?",
     "n": "Where do I leave the luggage cart?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Puede dejarlo justo ahí junto a la puerta.",
+    "rn": "You can leave it right there by the door."
   },
   {
     "e": "¿Hay un control de seguridad prioritario?",
     "n": "Is there a priority security lane?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es la fila de la extrema izquierda.",
+    "rn": "Yes, it is the lane on the far left."
   },
   {
     "e": "Mi maleta fue revisada, ¿puedo cerrarla ahora?",
     "n": "My bag was inspected; can I close it now?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ya puede cerrarla.",
+    "rn": "Yes, you can close it now."
   },
   {
     "e": "¿Los medicamentos deben ir en bolsa transparente?",
     "n": "Should medications go in a clear bag?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, para la inspección de seguridad.",
+    "rn": "Yes, for security inspection."
   },
   {
     "e": "¿Puedo pasar con esta comida?",
