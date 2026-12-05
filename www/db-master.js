@@ -6128,78 +6128,78 @@ const db_master = [
     "e": "¿Cuánto cuesta un taxi al centro de la ciudad?",
     "n": "How much is a taxi to the city center?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Cuesta alrededor de 45 dólares, es una tarifa fija.",
+    "rn": "It costs about 45 dollars, it is a flat rate."
   },
   {
     "e": "¿Dónde está la parada oficial de taxis?",
     "n": "Where is the official taxi stand?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Justo afuera de las puertas principales, a su izquierda.",
+    "rn": "Right outside the main doors, to your left."
   },
   {
     "e": "¿Es seguro tomar un taxi de noche?",
     "n": "Is it safe to take a taxi at night?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, los taxis oficiales del aeropuerto son muy seguros y monitoreados.",
+    "rn": "Yes, official airport taxis are very safe and monitored."
   },
   {
     "e": "¿Hay metro o tren hasta mi hotel?",
     "n": "Is there a subway or train to my hotel?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "No hay tren, pero tenemos camionetas compartidas.",
+    "rn": "There is no train, but we have shared shuttles."
   },
   {
     "e": "¿Cuánto tarda el trayecto al centro?",
     "n": "How long does it take to get to the center?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Toma unos 30 minutos dependiendo del tráfico.",
+    "rn": "It takes about 30 minutes depending on traffic."
   },
   {
     "e": "¿Puedo pagar el taxi con tarjeta?",
     "n": "Can I pay for the taxi by card?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "La mayoría de los taxis aceptan efectivo, pero algunos aceptan tarjeta.",
+    "rn": "Most taxis take cash, but some accept cards."
   },
   {
     "e": "¿Hay servicio de transporte compartido?",
     "n": "Is there a shared shuttle service?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, las camionetas compartidas son más económicas y salen cada 20 minutos.",
+    "rn": "Yes, shared shuttles are cheaper and leave every 20 minutes."
   },
   {
     "e": "¿Dónde recojo el auto rentado?",
     "n": "Where do I pick up the rental car?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En los mostradores de renta de autos justo después del reclamo de equipaje.",
+    "rn": "At the rental car desks right after baggage claim."
   },
   {
     "e": "¿Me puede recomendar un transporte seguro?",
     "n": "Could you recommend a safe transport option?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Le recomiendo ampliamente las camionetas oficiales del aeropuerto.",
+    "rn": "I highly recommend the official airport shuttles."
   },
   {
     "e": "¿Dónde puedo esperar a mi chofer?",
     "n": "Where can I wait for my driver?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Puede esperar en la sala de llegadas con un letrero.",
+    "rn": "You can wait at the arrivals hall with a sign."
   },
   {
     "e": "He perdido mi pasaporte, ¿qué debo hacer?",
     "n": "I've lost my passport; what should I do?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Por favor diríjase a su embajada o a la oficina de migración de inmediato.",
+    "rn": "Please go to your embassy or the immigration office immediately."
   },
   {
     "e": "Necesito un médico o una farmacia.",
@@ -6212,8 +6212,8 @@ const db_master = [
     "e": "¿Dónde está el baño más cercano?",
     "n": "Where is the nearest restroom?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Justo al final del pasillo, pasando el punto de seguridad.",
+    "rn": "Right down the hall, past the security checkpoint."
   },
   {
     "e": "Necesito una silla de ruedas para mi familiar.",
@@ -6226,99 +6226,99 @@ const db_master = [
     "e": "¿Hay una sala de lactancia en esta terminal?",
     "n": "Is there a nursing room in this terminal?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está ubicada cerca de la puerta C4.",
+    "rn": "Yes, it is located near gate C4."
   },
   {
     "e": "Mi hijo se ha perdido, ¿me puede ayudar?",
     "n": "My child is lost; can you help me?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, no se preocupe, alertaré a seguridad de inmediato.",
+    "rn": "Yes, do not worry, I will alert security immediately."
   },
   {
     "e": "¿Dónde puedo cargar mi teléfono?",
     "n": "Where can I charge my phone?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Hay estaciones de carga a lo largo de las ventanas.",
+    "rn": "There are charging stations along the windows."
   },
   {
     "e": "¿Hay wifi gratuito en el aeropuerto?",
     "n": "Is there free wifi at the airport?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, conéctese a la red 'Airport Free WiFi'.",
+    "rn": "Yes, connect to the network 'Airport Free WiFi'."
   },
   {
     "e": "Necesito cambiar dinero, ¿dónde hay una casa de cambio?",
     "n": "I need to exchange money; where is a currency exchange?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Hay un mostrador de cambio de divisas en el lobby principal.",
+    "rn": "There is a currency exchange booth in the main lobby."
   },
   {
     "e": "¿Dónde reclamo el equipaje facturado como especial?",
     "n": "Where do I claim luggage checked as special baggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "En el mostrador de equipaje sobredimensionado cerca de la banda 4.",
+    "rn": "At the oversized baggage counter near belt 4."
   },
   {
     "e": "Busco un regalo típico de este país, ¿qué me recomienda?",
     "n": "I'm looking for a typical gift from this country; what do you recommend?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Le recomiendo nuestros sets de tequila hechos a mano o las artesanías locales.",
+    "rn": "I recommend our handmade tequila sets or local crafts."
   },
   {
     "e": "¿Tienen algo que pueda llevar a mi familia?",
     "n": "Do you have something I can take to my family?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estos pequeños souvenirs son perfectos para la familia.",
+    "rn": "Yes, these small souvenirs are perfect for families."
   },
   {
     "e": "¿Pueden envolverlo para regalo?",
     "n": "Can you gift-wrap it for me?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el envoltorio para regalo es completamente gratis.",
+    "rn": "Yes, gift wrapping is completely free."
   },
   {
     "e": "¿Tienen tarjetas o papel de regalo?",
     "n": "Do you have cards or wrapping paper?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos tarjetas y papel de regalo premium.",
+    "rn": "Yes, we have cards and premium wrapping paper."
   },
   {
     "e": "¿Qué es lo más vendido para regalo?",
     "n": "What is your best-selling gift item?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Los sets de vainilla local y tequila son nuestros más vendidos.",
+    "rn": "The local vanilla and tequila sets are our best sellers."
   },
   {
     "e": "¿Tienen sets o combos de regalo?",
     "n": "Do you have gift sets or combos?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos varios sets de regalo disponibles.",
+    "rn": "Yes, we have several gift sets available."
   },
   {
     "e": "¿Es apropiado para un niño de diez años?",
     "n": "Is it appropriate for a ten-year-old child?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estos juguetes son perfectos para niños.",
+    "rn": "Yes, these toys are perfect for children."
   },
   {
     "e": "¿Tienen algo para una persona mayor?",
     "n": "Do you have something for an older person?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Esta cobija suave o estos cafés locales son una gran opción.",
+    "rn": "This soft blanket or these local coffees are a great choice."
   },
   {
     "e": "Necesito algo pequeño para llevar en la maleta.",
@@ -6331,50 +6331,50 @@ const db_master = [
     "e": "¿Puedo poner una nota o tarjeta personalizada?",
     "n": "Can I add a note or personalized card?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos incluir una nota escrita a mano.",
+    "rn": "Yes, we can include a handwritten note."
   },
   {
     "e": "¿Tienen regalos típicos hechos a mano?",
     "n": "Do you have typical handmade gifts?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, todos nuestros artículos artesanales están hechos a mano.",
+    "rn": "Yes, all our artisanal goods are handmade."
   },
   {
     "e": "¿Qué me sugiere para un compañero de trabajo?",
     "n": "What do you suggest for a coworker?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Un imán pequeño o una taza de café es genial para un compañero de trabajo.",
+    "rn": "A small magnet or a coffee mug is great for coworkers."
   },
   {
     "e": "¿Tienen algo para pareja?",
     "n": "Do you have something for a couple?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Este set de joyería a juego es perfecto para parejas.",
+    "rn": "This matching jewelry set is perfect for couples."
   },
   {
     "e": "¿Cuál es el regalo más popular entre turistas?",
     "n": "Which is the most popular gift among tourists?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "El tequila y los textiles hechos a mano son los más populares.",
+    "rn": "The tequila and the handmade textiles are the most popular."
   },
   {
     "e": "¿Puedo llevar esto en el avión?",
     "n": "Can I take this on the plane?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pero los líquidos deben ir en el equipaje documentado.",
+    "rn": "Yes, but liquids must be in checked baggage."
   },
   {
     "e": "¿Tienen bolsas de regalo?",
     "n": "Do you have gift bags?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, proporcionamos bolsas de regalo para todas las compras.",
+    "rn": "Yes, we provide gift bags for all purchases."
   },
   {
     "e": "Quiero algo original, no un imán de nevera.",
@@ -6387,29 +6387,29 @@ const db_master = [
     "e": "¿Tienen algo con el nombre del país?",
     "n": "Do you have something with the country's name?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estas camisas y sombreros tienen el nombre del país.",
+    "rn": "Yes, these shirts and hats have the country's name."
   },
   {
     "e": "¿Tienen productos típicos para regalar a un jefe?",
     "n": "Do you have typical products to gift to a boss?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Le sugiero un tequila premium o un puro de alta calidad.",
+    "rn": "I suggest a premium tequila or a high-quality cigar."
   },
   {
     "e": "¿Puedo comprar varios para repartir?",
     "n": "Can I buy several to give away?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, comprar varios es muy común.",
+    "rn": "Yes, buying several is very common."
   },
   {
     "e": "¿Tienen descuento por comprar varios?",
     "n": "Is there a discount for buying several?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ofrecemos un descuento por compras al mayoreo.",
+    "rn": "Yes, we offer a discount for bulk purchases."
   },
   {
     "e": "Busco algo elegante para regalar.",
@@ -6422,29 +6422,29 @@ const db_master = [
     "e": "¿Este regalo incluye garantía?",
     "n": "Does this gift include a warranty?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, los artículos artesanales tienen garantía de autenticidad.",
+    "rn": "Yes, artisanal items have a guarantee of authenticity."
   },
   {
     "e": "¿Tienen algo para alguien que no bebe alcohol?",
     "n": "Do you have something for someone who doesn't drink alcohol?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos dulces locales y café.",
+    "rn": "Yes, we have local sweets and coffee."
   },
   {
     "e": "¿Me lo puede envolver en caja?",
     "n": "Can you box it for me?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos ponerlo en una caja segura.",
+    "rn": "Yes, we can put it in a secure box."
   },
   {
     "e": "¿Tienen opciones económicas de regalo?",
     "n": "Do you have affordable gift options?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos muchas opciones por menos de 10 dólares.",
+    "rn": "Yes, we have many options under 10 dollars."
   },
   {
     "e": "Quiero algo tradicional del lugar.",
@@ -6457,57 +6457,57 @@ const db_master = [
     "e": "¿Es un buen regalo para una mujer?",
     "n": "Is it a good gift for a woman?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, esta joyería es muy popular para mujeres.",
+    "rn": "Yes, this jewelry is very popular for women."
   },
   {
     "e": "¿Tienen algún regalo para hombre?",
     "n": "Do you have any gift for a man?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, las carteras de piel y el tequila son geniales para hombres.",
+    "rn": "Yes, leather wallets and tequila are great for men."
   },
   {
     "e": "¿Me puede enseñar opciones para regalar?",
     "n": "Can you show me options for gifting?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Claro, le mostraré nuestra sección de regalos.",
+    "rn": "Of course, I will show you our gift section."
   },
   {
     "e": "¿Dónde puedo comprar un recuerdo típico de aquí?",
     "n": "Where can I buy a typical souvenir from here?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Justo aquí, tenemos una amplia variedad de souvenirs.",
+    "rn": "Right here, we have a wide variety of souvenirs."
   },
   {
     "e": "¿Este recuerdo está hecho en el país?",
     "n": "Is this souvenir made in the country?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es 100% hecho en México.",
+    "rn": "Yes, it is 100% made in Mexico."
   },
   {
     "e": "¿Es artesanal o industrial?",
     "n": "Is it handmade or factory-made?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Está hecho a mano por artesanos locales.",
+    "rn": "It is handmade by local artisans."
   },
   {
     "e": "¿Quién hace estos artículos?",
     "n": "Who makes these items?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Son hechos por comunidades indígenas.",
+    "rn": "They are made by indigenous communities."
   },
   {
     "e": "¿Tienen souvenirs de artesanos locales?",
     "n": "Do you have souvenirs from local artisans?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, trabajamos directamente con artesanos locales.",
+    "rn": "Yes, we work directly with local artisans."
   },
   {
     "e": "Busco algo que no se encuentre en mi país.",
@@ -6520,8 +6520,8 @@ const db_master = [
     "e": "¿Tienen imanes, llaveros o postales?",
     "n": "Do you have magnets, keychains, or postcards?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos todos esos justo aquí.",
+    "rn": "Yes, we have all of those right here."
   },
   {
     "e": "¿Tienen camisetas con el nombre de la ciudad?",
