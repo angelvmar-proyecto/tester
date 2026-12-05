@@ -4441,8 +4441,8 @@ const db_master = [
     "e": "¿Desea que le incluya el accesorio de regalo?",
     "n": "Would you like me to include the free accessory?",
     "c": "cierre",
-    "re": "Sí, me gustaría el accesorio gratis.",
-    "rn": "Yes, I would like the free accessory."
+    "re": "Sí, gracias por el accesorio gratis.",
+    "rn": "Yes, thank you for the free accessory."
   },
   {
     "e": "¿Le gustaría que le llamemos para confirmar la entrega?",
@@ -4525,8 +4525,8 @@ const db_master = [
     "e": "¿Desea que le incluya el producto de muestra?",
     "n": "Would you like me to include the sample product?",
     "c": "cierre",
-    "re": "Sí, incluyan el producto de muestra.",
-    "rn": "Yes, include the sample product."
+    "re": "Sí, me gustaría probar la muestra.",
+    "rn": "Yes, I would like to try the sample."
   },
   {
     "e": "¿Le gustaría que le ayudemos a llevarlo a su auto?",
@@ -4567,8 +4567,8 @@ const db_master = [
     "e": "¿Le gustaría que le incluya el producto de limpieza?",
     "n": "Would you like me to include the cleaning product?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor incluya el producto de limpieza.",
+    "rn": "Yes, please include the cleaning product."
   },
   {
     "e": "Este paquete le ahorra dinero a largo plazo.",
@@ -4581,8 +4581,8 @@ const db_master = [
     "e": "¿Le gustaría agregar una segunda unidad con descuento?",
     "n": "Would you like to add a second unit at a discount?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Es una gran oferta, me llevo dos.",
+    "rn": "That is a great deal, I will take two."
   },
   {
     "e": "El modelo premium incluye características que le encantarán.",
@@ -4595,8 +4595,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos el producto con envío exprés?",
     "n": "Would you like us to ship the product with express shipping?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, lo necesito rápido, envío exprés por favor.",
+    "rn": "Yes, I need it fast, express shipping please."
   },
   {
     "e": "Este complemento mejora el rendimiento del producto.",
@@ -4609,8 +4609,8 @@ const db_master = [
     "e": "¿Le gustaría llevar el tamaño grande por el mismo precio?",
     "n": "Would you like to get the large size for the same price?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Vaya, sí por favor, entonces el tamaño grande.",
+    "rn": "Wow, yes please, the large size then."
   },
   {
     "e": "Por un pequeño adicional, puede tener el color exclusivo.",
@@ -4623,22 +4623,22 @@ const db_master = [
     "e": "¿Le gustaría agregar el seguro contra daños?",
     "n": "Would you like to add the damage insurance?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero estar totalmente cubierto.",
+    "rn": "Yes, I want to be fully covered."
   },
   {
     "e": "Este set es el más vendido, ¿le gustaría probarlo?",
     "n": "This set is the best-seller, would you like to try it?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría probar el más vendido.",
+    "rn": "Yes, I would love to try the best-seller."
   },
   {
     "e": "¿Le gustaría que le incluya el manual avanzado?",
     "n": "Would you like me to include the advanced manual?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el manual avanzado sería útil.",
+    "rn": "Yes, the advanced manual would be helpful."
   },
   {
     "e": "El paquete familiar le sale más económico por unidad.",
@@ -4651,8 +4651,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el servicio de instalación?",
     "n": "Would you like to add the installation service?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito ayuda para instalarlo.",
+    "rn": "Yes, I need help installing it."
   },
   {
     "e": "Este producto es el compañero ideal de su compra.",
@@ -4665,8 +4665,8 @@ const db_master = [
     "e": "¿Le gustaría llevar el modelo del año pasado con descuento?",
     "n": "Would you like to get last year's model at a discount?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, muéstreme el descuento del modelo anterior.",
+    "rn": "Yes, show me the discount on the previous model."
   },
   {
     "e": "Por solo un poco más, puede tener la versión pro.",
@@ -4679,8 +4679,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el producto de mantenimiento?",
     "n": "Would you like to add the maintenance product?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero cuidarlo bien.",
+    "rn": "Yes, I want to take good care of it."
   },
   {
     "e": "Este combo le da todo lo que necesita en un solo lugar.",
@@ -4707,8 +4707,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el servicio de personalización?",
     "n": "Would you like to add the customization service?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, lo quiero personalizado.",
+    "rn": "Yes, I want it personalized."
   },
   {
     "e": "Este paquete es perfecto para regalar.",
@@ -4721,8 +4721,8 @@ const db_master = [
     "e": "¿Le gustaría llevar el tamaño doble por un poco más?",
     "n": "Would you like to get the double size for a little more?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el tamaño doble es mejor para mí.",
+    "rn": "Yes, the double size is better for me."
   },
   {
     "e": "Por un pequeño adicional, puede tener el envío gratis.",
@@ -4735,8 +4735,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el producto de limpieza especializado?",
     "n": "Would you like to add the specialized cleaning product?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor agregue el limpiador especializado.",
+    "rn": "Yes, please add the specialized cleaner."
   },
   {
     "e": "Este set le ahorra tiempo y dinero.",
@@ -4763,8 +4763,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el servicio de soporte técnico?",
     "n": "Would you like to add the technical support service?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero el soporte técnico.",
+    "rn": "Yes, I want the technical support."
   },
   {
     "e": "Este paquete es ideal para su familia.",
@@ -4777,8 +4777,8 @@ const db_master = [
     "e": "¿Le gustaría llevar el modelo con más funciones?",
     "n": "Would you like to get the model with more features?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, muéstreme el que tiene más funciones.",
+    "rn": "Yes, show me the one with more features."
   },
   {
     "e": "Por solo un poco más, puede tener la edición limitada.",
@@ -4791,8 +4791,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el producto de protección?",
     "n": "Would you like to add the protection product?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito protegerlo.",
+    "rn": "Yes, I need to protect it."
   },
   {
     "e": "Este combo es la mejor relación calidad-precio.",
@@ -4805,8 +4805,8 @@ const db_master = [
     "e": "¿Le gustaría que le incluya el accesorio de viaje?",
     "n": "Would you like me to include the travel accessory?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, viajo mucho, así que sí.",
+    "rn": "Yes, I travel a lot, so yes."
   },
   {
     "e": "El modelo superior tiene un diseño más ergonómico.",
@@ -4819,8 +4819,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el servicio de entrega a domicilio?",
     "n": "Would you like to add the home delivery service?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor entréguenlo en mi casa.",
+    "rn": "Yes, please deliver it to my home."
   },
   {
     "e": "Este paquete le da todo lo que necesita.",
@@ -4833,8 +4833,8 @@ const db_master = [
     "e": "¿Le gustaría llevar el tamaño grande con descuento?",
     "n": "Would you like to get the large size at a discount?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me llevo el grande con el descuento.",
+    "rn": "Yes, I will take the large one with the discount."
   },
   {
     "e": "Por un pequeño adicional, puede tener el color de moda.",
@@ -4847,8 +4847,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el producto de cuidado?",
     "n": "Would you like to add the care product?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, agregue el producto de cuidado por favor.",
+    "rn": "Yes, add the care product please."
   },
   {
     "e": "Este set es perfecto para empezar.",
@@ -4861,8 +4861,8 @@ const db_master = [
     "e": "¿Le gustaría que le incluya el producto de regalo?",
     "n": "Would you like me to include the gift product?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es para un regalo, así que por favor inclúyalo.",
+    "rn": "Yes, it is for a gift, so please include it."
   },
   {
     "e": "El modelo premium es una inversión a largo plazo.",
@@ -4875,8 +4875,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el servicio de garantía extendida?",
     "n": "Would you like to add the extended warranty service?",
     "c": "upselling",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quiero la garantía extendida.",
+    "rn": "Yes, I want the extended warranty."
   },
   {
     "e": "Este paquete le ahorra un 30% comparado con comprar por separado.",
@@ -4896,8 +4896,8 @@ const db_master = [
     "e": "¿Todo salió bien con su producto?",
     "n": "Did everything go well with your product?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, todo salió perfecto, gracias.",
+    "rn": "Yes, everything went perfectly, thank you."
   },
   {
     "e": "Estamos aquí para cualquier duda que tenga.",
@@ -4917,8 +4917,8 @@ const db_master = [
     "e": "¿Necesita ayuda con la configuración de su producto?",
     "n": "Do you need help setting up your product?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito un poco de ayuda con la configuración.",
+    "rn": "Yes, I need a little help with the setup."
   },
   {
     "e": "Gracias por confiar en nosotros, ¡vuelva pronto!",
@@ -4931,8 +4931,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos un tutorial de uso?",
     "n": "Would you like us to send you a usage tutorial?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envíen el tutorial a mi correo.",
+    "rn": "Yes, please send the tutorial to my email."
   },
   {
     "e": "Estamos a su disposición para cualquier servicio.",
@@ -4945,8 +4945,8 @@ const db_master = [
     "e": "¿Todo está funcionando correctamente?",
     "n": "Is everything working correctly?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está funcionando perfectamente.",
+    "rn": "Yes, it is working perfectly."
   },
   {
     "e": "Gracias por ser parte de nuestra familia de clientes.",
@@ -4959,8 +4959,8 @@ const db_master = [
     "e": "¿Le gustaría que le recordemos el mantenimiento?",
     "n": "Would you like us to remind you of the maintenance?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor recuérdemelo el próximo mes.",
+    "rn": "Yes, please remind me next month."
   },
   {
     "e": "Estamos aquí para asegurar su satisfacción.",
@@ -4973,8 +4973,8 @@ const db_master = [
     "e": "¿Necesita que le enviemos repuestos?",
     "n": "Do you need us to send you spare parts?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito un repuesto.",
+    "rn": "Yes, I need a spare part."
   },
   {
     "e": "Gracias por su lealtad, ¡lo apreciamos!",
@@ -4987,8 +4987,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos una encuesta de satisfacción?",
     "n": "Would you like us to send you a satisfaction survey?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, con gusto la llenaré.",
+    "rn": "Yes, I will gladly fill it out."
   },
   {
     "e": "Estamos comprometidos con su experiencia.",
@@ -5001,8 +5001,8 @@ const db_master = [
     "e": "¿Todo fue de su agrado?",
     "n": "Was everything to your liking?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estoy muy contento con todo.",
+    "rn": "Yes, I am very happy with everything."
   },
   {
     "e": "Gracias por elegirnos, ¡esperamos servirle de nuevo!",
@@ -5015,8 +5015,8 @@ const db_master = [
     "e": "¿Le gustaría que le llamemos para verificar el funcionamiento?",
     "n": "Would you like us to call you to verify the operation?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor llámenme mañana.",
+    "rn": "Yes, please call me tomorrow."
   },
   {
     "e": "Estamos aquí para resolver cualquier inconveniente.",
@@ -5029,8 +5029,8 @@ const db_master = [
     "e": "¿Necesita que le enviemos el manual de usuario?",
     "n": "Do you need us to send you the user manual?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, envíenme el manual digital por favor.",
+    "rn": "Yes, send me the digital manual please."
   },
   {
     "e": "Gracias por su confianza, ¡es un placer atenderle!",
@@ -5043,8 +5043,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos un cupón de descuento?",
     "n": "Would you like us to send you a discount coupon?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría un cupón de descuento.",
+    "rn": "Yes, I would love a discount coupon."
   },
   {
     "e": "Estamos a su servicio para lo que necesite.",
@@ -5057,8 +5057,8 @@ const db_master = [
     "e": "¿Todo salió como lo esperaba?",
     "n": "Did everything go as you expected?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, exactamente como lo esperaba.",
+    "rn": "Yes, exactly as I expected."
   },
   {
     "e": "Gracias por su compra, ¡que tenga un excelente día!",
@@ -5071,8 +5071,8 @@ const db_master = [
     "e": "¿Le gustaría que le recordemos la garantía?",
     "n": "Would you like us to remind you of the warranty?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, recuérdemelo antes de que expire.",
+    "rn": "Yes, remind me before it expires."
   },
   {
     "e": "Estamos aquí para hacer su vida más fácil.",
@@ -5085,8 +5085,8 @@ const db_master = [
     "e": "¿Necesita que le enviemos un técnico?",
     "n": "Do you need us to send a technician?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito que venga un técnico.",
+    "rn": "Yes, I need a technician to come."
   },
   {
     "e": "Gracias por su preferencia, ¡vuelva pronto!",
@@ -5099,8 +5099,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos una guía de cuidado?",
     "n": "Would you like us to send you a care guide?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, envíen la guía de cuidado por favor.",
+    "rn": "Yes, send the care guide please."
   },
   {
     "e": "Estamos comprometidos con su bienestar.",
@@ -5113,8 +5113,8 @@ const db_master = [
     "e": "¿Todo está en perfecto estado?",
     "n": "Is everything in perfect condition?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, llegó en perfectas condiciones.",
+    "rn": "Yes, it arrived in perfect condition."
   },
   {
     "e": "Gracias por ser un cliente tan especial.",
@@ -5134,8 +5134,8 @@ const db_master = [
     "e": "¿Necesita que le enviemos un producto de reemplazo?",
     "n": "Do you need us to send you a replacement product?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito un reemplazo.",
+    "rn": "Yes, I need a replacement."
   },
   {
     "e": "Gracias por su confianza, ¡lo valoramos mucho!",
@@ -5148,8 +5148,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos un regalo de agradecimiento?",
     "n": "Would you like us to send you a thank you gift?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, muchas gracias.",
+    "rn": "Yes, thank you very much."
   },
   {
     "e": "Estamos a su disposición para cualquier consulta.",
@@ -5162,8 +5162,8 @@ const db_master = [
     "e": "¿Todo fue de su total satisfacción?",
     "n": "Was everything to your total satisfaction?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estoy 100% satisfecho.",
+    "rn": "Yes, I am 100% satisfied."
   },
   {
     "e": "Gracias por elegirnos, ¡esperamos verle pronto!",
@@ -5176,8 +5176,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos un recordatorio de mantenimiento?",
     "n": "Would you like us to send you a maintenance reminder?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, envíenme un recordatorio.",
+    "rn": "Yes, send me a reminder."
   },
   {
     "e": "Estamos aquí para hacer su experiencia inolvidable.",
@@ -5190,8 +5190,8 @@ const db_master = [
     "e": "¿Necesita que le enviemos un accesorio adicional?",
     "n": "Do you need us to send you an additional accessory?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envíen el accesorio extra.",
+    "rn": "Yes, please send the extra accessory."
   },
   {
     "e": "Gracias por su lealtad, ¡es un honor atenderle!",
@@ -5204,8 +5204,8 @@ const db_master = [
     "e": "¿Le gustaría que le enviemos una invitación a eventos?",
     "n": "Would you like us to send you an invitation to events?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, invítenme a sus próximos eventos.",
+    "rn": "Yes, invite me to your future events."
   },
   {
     "e": "Estamos comprometidos con su felicidad.",
@@ -5225,15 +5225,15 @@ const db_master = [
     "e": "¿Dónde está la terminal de llegadas internacionales?",
     "n": "Where is the international arrivals terminal?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Está en la terminal 3, solo siga los letreros.",
+    "rn": "It is in terminal 3, just follow the signs."
   },
   {
     "e": "¿Cuál es el número de su vuelo?",
     "n": "What is your flight number?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Mi número de vuelo es AA 123.",
+    "rn": "My flight number is AA 123."
   },
   {
     "e": "Su vuelo ha sido retrasado 30 minutos.",
@@ -5253,8 +5253,8 @@ const db_master = [
     "e": "¿Necesita ayuda con su equipaje?",
     "n": "Do you need help with your luggage?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor ayúdeme con mis maletas.",
+    "rn": "Yes, please help me with my bags."
   },
   {
     "e": "El control de pasaportes está a la derecha.",
@@ -5267,8 +5267,8 @@ const db_master = [
     "e": "¿Tiene algo que declarar?",
     "n": "Do you have anything to declare?",
     "c": "aeropuerto",
-    "re": "",
-    "rn": ""
+    "re": "No, no tengo nada que declarar.",
+    "rn": "No, I have nothing to declare."
   },
   {
     "e": "Su maleta fue enviada a otro destino.",
