@@ -732,19 +732,17 @@ function closeAccordions() {
       const langCode = targetLang.split('-')[0];
       const langVoices = cachedVoices.filter(v => v.lang.toLowerCase().startsWith(langCode));
       
+      // Diferenciar por VELOCIDAD: pregunta normal, respuesta más lenta
       if (style === 'answer') {
-        // Voz de respuesta: más grave y pausada
-        u.pitch = 0.85;
-        u.rate = 0.9;
-        // Si hay más de una voz instalada, usar la segunda para la respuesta
-        if (langVoices.length > 1) {
-          u.voice = langVoices[1];
-        } else if (langVoices.length === 1) {
+        // Respuesta: más lenta y un poco más grave
+        u.pitch = 0.9;
+        u.rate = 0.75; // 25% más lenta para respuesta
+        if (langVoices.length > 0) {
           u.voice = langVoices[0];
         }
       } else {
-        // Voz de pregunta/frase: normal
-        u.pitch = 1.1;
+        // Pregunta: velocidad normal
+        u.pitch = 1.0;
         u.rate = 0.95;
         if (langVoices.length > 0) {
           u.voice = langVoices[0];
@@ -1168,21 +1166,17 @@ function closeAccordions() {
     }
   }
 
-  async function openTTSSettings() {
-    try {
-      const NS = (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.NativeSettings);
-      if (NS && NS.openAndroid) {
-        await NS.openAndroid({ option: 'com.android.settings.TTS_SETTINGS' });
-        return true;
-      }
-    } catch (e) { console.warn('NativeSettings fallo', e); }
-    return false;
-  }
 
   const bannerBtn = document.getElementById('openVoiceSettingsBtn');
   const voiceModal = document.getElementById('voiceModal');
   const voiceModalClose = document.getElementById('voiceModalClose');
-  const settingsBtn = document.getElementById('openAndroidSettings');
+  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
+  if (audioPanelCloseBtn) {
+    audioPanelCloseBtn.addEventListener('click', () => {
+      if (audioEl.panel) audioEl.panel.style.display = 'none';
+      if (audioEl.toggleBtn) audioEl.toggleBtn.textContent = '🔊 Escuchar';
+    });
+  }
 
   if (bannerBtn) {
     bannerBtn.addEventListener('click', () => {
