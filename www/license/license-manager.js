@@ -1,6 +1,6 @@
 import { validateLicense } from './validator.js';
 
-const APP_NAME = 'Asistente Ventas/Servicio'; 
+const APP_NAME = 'Asistente Vtas/Servicios'; 
 const TRIAL_DAYS = 7;             
 
 const LICENSE_KEY = 'app_license_jwt';

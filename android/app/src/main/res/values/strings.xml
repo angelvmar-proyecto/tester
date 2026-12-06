@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Asistente de Ventas</string>
+    <string name="app_name">Asistente Vtas/Servicios</string>
     <string name="title_activity_main">Asistente de Ventas</string>
     <string name="package_name">com.angelvmar.traductor</string>
     <string name="custom_url_scheme">com.angelvmar.traductor</string>

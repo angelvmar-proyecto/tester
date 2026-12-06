@@ -1,6 +1,6 @@
 {
   "appId": "com.angelvmar.traductor",
-  "appName": "Asistente Ventas/Servicios",
+  "appName": "Asistente Vtas/Servicios",
   "webDir": "www",
   "server": {
     "androidScheme": "https"
