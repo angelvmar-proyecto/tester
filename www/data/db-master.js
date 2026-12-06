@@ -23350,5 +23350,215 @@ const db_master = [
     "e": "Por favor no dude en llamarme para cualquier cosa, estoy aquí para servirle.",
     "rn": "You have been exceptional, thank you.",
     "re": "Ha sido excepcional, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with housekeeping to clean your suite while you are at breakfast.",
+    "e": "Coordinaré con limpieza para limpiar su suite mientras desayuna.",
+    "rn": "Perfect, that is very convenient.",
+    "re": "Perfecto, eso es muy conveniente."
+  },
+  {
+    "c": "butler",
+    "n": "I have requested housekeeping to change the linens daily.",
+    "e": "He solicitado a limpieza cambiar la ropa de cama diariamente.",
+    "rn": "That is exactly what we prefer.",
+    "re": "Eso es exactamente lo que preferimos."
+  },
+  {
+    "c": "butler",
+    "n": "I will ask maintenance to fix the light in your bathroom immediately.",
+    "e": "Pediré a mantenimiento arreglar la luz de su baño de inmediato.",
+    "rn": "Thank you for acting so quickly.",
+    "re": "Gracias por actuar tan rápido."
+  },
+  {
+    "c": "butler",
+    "n": "The technician will come to your suite in 15 minutes.",
+    "e": "El técnico vendrá a su suite en 15 minutos.",
+    "rn": "We will be here, thank you.",
+    "re": "Aquí estaremos, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I have coordinated with security to keep your floor private.",
+    "e": "He coordinado con seguridad para mantener su piso privado.",
+    "rn": "We appreciate the discretion.",
+    "re": "Apreciamos la discreción."
+  },
+  {
+    "c": "butler",
+    "n": "Security will escort you to the private beach at 10 AM.",
+    "e": "Seguridad lo acompañará a la playa privada a las 10 AM.",
+    "rn": "That is very thoughtful.",
+    "re": "Eso es muy considerado."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with the chef for your special dietary needs.",
+    "e": "Coordinaré con el chef para sus necesidades dietéticas especiales.",
+    "rn": "Thank you, I have a gluten allergy.",
+    "re": "Gracias, tengo alergia al gluten."
+  },
+  {
+    "c": "butler",
+    "n": "The chef has confirmed your private cooking class for tomorrow.",
+    "e": "El chef ha confirmado su clase privada de cocina para mañana.",
+    "rn": "We are so excited.",
+    "re": "Estamos muy emocionados."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged for the spa to send a therapist to your suite.",
+    "e": "He arreglado que el spa envíe un terapeuta a su suite.",
+    "rn": "That is wonderful, thank you.",
+    "re": "Eso es maravilloso, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "The spa manager has prepared a custom treatment for you.",
+    "e": "El gerente del spa ha preparado un tratamiento personalizado para usted.",
+    "rn": "We cannot wait to try it.",
+    "re": "No podemos esperar para probarlo."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with reception to extend your checkout time.",
+    "e": "Coordinaré con recepción para extender su hora de salida.",
+    "rn": "That would be very helpful.",
+    "re": "Eso sería muy útil."
+  },
+  {
+    "c": "butler",
+    "n": "Reception has confirmed your late checkout at 2 PM.",
+    "e": "Recepción ha confirmado su salida tardía a las 2 PM.",
+    "rn": "Excellent, thank you.",
+    "re": "Excelente, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I have asked the concierge to reserve your restaurant tonight.",
+    "e": "He pedido al concierge reservar su restaurante esta noche.",
+    "rn": "Perfect, we look forward to it.",
+    "re": "Perfecto, lo esperamos."
+  },
+  {
+    "c": "butler",
+    "n": "The concierge has secured front-row seats for the show.",
+    "e": "El concierge ha conseguido asientos en primera fila para el espectáculo.",
+    "rn": "Amazing, thank you so much.",
+    "re": "Increíble, muchas gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with the florist to refresh your arrangements.",
+    "e": "Coordinaré con el florista para renovar sus arreglos.",
+    "rn": "Yes, please, every two days.",
+    "re": "Sí, por favor, cada dos días."
+  },
+  {
+    "c": "butler",
+    "n": "The florist has prepared a special arrangement for your anniversary.",
+    "e": "El florista ha preparado un arreglo especial para su aniversario.",
+    "rn": "She will love it, thank you.",
+    "re": "Le encantará, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I will arrange for the sommelier to pair wines with your dinner.",
+    "e": "Arreglaré que el sommelier maride los vinos con su cena.",
+    "rn": "That would elevate the experience.",
+    "re": "Eso elevaría la experiencia."
+  },
+  {
+    "c": "butler",
+    "n": "The sommelier has selected a special vintage for tonight.",
+    "e": "El sommelier ha seleccionado una cosecha especial para esta noche.",
+    "rn": "We trust his judgment.",
+    "re": "Confiamos en su criterio."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with the bell staff for your luggage tomorrow.",
+    "e": "Coordinaré con los botones para su equipaje mañana.",
+    "rn": "Please, at 9 AM.",
+    "re": "Por favor, a las 9 AM."
+  },
+  {
+    "c": "butler",
+    "n": "The bell staff will pick up your bags 30 minutes before departure.",
+    "e": "Los botones recogerán sus maletas 30 minutos antes de la salida.",
+    "rn": "Perfect, thank you.",
+    "re": "Perfecto, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I will ask the laundry team to return your clothes by 6 PM.",
+    "e": "Pediré al equipo de lavandería devolver su ropa antes de las 6 PM.",
+    "rn": "That is perfect for tonight.",
+    "re": "Eso es perfecto para esta noche."
+  },
+  {
+    "c": "butler",
+    "n": "The laundry has pressed your suit and it is ready in your closet.",
+    "e": "La lavandería ha planchado su traje y está listo en su clóset.",
+    "rn": "Excellent, thank you.",
+    "re": "Excelente, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with the activities team for your snorkeling tour.",
+    "e": "Coordinaré con el equipo de actividades su tour de snorkel.",
+    "rn": "Please, for tomorrow morning.",
+    "re": "Por favor, para mañana por la mañana."
+  },
+  {
+    "c": "butler",
+    "n": "The activities team has confirmed your private catamaran at noon.",
+    "e": "El equipo de actividades ha confirmado su catamarán privado al mediodía.",
+    "rn": "That is wonderful news.",
+    "re": "Es una noticia maravillosa."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged a private photographer for your sunset dinner.",
+    "e": "He arreglado un fotógrafo privado para su cena al atardecer.",
+    "rn": "That is a beautiful surprise.",
+    "re": "Es una sorpresa hermosa."
+  },
+  {
+    "c": "butler",
+    "n": "The photographer will capture your anniversary moments tonight.",
+    "e": "El fotógrafo capturará sus momentos de aniversario esta noche.",
+    "rn": "We are so grateful.",
+    "re": "Estamos muy agradecidos."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with the entertainment team for a private show.",
+    "e": "Coordinaré con el equipo de entretenimiento para un show privado.",
+    "rn": "Yes, that sounds magical.",
+    "re": "Sí, eso suena mágico."
+  },
+  {
+    "c": "butler",
+    "n": "The entertainment team has prepared a mariachi for your dinner.",
+    "e": "El equipo de entretenimiento ha preparado un mariachi para su cena.",
+    "rn": "Perfect, it is a special celebration.",
+    "re": "Perfecto, es una celebración especial."
+  },
+  {
+    "c": "butler",
+    "n": "I will be in contact with every department to ensure a perfect stay.",
+    "e": "Estaré en contacto con cada departamento para asegurar una estancia perfecta.",
+    "rn": "We feel very well taken care of.",
+    "re": "Nos sentimos muy bien atendidos."
+  },
+  {
+    "c": "butler",
+    "n": "Every detail has been coordinated for your comfort and privacy.",
+    "e": "Cada detalle ha sido coordinado para su comodidad y privacidad.",
+    "rn": "You have been outstanding, thank you.",
+    "re": "Ha sido sobresaliente, gracias."
   }
 ];
