@@ -1,0 +1,807 @@
+1. [licores] Are you looking for something smooth or with more character for your palate?
+2. [licores] Will you enjoy it neat, or shall I suggest a mixer?
+3. [licores] Is it for personal consumption or a corporate gift?
+4. [licores] Do you prefer fruity notes or something more spiced?
+5. [licores] Would you like a wooden box for better presentation?
+6. [licores] Have you tried our selection of organic wines?
+7. [licores] Would you like me to set aside bottles before they run out?
+8. [licores] Are you looking to surprise a connoisseur?
+9. [perfumes] Do you prefer sweet, floral, or fresh scents?
+10. [perfumes] Would you like to try the oil version or spray?
+11. [perfumes] Looking for something classic or a modern novelty?
+12. [perfumes] Have you considered the set with body lotion?
+13. [perfumes] Would you like it wrapped in a premium box?
+14. [perfumes] Would you like to include a dedication card?
+15. [perfumes] Looking for something romantic or for everyday?
+16. [perfumes] Would you like to feel the difference on your wrist?
+17. [bienvenida] Good morning! How can I help you today?
+18. [bienvenida] Hello, is this your first time with us?
+19. [bienvenida] Are you looking for something specific or just browsing?
+20. [bienvenida] Would you like a bag for your belongings?
+21. [bienvenida] Welcome! May I offer you something to drink?
+22. [bienvenida] Do you need help finding a size?
+23. [bienvenida] Hello, are you familiar with our loyalty program?
+24. [bienvenida] Hello! Were you recommended by someone?
+25. [bienvenida] Are you looking for a gift or something for yourself?
+26. [bienvenida] It is a pleasure to meet you, what is your name?
+27. [bienvenida] Would you like me to show you our best-sellers?
+28. [bienvenida] Hello, which category can I guide you in?
+29. [bienvenida] Welcome! Would you like a demonstration?
+30. [bienvenida] It is a pleasure to assist you, what brings you today?
+31. [bienvenida] Hello, do you have any brand preferences?
+32. [bienvenida] It is a pleasure to have you, how can I help?
+33. [bienvenida] Would you like to know our daily deals?
+34. [bienvenida] Welcome! May I offer you a chair to rest?
+35. [bienvenida] Hello, are you looking for something for a special occasion?
+36. [bienvenida] Welcome! Would you like a coffee while you look?
+37. [bienvenida] Would you like me to call you by your name?
+38. [bienvenida] Welcome! Would you like a quick tour?
+39. [bienvenida] It is a pleasure to assist you, do you have any questions?
+40. [objeciones] I understand you will think about it, is there anything specific that concerns you?
+41. [objeciones] I respect your decision, may I ask what made you hesitate?
+42. [objeciones] I understand it is not what you were looking for, what would you like to change?
+43. [objeciones] I understand you need to consult, would you like me to send you the information?
+44. [objeciones] I understand the color does not convince you, do we have other options?
+45. [objeciones] I understand it is not the time, when would you like me to contact you?
+46. [objeciones] I understand you did not like the taste, shall I offer another option?
+47. [objeciones] I understand it is not your style, shall I show you something more modern?
+48. [objeciones] I respect that you are not interested, may I ask why?
+49. [cierre] Would you like me to gift-wrap it for you?
+50. [cierre] Do you prefer to pay by card or cash?
+51. [cierre] Shall I put it in a bag or do you prefer a box?
+52. [cierre] Does it seem good to you if we proceed with the purchase?
+53. [cierre] Would you like me to email you the receipt?
+54. [cierre] Would you like to add the extended warranty?
+55. [cierre] Is that all for today or shall I show you something else?
+56. [cierre] Does it seem like an excellent choice?
+57. [cierre] Would you like me to set this model aside?
+58. [cierre] Would you like us to ship the product to your home?
+59. [cierre] Would you prefer I call you to confirm the order?
+60. [cierre] Does the final price seem good to you?
+61. [cierre] Would you like me to include the usage instructions?
+62. [cierre] Would you like to take advantage of today's promotion?
+63. [cierre] Shall I take it now or do you prefer to think about it a minute more?
+64. [cierre] Does it seem good to you if we register it for warranty?
+65. [cierre] Would you like me to show you how it works before you leave?
+66. [cierre] Would you like us to send you a free sample?
+67. [cierre] Do you prefer we charge you in a single payment?
+68. [cierre] Does it seem good to you if we set the product aside?
+69. [cierre] Would you like me to include a dedication card?
+70. [cierre] Would you like us to call you when the new model arrives?
+71. [cierre] Shall I take it in this color or do you prefer another?
+72. [cierre] Does it seem good to you if we apply the discount now?
+73. [cierre] Would you like us to ship the product today?
+74. [cierre] Would you like me to show you the payment options?
+75. [cierre] Do you prefer we send the product by courier?
+76. [cierre] Does it seem good to you if we give you an additional 10%?
+77. [cierre] Would you like me to include the manual in Spanish?
+78. [cierre] Would you like us to call you for follow-up?
+79. [cierre] Shall I take it now or do you prefer we ship it?
+80. [cierre] Does it seem good to you if we register you in the loyalty program?
+81. [cierre] Would you like me to include an eco-friendly bag?
+82. [cierre] Would you like us to ship the product with insurance?
+83. [cierre] Do you prefer we charge your credit card?
+84. [cierre] Does it seem good to you if we give a quick demonstration?
+85. [cierre] Would you like me to include the free accessory?
+86. [cierre] Would you like us to call you to confirm delivery?
+87. [cierre] Shall I take it in this size or bring you another?
+88. [cierre] Does it seem good to you if we apply the promotion?
+89. [cierre] Would you like us to ship the product to your office?
+90. [cierre] Would you like me to show you the higher model?
+91. [cierre] Do you prefer we send the product by mail?
+92. [cierre] Does it seem good to you if we give you a volume discount?
+93. [cierre] Would you like me to include the lifetime warranty?
+94. [cierre] Would you like us to call you to offer new arrivals?
+95. [cierre] Shall I take it now or do you prefer we set it aside?
+96. [cierre] Does it seem good to you if we register you for the raffle?
+97. [cierre] Would you like me to include the sample product?
+98. [cierre] Would you like us to help you carry it to your car?
+99. [upselling] Would you like to add the extended warranty for a small cost?
+100. [upselling] Would you like to get the complete set and save 20%?
+101. [upselling] Would you like me to include the cleaning product?
+102. [upselling] Would you like to add a second unit at a discount?
+103. [upselling] Would you like us to ship the product with express shipping?
+104. [upselling] Would you like to get the large size for the same price?
+105. [upselling] Would you like to add the damage insurance?
+106. [upselling] This set is the best-seller, would you like to try it?
+107. [upselling] Would you like me to include the advanced manual?
+108. [upselling] Would you like to add the installation service?
+109. [upselling] Would you like to get last year's model at a discount?
+110. [upselling] Would you like to add the maintenance product?
+111. [upselling] Would you like me to include the free accessory?
+112. [upselling] Would you like to add the customization service?
+113. [upselling] Would you like to get the double size for a little more?
+114. [upselling] Would you like to add the specialized cleaning product?
+115. [upselling] Would you like me to include the sample product?
+116. [upselling] Would you like to add the technical support service?
+117. [upselling] Would you like to get the model with more features?
+118. [upselling] Would you like to add the protection product?
+119. [upselling] Would you like me to include the travel accessory?
+120. [upselling] Would you like to add the home delivery service?
+121. [upselling] Would you like to get the large size at a discount?
+122. [upselling] Would you like to add the care product?
+123. [upselling] Would you like me to include the gift product?
+124. [upselling] Would you like to add the extended warranty service?
+125. [postventa] Did everything go well with your product?
+126. [postventa] Do you need help setting up your product?
+127. [postventa] Would you like us to send you a usage tutorial?
+128. [postventa] Is everything working correctly?
+129. [postventa] Would you like us to remind you of the maintenance?
+130. [postventa] Do you need us to send you spare parts?
+131. [postventa] Would you like us to send you a satisfaction survey?
+132. [postventa] Was everything to your liking?
+133. [postventa] Would you like us to call you to verify the operation?
+134. [postventa] Do you need us to send you the user manual?
+135. [postventa] Would you like us to send you a discount coupon?
+136. [postventa] Did everything go as you expected?
+137. [postventa] Would you like us to remind you of the warranty?
+138. [postventa] Do you need us to send a technician?
+139. [postventa] Would you like us to send you a care guide?
+140. [postventa] Is everything in perfect condition?
+141. [postventa] Do you need us to send you a replacement product?
+142. [postventa] Would you like us to send you a thank you gift?
+143. [postventa] Was everything to your total satisfaction?
+144. [postventa] Would you like us to send you a maintenance reminder?
+145. [postventa] Do you need us to send you an additional accessory?
+146. [postventa] Would you like us to send you an invitation to events?
+147. [aeropuerto] Where is the international arrivals terminal?
+148. [aeropuerto] What is your flight number?
+149. [aeropuerto] Do you need help with your luggage?
+150. [aeropuerto] Do you have anything to declare?
+151. [aeropuerto] How long is your layover?
+152. [aeropuerto] Where can I exchange my money?
+153. [aeropuerto] Do you need a cart for your luggage?
+154. [aeropuerto] Do you have your passport and boarding pass?
+155. [aeropuerto] Where is the lost and found office?
+156. [aeropuerto] Can I take this bag as carry-on?
+157. [aeropuerto] What time is boarding for my flight?
+158. [aeropuerto] Are there direct flights to my destination?
+159. [aeropuerto] Where can I find a luggage cart?
+160. [aeropuerto] How much does the porter service cost?
+161. [aeropuerto] Is there a pharmacy in the terminal?
+162. [aeropuerto] Where can I buy a power adapter?
+163. [aeropuerto] What time does the boarding gate close?
+164. [aeropuerto] Can I get a refund for the canceled flight?
+165. [aeropuerto] Where do I pick up my checked luggage?
+166. [aeropuerto] Is there a shuttle service to the hotel?
+167. [aeropuerto] Where can I print my boarding pass?
+168. [aeropuerto] Does the airport have a chapel or prayer room?
+169. [aeropuerto] Where can I find fast food in the terminal?
+170. [aeropuerto] Can I sleep at the airport overnight?
+171. [aeropuerto] Are there rest pods inside the airport?
+172. [aeropuerto] How much is the VIP lounge for one day?
+173. [aeropuerto] Can I bring my pet in the cabin?
+174. [aeropuerto] Where is the passenger pick-up area?
+175. [aeropuerto] Are there ATMs in the terminal?
+176. [aeropuerto] Where can I top up my transit card?
+177. [aeropuerto] What is the carry-on weight limit?
+178. [aeropuerto] Can I check this item as special baggage?
+179. [aeropuerto] Where do I pick up luggage from a domestic flight?
+180. [aeropuerto] What is the fastest way to the exit?
+181. [aeropuerto] Is there a luggage storage service?
+182. [aeropuerto] Can I leave my luggage for a few hours?
+183. [aeropuerto] Where is the tourist information office?
+184. [aeropuerto] Are there free city maps?
+185. [aeropuerto] Where can I book a tour from the airport?
+186. [aeropuerto] Where is the check-in counter for my flight?
+187. [aeropuerto] How many bags can I check for free?
+188. [aeropuerto] Do you prefer a window or aisle seat?
+189. [aeropuerto] My bag is overweight; how much do I have to pay?
+190. [aeropuerto] Could you print my boarding pass?
+191. [aeropuerto] What time does the check-in counter close?
+192. [aeropuerto] Is my flight on time?
+193. [aeropuerto] Could you help me with the self-check-in kiosk?
+194. [aeropuerto] Do I have to take off my shoes at security?
+195. [aeropuerto] Can I carry liquids in my hand luggage?
+196. [aeropuerto] Do I need to remove my belt and watch?
+197. [aeropuerto] Where do I leave the luggage cart?
+198. [aeropuerto] Is there a priority security lane?
+199. [aeropuerto] My bag was inspected; can I close it now?
+200. [aeropuerto] Should medications go in a clear bag?
+201. [aeropuerto] Can I bring this food through?
+202. [aeropuerto] Where do I collect my belongings after the scanner?
+203. [aeropuerto] What is the purpose of your visit to the country?
+204. [aeropuerto] Where will you be staying during your visit?
+205. [aeropuerto] How long do you plan to stay in the country?
+206. [aeropuerto] Is this your first time in this country?
+207. [aeropuerto] Do you have a return ticket?
+208. [aeropuerto] Do I need a visa to enter the country?
+209. [aeropuerto] What time does boarding start?
+210. [aeropuerto] Is gate B12 far from here?
+211. [aeropuerto] Have they announced the flight to Madrid yet?
+212. [aeropuerto] How long does it take to walk to the gate?
+213. [aeropuerto] Is there a VIP lounge near this gate?
+214. [aeropuerto] Can I board first with my small child?
+215. [aeropuerto] Is the flight direct or does it have a stopover?
+216. [aeropuerto] Where can I see the departures screen?
+217. [aeropuerto] Is this gate for the flight to Cancun?
+218. [aeropuerto] Could you let me know when my boarding group is called?
+219. [aeropuerto] My flight is delayed; what can I do?
+220. [aeropuerto] Can you rebook me on the next flight?
+221. [aeropuerto] Am I entitled to a hotel and meals due to the delay?
+222. [aeropuerto] Where do I claim compensation for the delay?
+223. [aeropuerto] Can I change my ticket date without a penalty?
+224. [aeropuerto] Is there another flight to my destination today?
+225. [aeropuerto] Could you give me written proof of the delay for my insurance?
+226. [aeropuerto] Which counter should I go to for the flight change?
+227. [aeropuerto] Does the airline cover transportation to the hotel?
+228. [aeropuerto] Where is the lost luggage office?
+229. [aeropuerto] How long does the claim process take?
+230. [aeropuerto] Can you deliver the suitcase to my hotel?
+231. [aeropuerto] Can I buy essentials while waiting for my bag?
+232. [aeropuerto] Does the airline reimburse these expenses?
+233. [aeropuerto] Where do I pick up oversized luggage?
+234. [aeropuerto] I have a connection; do I need to pick up my bag?
+235. [aeropuerto] How much time do I have between flights?
+236. [aeropuerto] Is a one-hour layover enough?
+237. [aeropuerto] Will I miss my connection if the first flight is delayed?
+238. [aeropuerto] Do I have to go through security again for the connection?
+239. [aeropuerto] Which terminal is my next flight from?
+240. [aeropuerto] Is there a train or bus between terminals?
+241. [aeropuerto] I missed my connection; what do I do now?
+242. [aeropuerto] Could you help me get to the connection gate?
+243. [aeropuerto] Is my luggage checked through to the final destination?
+244. [aeropuerto] Do I have anything to declare at customs?
+245. [aeropuerto] How much tobacco and alcohol can I bring in?
+246. [aeropuerto] Where is the customs counter?
+247. [aeropuerto] Do I have to pay duties on these items?
+248. [aeropuerto] Can I bring packaged food?
+249. [aeropuerto] Where do I claim my luggage after customs?
+250. [aeropuerto] Is there a fast lane for connections?
+251. [aeropuerto] How much is a taxi to the city center?
+252. [aeropuerto] Where is the official taxi stand?
+253. [aeropuerto] Is it safe to take a taxi at night?
+254. [aeropuerto] Is there a subway or train to my hotel?
+255. [aeropuerto] How long does it take to get to the center?
+256. [aeropuerto] Can I pay for the taxi by card?
+257. [aeropuerto] Is there a shared shuttle service?
+258. [aeropuerto] Where do I pick up the rental car?
+259. [aeropuerto] Could you recommend a safe transport option?
+260. [aeropuerto] Where can I wait for my driver?
+261. [aeropuerto] I've lost my passport; what should I do?
+262. [aeropuerto] Where is the nearest restroom?
+263. [aeropuerto] Is there a nursing room in this terminal?
+264. [aeropuerto] My child is lost; can you help me?
+265. [aeropuerto] Where can I charge my phone?
+266. [aeropuerto] Is there free wifi at the airport?
+267. [aeropuerto] I need to exchange money; where is a currency exchange?
+268. [aeropuerto] Where do I claim luggage checked as special baggage?
+269. [regalos] I'm looking for a typical gift from this country; what do you recommend?
+270. [regalos] Do you have something I can take to my family?
+271. [regalos] Can you gift-wrap it for me?
+272. [regalos] Do you have cards or wrapping paper?
+273. [regalos] What is your best-selling gift item?
+274. [regalos] Do you have gift sets or combos?
+275. [regalos] Is it appropriate for a ten-year-old child?
+276. [regalos] Do you have something for an older person?
+277. [regalos] Can I add a note or personalized card?
+278. [regalos] Do you have typical handmade gifts?
+279. [regalos] What do you suggest for a coworker?
+280. [regalos] Do you have something for a couple?
+281. [regalos] Which is the most popular gift among tourists?
+282. [regalos] Can I take this on the plane?
+283. [regalos] Do you have gift bags?
+284. [regalos] Do you have something with the country's name?
+285. [regalos] Do you have typical products to gift to a boss?
+286. [regalos] Can I buy several to give away?
+287. [regalos] Is there a discount for buying several?
+288. [regalos] Does this gift include a warranty?
+289. [regalos] Do you have something for someone who doesn't drink alcohol?
+290. [regalos] Can you box it for me?
+291. [regalos] Do you have affordable gift options?
+292. [regalos] Is it a good gift for a woman?
+293. [regalos] Do you have any gift for a man?
+294. [regalos] Can you show me options for gifting?
+295. [souvenirs] Where can I buy a typical souvenir from here?
+296. [souvenirs] Is this souvenir made in the country?
+297. [souvenirs] Is it handmade or factory-made?
+298. [souvenirs] Who makes these items?
+299. [souvenirs] Do you have souvenirs from local artisans?
+300. [souvenirs] Do you have magnets, keychains, or postcards?
+301. [souvenirs] Do you have T-shirts with the city name?
+302. [souvenirs] Do you have typical local mugs?
+303. [souvenirs] Do you have something with the country's crest or flag?
+304. [souvenirs] Is this souvenir unique or is it sold everywhere?
+305. [souvenirs] Do you sell crafts made by local indigenous people?
+306. [souvenirs] Do you have something related to local gastronomy?
+307. [souvenirs] Do you have typical coffee, cocoa, or spices?
+308. [souvenirs] Which is your best-selling souvenir?
+309. [souvenirs] Is this a typical souvenir from this region?
+310. [souvenirs] Can you tell me where there's a craft market?
+311. [souvenirs] Do you have beach or sea souvenirs?
+312. [souvenirs] Is it allowed in carry-on luggage?
+313. [souvenirs] Do you have something typical of the local culture?
+314. [souvenirs] Do you have typical music or instruments?
+315. [souvenirs] Do you have typical textiles or weavings?
+316. [souvenirs] Do you have local pottery or ceramics?
+317. [souvenirs] Do you have typical jewelry from the country?
+318. [souvenirs] Do you have carved wooden souvenirs?
+319. [souvenirs] Is this souvenir eco-friendly?
+320. [souvenirs] Do you have something typical that can be eaten?
+321. [souvenirs] Can I take this souvenir on the plane without a problem?
+322. [taxfree] Do you offer tax-free shopping?
+323. [taxfree] What is the minimum purchase for tax-free?
+324. [taxfree] Can you give me the tax-free form?
+325. [taxfree] How does the tax refund work?
+326. [taxfree] Where do I claim tax-free at the airport?
+327. [taxfree] Do I need to show the products at customs?
+328. [taxfree] What percentage of VAT do they refund?
+329. [taxfree] Do you accept tax-free with a credit card?
+330. [taxfree] Is the refund immediate or does it take time?
+331. [taxfree] Do I need my passport for tax-free?
+332. [taxfree] Can I request tax-free if I pay in cash?
+333. [taxfree] Is this product tax-exempt?
+334. [taxfree] Does the store have the tax-free stamp?
+335. [taxfree] What documents do I need for the refund?
+336. [taxfree] Can I do tax-free online?
+337. [taxfree] Does tax-free apply to all products?
+338. [taxfree] Is there a deadline to claim tax-free?
+339. [taxfree] Can you help me fill out the form?
+340. [taxfree] Is this receipt valid for tax-free?
+341. [taxfree] Where is the tax-free office at the airport?
+342. [taxfree] Can I combine several purchases to reach the minimum?
+343. [taxfree] Does tax-free include shipping?
+344. [taxfree] Do I have to declare tax-free in my country?
+345. [taxfree] Can I use tax-free if I'm a resident?
+346. [taxfree] Do they refund in cash or card?
+347. [taxfree] How much commission do they charge for the refund?
+348. [taxfree] Does this product have the tax-free seal on the box?
+349. [taxfree] Can I request tax-free for an online purchase?
+350. [taxfree] Do I need an invoice for tax-free?
+351. [taxfree] Does tax-free apply to gift purchases?
+352. [precios] How much does this cost?
+353. [precios] Is this the final price?
+354. [precios] Does the price include taxes?
+355. [precios] Do you accept credit cards?
+356. [precios] Do you accept dollars or only local currency?
+357. [precios] Can I pay with a debit card?
+358. [precios] Do you accept mobile payments?
+359. [precios] Is there a discount for cash payment?
+360. [precios] Are there any promotions or discounts today?
+361. [precios] Can you give me a better price?
+362. [precios] Is the price negotiable?
+363. [precios] Why is it so expensive?
+364. [precios] Do you have something cheaper?
+365. [precios] What is the difference between these two prices?
+366. [precios] Does the price change if I buy more than one?
+367. [precios] Can I pay in installments?
+368. [precios] Are there any extra charges?
+369. [precios] Is shipping included in the price?
+370. [precios] Do you have a price list or catalog?
+371. [precios] How much is the cheapest one you have?
+372. [precios] Is the price in local currency or dollars?
+373. [precios] Do you accept tips?
+374. [precios] Is there a discount for tourists?
+375. [precios] Can I pay half now and half later?
+376. [precios] Can you give me a detailed receipt?
+377. [precios] Does the price include the warranty?
+378. [precios] How much is shipping to my country?
+379. [precios] Is there any discount coupon?
+380. [precios] Is the display price the same as the boxed price?
+381. [precios] Can I take two and get a wholesale price?
+382. [producto] What material is this product made of?
+383. [producto] Is it genuine or synthetic leather?
+384. [producto] Do you have another size?
+385. [producto] Do you have another color?
+386. [producto] Can I try it on?
+387. [producto] Do you have a mirror so I can see?
+388. [producto] Is this product original or a replica?
+389. [producto] Does this product have a warranty?
+390. [producto] How long does the warranty last?
+391. [producto] How do you use this product?
+392. [producto] Does it have instructions in Spanish or English?
+393. [producto] Is it suitable for sensitive skin?
+394. [producto] Does it have an expiration date?
+395. [producto] Is it water-resistant?
+396. [producto] Can I return it if I don't like it?
+397. [producto] What is the return policy?
+398. [producto] Does this product come in a sealed box?
+399. [producto] Do you have another model of this product?
+400. [producto] Can I see the product before buying?
+401. [producto] Do you have this product in another size?
+402. [producto] Does this product contain any allergens?
+403. [producto] Is it a handmade product?
+404. [producto] Is this product eco-friendly?
+405. [producto] How do you clean or care for it?
+406. [producto] Does this product need batteries?
+407. [producto] Is it compatible with my phone?
+408. [producto] Do you have the same product in another material?
+409. [producto] Is this product on sale?
+410. [producto] Which one do you recommend between these two?
+411. [producto] Is this the newest product or has a newer model come out?
+412. [bienvenida] Welcome to our vacation club! How are you today?
+413. [bienvenida] Is this your first time in this destination?
+414. [bienvenida] How has your experience been so far?
+415. [bienvenida] Are you here on vacation or passing through on business?
+416. [bienvenida] Have you enjoyed the Caribbean weather and beaches?
+417. [bienvenida] Where are you visiting from?
+418. [bienvenida] Are you traveling with family or as a couple?
+419. [bienvenida] Were you already familiar with our vacation program?
+420. [bienvenida] Do you like to travel frequently?
+421. [bienvenida] What is your favorite destination?
+422. [bienvenida] Would you like something to drink before we start?
+423. [calificacion] How many times a year do you usually travel?
+424. [calificacion] Do you prefer beach, mountain, or city?
+425. [calificacion] Do you usually travel in high or low season?
+426. [calificacion] Do you travel with children?
+427. [calificacion] How many people live in your household?
+428. [calificacion] Do you prefer all-inclusive resorts or cities?
+429. [calificacion] Do you usually stay at luxury hotels?
+430. [calificacion] How much do you spend a year on vacations?
+431. [calificacion] Would you like to travel more often?
+432. [calificacion] Do you usually plan your vacations in advance?
+433. [calificacion] Have you thought about having a fixed place to vacation?
+434. [calificacion] What is most important to you when traveling?
+435. [calificacion] Do you value comfort or adventure more?
+436. [calificacion] Do you usually travel as a couple, with family, or with friends?
+437. [calificacion] How many vacation days do you usually take per year?
+438. [calificacion] Do you have a special date you celebrate by traveling?
+439. [calificacion] Have you traveled abroad in the last year?
+440. [calificacion] What motivates you to travel?
+441. [calificacion] What do you like least about planning vacations?
+442. [tour] What day and time works best for you?
+443. [tour] Would you like to see the club's suites?
+444. [tour] Do you have any time preference?
+445. [tour] The tour lasts 90 minutes; does that work for you?
+446. [tour] Are you coming with a partner or traveling alone?
+447. [precio] Would you like to know the cost of the membership?
+448. [precio] What budget range do you have in mind?
+449. [cierre] Would you like to start with the smallest membership?
+450. [cierre] Do you prefer to pay in full or in monthly installments?
+451. [cierre] Would you like to set your membership aside?
+452. [cierre] Can we move forward with the membership contract?
+453. [cierre] Shall we start signing the documents?
+454. [cierre] Any questions before signing?
+455. [postventa] Welcome to the club; how can we help you?
+456. [postventa] Have you downloaded the club app yet?
+457. [postventa] Would you like to book your next visit now?
+458. [postventa] Would you like to upgrade your points package later?
+459. [postventa] Your opinion matters; how would you rate your experience?
+460. [hostes] Welcome to our resort! How are you today?
+461. [hostes] Do you have a reservation with us?
+462. [hostes] Could you give me your full name, please?
+463. [hostes] May I have your passport or ID?
+464. [hostes] Would you like to schedule a wake-up call?
+465. [hostes] We have a resort map; would you like one?
+466. [hostes] Do you have any special room preferences?
+467. [hostes] Would you like to book a table at our restaurant?
+468. [hostes] Do you have any food allergies we should know about?
+469. [hostes] Would you like us to email you the invoice?
+470. [hostes] Could you confirm your email address?
+471. [hostes] Would you like to leave your luggage in storage?
+472. [hostes] Would you like to add any service to your account?
+473. [hostes] Do you need extra towels for the beach?
+474. [hostes] Would you like a massage or a facial treatment?
+475. [hostes] Would you like us to prepare a romantic dinner?
+476. [hostes] Do you need a crib in the room?
+477. [hostes] Would you like to join the dance classes?
+478. [hostes] Do you have any complaint or suggestion?
+479. [hostes] Could you sign your registration here?
+480. [hostes] Would you like to leave a credit card for the room?
+481. [hostes] Are you sure you don't want travel insurance?
+482. [hostes] Do you want me to schedule the tour for tomorrow?
+483. [hostes] Would you like us to lend you a power adapter?
+484. [hostes] Would you like a quieter room?
+485. [hostes] Do you need to iron your suit?
+486. [hostes] Would you like us to clean the room now?
+487. [hostes] Would you like a welcome drink?
+488. [concierge] Good morning, how can I assist you today?
+489. [concierge] Would you like to book a tour or activity?
+490. [concierge] Do you prefer a private or group tour?
+491. [concierge] Would you like to dine with an ocean view?
+492. [concierge] Do you need a babysitting service for tonight?
+493. [concierge] Would you like fresh flowers for your room?
+494. [concierge] Would you like to rent a bicycle?
+495. [concierge] Would you like a massage on the beach?
+496. [concierge] Would you like a private butler service?
+497. [concierge] Are you interested in renting a private yacht?
+498. [concierge] Do you need a car with a driver?
+499. [concierge] Would you like a private transfer service?
+500. [concierge] Would you like me to recommend a dentist?
+501. [concierge] Do you need an interpreter for a meeting?
+502. [concierge] Would you like a workspace in the hotel?
+503. [concierge] Do you need to buy something specific?
+504. [concierge] Would you like a newspaper or magazine?
+505. [concierge] Would you like to know the local restaurants?
+506. [concierge] Would you like to visit archaeological sites?
+507. [concierge] Do you need transportation for the tour?
+508. [concierge] Would you like to buy typical souvenirs?
+509. [concierge] Would you like to visit a cigar or rum factory?
+510. [concierge] Are you interested in a whale-watching tour?
+511. [concierge] Would you like to swim with dolphins?
+512. [concierge] Do you need sunscreen?
+513. [concierge] I forgot my sunscreen; can you sell me one?
+514. [concierge] Where can I buy mosquito repellent?
+515. [concierge] Is there a supermarket nearby?
+516. [concierge] Do you need a wheelchair or walker?
+517. [concierge] Would you like floaties for the kids?
+518. [concierge] Do you need ice for your drink?
+519. [concierge] Would you like a bottle of regional wine?
+520. [concierge] Would you like a photography service?
+521. [concierge] Would you like a photo session on the beach?
+522. [concierge] Do you need to organize a birthday?
+523. [concierge] Would you like a floral arrangement for your anniversary?
+524. [concierge] Do you need to cancel a reservation?
+525. [concierge] Would you like to confirm your airport transportation?
+526. [concierge] Do you need a box to pack your purchases?
+527. [concierge] Would you like us to email you your itinerary?
+528. [renta_reserva] Do you have any cars available for today?
+529. [renta_reserva] What is the daily rate for the compact car?
+530. [renta_reserva] Do I need a credit card for the reservation?
+531. [renta_reserva] Can I pick up the car at the airport and drop it off at the hotel?
+532. [renta_reserva] What documents do I need to present to rent?
+533. [renta_reserva] Do you accept an international driver's license?
+534. [renta_reserva] Is there an additional charge for an extra driver?
+535. [renta_reserva] Does the car come with a full tank?
+536. [renta_reserva] What is the fuel policy?
+537. [renta_reserva] Can I return the car later than the agreed time?
+538. [renta_reserva] Is there a mileage limit?
+539. [renta_reserva] Can I take the car to another city?
+540. [renta_reserva] Do you have child seats available?
+541. [renta_reserva] Is insurance included in the rate?
+542. [renta_reserva] Can I pay in cash at pickup?
+543. [renta_reserva] Can you email me the confirmation?
+544. [renta_reserva] Where is the car rental counter?
+545. [renta_reserva] Does the car have a built-in GPS?
+546. [renta_reserva] Can I change the return date without a penalty?
+547. [renta_seguros] What types of insurance do you offer?
+548. [renta_seguros] Does the basic coverage cover third-party damage?
+549. [renta_seguros] How much is the full coverage insurance?
+550. [renta_seguros] Does the insurance cover total theft of the vehicle?
+551. [renta_seguros] Is there a deductible in case of an accident?
+552. [renta_seguros] Does the coverage include roadside assistance?
+553. [renta_seguros] Do I need insurance if I already have coverage through my credit card?
+554. [renta_seguros] Does the insurance cover tires and glass?
+555. [renta_seguros] Can I decline the additional insurance?
+556. [renta_seguros] What happens if I decline insurance and have an accident?
+557. [renta_seguros] Does insurance cover damage from natural events?
+558. [renta_seguros] Does the policy cover medical expenses for occupants?
+559. [renta_seguros] Do I need a police report for a claim?
+560. [renta_seguros] Does insurance cover lost keys?
+561. [renta_seguros] Is there a cleaning fee if the car gets very dirty?
+562. [renta_seguros] Can I add coverage for my family?
+563. [renta_seguros] Does the insurance cover traffic tickets?
+564. [renta_seguros] Which insurance company backs the policy?
+565. [renta_seguros] Can you give me a copy of the policy?
+566. [renta_seguros] Is the insurance charged per day or for the entire rental?
+567. [renta_infracciones] I got a traffic ticket; what should I do?
+568. [renta_infracciones] Does the company pay the ticket or do I?
+569. [renta_infracciones] Can I pay the ticket online?
+570. [renta_infracciones] Was my car towed for a violation?
+571. [renta_infracciones] Where is the municipal impound lot?
+572. [renta_infracciones] Do I need to go to the traffic police?
+573. [renta_infracciones] Does the company charge a fee to process the ticket?
+574. [renta_infracciones] How much is the fine for speeding?
+575. [renta_infracciones] Is parking in a prohibited zone a serious offense?
+576. [renta_infracciones] Can they take away my license for a violation?
+577. [renta_infracciones] Does the ticket go to the car owner or the driver?
+578. [renta_infracciones] Can I contest the ticket?
+579. [renta_infracciones] Will the company charge the ticket to my card?
+580. [renta_infracciones] What happens if I don't pay the ticket before I leave?
+581. [renta_infracciones] Can I be detained for a traffic violation?
+582. [renta_infracciones] Do I need a lawyer for a ticket?
+583. [renta_infracciones] Does insurance cover towing for a violation?
+584. [renta_infracciones] Can the company pick up the car from the impound lot?
+585. [renta_infracciones] Do I have to pay to release the car?
+586. [renta_infracciones] Where can I check the status of my ticket?
+587. [renta_percances] I had an accident; what should I do?
+588. [renta_percances] I got a flat tire; do you have towing service?
+589. [renta_percances] I ran out of gas; can you help me?
+590. [renta_percances] Can I exchange the car for one in better condition?
+591. [renta_percances] How do I fill out the accident report?
+592. [renta_percances] Do I need to take photos of the accident?
+593. [renta_percances] Does the company cover the other car's damage?
+594. [renta_percances] Is there a charge for minor damage?
+595. [renta_percances] Does the insurance cover the car repair?
+596. [renta_percances] How long does the repair take?
+597. [renta_percances] Can I keep using the car with the damage?
+598. [renta_percances] Can you give me a replacement car?
+599. [renta_quejas] Who can I escalate this complaint to?
+600. [tirolesa] Are you ready to fly over the jungle?
+601. [tirolesa] Do you suffer from vertigo or fear of heights?
+602. [buceo] Have you ever done snorkeling or diving before?
+603. [cuatrimotos] Do you have experience driving ATVs?
+604. [yates] Would you like to book for a special occasion?
+605. [tequila] Would you like to know how tequila is made step by step?
+606. [informacion] Do you have any questions about schedules or prices?
+607. [informacion] Do you have any medical conditions we should be aware of?
+608. [paquetes] Do you prefer a full-day package or something more relaxed for a half-day?
+609. [paquetes] Would you like to add travel insurance to your package?
+610. [paquetes] Would you like me to show you a comparison of what each package includes?
+611. [paquetes] Would you like me to reserve the package for you with a small deposit?
+612. [buceo] Do you have any heart condition or asthma we should know about?
+613. [tirolesa] Are you ready to take the first step into the void?
+614. [calificacion] How would you rate your experience from 1 to 10?
+615. [calificacion] What did you like most about your visit?
+616. [calificacion] Was there anything that didn't meet your expectations?
+617. [calificacion] Would you recommend this tour to your friends and family?
+618. [calificacion] Was the guide clear and friendly during the tour?
+619. [calificacion] Did you find the price-quality ratio fair?
+620. [calificacion] Did you feel safe during all the activities?
+621. [calificacion] Was there any staff member who stood out for their service?
+622. [calificacion] Was the booking process easy and fast?
+623. [calificacion] Were the food and drinks up to standard?
+624. [calificacion] What could we do to earn your 5 stars next time?
+625. [presentacion] Does anyone have any questions before we start?
+626. [precio] Do you think the price is fair for the experience included?
+627. [objeciones] I understand your point, how about I give you a small discount?
+628. [objeciones] How about you take the basic package and upgrade later?
+629. [cierre] Do you prefer to pay in cash or by card?
+630. [cierre] May I have your ID to register the booking?
+631. [cierre] Would you sign here to confirm the purchase?
+632. [cierre] Would you like to add the photo package before closing?
+633. [cierre] I'll send you the voucher by email or WhatsApp, which do you prefer?
+634. [cierre] Is this a group or individual payment?
+635. [cierre] Would you like to leave a tip for the guide?
+636. [cierre] Would you like me to save your spot while you get your card?
+637. [postventa] How did you like yesterday's tour?
+638. [postventa] Did you forget any object in the vehicle?
+639. [postventa] Was there anything in the service we can improve?
+640. [postventa] Did you receive the digital certificate of your tour?
+641. [postventa] Were you able to share the photos with your family?
+642. [bienvenida] Welcome to our paradise! Where are you visiting from?
+643. [bienvenida] Is this your first time in the Riviera Maya?
+644. [bienvenida] How are you today? Ready for the adventure?
+645. [bienvenida] Do you have any particular preference for your trip?
+646. [bienvenida] Welcome to our store, were you looking for something special?
+647. [bienvenida] Are you coming alone or with family?
+648. [bienvenida] Do you need anything to refresh before starting?
+649. [bienvenida] Can I offer you a map of the area?
+650. [renta_seguros] Does your credit card cover rental insurance?
+651. [renta_seguros] Would you like to add key loss insurance?
+652. [renta_quejas] What can we do to compensate you for the trouble?
+653. [tequila] Do you prefer a 100% agave tequila or a mixed one?
+654. [tequila] Would you like to try the house tequila before buying it?
+655. [tequila] Did you know that tequila can only be produced in certain regions?
+656. [regalos] What kind of gift are you looking for for that special person?
+657. [regalos] Would you like us to include a card with a dedication?
+658. [regalos] Are you looking for something traditional or something more modern?
+659. [regalos] Would you like to take a memory of our land with you?
+660. [regalos] Would you like us to engrave their initials on it?
+661. [regalos] The size of this t-shirt is standard, what size do you wear?
+662. [regalos] Would you like me to set something aside for you for later?
+663. [souvenirs] Would you like to take a souvenir of our destination?
+664. [souvenirs] Would you like us to pack it so it doesn't break?
+665. [souvenirs] Are you looking for something to give to a coworker?
+666. [souvenirs] Would you like to try on the souvenir cap?
+667. [souvenirs] Do you need more bags for your purchases?
+668. [souvenirs] Would you like a sample of our local coffee?
+669. [souvenirs] Shall I wrap the souvenirs separately?
+670. [souvenirs] Do you prefer bright colors or more neutral tones?
+671. [taxfree] Do you need help filling out the tax-free form?
+672. [taxfree] Do you already have your invoice with your ID or passport?
+673. [taxfree] Would you like me to help you calculate your refund?
+674. [precios] Does this seem like a fair price for the quality you receive?
+675. [precios] Would you like to know our financing options?
+676. [precios] Do you have a discount coupon you want to use?
+677. [housekeeping] Good morning, I'm from housekeeping. May I come in to clean?
+678. [housekeeping] Would you like me to come back later to make up the room?
+679. [housekeeping] Do you need more towels or bathroom amenities?
+680. [housekeeping] Would you like the sheets changed today or tomorrow?
+681. [housekeeping] Do you require any additional personal hygiene items?
+682. [housekeeping] Would you like us to leave ice in your room?
+683. [housekeeping] Do you need a crib or extra bed for a child?
+684. [areas_publicas] Where can I get towels for the pool?
+685. [banquetes] Welcome to your event, do you have an assigned table?
+686. [banquetes] Does anyone in your group have food allergies?
+687. [banquetes] Do you need to project something on the screen?
+688. [banquetes] Would you like us to save the cake for later?
+689. [banquetes] Should the cake be cut and served all at once?
+690. [room_service] Good evening, room service, how can I help you?
+691. [room_service] Would you like us to charge it to the room account?
+692. [room_service] How would you like your meat, medium or medium well?
+693. [room_service] Would you like a cold drink with your meal?
+694. [room_service] Would you like me to bring cutlery for two people?
+695. [room_service] Do you prefer your eggs scrambled, fried, or soft-boiled?
+696. [botones] Welcome to the hotel, may I take your luggage?
+697. [botones] Can I call you a taxi or a private transport?
+698. [botones] Do you need help with your luggage on the way out?
+699. [botones] Do you have any recommendations for dinner outside the hotel?
+700. [botones] Would you like us to activate the wake-up call service?
+701. [recepcion] Welcome, under what name is the reservation?
+702. [recepcion] Could you give me your passport or ID for check-in?
+703. [recepcion] Check-in is at 3 PM, would you like to wait at the lobby bar?
+704. [recepcion] Would you like a room with an ocean or pool view?
+705. [recepcion] Do you prefer the package with breakfast included or just the room?
+706. [recepcion] Your card didn't go through, do you have another payment method?
+707. [animacion] Good morning! Ready for the beach volleyball tournament?
+708. [animacion] Would you like to participate in the karaoke contest?
+709. [spa] Welcome to the spa, do you have an appointment booked?
+710. [spa] What type of massage do you prefer, relaxing or deep tissue?
+711. [spa] The massage pressure is adequate, right?
+712. [spa] Would you like to schedule your next massage for tomorrow?
+713. [spa] Do you need us to remove your nail polish before the pedicure?
+714. [preguntas_clientes] Excuse me, where is the bathroom?
+715. [preguntas_clientes] Can I pay with dollars?
+716. [preguntas_clientes] Do you have change for a hundred dollars?
+717. [preguntas_clientes] Is there any discount available?
+718. [preguntas_clientes] How long does the tour last?
+719. [preguntas_clientes] What time is the departure?
+720. [preguntas_clientes] Where do you pick us up?
+721. [preguntas_clientes] Is transportation included?
+722. [preguntas_clientes] Is the tap water safe to drink?
+723. [preguntas_clientes] Is it safe to walk around here at night?
+724. [preguntas_clientes] What happens if it rains or the weather is bad?
+725. [preguntas_clientes] Do I need to know how to swim to do this?
+726. [preguntas_clientes] Where can I buy sunscreen?
+727. [preguntas_clientes] Do you have a first-aid kit?
+728. [preguntas_clientes] Is there a hospital or doctor nearby?
+729. [preguntas_clientes] Is it dangerous to swim at this beach?
+730. [preguntas_clientes] What is the Wi-Fi password?
+731. [preguntas_clientes] What time is breakfast?
+732. [preguntas_clientes] Until what time is the pool open?
+733. [preguntas_clientes] Can I order room service?
+734. [preguntas_clientes] What time is check-out?
+735. [preguntas_clientes] Can I leave my luggage after check-out?
+736. [preguntas_clientes] Does the hotel have airport transportation?
+737. [preguntas_clientes] How can I call a taxi?
+738. [preguntas_clientes] Is this tequila 100% agave?
+739. [preguntas_clientes] Can I try it before buying?
+740. [preguntas_clientes] Do you have this product in another size or color?
+741. [preguntas_clientes] Is the handicraft handmade?
+742. [preguntas_clientes] Can I take this in my carry-on luggage?
+743. [preguntas_clientes] Can you ship this to my country?
+744. [preguntas_clientes] Does the tour include food and drinks?
+745. [preguntas_clientes] Can we take photos during the tour?
+746. [preguntas_clientes] Are the photos included or bought separately?
+747. [preguntas_clientes] What is the minimum age for this tour?
+748. [preguntas_clientes] Can I cancel my reservation and get a refund?
+749. [preguntas_clientes] Are there any extra charges I should know about?
+750. [preguntas_clientes] Do you have a map of the area?
+751. [preguntas_clientes] What do you recommend I do if I have a free day?
+752. [asistencia_pmr] What flight are you traveling on today?
+753. [asistencia_pmr] May I see your boarding pass?
+754. [asistencia_pmr] Do you need help with your carry-on luggage?
+755. [asistencia_pmr] Are you traveling alone or with a companion?
+756. [asistencia_pmr] How are you feeling today?
+757. [asistencia_pmr] Is this your first time using this service?
+758. [asistencia_pmr] Would you like me to push the wheelchair or do you prefer to walk a bit?
+759. [asistencia_pmr] Do you already have your boarding pass printed or on your phone?
+760. [asistencia_pmr] Where is your airline's counter?
+761. [asistencia_pmr] Do you need help filling out any forms?
+762. [asistencia_pmr] Would you like me to accompany you to the X-ray machine?
+763. [asistencia_pmr] Do you need help taking off your shoes or belt?
+764. [asistencia_pmr] Do you want to check that you have everything?
+765. [asistencia_pmr] Do you have any valuables in your bag?
+766. [asistencia_pmr] Do you prefer the fast route or the shopping area?
+767. [asistencia_pmr] Would you like to stop and buy something?
+768. [asistencia_pmr] There is a coffee shop nearby, would you like a coffee or water?
+769. [asistencia_pmr] Do you need to use the restroom?
+770. [asistencia_pmr] Would you like me to take you to a VIP lounge?
+771. [asistencia_pmr] Would you like me to let you know when boarding starts?
+772. [asistencia_pmr] Would you like something to eat while you wait?
+773. [asistencia_pmr] Do you have any connections after this flight?
+774. [asistencia_pmr] Did you know you can board first?
+775. [asistencia_pmr] Are you comfortable in the chair?
+776. [asistencia_pmr] Can you walk to your seat or do you need an aisle chair?
+777. [asistencia_pmr] Where do you prefer to sit?
+778. [asistencia_pmr] Do you need me to fasten your seatbelt?
+779. [asistencia_pmr] Do you need anything before I go?
+780. [asistencia_pmr] Do you prefer window or aisle?
+781. [asistencia_pmr] Are you the passenger's companion?
+782. [asistencia_pmr] Do you have any preference for the transfer?
+783. [asistencia_pmr] Do you need me to explain how the service works?
+784. [asistencia_pmr] Do you want to wait here until we return?
+785. [asistencia_pmr] Is there any special requirement I should know about?
+786. [asistencia_pmr] Would you like to go with him to the plane?
+787. [asistencia_pmr] Did you have a good flight?
+788. [asistencia_pmr] Is your luggage blue?
+789. [asistencia_pmr] Do you need help with the luggage?
+790. [asistencia_pmr] Is someone waiting for you?
+791. [asistencia_pmr] Would you like me to call a taxi?
+792. [asistencia_pmr] Can I help you with anything else?
+793. [asistencia_pmr] Are you feeling okay?
+794. [asistencia_pmr] Do you need a doctor or a nurse?
+795. [asistencia_pmr] Do you have any medical condition I should know about?
+796. [asistencia_pmr] Do you need your medication?
+797. [asistencia_pmr] Do you want me to call your family?
+798. [asistencia_pmr] Can you breathe well?
+799. [asistencia_pmr] Do you need an interpreter in another language?
+800. [asistencia_pmr] Do you have any allergies I should know about?
+801. [asistencia_pmr] Do you prefer a manual or electric wheelchair?
+802. [asistencia_pmr] Does any part of your body hurt?
+803. [asistencia_pmr] Do you need a blanket?
+804. [asistencia_pmr] Do you need help reading the boarding pass?
+805. [asistencia_pmr] Would you like me to repeat the information?
+806. [asistencia_pmr] Is there any detail I should improve in my service?
+807. [asistencia_pmr] Do you need a shower chair at the hotel?
