@@ -912,7 +912,6 @@ function closeAccordions() {
       const isVisible = audioEl.panel.style.display !== 'none';
       audioEl.panel.style.display = isVisible ? 'none' : 'block';
       audioEl.toggleBtn.textContent = isVisible ? '🔊 Escuchar' : '🔊 Ocultar';
-      if (!isVisible) await
     });
   }
 
@@ -1127,33 +1126,12 @@ function closeAccordions() {
   });
 
 
-  // === DETECCION DE VOCES Y ACCESO A AJUSTES ===  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
+  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
   if (audioPanelCloseBtn) {
     audioPanelCloseBtn.addEventListener('click', () => {
       if (audioEl.panel) audioEl.panel.style.display = 'none';
       if (audioEl.toggleBtn) audioEl.toggleBtn.textContent = '🔊 Escuchar';
     });
-  }
-
-  if (bannerBtn) {
-    bannerBtn.addEventListener('click', () => {
-      if (voiceModal) {
-        voiceModal.classList.remove('hidden');
-        if (audioEl.panel) audioEl.panel.style.display = 'none';
-      }
-    });
-  }
-
-  if (voiceModalClose) {
-    voiceModalClose.addEventListener('click', () => voiceModal.classList.add('hidden'));
-  }
-
-  if (settingsBtn) {
-  }
-
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.onvoiceschanged = () => {
-    };
   }
 
 document.addEventListener('DOMContentLoaded', async () => {
