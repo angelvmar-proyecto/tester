@@ -1,0 +1,30 @@
+ventas_spa|Would you like to book a spa treatment?|¿Desea reservar un tratamiento de spa?|Yes, what do you recommend?|Sí, ¿qué me recomienda?
+ventas_spa|Would you like a relaxing or deep tissue massage?|¿Desea un masaje relajante o descontracturante?|A relaxing massage, please.|Un masaje relajante, por favor.
+ventas_spa|Would you like a couple massage?|¿Desea un masaje en pareja?|Yes, it is our anniversary.|Sí, es nuestro aniversario.
+ventas_spa|Would you like a facial treatment?|¿Desea un tratamiento facial?|Yes, my skin is dry.|Sí, mi piel está seca.
+ventas_spa|Would you like a hot stone massage?|¿Desea un masaje con piedras calientes?|Yes, that sounds wonderful.|Sí, suena maravilloso.
+ventas_spa|Do you prefer 60 or 90 minutes?|¿Prefiere 60 o 90 minutos?|90 minutes, please.|90 minutos, por favor.
+ventas_spa|Would you like to add aromatherapy?|¿Desea agregar aromaterapia?|Yes, lavender please.|Sí, lavanda por favor.
+ventas_spa|Would you like to try our body scrub?|¿Desea probar nuestro exfoliante corporal?|Yes, please.|Sí, por favor.
+ventas_spa|Would you like a pedicure or manicure?|¿Desea un pedicure o manicure?|A pedicure, please.|Un pedicure, por favor.
+ventas_spa|Do you have any allergies or skin conditions?|¿Tiene alguna alergia o condición en la piel?|Yes, I have sensitive skin.|Sí, tengo piel sensible.
+ventas_spa|Would you like to try our signature massage?|¿Desea probar nuestro masaje de la casa?|Yes, what is it?|Sí, ¿cuál es?
+ventas_spa|Would you like a facial with vitamin C?|¿Desea un facial con vitamina C?|Yes, that would be great.|Sí, eso sería genial.
+ventas_spa|Would you like to add a scalp massage?|¿Desea agregar un masaje capilar?|Yes, please.|Sí, por favor.
+ventas_spa|Would you like a hydrating mask?|¿Desea una mascarilla hidratante?|Yes, my skin is dry.|Sí, mi piel está seca.
+ventas_spa|Would you like a glass of champagne during your treatment?|¿Desea una copa de champán durante su tratamiento?|Yes, that would be lovely.|Sí, eso sería encantador.
+ventas_spa|Would you like to use the jacuzzi before your massage?|¿Desea usar el jacuzzi antes de su masaje?|Yes, please.|Sí, por favor.
+ventas_spa|Would you like a sauna session?|¿Desea una sesión de sauna?|Yes, for 20 minutes.|Sí, por 20 minutos.
+ventas_spa|Would you like to book a package with 3 treatments?|¿Desea reservar un paquete con 3 tratamientos?|Yes, that sounds like a good deal.|Sí, suena como una buena oferta.
+ventas_spa|Would you like to add a foot reflexology session?|¿Desea agregar una sesión de reflexología podal?|Yes, my feet hurt.|Sí, me duelen los pies.
+ventas_spa|Would you like a body wrap?|¿Desea un envolvente corporal?|Yes, what does it do?|Sí, ¿qué hace?
+ventas_spa|Would you like to schedule your next appointment now?|¿Desea agendar su próxima cita ahora?|Yes, for next week.|Sí, para la próxima semana.
+ventas_spa|Would you like to take home some spa products?|¿Desea llevarse algunos productos del spa a casa?|Yes, the lavender oil.|Sí, el aceite de lavanda.
+ventas_spa|Would you like a gift certificate for the spa?|¿Desea un certificado de regalo para el spa?|Yes, for my wife.|Sí, para mi esposa.
+ventas_spa|Do you prefer a male or female therapist?|¿Prefiere terapeuta hombre o mujer?|A female therapist, please.|Una terapeuta mujer, por favor.
+ventas_spa|Would you like to choose the oil for your massage?|¿Desea elegir el aceite para su masaje?|Yes, the coconut oil.|Sí, el aceite de coco.
+ventas_spa|Would you like to try our anti-aging treatment?|¿Desea probar nuestro tratamiento anti-edad?|Yes, I am interested.|Sí, me interesa.
+ventas_spa|Would you like to book a private spa session?|¿Desea reservar una sesión privada de spa?|Yes, for two people.|Sí, para dos personas.
+ventas_spa|Would you like our spa lunch menu?|¿Desea nuestro menú de almuerzo ligero del spa?|Yes, something light please.|Sí, algo ligero por favor.
+ventas_spa|How was your spa experience?|¿Cómo fue su experiencia en el spa?|It was amazing, thank you.|Fue increíble, gracias.
+ventas_spa|We hope to see you again at the spa.|Esperamos verlo de nuevo en el spa.|We will be back, thank you.|Volveremos, gracias.

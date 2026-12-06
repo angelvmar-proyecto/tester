@@ -1,0 +1,30 @@
+beach_attendant|Would you like a chair and umbrella on the beach?|¿Desea una silla y sombrilla en la playa?|Yes, please.|Sí, por favor.
+beach_attendant|Where would you like to sit?|¿Dónde le gustaría sentarse?|Near the water, please.|Cerca del agua, por favor.
+beach_attendant|Would you like a front-row chair?|¿Desea una silla en primera fila?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like a towel for the beach?|¿Desea una toalla para la playa?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like a beach umbrella?|¿Desea una sombrilla de playa?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like a drink from the beach bar?|¿Desea una bebida del bar de la playa?|Yes, a pina colada please.|Sí, una pina colada por favor.
+beach_attendant|Would you like a snack?|¿Desea una botana?|Yes, some chips and guacamole.|Sí, unas papas con guacamole.
+beach_attendant|Do you need sunscreen?|¿Necesita protector solar?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like to rent snorkel equipment?|¿Desea rentar equipo de snorkel?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like to rent a kayak?|¿Desea rentar un kayak?|Yes, for an hour.|Sí, por una hora.
+beach_attendant|Would you like to rent a paddleboard?|¿Desea rentar una tabla de paddle?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like to try parasailing?|¿Desea probar el parasailing?|Yes, that sounds fun.|Sí, suena divertido.
+beach_attendant|Would you like to try jet skiing?|¿Desea probar el jetski?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like to book a banana boat ride?|¿Desea reservar un paseo en banana boat?|Yes, for the family.|Sí, para la familia.
+beach_attendant|The red flag means strong currents, please do not swim.|La bandera roja significa corrientes fuertes, por favor no nade.|Okay, we will stay out.|Esta bien, no entraremos.
+beach_attendant|The yellow flag means swim with caution.|La bandera amarilla significa nadar con precaucion.|Thank you for letting us know.|Gracias por avisarnos.
+beach_attendant|The green flag means it is safe to swim.|La bandera verde significa que es seguro nadar.|Great, thank you.|Genial, gracias.
+beach_attendant|Please do not feed the seagulls.|Por favor no alimente a las gaviotas.|Sorry, we did not know.|Lo siento, no lo sabiamos.
+beach_attendant|Please do not touch the sea turtles.|Por favor no toque las tortugas marinas.|Of course, we will keep our distance.|Por supuesto, mantendremos distancia.
+beach_attendant|Please do not leave trash on the beach.|Por favor no deje basura en la playa.|We will not, thank you.|No lo haremos, gracias.
+beach_attendant|There is a trash can over there.|Hay un bote de basura alla.|Thank you.|Gracias.
+beach_attendant|Do you need a bag for your belongings?|¿Necesita una bolsa para sus pertenencias?|Yes, please.|Sí, por favor.
+beach_attendant|Please do not leave your belongings unattended.|Por favor no deje sus pertenencias sin vigilancia.|Thank you for the warning.|Gracias por la advertencia.
+beach_attendant|There is a lifeguard on duty.|Hay un salvavidas de guardia.|Good to know, thank you.|Bueno saberlo, gracias.
+beach_attendant|Would you like to book a sunset sailboat?|¿Desea reservar un velero al atardecer?|Yes, that sounds romantic.|Sí, suena romantico.
+beach_attendant|Would you like a beach cabana?|¿Desea una cabaña en la playa?|Yes, please.|Sí, por favor.
+beach_attendant|Would you like a beach massage?|¿Desea un masaje en la playa?|Yes, that would be wonderful.|Sí, eso seria maravilloso.
+beach_attendant|Would you like me to take a photo of you?|¿Desea que le tome una foto?|Yes, please.|Sí, por favor.
+beach_attendant|The beach is closing soon, please gather your things.|La playa esta por cerrar, por favor recoja sus cosas.|Thank you, we are leaving.|Gracias, ya nos vamos.
+beach_attendant|Thank you for visiting our beach, have a great day.|Gracias por visitar nuestra playa, que tenga un gran dia.|Thank you, see you tomorrow.|Gracias, nos vemos manana.

@@ -1,6 +1,6 @@
 // === GRUPOS DE CATEGORÍAS Y PERFILES ===
 const CATEGORY_GROUPS = {
-  hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'housekeeping', 'areas_publicas', 'recepcion', 'hostes', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera'] },
+  hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'housekeeping', 'areas_publicas', 'recepcion', 'hostes', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'wedding_planner', 'ventas_spa', 'fotografo', 'beach_attendant'] },
   transporte: { icon: '🚐', label: 'Transporte y Renta', cats: ['aeropuerto', 'operador_camioneta', 'asistencia_pmr', 'renta_reserva', 'renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas'] },
   tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
   ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria'] },
@@ -9,7 +9,7 @@ const CATEGORY_GROUPS = {
 };
 
 const PROFILE_GROUPS = {
-  hotel: { icon: '🏨', label: 'Hotel y Resort', profiles: ['housekeeping', 'botones', 'roomservice', 'banquetes', 'spa', 'mesero', 'camarista', 'seguridad', 'mantenimiento', 'night', 'ninera'] },
+  hotel: { icon: '🏨', label: 'Hotel y Resort', profiles: ['housekeeping', 'botones', 'roomservice', 'banquetes', 'spa', 'mesero', 'camarista', 'seguridad', 'mantenimiento', 'night', 'ninera', 'bartender', 'mesero_rest', 'chef', 'guest', 'wedding', 'ventas_spa', 'fotografo', 'beach'] },
   transporte: { icon: '🚐', label: 'Transporte', profiles: ['driver', 'pmr', 'renta'] },
   tours: { icon: '🏝️', label: 'Tours', profiles: ['tours'] },
   ventas: { icon: '🛒', label: 'Ventas', profiles: ['deli', 'tequila', 'atencion'] }
@@ -34,6 +34,14 @@ const PROFILES = {
   mantenimiento: { name: '🔧 Mantenimiento', cats: ['mantenimiento', 'seguridad', 'areas_publicas'] },
   night: { name: '🌙 Turno Nocturno', cats: ['auditoria_nocturna', 'recepcion', 'seguridad', 'informacion'] },
   ninera: { name: '👶 Niñera', cats: ['ninera', 'animacion', 'housekeeping', 'bienvenida'] },
+  bartender: { name: '🍹 Bartender', cats: ['bartender', 'bienvenida', 'producto', 'precios'] },
+  mesero_rest: { name: '🍽️ Mesero Restaurante', cats: ['mesero_restaurante', 'room_service', 'producto', 'precios'] },
+  chef: { name: '👨‍🍳 Chef / Cocina', cats: ['chef', 'mesero_restaurante', 'room_service', 'producto'] },
+  guest: { name: '🎩 Guest Relations', cats: ['guest_relations', 'botones', 'recepcion', 'concierge'] },
+  wedding: { name: '💒 Wedding Planner', cats: ['wedding_planner', 'banquetes', 'guest_relations', 'botones'] },
+  ventas_spa: { name: '💆‍♀️ Ventas Spa', cats: ['ventas_spa', 'spa', 'precios', 'cierre'] },
+  fotografo: { name: '📸 Fotógrafo', cats: ['fotografo', 'tour', 'bienvenida', 'cierre'] },
+  beach: { name: '🏖️ Beach Attendant', cats: ['beach_attendant', 'areas_publicas', 'seguridad', 'ventas_spa'] },
   driver: { name: '🚐 Operador Camioneta', cats: ['operador_camioneta', 'aeropuerto', 'bienvenida', 'informacion'] }
 };
 
@@ -74,6 +82,14 @@ const CATEGORY_META = {
   asistencia_pmr: { icon:'♿', label:'Asistencia PMR' },
   operador_camioneta: { icon:'🚐', label:'Operador de Camioneta' },
   dialogos: { icon:'🗣️', label:'Preguntas y Respuestas' },
+  bartender: { icon:'🍹', label:'Bartender' },
+  mesero_restaurante: { icon:'🍽️', label:'Mesero Restaurante' },
+  chef: { icon:'👨‍🍳', label:'Chef / Cocina' },
+  guest_relations: { icon:'🎩', label:'Guest Relations' },
+  wedding_planner: { icon:'💒', label:'Wedding Planner' },
+  ventas_spa: { icon:'💆‍♀️', label:'Ventas de Spa' },
+  fotografo: { icon:'📸', label:'Fotógrafo' },
+  beach_attendant: { icon:'🏖️', label:'Beach Attendant' },
   custom:        { icon:'⭐', label:'Personalizadas' }
 };
 function catMeta(c){
@@ -286,6 +302,8 @@ function getVisiblePhrases(){
 
 function renderPhrases(){
   let visible = getVisiblePhrases();
+  const backBtn = document.getElementById("backToCategoriesBtn");
+  if (backBtn) backBtn.style.display = (state.activeProfile || state.currentCategory !== "todas") ? "block" : "none";
   if(visible.length === 0){
     el.savedList.innerHTML = '<p class="empty-state">No hay frases en esta selección</p>';
     return;
@@ -609,6 +627,19 @@ function closeAccordions() {
       }
     });
   }
+
+  const backBtn = document.getElementById('backToCategoriesBtn');
+  if (backBtn) backBtn.addEventListener('click', () => {
+    state.currentCategory = 'todas';
+    state.activeProfile = null;
+    state.searchQuery = '';
+    if (el.searchInput) el.searchInput.value = '';
+    renderCategories();
+    if (el.profilesGrid) renderProfiles();
+    renderPhrases();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    haptic();
+  });
 
   el.historyBtn.addEventListener('click', () => { 
     el.historyList.innerHTML = state.history.length

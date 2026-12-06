@@ -1,0 +1,30 @@
+wedding_planner|Congratulations on your engagement!|¡Felicidades por su compromiso!|Thank you so much!|¡Muchas gracias!
+wedding_planner|Do you have a date in mind for the wedding?|¿Tiene una fecha en mente para la boda?|Yes, next June.|Sí, el próximo junio.
+wedding_planner|How many guests are you planning to invite?|¿Cuántos invitados planean invitar?|About 80 guests.|Unos 80 invitados.
+wedding_planner|Would you like a beach wedding or a garden wedding?|¿Desea una boda en la playa o en el jardín?|A beach wedding, please.|Una boda en la playa, por favor.
+wedding_planner|Would you like a sunset ceremony?|¿Desea una ceremonia al atardecer?|Yes, that would be magical.|Sí, eso sería mágico.
+wedding_planner|Do you have a color theme in mind?|¿Tiene un tema de colores en mente?|Yes, white and gold.|Sí, blanco y dorado.
+wedding_planner|Would you like a live band or a DJ?|¿Desea una banda en vivo o un DJ?|A DJ, please.|Un DJ, por favor.
+wedding_planner|Would you like a wedding planner on-site?|¿Desea una wedding planner en el lugar?|Yes, that would help a lot.|Sí, eso ayudaría mucho.
+wedding_planner|Do you need help choosing the menu?|¿Necesita ayuda para elegir el menú?|Yes, we want a Mexican menu.|Sí, queremos un menú mexicano.
+wedding_planner|Would you like a cocktail hour before dinner?|¿Desea una hora de cóctel antes de la cena?|Yes, with appetizers.|Sí, con botanas.
+wedding_planner|Would you like a wedding cake?|¿Desea un pastel de boda?|Yes, a three-tier cake.|Sí, un pastel de tres pisos.
+wedding_planner|Do you need a florist?|¿Necesita un florista?|Yes, tropical flowers please.|Sí, flores tropicales por favor.
+wedding_planner|Would you like a photographer and videographer?|¿Desea fotógrafo y videógrafo?|Yes, both please.|Sí, ambos por favor.
+wedding_planner|Would you like transportation for your guests?|¿Desea transporte para sus invitados?|Yes, from the airport.|Sí, desde el aeropuerto.
+wedding_planner|Do you want a rehearsal dinner?|¿Desea una cena de ensayo?|Yes, the night before.|Sí, la noche anterior.
+wedding_planner|Would you like a welcome bag for your guests?|¿Desea una bolsa de bienvenida para sus invitados?|Yes, with local souvenirs.|Sí, con souvenirs locales.
+wedding_planner|Would you like a beach bonfire after the reception?|¿Desea una fogata en la playa después de la recepción?|Yes, that sounds magical.|Sí, suena mágico.
+wedding_planner|Do you need a hair and makeup artist?|¿Necesita un estilista y maquillador?|Yes, for the bride and bridesmaids.|Sí, para la novia y damas de honor.
+wedding_planner|Would you like a champagne toast?|¿Desea un brindis con champán?|Yes, of course.|Sí, por supuesto.
+wedding_planner|Would you like a fireworks show?|¿Desea un espectáculo de fuegos artificiales?|Yes, that would be amazing.|Sí, eso sería increíble.
+wedding_planner|Would you like a special dance floor?|¿Desea una pista de baile especial?|Yes, on the beach.|Sí, en la playa.
+wedding_planner|Do you need a bilingual officiant?|¿Necesita un oficial bilingüe?|Yes, please.|Sí, por favor.
+wedding_planner|Would you like a legal or symbolic ceremony?|¿Desea una ceremonia legal o simbólica?|A symbolic ceremony.|Una ceremonia simbólica.
+wedding_planner|Do you need help with the marriage license?|¿Necesita ayuda con la licencia de matrimonio?|Yes, we are from the US.|Sí, somos de Estados Unidos.
+wedding_planner|Would you like a welcome cocktail the night before?|¿Desea un cóctel de bienvenida la noche anterior?|Yes, at the beach bar.|Sí, en el bar de la playa.
+wedding_planner|Would you like a photo booth at the reception?|¿Desea un photo booth en la recepción?|Yes, our guests would love it.|Sí, a nuestros invitados les encantará.
+wedding_planner|Would you like a special welcome sign?|¿Desea un letrero de bienvenida especial?|Yes, with our names.|Sí, con nuestros nombres.
+wedding_planner|Do you need help with the seating chart?|¿Necesita ayuda con el plan de mesas?|Yes, please.|Sí, por favor.
+wedding_planner|Would you like a honeymoon suite?|¿Desea una suite para luna de miel?|Yes, with a jacuzzi.|Sí, con jacuzzi.
+wedding_planner|Congratulations, we will make your day unforgettable.|Felicidades, haremos su día inolvidable.|Thank you, we cannot wait!|¡Gracias, no podemos esperar!

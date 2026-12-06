@@ -1,0 +1,30 @@
+mesero_restaurante|Welcome to our restaurant, do you have a reservation?|Bienvenido a nuestro restaurante, ¿tiene reservación?|Yes, under Smith for two.|Sí, a nombre de Smith para dos.
+mesero_restaurante|How many people in your party?|¿Cuántas personas en su grupo?|A table for four, please.|Una mesa para cuatro, por favor.
+mesero_restaurante|Would you prefer a table inside or on the terrace?|¿Prefiere mesa adentro o en la terraza?|On the terrace, please.|En la terraza, por favor.
+mesero_restaurante|Here is the menu, can I get you something to drink?|Aquí está el menú, ¿le traigo algo de tomar?|Water with lemon, please.|Agua con limón, por favor.
+mesero_restaurante|Would you like to start with an appetizer?|¿Desea empezar con una entrada?|Yes, the guacamole please.|Sí, el guacamole por favor.
+mesero_restaurante|Are you ready to order?|¿Está listo para ordenar?|Yes, I will have the fish.|Sí, voy a pedir el pescado.
+mesero_restaurante|How would you like your meat cooked?|¿Cómo desea su carne?|Medium, please.|Término medio, por favor.
+mesero_restaurante|What side dish would you like?|¿Qué guarnición desea?|French fries, please.|Papas fritas, por favor.
+mesero_restaurante|Do you have any food allergies?|¿Tiene alguna alergia alimentaria?|Yes, I am lactose intolerant.|Sí, soy intolerante a la lactosa.
+mesero_restaurante|Our specials today are grilled fish and seafood pasta.|Nuestros especiales son pescado a la parrilla y pasta de mariscos.|That sounds great, I will try it.|Suena genial, lo probaré.
+mesero_restaurante|Would you like to see the wine list?|¿Desea ver la carta de vinos?|Yes, please.|Sí, por favor.
+mesero_restaurante|Would you like a bottle or by the glass?|¿Desea una botella o por copa?|By the glass, please.|Por copa, por favor.
+mesero_restaurante|Is everything to your liking?|¿Todo está a su gusto?|Yes, everything is delicious.|Sí, todo está delicioso.
+mesero_restaurante|Can I get you anything else?|¿Le puedo traer algo más?|Some more bread, please.|Un poco más de pan, por favor.
+mesero_restaurante|Would you like some more water?|¿Desea más agua?|Yes, please.|Sí, por favor.
+mesero_restaurante|How is your meal so far?|¿Cómo va su comida?|It is excellent, thank you.|Está excelente, gracias.
+mesero_restaurante|Would you like to see the dessert menu?|¿Desea ver el menú de postres?|Yes, what do you recommend?|Sí, ¿qué me recomienda?
+mesero_restaurante|Would you like a coffee with your dessert?|¿Desea un café con su postre?|An espresso, please.|Un espresso, por favor.
+mesero_restaurante|Would you like me to remove your plate?|¿Desea que retire su plato?|Yes, please, I am finished.|Sí, por favor, ya terminé.
+mesero_restaurante|Would you like the check?|¿Desea la cuenta?|Yes, please.|Sí, por favor.
+mesero_restaurante|Would you like to pay by card or cash?|¿Desea pagar con tarjeta o efectivo?|By card, please.|Con tarjeta, por favor.
+mesero_restaurante|Would you like to charge it to your room?|¿Desea cargarlo a su habitación?|Yes, room 305.|Sí, habitación 305.
+mesero_restaurante|Would you like a receipt?|¿Desea un recibo?|Yes, please.|Sí, por favor.
+mesero_restaurante|Would you like a table for two?|¿Desea una mesa para dos?|Yes, near the window.|Sí, cerca de la ventana.
+mesero_restaurante|Would you like a high chair?|¿Desea una silla alta?|Yes, for our baby.|Sí, para nuestro bebé.
+mesero_restaurante|Would you like a kids menu?|¿Desea un menú para niños?|Yes, please.|Sí, por favor.
+mesero_restaurante|Do you need more napkins?|¿Necesita más servilletas?|Yes, please.|Sí, por favor.
+mesero_restaurante|Would you like a doggy bag?|¿Desea una bolsa para llevar?|Yes, please.|Sí, por favor.
+mesero_restaurante|Would you like to order dessert to go?|¿Desea postre para llevar?|Yes, that would be great.|Sí, eso sería genial.
+mesero_restaurante|Thank you for dining with us!|¡Gracias por cenar con nosotros!|Thank you, it was wonderful.|Gracias, estuvo maravilloso.

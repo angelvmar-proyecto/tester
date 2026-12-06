@@ -1,0 +1,30 @@
+fotografo|Would you like a photo session during your tour?|¿Desea una sesión de fotos durante su tour?|Yes, that would be nice.|Sí, eso sería agradable.
+fotografo|Would you like to buy the photos of your experience?|¿Desea comprar las fotos de su experiencia?|Yes, how much are they?|Sí, ¿cuánto cuestan?
+fotografo|Would you like a family photo on the beach?|¿Desea una foto familiar en la playa?|Yes, please.|Sí, por favor.
+fotografo|Would you like a couple photo at sunset?|¿Desea una foto de pareja al atardecer?|Yes, that would be romantic.|Sí, eso sería romántico.
+fotografo|Would you like a professional photo shoot?|¿Desea una sesión de fotos profesional?|Yes, for our anniversary.|Sí, para nuestro aniversario.
+fotografo|Would you like individual photos or a package?|¿Desea fotos individuales o un paquete?|A package, please.|Un paquete, por favor.
+fotografo|Would you like the digital files or printed photos?|¿Desea los archivos digitales o las fotos impresas?|Digital files, please.|Archivos digitales, por favor.
+fotografo|Would you like a photo album?|¿Desea un álbum de fotos?|Yes, a small one.|Sí, uno pequeño.
+fotografo|Would you like a video of your tour?|¿Desea un video de su tour?|Yes, that would be great.|Sí, eso sería genial.
+fotografo|Would you like a drone shot?|¿Desea una toma con dron?|Yes, that would be amazing.|Sí, eso sería increíble.
+fotografo|Would you like a photo in traditional Mexican dress?|¿Desea una foto con vestido tradicional mexicano?|Yes, please!|¡Sí, por favor!
+fotografo|Would you like to take a photo with the parrot?|¿Desea tomarse una foto con el loro?|Yes, that would be fun.|Sí, eso sería divertido.
+fotografo|Would you like a photo with the Mayan performers?|¿Desea una foto con los artistas mayas?|Yes, please.|Sí, por favor.
+fotografo|Would you like a photo at the cenote?|¿Desea una foto en el cenote?|Yes, it is beautiful there.|Sí, es hermoso allí.
+fotografo|Would you like a photo of your adventure?|¿Desea una foto de su aventura?|Yes, please.|Sí, por favor.
+fotografo|Would you like the photos in high resolution?|¿Desea las fotos en alta resolución?|Yes, please.|Sí, por favor.
+fotografo|Would you like the photos printed on canvas?|¿Desea las fotos impresas en lienzo?|Yes, that would be beautiful.|Sí, eso sería hermoso.
+fotografo|Would you like me to take a photo of your group?|¿Desea que tome una foto de su grupo?|Yes, please.|Sí, por favor.
+fotografo|Would you like to book a sunrise photo session?|¿Desea reservar una sesión de fotos al amanecer?|Yes, that would be magical.|Sí, eso sería mágico.
+fotografo|Would you like a photo session in the jungle?|¿Desea una sesión de fotos en la selva?|Yes, that sounds adventurous.|Sí, suena aventurero.
+fotografo|Would you like a photo with your kids?|¿Desea una foto con sus hijos?|Yes, please.|Sí, por favor.
+fotografo|Would you like a photo with the sunset in the background?|¿Desea una foto con el atardecer de fondo?|Yes, that would be perfect.|Sí, eso sería perfecto.
+fotografo|Would you like a photo of your dinner?|¿Desea una foto de su cena?|Yes, for the memory.|Sí, para el recuerdo.
+fotografo|Would you like a photo of the fireworks?|¿Desea una foto de los fuegos artificiales?|Yes, please.|Sí, por favor.
+fotografo|Would you like a photo at the resort entrance?|¿Desea una foto en la entrada del resort?|Yes, please.|Sí, por favor.
+fotografo|Would you like a photo with the resort mascot?|¿Desea una foto con la mascota del resort?|Yes, that would be fun.|Sí, eso sería divertido.
+fotografo|Would you like a photo with the chef?|¿Desea una foto con el chef?|Yes, please.|Sí, por favor.
+fotografo|Would you like the photos sent to your email?|¿Desea que las fotos se envíen a su correo?|Yes, please.|Sí, por favor.
+fotografo|Would you like to leave a tip for the photographer?|¿Desea dejar una propina para el fotógrafo?|Yes, they did a great job.|Sí, hicieron un gran trabajo.
+fotografo|Thank you for the memories, enjoy your photos.|Gracias por los recuerdos, disfrute sus fotos.|Thank you, we will.|Gracias, lo haremos.

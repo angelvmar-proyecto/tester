@@ -1,0 +1,30 @@
+chef|How do you want the fish prepared?|¿Cómo desea el pescado preparado?|Grilled, please.|A la parrilla, por favor.
+chef|Would you like the dish spicy or mild?|¿Desea el platillo picante o suave?|Mild, please.|Suave, por favor.
+chef|How would you like your eggs?|¿Cómo desea sus huevos?|Scrambled, please.|Revueltos, por favor.
+chef|Would you like your steak well done?|¿Desea su corte bien cocido?|No, medium rare.|No, término medio.
+chef|Do you have a preference for the sauce?|¿Tiene preferencia por la salsa?|No sauce, please.|Sin salsa, por favor.
+chef|Would you like your food without onions?|¿Desea su comida sin cebolla?|Yes, without onions please.|Sí, sin cebolla por favor.
+chef|Do you want your dish gluten-free?|¿Desea su platillo sin gluten?|Yes, I have celiac disease.|Sí, soy celíaco.
+chef|Would you like a vegetarian option?|¿Desea una opción vegetariana?|Yes, please.|Sí, por favor.
+chef|I can prepare a special dish for you.|Puedo preparar un platillo especial para usted.|That would be wonderful.|Eso sería maravilloso.
+chef|Do you have any dietary restrictions?|¿Tiene alguna restricción alimentaria?|Yes, I am vegetarian.|Sí, soy vegetariano.
+chef|Would you like your meal mild, medium, or spicy?|¿Desea su comida suave, media o picante?|Medium, please.|Media, por favor.
+chef|How would you like your meat: rare, medium, or well done?|¿Cómo desea su carne: cruda, al punto o bien cocida?|Well done, please.|Bien cocida, por favor.
+chef|Would you like extra cheese?|¿Desea queso extra?|Yes, please.|Sí, por favor.
+chef|Would you like your dish with extra protein?|¿Desea su platillo con proteína extra?|Yes, add chicken.|Sí, agregue pollo.
+chef|Would you like to try our seafood special?|¿Desea probar nuestro especial de mariscos?|Yes, what is in it?|Sí, ¿qué lleva?
+chef|The kitchen is a bit busy, your food will be ready in 20 minutes.|La cocina está un poco ocupada, su comida estará lista en 20 minutos.|That is fine, thank you.|Está bien, gracias.
+chef|Your dish is being prepared fresh.|Su platillo está siendo preparado fresco.|Thank you for the fresh food.|Gracias por la comida fresca.
+chef|Would you like a taste of the sauce before?|¿Desea probar la salsa antes?|Yes, please.|Sí, por favor.
+chef|Is everything cooked to your satisfaction?|¿Todo está cocinado a su satisfacción?|Yes, it is perfect.|Sí, está perfecto.
+chef|Do you want me to warm up your dish?|¿Desea que caliente su platillo?|Yes, it got cold.|Sí, se enfrió.
+chef|Would you like a garnish of cilantro?|¿Desea un toque de cilantro?|Yes, please.|Sí, por favor.
+chef|Do you want it with rice or with salad?|¿Lo desea con arroz o con ensalada?|With salad, please.|Con ensalada, por favor.
+chef|Would you like a lemon wedge with your fish?|¿Desea un limón con su pescado?|Yes, please.|Sí, por favor.
+chef|Would you like your dessert flambé?|¿Desea su postre flameado?|Yes, that sounds exciting!|¡Sí, suena emocionante!
+chef|How was your meal?|¿Cómo estuvo su comida?|It was delicious, chef!|¡Estuvo deliciosa, chef!
+chef|I am sorry the dish was not to your liking, may I offer another?|Lamento que el platillo no fuera de su agrado, ¿puedo ofrecerle otro?|Yes, please. Something lighter.|Sí, por favor. Algo más ligero.
+chef|Would you like to meet the chef?|¿Desea conocer al chef?|Yes, that would be great.|Sí, eso sería genial.
+chef|Would you like a cooking class?|¿Desea una clase de cocina?|Yes, I would love that.|Sí, me encantaría.
+chef|Would you like to try our traditional dish?|¿Desea probar nuestro platillo tradicional?|Yes, what is it?|Sí, ¿cuál es?
+chef|Thank you for choosing our restaurant, enjoy your meal.|Gracias por elegir nuestro restaurante, disfrute su comida.|Thank you, we will.|Gracias, lo haremos.

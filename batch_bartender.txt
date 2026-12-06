@@ -1,0 +1,30 @@
+bartender|What can I get you to drink?|¿Qué le puedo servir de tomar?|A margarita, please.|Una margarita, por favor.
+bartender|Would you like it frozen or on the rocks?|¿La quiere frappé o con hielo?|Frozen, please.|Frappé, por favor.
+bartender|Do you want salt on the rim?|¿Desea sal en el borde?|Yes, with salt on the rim.|Sí, con sal en el borde.
+bartender|Would you like a shot of tequila?|¿Desea un caballito de tequila?|Yes, a shot of tequila please.|Sí, un caballito de tequila por favor.
+bartender|Do you prefer a light beer or a dark beer?|¿Prefiere cerveza clara u oscura?|A light beer, please.|Una cerveza clara, por favor.
+bartender|Would you like a glass or a bottle?|¿Desea un vaso o una botella?|A bottle, please.|Una botella, por favor.
+bartender|Would you like ice in your drink?|¿Desea hielo en su bebida?|Yes, plenty of ice.|Sí, bastante hielo.
+bartender|Do you want a straw?|¿Quiere un popote?|Yes, please.|Sí, por favor.
+bartender|Would you like a fruity cocktail or something stronger?|¿Desea un cóctel frutal o algo más fuerte?|Something stronger, please.|Algo más fuerte, por favor.
+bartender|Our special today is the mango mojito, would you like to try it?|Nuestro especial es el mojito de mango, ¿le gustaría probarlo?|Yes, that sounds refreshing.|Sí, suena refrescante.
+bartender|Do you have a preference for the brand of tequila?|¿Tiene preferencia por alguna marca de tequila?|I prefer a reposado, any brand.|Prefiero un reposado, cualquier marca.
+bartender|Would you like to try our local craft beer?|¿Le gustaría probar nuestra cerveza artesanal local?|Yes, I would love to.|Sí, me encantaría.
+bartender|Can I offer you a shot of mezcal?|¿Puedo ofrecerle un caballito de mezcal?|Yes, mezcal sounds great.|Sí, el mezcal suena genial.
+bartender|Would you like your wine red or white?|¿Desea su vino tinto o blanco?|Red wine, please.|Vino tinto, por favor.
+bartender|Would you like to taste the wine before I pour it?|¿Desea probar el vino antes de que lo sirva?|Yes, please let me taste it.|Sí, por favor déjeme probarlo.
+bartender|Would you like another round?|¿Desea otra ronda?|Yes, the same please.|Sí, lo mismo por favor.
+bartender|Would you like to start a tab or pay per drink?|¿Desea abrir una cuenta o pagar por bebida?|I will open a tab.|Abriré una cuenta.
+bartender|Can I charge it to your room?|¿Puedo cargarlo a su habitación?|Yes, room 402.|Sí, habitación 402.
+bartender|Do you want to try our signature cocktail?|¿Desea probar nuestro cóctel de la casa?|Yes, what is in it?|Sí, ¿qué lleva?
+bartender|Would you like a non-alcoholic version?|¿Desea una versión sin alcohol?|Yes, please, I am driving.|Sí, por favor, voy manejando.
+bartender|Do you have any allergies?|¿Tiene alguna alergia?|Yes, I am allergic to citrus.|Sí, soy alérgico a los cítricos.
+bartender|Would you like our tequila tasting flight?|¿Desea nuestro vuelo de degustación de tequila?|Yes, that sounds amazing.|Sí, suena increíble.
+bartender|Would you like some snacks with your drinks?|¿Desea botanas con sus bebidas?|Yes, some nachos please.|Sí, unos nachos por favor.
+bartender|Can I get you a glass of water?|¿Le puedo traer un vaso de agua?|Yes, please.|Sí, por favor.
+bartender|Would you like a lime wedge on the side?|¿Desea una rodaja de limón aparte?|Yes, on the side.|Sí, aparte.
+bartender|Is the bar closing soon?|¿El bar está por cerrar?|We close at 2 AM.|Cerramos a las 2 AM.
+bartender|Would you like your drink extra cold?|¿Desea su bebida extra fría?|Yes, please make it very cold.|Sí, por favor hágalo muy frío.
+bartender|Do you have a happy hour special?|¿Tienen happy hour?|Yes, 2x1 from 5 to 7 PM.|Sí, 2x1 de 5 a 7 PM.
+bartender|Would you like a cocktail with less sugar?|¿Desea un cóctel con menos azúcar?|Yes, less sugar please.|Sí, menos azúcar por favor.
+bartender|Would you like your margarita with a Tajín rim?|¿Desea su margarita con borde de Tajín?|Yes, Tajín rim please.|Sí, borde de Tajín por favor.

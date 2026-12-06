@@ -1,0 +1,30 @@
+guest_relations|Welcome to our resort, I am your guest relations manager.|Bienvenido a nuestro resort, soy su gerente de relaciones con huéspedes.|Thank you, it is a pleasure.|Gracias, es un placer.
+guest_relations|How is your stay so far?|¿Cómo va su estancia hasta ahora?|It has been wonderful.|Ha sido maravillosa.
+guest_relations|Is there anything we can do to improve your experience?|¿Hay algo que podamos hacer para mejorar su experiencia?|Everything is perfect, thank you.|Todo está perfecto, gracias.
+guest_relations|Would you like a welcome cocktail?|¿Desea un cóctel de bienvenida?|Yes, please.|Sí, por favor.
+guest_relations|Would you like to upgrade to a suite?|¿Desea mejorar a una suite?|Yes, what is the price difference?|Sí, ¿cuál es la diferencia de precio?
+guest_relations|Do you have any special requests for your stay?|¿Tiene alguna petición especial para su estancia?|Yes, a bottle of champagne in the room.|Sí, una botella de champán en la habitación.
+guest_relations|Would you like a fruit basket in your room?|¿Desea una canasta de frutas en su habitación?|Yes, that would be lovely.|Sí, eso sería encantador.
+guest_relations|Would you like us to arrange a special dinner for you?|¿Desea que organicemos una cena especial?|Yes, it is our anniversary.|Sí, es nuestro aniversario.
+guest_relations|Do you need a late check-out?|¿Necesita un check-out tardío?|Yes, if possible.|Sí, si es posible.
+guest_relations|Would you like a room upgrade?|¿Desea una mejora de habitación?|Yes, please.|Sí, por favor.
+guest_relations|Would you like a private tour of the resort?|¿Desea un recorrido privado por el resort?|Yes, that would be great.|Sí, eso sería genial.
+guest_relations|Is there anything you need for your children?|¿Hay algo que necesite para sus hijos?|Yes, a crib in the room.|Sí, una cuna en la habitación.
+guest_relations|Would you like to book a spa treatment?|¿Desea reservar un tratamiento de spa?|Yes, a couple massage.|Sí, un masaje en pareja.
+guest_relations|Would you like to reserve a table at our fine dining restaurant?|¿Desea reservar mesa en nuestro restaurante gourmet?|Yes, for tonight at 8 PM.|Sí, para esta noche a las 8 PM.
+guest_relations|Would you like us to arrange transportation?|¿Desea que organicemos transporte?|Yes, to the airport tomorrow.|Sí, al aeropuerto mañana.
+guest_relations|Would you like a special welcome amenity?|¿Desea una amenidad de bienvenida especial?|Yes, that would be nice.|Sí, eso sería agradable.
+guest_relations|Do you need anything else for your room?|¿Necesita algo más para su habitación?|No, we are fine.|No, estamos bien.
+guest_relations|Would you like to join our loyalty program?|¿Desea unirse a nuestro programa de lealtad?|Yes, how does it work?|Sí, ¿cómo funciona?
+guest_relations|Would you like a complimentary room upgrade?|¿Desea una mejora de habitación de cortesía?|Yes, thank you so much!|¡Sí, muchas gracias!
+guest_relations|Do you need help with your luggage?|¿Necesita ayuda con su equipaje?|Yes, please.|Sí, por favor.
+guest_relations|Would you like a bottle of wine as a welcome gift?|¿Desea una botella de vino como regalo de bienvenida?|Yes, red wine please.|Sí, vino tinto por favor.
+guest_relations|Would you like us to prepare a surprise for your partner?|¿Desea que preparemos una sorpresa para su pareja?|Yes, rose petals on the bed.|Sí, pétalos de rosa en la cama.
+guest_relations|Is there anything we can do to make your stay more comfortable?|¿Hay algo que podamos hacer para que su estancia sea más cómoda?|A quieter room, if possible.|Una habitación más tranquila, si es posible.
+guest_relations|Would you like a personalized concierge service?|¿Desea un servicio de conserjería personalizado?|Yes, that would be wonderful.|Sí, eso sería maravilloso.
+guest_relations|Would you like us to book a restaurant for you?|¿Desea que reservemos un restaurante para usted?|Yes, somewhere romantic.|Sí, algún lugar romántico.
+guest_relations|Would you like a private candlelight dinner on the beach?|¿Desea una cena privada a la luz de las velas en la playa?|Yes, that sounds perfect.|Sí, suena perfecto.
+guest_relations|Do you need a photographer for a special moment?|¿Necesita un fotógrafo para un momento especial?|Yes, for our anniversary.|Sí, para nuestro aniversario.
+guest_relations|Would you like us to arrange a surprise party?|¿Desea que organicemos una fiesta sorpresa?|Yes, it is my wife birthday.|Sí, es el cumpleaños de mi esposa.
+guest_relations|Would you like to write a review about your stay?|¿Desea escribir una reseña sobre su estancia?|Yes, we would be happy to.|Sí, con gusto.
+guest_relations|Thank you for staying with us, we hope to see you again.|Gracias por hospedarse con nosotros, esperamos verlo de nuevo.|Thank you, we will be back.|Gracias, volveremos.

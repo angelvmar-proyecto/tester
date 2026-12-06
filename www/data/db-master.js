@@ -21292,5 +21292,1643 @@ const db_master = [
     "c": "ninera",
     "re": "Gracias por cuidar a nuestros hijos.",
     "rn": "Thank you for taking care of our kids."
+  },
+  {
+    "c": "bartender",
+    "n": "What can I get you to drink?",
+    "e": "¿Qué le puedo servir de tomar?",
+    "rn": "A margarita, please.",
+    "re": "Una margarita, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like it frozen or on the rocks?",
+    "e": "¿La quiere frappé o con hielo?",
+    "rn": "Frozen, please.",
+    "re": "Frappé, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you want salt on the rim?",
+    "e": "¿Desea sal en el borde?",
+    "rn": "Yes, with salt on the rim.",
+    "re": "Sí, con sal en el borde."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like a shot of tequila?",
+    "e": "¿Desea un caballito de tequila?",
+    "rn": "Yes, a shot of tequila please.",
+    "re": "Sí, un caballito de tequila por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you prefer a light beer or a dark beer?",
+    "e": "¿Prefiere cerveza clara u oscura?",
+    "rn": "A light beer, please.",
+    "re": "Una cerveza clara, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like a glass or a bottle?",
+    "e": "¿Desea un vaso o una botella?",
+    "rn": "A bottle, please.",
+    "re": "Una botella, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like ice in your drink?",
+    "e": "¿Desea hielo en su bebida?",
+    "rn": "Yes, plenty of ice.",
+    "re": "Sí, bastante hielo."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you want a straw?",
+    "e": "¿Quiere un popote?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like a fruity cocktail or something stronger?",
+    "e": "¿Desea un cóctel frutal o algo más fuerte?",
+    "rn": "Something stronger, please.",
+    "re": "Algo más fuerte, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Our special today is the mango mojito, would you like to try it?",
+    "e": "Nuestro especial es el mojito de mango, ¿le gustaría probarlo?",
+    "rn": "Yes, that sounds refreshing.",
+    "re": "Sí, suena refrescante."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you have a preference for the brand of tequila?",
+    "e": "¿Tiene preferencia por alguna marca de tequila?",
+    "rn": "I prefer a reposado, any brand.",
+    "re": "Prefiero un reposado, cualquier marca."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like to try our local craft beer?",
+    "e": "¿Le gustaría probar nuestra cerveza artesanal local?",
+    "rn": "Yes, I would love to.",
+    "re": "Sí, me encantaría."
+  },
+  {
+    "c": "bartender",
+    "n": "Can I offer you a shot of mezcal?",
+    "e": "¿Puedo ofrecerle un caballito de mezcal?",
+    "rn": "Yes, mezcal sounds great.",
+    "re": "Sí, el mezcal suena genial."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like your wine red or white?",
+    "e": "¿Desea su vino tinto o blanco?",
+    "rn": "Red wine, please.",
+    "re": "Vino tinto, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like to taste the wine before I pour it?",
+    "e": "¿Desea probar el vino antes de que lo sirva?",
+    "rn": "Yes, please let me taste it.",
+    "re": "Sí, por favor déjeme probarlo."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like another round?",
+    "e": "¿Desea otra ronda?",
+    "rn": "Yes, the same please.",
+    "re": "Sí, lo mismo por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like to start a tab or pay per drink?",
+    "e": "¿Desea abrir una cuenta o pagar por bebida?",
+    "rn": "I will open a tab.",
+    "re": "Abriré una cuenta."
+  },
+  {
+    "c": "bartender",
+    "n": "Can I charge it to your room?",
+    "e": "¿Puedo cargarlo a su habitación?",
+    "rn": "Yes, room 402.",
+    "re": "Sí, habitación 402."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you want to try our signature cocktail?",
+    "e": "¿Desea probar nuestro cóctel de la casa?",
+    "rn": "Yes, what is in it?",
+    "re": "Sí, ¿qué lleva?"
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like a non-alcoholic version?",
+    "e": "¿Desea una versión sin alcohol?",
+    "rn": "Yes, please, I am driving.",
+    "re": "Sí, por favor, voy manejando."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you have any allergies?",
+    "e": "¿Tiene alguna alergia?",
+    "rn": "Yes, I am allergic to citrus.",
+    "re": "Sí, soy alérgico a los cítricos."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like our tequila tasting flight?",
+    "e": "¿Desea nuestro vuelo de degustación de tequila?",
+    "rn": "Yes, that sounds amazing.",
+    "re": "Sí, suena increíble."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like some snacks with your drinks?",
+    "e": "¿Desea botanas con sus bebidas?",
+    "rn": "Yes, some nachos please.",
+    "re": "Sí, unos nachos por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Can I get you a glass of water?",
+    "e": "¿Le puedo traer un vaso de agua?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like a lime wedge on the side?",
+    "e": "¿Desea una rodaja de limón aparte?",
+    "rn": "Yes, on the side.",
+    "re": "Sí, aparte."
+  },
+  {
+    "c": "bartender",
+    "n": "Is the bar closing soon?",
+    "e": "¿El bar está por cerrar?",
+    "rn": "We close at 2 AM.",
+    "re": "Cerramos a las 2 AM."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like your drink extra cold?",
+    "e": "¿Desea su bebida extra fría?",
+    "rn": "Yes, please make it very cold.",
+    "re": "Sí, por favor hágalo muy frío."
+  },
+  {
+    "c": "bartender",
+    "n": "Do you have a happy hour special?",
+    "e": "¿Tienen happy hour?",
+    "rn": "Yes, 2x1 from 5 to 7 PM.",
+    "re": "Sí, 2x1 de 5 a 7 PM."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like a cocktail with less sugar?",
+    "e": "¿Desea un cóctel con menos azúcar?",
+    "rn": "Yes, less sugar please.",
+    "re": "Sí, menos azúcar por favor."
+  },
+  {
+    "c": "bartender",
+    "n": "Would you like your margarita with a Tajín rim?",
+    "e": "¿Desea su margarita con borde de Tajín?",
+    "rn": "Yes, Tajín rim please.",
+    "re": "Sí, borde de Tajín por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Welcome to our restaurant, do you have a reservation?",
+    "e": "Bienvenido a nuestro restaurante, ¿tiene reservación?",
+    "rn": "Yes, under Smith for two.",
+    "re": "Sí, a nombre de Smith para dos."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "How many people in your party?",
+    "e": "¿Cuántas personas en su grupo?",
+    "rn": "A table for four, please.",
+    "re": "Una mesa para cuatro, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you prefer a table inside or on the terrace?",
+    "e": "¿Prefiere mesa adentro o en la terraza?",
+    "rn": "On the terrace, please.",
+    "re": "En la terraza, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Here is the menu, can I get you something to drink?",
+    "e": "Aquí está el menú, ¿le traigo algo de tomar?",
+    "rn": "Water with lemon, please.",
+    "re": "Agua con limón, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Are you ready to order?",
+    "e": "¿Está listo para ordenar?",
+    "rn": "Yes, I will have the fish.",
+    "re": "Sí, voy a pedir el pescado."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "How would you like your meat cooked?",
+    "e": "¿Cómo desea su carne?",
+    "rn": "Medium, please.",
+    "re": "Término medio, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "What side dish would you like?",
+    "e": "¿Qué guarnición desea?",
+    "rn": "French fries, please.",
+    "re": "Papas fritas, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Our specials today are grilled fish and seafood pasta.",
+    "e": "Nuestros especiales son pescado a la parrilla y pasta de mariscos.",
+    "rn": "That sounds great, I will try it.",
+    "re": "Suena genial, lo probaré."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like to see the wine list?",
+    "e": "¿Desea ver la carta de vinos?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a bottle or by the glass?",
+    "e": "¿Desea una botella o por copa?",
+    "rn": "By the glass, please.",
+    "re": "Por copa, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Is everything to your liking?",
+    "e": "¿Todo está a su gusto?",
+    "rn": "Yes, everything is delicious.",
+    "re": "Sí, todo está delicioso."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Can I get you anything else?",
+    "e": "¿Le puedo traer algo más?",
+    "rn": "Some more bread, please.",
+    "re": "Un poco más de pan, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like some more water?",
+    "e": "¿Desea más agua?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "How is your meal so far?",
+    "e": "¿Cómo va su comida?",
+    "rn": "It is excellent, thank you.",
+    "re": "Está excelente, gracias."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like to see the dessert menu?",
+    "e": "¿Desea ver el menú de postres?",
+    "rn": "Yes, what do you recommend?",
+    "re": "Sí, ¿qué me recomienda?"
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a coffee with your dessert?",
+    "e": "¿Desea un café con su postre?",
+    "rn": "An espresso, please.",
+    "re": "Un espresso, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like me to remove your plate?",
+    "e": "¿Desea que retire su plato?",
+    "rn": "Yes, please, I am finished.",
+    "re": "Sí, por favor, ya terminé."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like the check?",
+    "e": "¿Desea la cuenta?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like to pay by card or cash?",
+    "e": "¿Desea pagar con tarjeta o efectivo?",
+    "rn": "By card, please.",
+    "re": "Con tarjeta, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like to charge it to your room?",
+    "e": "¿Desea cargarlo a su habitación?",
+    "rn": "Yes, room 305.",
+    "re": "Sí, habitación 305."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a receipt?",
+    "e": "¿Desea un recibo?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a table for two?",
+    "e": "¿Desea una mesa para dos?",
+    "rn": "Yes, near the window.",
+    "re": "Sí, cerca de la ventana."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a high chair?",
+    "e": "¿Desea una silla alta?",
+    "rn": "Yes, for our baby.",
+    "re": "Sí, para nuestro bebé."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a kids menu?",
+    "e": "¿Desea un menú para niños?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Do you need more napkins?",
+    "e": "¿Necesita más servilletas?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like a doggy bag?",
+    "e": "¿Desea una bolsa para llevar?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Would you like to order dessert to go?",
+    "e": "¿Desea postre para llevar?",
+    "rn": "Yes, that would be great.",
+    "re": "Sí, eso sería genial."
+  },
+  {
+    "c": "mesero_restaurante",
+    "n": "Thank you for dining with us!",
+    "e": "¡Gracias por cenar con nosotros!",
+    "rn": "Thank you, it was wonderful.",
+    "re": "Gracias, estuvo maravilloso."
+  },
+  {
+    "c": "chef",
+    "n": "How do you want the fish prepared?",
+    "e": "¿Cómo desea el pescado preparado?",
+    "rn": "Grilled, please.",
+    "re": "A la parrilla, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like the dish spicy or mild?",
+    "e": "¿Desea el platillo picante o suave?",
+    "rn": "Mild, please.",
+    "re": "Suave, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "How would you like your eggs?",
+    "e": "¿Cómo desea sus huevos?",
+    "rn": "Scrambled, please.",
+    "re": "Revueltos, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like your steak well done?",
+    "e": "¿Desea su corte bien cocido?",
+    "rn": "No, medium rare.",
+    "re": "No, término medio."
+  },
+  {
+    "c": "chef",
+    "n": "Do you have a preference for the sauce?",
+    "e": "¿Tiene preferencia por la salsa?",
+    "rn": "No sauce, please.",
+    "re": "Sin salsa, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like your food without onions?",
+    "e": "¿Desea su comida sin cebolla?",
+    "rn": "Yes, without onions please.",
+    "re": "Sí, sin cebolla por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Do you want your dish gluten-free?",
+    "e": "¿Desea su platillo sin gluten?",
+    "rn": "Yes, I have celiac disease.",
+    "re": "Sí, soy celíaco."
+  },
+  {
+    "c": "chef",
+    "n": "I can prepare a special dish for you.",
+    "e": "Puedo preparar un platillo especial para usted.",
+    "rn": "That would be wonderful.",
+    "re": "Eso sería maravilloso."
+  },
+  {
+    "c": "chef",
+    "n": "Do you have any dietary restrictions?",
+    "e": "¿Tiene alguna restricción alimentaria?",
+    "rn": "Yes, I am vegetarian.",
+    "re": "Sí, soy vegetariano."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like your meal mild, medium, or spicy?",
+    "e": "¿Desea su comida suave, media o picante?",
+    "rn": "Medium, please.",
+    "re": "Media, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "How would you like your meat: rare, medium, or well done?",
+    "e": "¿Cómo desea su carne: cruda, al punto o bien cocida?",
+    "rn": "Well done, please.",
+    "re": "Bien cocida, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like extra cheese?",
+    "e": "¿Desea queso extra?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like your dish with extra protein?",
+    "e": "¿Desea su platillo con proteína extra?",
+    "rn": "Yes, add chicken.",
+    "re": "Sí, agregue pollo."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like to try our seafood special?",
+    "e": "¿Desea probar nuestro especial de mariscos?",
+    "rn": "Yes, what is in it?",
+    "re": "Sí, ¿qué lleva?"
+  },
+  {
+    "c": "chef",
+    "n": "The kitchen is a bit busy, your food will be ready in 20 minutes.",
+    "e": "La cocina está un poco ocupada, su comida estará lista en 20 minutos.",
+    "rn": "That is fine, thank you.",
+    "re": "Está bien, gracias."
+  },
+  {
+    "c": "chef",
+    "n": "Your dish is being prepared fresh.",
+    "e": "Su platillo está siendo preparado fresco.",
+    "rn": "Thank you for the fresh food.",
+    "re": "Gracias por la comida fresca."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like a taste of the sauce before?",
+    "e": "¿Desea probar la salsa antes?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Is everything cooked to your satisfaction?",
+    "e": "¿Todo está cocinado a su satisfacción?",
+    "rn": "Yes, it is perfect.",
+    "re": "Sí, está perfecto."
+  },
+  {
+    "c": "chef",
+    "n": "Do you want me to warm up your dish?",
+    "e": "¿Desea que caliente su platillo?",
+    "rn": "Yes, it got cold.",
+    "re": "Sí, se enfrió."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like a garnish of cilantro?",
+    "e": "¿Desea un toque de cilantro?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Do you want it with rice or with salad?",
+    "e": "¿Lo desea con arroz o con ensalada?",
+    "rn": "With salad, please.",
+    "re": "Con ensalada, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like a lemon wedge with your fish?",
+    "e": "¿Desea un limón con su pescado?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like your dessert flambé?",
+    "e": "¿Desea su postre flameado?",
+    "rn": "Yes, that sounds exciting!",
+    "re": "¡Sí, suena emocionante!"
+  },
+  {
+    "c": "chef",
+    "n": "How was your meal?",
+    "e": "¿Cómo estuvo su comida?",
+    "rn": "It was delicious, chef!",
+    "re": "¡Estuvo deliciosa, chef!"
+  },
+  {
+    "c": "chef",
+    "n": "I am sorry the dish was not to your liking, may I offer another?",
+    "e": "Lamento que el platillo no fuera de su agrado, ¿puedo ofrecerle otro?",
+    "rn": "Yes, please. Something lighter.",
+    "re": "Sí, por favor. Algo más ligero."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like to meet the chef?",
+    "e": "¿Desea conocer al chef?",
+    "rn": "Yes, that would be great.",
+    "re": "Sí, eso sería genial."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like a cooking class?",
+    "e": "¿Desea una clase de cocina?",
+    "rn": "Yes, I would love that.",
+    "re": "Sí, me encantaría."
+  },
+  {
+    "c": "chef",
+    "n": "Would you like to try our traditional dish?",
+    "e": "¿Desea probar nuestro platillo tradicional?",
+    "rn": "Yes, what is it?",
+    "re": "Sí, ¿cuál es?"
+  },
+  {
+    "c": "chef",
+    "n": "Thank you for choosing our restaurant, enjoy your meal.",
+    "e": "Gracias por elegir nuestro restaurante, disfrute su comida.",
+    "rn": "Thank you, we will.",
+    "re": "Gracias, lo haremos."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Welcome to our resort, I am your guest relations manager.",
+    "e": "Bienvenido a nuestro resort, soy su gerente de relaciones con huéspedes.",
+    "rn": "Thank you, it is a pleasure.",
+    "re": "Gracias, es un placer."
+  },
+  {
+    "c": "guest_relations",
+    "n": "How is your stay so far?",
+    "e": "¿Cómo va su estancia hasta ahora?",
+    "rn": "It has been wonderful.",
+    "re": "Ha sido maravillosa."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Is there anything we can do to improve your experience?",
+    "e": "¿Hay algo que podamos hacer para mejorar su experiencia?",
+    "rn": "Everything is perfect, thank you.",
+    "re": "Todo está perfecto, gracias."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a welcome cocktail?",
+    "e": "¿Desea un cóctel de bienvenida?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like to upgrade to a suite?",
+    "e": "¿Desea mejorar a una suite?",
+    "rn": "Yes, what is the price difference?",
+    "re": "Sí, ¿cuál es la diferencia de precio?"
+  },
+  {
+    "c": "guest_relations",
+    "n": "Do you have any special requests for your stay?",
+    "e": "¿Tiene alguna petición especial para su estancia?",
+    "rn": "Yes, a bottle of champagne in the room.",
+    "re": "Sí, una botella de champán en la habitación."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a fruit basket in your room?",
+    "e": "¿Desea una canasta de frutas en su habitación?",
+    "rn": "Yes, that would be lovely.",
+    "re": "Sí, eso sería encantador."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like us to arrange a special dinner for you?",
+    "e": "¿Desea que organicemos una cena especial?",
+    "rn": "Yes, it is our anniversary.",
+    "re": "Sí, es nuestro aniversario."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Do you need a late check-out?",
+    "e": "¿Necesita un check-out tardío?",
+    "rn": "Yes, if possible.",
+    "re": "Sí, si es posible."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a room upgrade?",
+    "e": "¿Desea una mejora de habitación?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a private tour of the resort?",
+    "e": "¿Desea un recorrido privado por el resort?",
+    "rn": "Yes, that would be great.",
+    "re": "Sí, eso sería genial."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Is there anything you need for your children?",
+    "e": "¿Hay algo que necesite para sus hijos?",
+    "rn": "Yes, a crib in the room.",
+    "re": "Sí, una cuna en la habitación."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like to book a spa treatment?",
+    "e": "¿Desea reservar un tratamiento de spa?",
+    "rn": "Yes, a couple massage.",
+    "re": "Sí, un masaje en pareja."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like to reserve a table at our fine dining restaurant?",
+    "e": "¿Desea reservar mesa en nuestro restaurante gourmet?",
+    "rn": "Yes, for tonight at 8 PM.",
+    "re": "Sí, para esta noche a las 8 PM."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like us to arrange transportation?",
+    "e": "¿Desea que organicemos transporte?",
+    "rn": "Yes, to the airport tomorrow.",
+    "re": "Sí, al aeropuerto mañana."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a special welcome amenity?",
+    "e": "¿Desea una amenidad de bienvenida especial?",
+    "rn": "Yes, that would be nice.",
+    "re": "Sí, eso sería agradable."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Do you need anything else for your room?",
+    "e": "¿Necesita algo más para su habitación?",
+    "rn": "No, we are fine.",
+    "re": "No, estamos bien."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like to join our loyalty program?",
+    "e": "¿Desea unirse a nuestro programa de lealtad?",
+    "rn": "Yes, how does it work?",
+    "re": "Sí, ¿cómo funciona?"
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a complimentary room upgrade?",
+    "e": "¿Desea una mejora de habitación de cortesía?",
+    "rn": "Yes, thank you so much!",
+    "re": "¡Sí, muchas gracias!"
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a bottle of wine as a welcome gift?",
+    "e": "¿Desea una botella de vino como regalo de bienvenida?",
+    "rn": "Yes, red wine please.",
+    "re": "Sí, vino tinto por favor."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like us to prepare a surprise for your partner?",
+    "e": "¿Desea que preparemos una sorpresa para su pareja?",
+    "rn": "Yes, rose petals on the bed.",
+    "re": "Sí, pétalos de rosa en la cama."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Is there anything we can do to make your stay more comfortable?",
+    "e": "¿Hay algo que podamos hacer para que su estancia sea más cómoda?",
+    "rn": "A quieter room, if possible.",
+    "re": "Una habitación más tranquila, si es posible."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a personalized concierge service?",
+    "e": "¿Desea un servicio de conserjería personalizado?",
+    "rn": "Yes, that would be wonderful.",
+    "re": "Sí, eso sería maravilloso."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like us to book a restaurant for you?",
+    "e": "¿Desea que reservemos un restaurante para usted?",
+    "rn": "Yes, somewhere romantic.",
+    "re": "Sí, algún lugar romántico."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like a private candlelight dinner on the beach?",
+    "e": "¿Desea una cena privada a la luz de las velas en la playa?",
+    "rn": "Yes, that sounds perfect.",
+    "re": "Sí, suena perfecto."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Do you need a photographer for a special moment?",
+    "e": "¿Necesita un fotógrafo para un momento especial?",
+    "rn": "Yes, for our anniversary.",
+    "re": "Sí, para nuestro aniversario."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like us to arrange a surprise party?",
+    "e": "¿Desea que organicemos una fiesta sorpresa?",
+    "rn": "Yes, it is my wife birthday.",
+    "re": "Sí, es el cumpleaños de mi esposa."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Would you like to write a review about your stay?",
+    "e": "¿Desea escribir una reseña sobre su estancia?",
+    "rn": "Yes, we would be happy to.",
+    "re": "Sí, con gusto."
+  },
+  {
+    "c": "guest_relations",
+    "n": "Thank you for staying with us, we hope to see you again.",
+    "e": "Gracias por hospedarse con nosotros, esperamos verlo de nuevo.",
+    "rn": "Thank you, we will be back.",
+    "re": "Gracias, volveremos."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Congratulations on your engagement!",
+    "e": "¡Felicidades por su compromiso!",
+    "rn": "Thank you so much!",
+    "re": "¡Muchas gracias!"
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you have a date in mind for the wedding?",
+    "e": "¿Tiene una fecha en mente para la boda?",
+    "rn": "Yes, next June.",
+    "re": "Sí, el próximo junio."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "How many guests are you planning to invite?",
+    "e": "¿Cuántos invitados planean invitar?",
+    "rn": "About 80 guests.",
+    "re": "Unos 80 invitados."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a beach wedding or a garden wedding?",
+    "e": "¿Desea una boda en la playa o en el jardín?",
+    "rn": "A beach wedding, please.",
+    "re": "Una boda en la playa, por favor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a sunset ceremony?",
+    "e": "¿Desea una ceremonia al atardecer?",
+    "rn": "Yes, that would be magical.",
+    "re": "Sí, eso sería mágico."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you have a color theme in mind?",
+    "e": "¿Tiene un tema de colores en mente?",
+    "rn": "Yes, white and gold.",
+    "re": "Sí, blanco y dorado."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a live band or a DJ?",
+    "e": "¿Desea una banda en vivo o un DJ?",
+    "rn": "A DJ, please.",
+    "re": "Un DJ, por favor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a wedding planner on-site?",
+    "e": "¿Desea una wedding planner en el lugar?",
+    "rn": "Yes, that would help a lot.",
+    "re": "Sí, eso ayudaría mucho."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you need help choosing the menu?",
+    "e": "¿Necesita ayuda para elegir el menú?",
+    "rn": "Yes, we want a Mexican menu.",
+    "re": "Sí, queremos un menú mexicano."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a cocktail hour before dinner?",
+    "e": "¿Desea una hora de cóctel antes de la cena?",
+    "rn": "Yes, with appetizers.",
+    "re": "Sí, con botanas."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a wedding cake?",
+    "e": "¿Desea un pastel de boda?",
+    "rn": "Yes, a three-tier cake.",
+    "re": "Sí, un pastel de tres pisos."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you need a florist?",
+    "e": "¿Necesita un florista?",
+    "rn": "Yes, tropical flowers please.",
+    "re": "Sí, flores tropicales por favor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a photographer and videographer?",
+    "e": "¿Desea fotógrafo y videógrafo?",
+    "rn": "Yes, both please.",
+    "re": "Sí, ambos por favor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like transportation for your guests?",
+    "e": "¿Desea transporte para sus invitados?",
+    "rn": "Yes, from the airport.",
+    "re": "Sí, desde el aeropuerto."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you want a rehearsal dinner?",
+    "e": "¿Desea una cena de ensayo?",
+    "rn": "Yes, the night before.",
+    "re": "Sí, la noche anterior."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a welcome bag for your guests?",
+    "e": "¿Desea una bolsa de bienvenida para sus invitados?",
+    "rn": "Yes, with local souvenirs.",
+    "re": "Sí, con souvenirs locales."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a beach bonfire after the reception?",
+    "e": "¿Desea una fogata en la playa después de la recepción?",
+    "rn": "Yes, that sounds magical.",
+    "re": "Sí, suena mágico."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you need a hair and makeup artist?",
+    "e": "¿Necesita un estilista y maquillador?",
+    "rn": "Yes, for the bride and bridesmaids.",
+    "re": "Sí, para la novia y damas de honor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a champagne toast?",
+    "e": "¿Desea un brindis con champán?",
+    "rn": "Yes, of course.",
+    "re": "Sí, por supuesto."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a fireworks show?",
+    "e": "¿Desea un espectáculo de fuegos artificiales?",
+    "rn": "Yes, that would be amazing.",
+    "re": "Sí, eso sería increíble."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a special dance floor?",
+    "e": "¿Desea una pista de baile especial?",
+    "rn": "Yes, on the beach.",
+    "re": "Sí, en la playa."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you need a bilingual officiant?",
+    "e": "¿Necesita un oficial bilingüe?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a legal or symbolic ceremony?",
+    "e": "¿Desea una ceremonia legal o simbólica?",
+    "rn": "A symbolic ceremony.",
+    "re": "Una ceremonia simbólica."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you need help with the marriage license?",
+    "e": "¿Necesita ayuda con la licencia de matrimonio?",
+    "rn": "Yes, we are from the US.",
+    "re": "Sí, somos de Estados Unidos."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a welcome cocktail the night before?",
+    "e": "¿Desea un cóctel de bienvenida la noche anterior?",
+    "rn": "Yes, at the beach bar.",
+    "re": "Sí, en el bar de la playa."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a photo booth at the reception?",
+    "e": "¿Desea un photo booth en la recepción?",
+    "rn": "Yes, our guests would love it.",
+    "re": "Sí, a nuestros invitados les encantará."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a special welcome sign?",
+    "e": "¿Desea un letrero de bienvenida especial?",
+    "rn": "Yes, with our names.",
+    "re": "Sí, con nuestros nombres."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Do you need help with the seating chart?",
+    "e": "¿Necesita ayuda con el plan de mesas?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Would you like a honeymoon suite?",
+    "e": "¿Desea una suite para luna de miel?",
+    "rn": "Yes, with a jacuzzi.",
+    "re": "Sí, con jacuzzi."
+  },
+  {
+    "c": "wedding_planner",
+    "n": "Congratulations, we will make your day unforgettable.",
+    "e": "Felicidades, haremos su día inolvidable.",
+    "rn": "Thank you, we cannot wait!",
+    "re": "¡Gracias, no podemos esperar!"
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a relaxing or deep tissue massage?",
+    "e": "¿Desea un masaje relajante o descontracturante?",
+    "rn": "A relaxing massage, please.",
+    "re": "Un masaje relajante, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a couple massage?",
+    "e": "¿Desea un masaje en pareja?",
+    "rn": "Yes, it is our anniversary.",
+    "re": "Sí, es nuestro aniversario."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a facial treatment?",
+    "e": "¿Desea un tratamiento facial?",
+    "rn": "Yes, my skin is dry.",
+    "re": "Sí, mi piel está seca."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a hot stone massage?",
+    "e": "¿Desea un masaje con piedras calientes?",
+    "rn": "Yes, that sounds wonderful.",
+    "re": "Sí, suena maravilloso."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Do you prefer 60 or 90 minutes?",
+    "e": "¿Prefiere 60 o 90 minutos?",
+    "rn": "90 minutes, please.",
+    "re": "90 minutos, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to add aromatherapy?",
+    "e": "¿Desea agregar aromaterapia?",
+    "rn": "Yes, lavender please.",
+    "re": "Sí, lavanda por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to try our body scrub?",
+    "e": "¿Desea probar nuestro exfoliante corporal?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a pedicure or manicure?",
+    "e": "¿Desea un pedicure o manicure?",
+    "rn": "A pedicure, please.",
+    "re": "Un pedicure, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Do you have any allergies or skin conditions?",
+    "e": "¿Tiene alguna alergia o condición en la piel?",
+    "rn": "Yes, I have sensitive skin.",
+    "re": "Sí, tengo piel sensible."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to try our signature massage?",
+    "e": "¿Desea probar nuestro masaje de la casa?",
+    "rn": "Yes, what is it?",
+    "re": "Sí, ¿cuál es?"
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a facial with vitamin C?",
+    "e": "¿Desea un facial con vitamina C?",
+    "rn": "Yes, that would be great.",
+    "re": "Sí, eso sería genial."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to add a scalp massage?",
+    "e": "¿Desea agregar un masaje capilar?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a hydrating mask?",
+    "e": "¿Desea una mascarilla hidratante?",
+    "rn": "Yes, my skin is dry.",
+    "re": "Sí, mi piel está seca."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a glass of champagne during your treatment?",
+    "e": "¿Desea una copa de champán durante su tratamiento?",
+    "rn": "Yes, that would be lovely.",
+    "re": "Sí, eso sería encantador."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to use the jacuzzi before your massage?",
+    "e": "¿Desea usar el jacuzzi antes de su masaje?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a sauna session?",
+    "e": "¿Desea una sesión de sauna?",
+    "rn": "Yes, for 20 minutes.",
+    "re": "Sí, por 20 minutos."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to book a package with 3 treatments?",
+    "e": "¿Desea reservar un paquete con 3 tratamientos?",
+    "rn": "Yes, that sounds like a good deal.",
+    "re": "Sí, suena como una buena oferta."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to add a foot reflexology session?",
+    "e": "¿Desea agregar una sesión de reflexología podal?",
+    "rn": "Yes, my feet hurt.",
+    "re": "Sí, me duelen los pies."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a body wrap?",
+    "e": "¿Desea un envolvente corporal?",
+    "rn": "Yes, what does it do?",
+    "re": "Sí, ¿qué hace?"
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to schedule your next appointment now?",
+    "e": "¿Desea agendar su próxima cita ahora?",
+    "rn": "Yes, for next week.",
+    "re": "Sí, para la próxima semana."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to take home some spa products?",
+    "e": "¿Desea llevarse algunos productos del spa a casa?",
+    "rn": "Yes, the lavender oil.",
+    "re": "Sí, el aceite de lavanda."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like a gift certificate for the spa?",
+    "e": "¿Desea un certificado de regalo para el spa?",
+    "rn": "Yes, for my wife.",
+    "re": "Sí, para mi esposa."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Do you prefer a male or female therapist?",
+    "e": "¿Prefiere terapeuta hombre o mujer?",
+    "rn": "A female therapist, please.",
+    "re": "Una terapeuta mujer, por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to choose the oil for your massage?",
+    "e": "¿Desea elegir el aceite para su masaje?",
+    "rn": "Yes, the coconut oil.",
+    "re": "Sí, el aceite de coco."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to try our anti-aging treatment?",
+    "e": "¿Desea probar nuestro tratamiento anti-edad?",
+    "rn": "Yes, I am interested.",
+    "re": "Sí, me interesa."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like to book a private spa session?",
+    "e": "¿Desea reservar una sesión privada de spa?",
+    "rn": "Yes, for two people.",
+    "re": "Sí, para dos personas."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "Would you like our spa lunch menu?",
+    "e": "¿Desea nuestro menú de almuerzo ligero del spa?",
+    "rn": "Yes, something light please.",
+    "re": "Sí, algo ligero por favor."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "How was your spa experience?",
+    "e": "¿Cómo fue su experiencia en el spa?",
+    "rn": "It was amazing, thank you.",
+    "re": "Fue increíble, gracias."
+  },
+  {
+    "c": "ventas_spa",
+    "n": "We hope to see you again at the spa.",
+    "e": "Esperamos verlo de nuevo en el spa.",
+    "rn": "We will be back, thank you.",
+    "re": "Volveremos, gracias."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo session during your tour?",
+    "e": "¿Desea una sesión de fotos durante su tour?",
+    "rn": "Yes, that would be nice.",
+    "re": "Sí, eso sería agradable."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like to buy the photos of your experience?",
+    "e": "¿Desea comprar las fotos de su experiencia?",
+    "rn": "Yes, how much are they?",
+    "re": "Sí, ¿cuánto cuestan?"
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a family photo on the beach?",
+    "e": "¿Desea una foto familiar en la playa?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a couple photo at sunset?",
+    "e": "¿Desea una foto de pareja al atardecer?",
+    "rn": "Yes, that would be romantic.",
+    "re": "Sí, eso sería romántico."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a professional photo shoot?",
+    "e": "¿Desea una sesión de fotos profesional?",
+    "rn": "Yes, for our anniversary.",
+    "re": "Sí, para nuestro aniversario."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like individual photos or a package?",
+    "e": "¿Desea fotos individuales o un paquete?",
+    "rn": "A package, please.",
+    "re": "Un paquete, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like the digital files or printed photos?",
+    "e": "¿Desea los archivos digitales o las fotos impresas?",
+    "rn": "Digital files, please.",
+    "re": "Archivos digitales, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo album?",
+    "e": "¿Desea un álbum de fotos?",
+    "rn": "Yes, a small one.",
+    "re": "Sí, uno pequeño."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a video of your tour?",
+    "e": "¿Desea un video de su tour?",
+    "rn": "Yes, that would be great.",
+    "re": "Sí, eso sería genial."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a drone shot?",
+    "e": "¿Desea una toma con dron?",
+    "rn": "Yes, that would be amazing.",
+    "re": "Sí, eso sería increíble."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo in traditional Mexican dress?",
+    "e": "¿Desea una foto con vestido tradicional mexicano?",
+    "rn": "Yes, please!",
+    "re": "¡Sí, por favor!"
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like to take a photo with the parrot?",
+    "e": "¿Desea tomarse una foto con el loro?",
+    "rn": "Yes, that would be fun.",
+    "re": "Sí, eso sería divertido."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo with the Mayan performers?",
+    "e": "¿Desea una foto con los artistas mayas?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo at the cenote?",
+    "e": "¿Desea una foto en el cenote?",
+    "rn": "Yes, it is beautiful there.",
+    "re": "Sí, es hermoso allí."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo of your adventure?",
+    "e": "¿Desea una foto de su aventura?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like the photos in high resolution?",
+    "e": "¿Desea las fotos en alta resolución?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like the photos printed on canvas?",
+    "e": "¿Desea las fotos impresas en lienzo?",
+    "rn": "Yes, that would be beautiful.",
+    "re": "Sí, eso sería hermoso."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like me to take a photo of your group?",
+    "e": "¿Desea que tome una foto de su grupo?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like to book a sunrise photo session?",
+    "e": "¿Desea reservar una sesión de fotos al amanecer?",
+    "rn": "Yes, that would be magical.",
+    "re": "Sí, eso sería mágico."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo session in the jungle?",
+    "e": "¿Desea una sesión de fotos en la selva?",
+    "rn": "Yes, that sounds adventurous.",
+    "re": "Sí, suena aventurero."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo with your kids?",
+    "e": "¿Desea una foto con sus hijos?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo with the sunset in the background?",
+    "e": "¿Desea una foto con el atardecer de fondo?",
+    "rn": "Yes, that would be perfect.",
+    "re": "Sí, eso sería perfecto."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo of your dinner?",
+    "e": "¿Desea una foto de su cena?",
+    "rn": "Yes, for the memory.",
+    "re": "Sí, para el recuerdo."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo of the fireworks?",
+    "e": "¿Desea una foto de los fuegos artificiales?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo at the resort entrance?",
+    "e": "¿Desea una foto en la entrada del resort?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo with the resort mascot?",
+    "e": "¿Desea una foto con la mascota del resort?",
+    "rn": "Yes, that would be fun.",
+    "re": "Sí, eso sería divertido."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like a photo with the chef?",
+    "e": "¿Desea una foto con el chef?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like the photos sent to your email?",
+    "e": "¿Desea que las fotos se envíen a su correo?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "fotografo",
+    "n": "Would you like to leave a tip for the photographer?",
+    "e": "¿Desea dejar una propina para el fotógrafo?",
+    "rn": "Yes, they did a great job.",
+    "re": "Sí, hicieron un gran trabajo."
+  },
+  {
+    "c": "fotografo",
+    "n": "Thank you for the memories, enjoy your photos.",
+    "e": "Gracias por los recuerdos, disfrute sus fotos.",
+    "rn": "Thank you, we will.",
+    "re": "Gracias, lo haremos."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a chair and umbrella on the beach?",
+    "e": "¿Desea una silla y sombrilla en la playa?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Where would you like to sit?",
+    "e": "¿Dónde le gustaría sentarse?",
+    "rn": "Near the water, please.",
+    "re": "Cerca del agua, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a front-row chair?",
+    "e": "¿Desea una silla en primera fila?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a towel for the beach?",
+    "e": "¿Desea una toalla para la playa?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a beach umbrella?",
+    "e": "¿Desea una sombrilla de playa?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a drink from the beach bar?",
+    "e": "¿Desea una bebida del bar de la playa?",
+    "rn": "Yes, a pina colada please.",
+    "re": "Sí, una pina colada por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a snack?",
+    "e": "¿Desea una botana?",
+    "rn": "Yes, some chips and guacamole.",
+    "re": "Sí, unas papas con guacamole."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to rent snorkel equipment?",
+    "e": "¿Desea rentar equipo de snorkel?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to rent a kayak?",
+    "e": "¿Desea rentar un kayak?",
+    "rn": "Yes, for an hour.",
+    "re": "Sí, por una hora."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to rent a paddleboard?",
+    "e": "¿Desea rentar una tabla de paddle?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to try parasailing?",
+    "e": "¿Desea probar el parasailing?",
+    "rn": "Yes, that sounds fun.",
+    "re": "Sí, suena divertido."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to try jet skiing?",
+    "e": "¿Desea probar el jetski?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to book a banana boat ride?",
+    "e": "¿Desea reservar un paseo en banana boat?",
+    "rn": "Yes, for the family.",
+    "re": "Sí, para la familia."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "The red flag means strong currents, please do not swim.",
+    "e": "La bandera roja significa corrientes fuertes, por favor no nade.",
+    "rn": "Okay, we will stay out.",
+    "re": "Esta bien, no entraremos."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "The yellow flag means swim with caution.",
+    "e": "La bandera amarilla significa nadar con precaucion.",
+    "rn": "Thank you for letting us know.",
+    "re": "Gracias por avisarnos."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "The green flag means it is safe to swim.",
+    "e": "La bandera verde significa que es seguro nadar.",
+    "rn": "Great, thank you.",
+    "re": "Genial, gracias."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Please do not feed the seagulls.",
+    "e": "Por favor no alimente a las gaviotas.",
+    "rn": "Sorry, we did not know.",
+    "re": "Lo siento, no lo sabiamos."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Please do not touch the sea turtles.",
+    "e": "Por favor no toque las tortugas marinas.",
+    "rn": "Of course, we will keep our distance.",
+    "re": "Por supuesto, mantendremos distancia."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Please do not leave trash on the beach.",
+    "e": "Por favor no deje basura en la playa.",
+    "rn": "We will not, thank you.",
+    "re": "No lo haremos, gracias."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "There is a trash can over there.",
+    "e": "Hay un bote de basura alla.",
+    "rn": "Thank you.",
+    "re": "Gracias."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Do you need a bag for your belongings?",
+    "e": "¿Necesita una bolsa para sus pertenencias?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Please do not leave your belongings unattended.",
+    "e": "Por favor no deje sus pertenencias sin vigilancia.",
+    "rn": "Thank you for the warning.",
+    "re": "Gracias por la advertencia."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "There is a lifeguard on duty.",
+    "e": "Hay un salvavidas de guardia.",
+    "rn": "Good to know, thank you.",
+    "re": "Bueno saberlo, gracias."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like to book a sunset sailboat?",
+    "e": "¿Desea reservar un velero al atardecer?",
+    "rn": "Yes, that sounds romantic.",
+    "re": "Sí, suena romantico."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a beach cabana?",
+    "e": "¿Desea una cabaña en la playa?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like a beach massage?",
+    "e": "¿Desea un masaje en la playa?",
+    "rn": "Yes, that would be wonderful.",
+    "re": "Sí, eso seria maravilloso."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Would you like me to take a photo of you?",
+    "e": "¿Desea que le tome una foto?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "The beach is closing soon, please gather your things.",
+    "e": "La playa esta por cerrar, por favor recoja sus cosas.",
+    "rn": "Thank you, we are leaving.",
+    "re": "Gracias, ya nos vamos."
+  },
+  {
+    "c": "beach_attendant",
+    "n": "Thank you for visiting our beach, have a great day.",
+    "e": "Gracias por visitar nuestra playa, que tenga un gran dia.",
+    "rn": "Thank you, see you tomorrow.",
+    "re": "Gracias, nos vemos manana."
   }
 ];
