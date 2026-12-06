@@ -735,15 +735,15 @@ function closeAccordions() {
       // Diferenciar por VELOCIDAD: pregunta normal, respuesta más lenta
       if (style === 'answer') {
         // Respuesta: más lenta y un poco más grave
-        u.pitch = 0.9;
-        u.rate = 0.75; // 25% más lenta para respuesta
+        u.pitch = 0.7;
+        u.rate = 0.75;
         if (langVoices.length > 0) {
           u.voice = langVoices[0];
         }
       } else {
         // Pregunta: velocidad normal
-        u.pitch = 1.0;
-        u.rate = 0.95;
+        u.pitch = 1.3;
+        u.rate = 1.05;
         if (langVoices.length > 0) {
           u.voice = langVoices[0];
         }
