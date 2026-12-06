@@ -113,92 +113,11 @@
     <button id="btnStopAudio" style="flex:1; padding:10px; border:none; background:#ef4444; color:#fff; border-radius:8px; font-weight:700; font-size:13px; cursor:pointer; display:none;">⏹️ Detener</button>
   </div>
   <div id="audioProgress" style="margin-top:8px; font-size:11px; color:#92400e; text-align:center; font-weight:600;"></div>
-<div id="voiceBanner" style="display:none; margin-top:10px; padding:10px; background:#fef3c7; border:1px solid #f59e0b; border-radius:8px; font-size:12px; color:#92400e;">
-  <div style="font-weight:700; margin-bottom:6px;">🔊 Solo tienes 1 voz instalada</div>
-  <div style="margin-bottom:8px; line-height:1.3;">Descarga más voces para que pregunta y respuesta suenen como personajes diferentes.</div>
-  <button id="openVoiceSettingsBtn" style="width:100%; padding:8px; background:#d4af37; color:#fff; border:none; border-radius:6px; font-weight:700; font-size:12px; cursor:pointer;">⬇️ Descargar voces</button>
-</div>
-</div>
 
-<button id="backToCategoriesBtn" style="display:none; position:sticky; top:0; z-index:50; width:100%; padding:10px; margin-bottom:12px; background:#92400e; color:#fff; border:none; border-radius:10px; font-weight:700; font-size:13px; cursor:pointer;">← Volver a categorías</button>
-
-<div class="saved-list-section" id="savedListSection"><div id="savedList"></div></div>
-    <button class="add-btn" id="addPhraseBtn">➕ Añadir frase</button>
-    
-  </div>
-
-  <!-- PESTAÑA 3: TRADUCCIÓN SIMULTÁNEA -->
-  <div id="tabLive" class="tab-content" style="padding-top:10px;">
-    <h3 style="color:#1f2937; margin-bottom:8px; text-align:center;">Modo Conversación</h3>
-    
-    <div style="display:flex; gap:8px; margin-bottom:16px; align-items:center;">
-      <select id="liveMyLang" class="lang-box" style="flex:1; padding:8px; font-size:13px;">
-        <option value="es-MX">🇪🇸 Yo hablo: Español</option>
-        <option value="en-US">🇺🇸 Yo hablo: Inglés</option>
-      </select>
-      <select id="liveTouristLang" class="lang-box" style="flex:1; padding:8px; font-size:13px;">
-        <option value="en-US">🇺🇸 Turista: Inglés</option>
-        <option value="fr-FR">🇫🇷 Turista: Francés</option>
-        <option value="de-DE">🇩🇪 Turista: Alemán</option>
-        <option value="pt-BR">🇧🇷 Turista: Portugués</option>
-        <option value="ru-RU">🇷🇺 Turista: Ruso</option>
-        <option value="it-IT">🇮🇹 Turista: Italiano</option>
-        <option value="el-GR">🇬🇷 Turista: Griego</option>
-      </select>
-      <button id="btnTestVoice" style="background:#f1f5f9; border:1px solid #e2e8f0; border-radius:10px; padding:10px; font-size:16px; cursor:pointer;" title="Probar voz">🔊</button>
-    </div>
-
-    <div style="display:flex; gap:10px; margin-bottom:16px;">
-      <button id="btnListenTourist" class="live-action-btn" style="flex:1; padding:20px 10px; border-radius:16px; background:#2563eb; color:#fff; font-size:15px; font-weight:bold; border:none; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 6px 16px rgba(37,99,235,0.3); transition:all 0.2s;">
-        <span style="font-size:32px; margin-bottom:8px;">🎙️</span>
-        <span id="btnTouristLabel">Turista habla</span>
-      </button>
-      <button id="btnListenMe" class="live-action-btn" style="flex:1; padding:20px 10px; border-radius:16px; background:#ea580c; color:#fff; font-size:15px; font-weight:bold; border:none; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 6px 16px rgba(234,88,12,0.3); transition:all 0.2s;">
-        <span style="font-size:32px; margin-bottom:8px;">🎙️</span>
-        <span id="btnMeLabel">Yo hablo</span>
-      </button>
-    </div>
-
-    <div id="liveStatus" style="font-weight:600; color:#64748b; margin-bottom:16px; font-size:14px; text-align:center; min-height:20px;">Listo para escuchar</div>
-
-    <div class="textarea-box" style="text-align:left; background:#f8fafc; padding:12px; margin-bottom:12px;">
-      <small id="liveSrcLabel" style="color:#94a3b8; font-weight:700; font-size:10px; text-transform:uppercase; letter-spacing:0.5px;">Escuchado:</small>
-      <div id="liveSourceText" style="font-size:16px; color:#334155; margin-top:4px; min-height:20px;">...</div>
-    </div>
-
-    <div class="textarea-box" style="text-align:left; background:#f0fdf4; border:1px solid #bbf7d0; padding:12px;">
-      <small id="liveTgtLabel" style="color:#059669; font-weight:700; font-size:10px; text-transform:uppercase; letter-spacing:0.5px;">Traducción:</small>
-      <div id="liveTargetText" style="font-size:18px; color:#065f46; font-weight:600; margin-top:4px; min-height:20px;">...</div>
-    </div>
-  </div>
 
 </div>
 
-<div class="history-modal hidden" id="voiceModal">
-  <div class="history-content">
-    <h3>🔊 Descargar más voces</h3>
-    <p style="font-size:14px; color:#334155; line-height:1.5; margin-bottom:16px;">Sigue estos pasos para tener 2 o más voces en tu celular y escuchar pregunta y respuesta con personajes diferentes:</p>
-    
-    <div style="background:#fdfbf7; border-left:3px solid #d4af37; padding:12px; margin-bottom:16px; border-radius:6px;">
-      <div style="font-weight:700; color:#92400e; margin-bottom:8px;">📱 En Android:</div>
-      <ol style="margin:0; padding-left:20px; font-size:13px; color:#334155; line-height:1.7;">
-        <li>Toca el botón <strong style="color:#d4af37;">"Abrir ajustes de voz"</strong> abajo.</li>
-        <li>Se abrirá la pantalla de <strong>"Texto a voz"</strong> de tu celular.</li>
-        <li>Busca el botón <strong>"Instalar datos de voz"</strong> o <strong>"Descargar voces"</strong>.</li>
-        <li>Selecciona inglés y español.</li>
-        <li>Descarga todas las voces que quieras (ocupan 15-30 MB cada una).</li>
-        <li>Vuelve a la app → las voces ya estarán disponibles.</li>
-      </ol>
-    </div>
 
-    <div style="background:#fffbeb; border:1px solid #fcd34d; padding:12px; margin-bottom:16px; border-radius:6px;">
-      <div style="font-weight:700; color:#92400e; margin-bottom:6px;">💡 Recomendación:</div>
-      <div style="font-size:13px; color:#334155; line-height:1.5;">Descarga al menos <strong>2 voces en inglés</strong> y <strong>2 en español</strong> para tener variedad. Las voces de Google son las de mejor calidad.</div>
-    </div>
-
-    <button class="history-close" id="voiceModalClose">Cerrar</button>
-  </div>
-</div>
 
 <div class="history-modal hidden" id="historyModal">
 <div class="history-content">

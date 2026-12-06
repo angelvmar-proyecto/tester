@@ -912,7 +912,7 @@ function closeAccordions() {
       const isVisible = audioEl.panel.style.display !== 'none';
       audioEl.panel.style.display = isVisible ? 'none' : 'block';
       audioEl.toggleBtn.textContent = isVisible ? '🔊 Escuchar' : '🔊 Ocultar';
-      if (!isVisible) await updateVoiceBanner();
+      if (!isVisible) await
     });
   }
 
@@ -1127,50 +1127,7 @@ function closeAccordions() {
   });
 
 
-  // === DETECCION DE VOCES Y ACCESO A AJUSTES ===
-  async function checkAvailableVoices() {
-    try {
-      if (hasCap && Plugins.TextToSpeech && Plugins.TextToSpeech.getSupportedVoices) {
-        const voices = await Plugins.TextToSpeech.getSupportedVoices();
-        if (Array.isArray(voices) && voices.length > 0) {
-          const en = voices.filter(v => ((v.lang || v.language || '')).toLowerCase().startsWith('en')).length;
-          const es = voices.filter(v => ((v.lang || v.language || '')).toLowerCase().startsWith('es')).length;
-          console.log('[Voces] Nativo:', voices.length, 'total,', en, 'EN,', es, 'ES');
-          return { total: voices.length, en, es, source: 'native' };
-        }
-      }
-    } catch (e) { console.warn('[Voces] Native fail:', e); }
-    if ('speechSynthesis' in window) {
-      const voices = window.speechSynthesis.getVoices();
-      const en = voices.filter(v => v.lang.toLowerCase().startsWith('en')).length;
-      const es = voices.filter(v => v.lang.toLowerCase().startsWith('es')).length;
-      console.log('[Voces] Web:', voices.length, 'total,', en, 'EN,', es, 'ES');
-      return { total: voices.length, en, es, source: 'web' };
-    }
-    return { total: 0, en: 0, es: 0, source: 'none' };
-  }
-
-  async function updateVoiceBanner() {
-    const banner = document.getElementById('voiceBanner');
-    if (!banner) return;
-    const v = await checkAvailableVoices();
-    // Si NO detectamos voces, asumir que hay pocas (comun en Android) y mostrar banner
-    if (v.source === 'none' || v.total === 0) {
-      banner.style.display = 'block';
-      return;
-    }
-    if (v.en < 2 || v.es < 2) {
-      banner.style.display = 'block';
-    } else {
-      banner.style.display = 'none';
-    }
-  }
-
-
-  const bannerBtn = document.getElementById('openVoiceSettingsBtn');
-  const voiceModal = document.getElementById('voiceModal');
-  const voiceModalClose = document.getElementById('voiceModalClose');
-  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
+  // === DETECCION DE VOCES Y ACCESO A AJUSTES ===  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
   if (audioPanelCloseBtn) {
     audioPanelCloseBtn.addEventListener('click', () => {
       if (audioEl.panel) audioEl.panel.style.display = 'none';
@@ -1192,20 +1149,11 @@ function closeAccordions() {
   }
 
   if (settingsBtn) {
-    settingsBtn.addEventListener('click', async () => {
-      const opened = await openTTSSettings();
-      if (!opened) {
-        alert('No se pudo abrir automaticamente. Abre manualmente: Ajustes > Sistema > Idiomas > Texto a voz > Instalar datos de voz');
-      }
-    });
   }
 
   if ('speechSynthesis' in window) {
     window.speechSynthesis.onvoiceschanged = () => {
-      updateVoiceBanner();
     };
-    updateVoiceBanner();
-    setTimeout(updateVoiceBanner, 2000);
   }
 
 document.addEventListener('DOMContentLoaded', async () => {
