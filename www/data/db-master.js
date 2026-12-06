@@ -4438,13 +4438,6 @@ const db_master = [
     "rn": "Yes, a demonstration would be nice."
   },
   {
-    "e": "¿Desea que le incluya el accesorio de regalo?",
-    "n": "Would you like me to include the free accessory?",
-    "c": "cierre",
-    "re": "Sí, gracias por el accesorio gratis.",
-    "rn": "Yes, thank you for the free accessory."
-  },
-  {
     "e": "¿Le gustaría que le llamemos para confirmar la entrega?",
     "n": "Would you like us to call you to confirm delivery?",
     "c": "cierre",
@@ -4520,13 +4513,6 @@ const db_master = [
     "c": "cierre",
     "re": "Sí, pongan mi nombre en la rifa.",
     "rn": "Yes, enter my name in the raffle."
-  },
-  {
-    "e": "¿Desea que le incluya el producto de muestra?",
-    "n": "Would you like me to include the sample product?",
-    "c": "cierre",
-    "re": "Sí, me gustaría probar la muestra.",
-    "rn": "Yes, I would like to try the sample."
   },
   {
     "e": "¿Le gustaría que le ayudemos a llevarlo a su auto?",
@@ -5073,13 +5059,6 @@ const db_master = [
     "c": "postventa",
     "re": "Sí, recuérdemelo antes de que expire.",
     "rn": "Yes, remind me before it expires."
-  },
-  {
-    "e": "Estamos aquí para hacer su vida más fácil.",
-    "n": "We are here to make your life easier.",
-    "c": "postventa",
-    "re": "",
-    "rn": ""
   },
   {
     "e": "¿Necesita que le enviemos un técnico?",
@@ -6914,13 +6893,6 @@ const db_master = [
     "c": "precios",
     "re": "Sí, el precio que ve es el precio final.",
     "rn": "Yes, the price you see is the final price."
-  },
-  {
-    "e": "¿Aceptan tarjeta de crédito?",
-    "n": "Do you accept credit cards?",
-    "c": "precios",
-    "re": "Sí, aceptamos Visa y Mastercard.",
-    "rn": "Yes, we accept Visa and Mastercard."
   },
   {
     "e": "¿Aceptan dólares o solo moneda local?",
@@ -10516,13 +10488,6 @@ const db_master = [
   {
     "e": "El límite de peso es de 110 kilogramos por persona.",
     "n": "The weight limit is 110 kilograms per person.",
-    "c": "tirolesa",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "Los niños deben ir acompañados de un adulto.",
-    "n": "Children must be accompanied by an adult.",
     "c": "tirolesa",
     "re": "",
     "rn": ""
@@ -16046,13 +16011,6 @@ const db_master = [
   {
     "e": "Este modelo tiene función de apagado automático.",
     "n": "This model has an auto-off function.",
-    "c": "producto",
-    "re": "",
-    "rn": ""
-  },
-  {
-    "e": "El color no se destiñe con el lavado.",
-    "n": "The color does not fade with washing.",
     "c": "producto",
     "re": "",
     "rn": ""
