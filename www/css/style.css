@@ -102,3 +102,12 @@ textarea{width:100%;border:none;background:transparent;font-size:16px;resize:non
 .sub-group { margin-bottom: 14px; width: 100%; }
 .sub-group-title { font-size: 11px; font-weight: 800; color: #92400e; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 8px; padding-left: 4px; display: flex; align-items: center; gap: 6px; border-bottom: 1px dashed #fcd34d; padding-bottom: 6px; }
 .sub-group-content { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* === FIX MODAL VOCES: z-index y scroll === */
+.history-modal {
+  z-index: 99999 !important;
+}
+.history-content {
+  overflow-y: auto !important;
+  max-height: 85vh !important;
+}

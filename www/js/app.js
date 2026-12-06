@@ -1186,7 +1186,10 @@ function closeAccordions() {
 
   if (bannerBtn) {
     bannerBtn.addEventListener('click', () => {
-      if (voiceModal) voiceModal.classList.remove('hidden');
+      if (voiceModal) {
+        voiceModal.classList.remove('hidden');
+        if (audioEl.panel) audioEl.panel.style.display = 'none';
+      }
     });
   }
 
