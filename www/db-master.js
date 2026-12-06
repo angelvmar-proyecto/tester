@@ -6891,456 +6891,456 @@ const db_master = [
     "e": "¿El tax free aplica a compras de regalo?",
     "n": "Does tax-free apply to gift purchases?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que los lleve con usted y cumpla con el mínimo.",
+    "rn": "Yes, as long as you take them with you and meet the minimum."
   },
   {
     "e": "¿Cuánto cuesta esto?",
     "n": "How much does this cost?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Este cuesta [Precio] dólares.",
+    "rn": "This one costs [Price] dollars."
   },
   {
     "e": "¿Este es el precio final?",
     "n": "Is this the final price?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, los impuestos ya están incluidos.",
+    "rn": "Yes, taxes are already included."
   },
   {
     "e": "¿El precio incluye impuestos?",
     "n": "Does the price include taxes?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el precio que ve es el precio final.",
+    "rn": "Yes, the price you see is the final price."
   },
   {
     "e": "¿Aceptan tarjeta de crédito?",
     "n": "Do you accept credit cards?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aceptamos Visa y Mastercard.",
+    "rn": "Yes, we accept Visa and Mastercard."
   },
   {
     "e": "¿Aceptan dólares o solo moneda local?",
     "n": "Do you accept dollars or only local currency?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Aceptamos tanto dólares como pesos.",
+    "rn": "We accept both dollars and pesos."
   },
   {
     "e": "¿Puedo pagar con tarjeta de débito?",
     "n": "Can I pay with a debit card?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que tenga el logo de Visa o Mastercard.",
+    "rn": "Yes, as long as it has a Visa or Mastercard logo."
   },
   {
     "e": "¿Aceptan pagos con teléfono?",
     "n": "Do you accept mobile payments?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aceptamos Apple Pay y Google Pay.",
+    "rn": "Yes, we accept Apple Pay and Google Pay."
   },
   {
     "e": "¿Tienen descuento por pago en efectivo?",
     "n": "Is there a discount for cash payment?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ofrecemos un 5% de descuento en efectivo.",
+    "rn": "Yes, we offer a 5% discount for cash."
   },
   {
     "e": "¿Hay alguna promoción o descuento hoy?",
     "n": "Are there any promotions or discounts today?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos una promoción especial en este artículo.",
+    "rn": "Yes, we have a special promotion on this item."
   },
   {
     "e": "¿Me puede hacer un mejor precio?",
     "n": "Can you give me a better price?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Puedo ofrecerle un 10% de descuento.",
+    "rn": "I can offer you a 10% discount."
   },
   {
     "e": "¿Es negociable el precio?",
     "n": "Is the price negotiable?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Los precios son fijos, pero puedo ofrecerle un pequeño descuento.",
+    "rn": "Prices are fixed, but I can offer a small discount."
   },
   {
     "e": "¿Por qué es tan caro?",
     "n": "Why is it so expensive?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Está hecho a mano y es de la más alta calidad.",
+    "rn": "It is handmade and of the highest quality."
   },
   {
     "e": "¿Tienen algo más económico?",
     "n": "Do you have something cheaper?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos opciones más económicas.",
+    "rn": "Yes, we have more affordable options."
   },
   {
     "e": "¿Cuál es la diferencia entre estos dos precios?",
     "n": "What is the difference between these two prices?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "El precio más alto es de la marca premium.",
+    "rn": "The higher price is the premium brand."
   },
   {
     "e": "¿El precio cambia si compro más de uno?",
     "n": "Does the price change if I buy more than one?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ofrecemos un mejor precio por volumen.",
+    "rn": "Yes, we offer a better price for quantities."
   },
   {
     "e": "¿Puedo pagar en cuotas?",
     "n": "Can I pay in installments?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puede pagar en 3 cuotas sin intereses.",
+    "rn": "Yes, you can pay in 3 interest-free installments."
   },
   {
     "e": "¿Hay algún cargo extra?",
     "n": "Are there any extra charges?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "No, no hay cargos ocultos.",
+    "rn": "No, there are no hidden charges."
   },
   {
     "e": "¿El envío está incluido en el precio?",
     "n": "Is shipping included in the price?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "El envío no está incluido, tiene un costo extra.",
+    "rn": "Shipping is not included, it costs extra."
   },
   {
     "e": "¿Tienen un catálogo con precios?",
     "n": "Do you have a price list or catalog?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está nuestro catálogo.",
+    "rn": "Yes, here is our catalog."
   },
   {
     "e": "¿Cuánto cuesta el más barato que tienen?",
     "n": "How much is the cheapest one you have?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "El más económico es [Precio].",
+    "rn": "The cheapest one is [Price]."
   },
   {
     "e": "¿El precio es en moneda local o en dólares?",
     "n": "Is the price in local currency or dollars?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "El precio está en dólares.",
+    "rn": "The price is in dollars."
   },
   {
     "e": "¿Aceptan propina?",
     "n": "Do you accept tips?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, las propinas son muy apreciadas.",
+    "rn": "Yes, tips are greatly appreciated."
   },
   {
     "e": "¿Hay descuento para turistas?",
     "n": "Is there a discount for tourists?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos un descuento especial para turistas.",
+    "rn": "Yes, we have a special tourist discount."
   },
   {
     "e": "¿Puedo pagar la mitad ahora y la mitad después?",
     "n": "Can I pay half now and half later?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puede pagar el 50% como anticipo.",
+    "rn": "Yes, you can pay 50% as a deposit."
   },
   {
     "e": "¿Me puede dar un recibo detallado?",
     "n": "Can you give me a detailed receipt?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí tiene su recibo detallado.",
+    "rn": "Yes, here is your detailed receipt."
   },
   {
     "e": "¿El precio incluye la garantía?",
     "n": "Does the price include the warranty?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la garantía está incluida.",
+    "rn": "Yes, the warranty is included."
   },
   {
     "e": "¿Cuánto cuesta el envío a mi país?",
     "n": "How much is shipping to my country?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "El envío cuesta aproximadamente [Precio].",
+    "rn": "Shipping costs approximately [Price]."
   },
   {
     "e": "¿Hay algún cupón de descuento?",
     "n": "Is there any discount coupon?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Tengo un cupón de 10% para usted.",
+    "rn": "I have a 10% coupon for you."
   },
   {
     "e": "¿El precio de la vitrina es el mismo que el de la caja?",
     "n": "Is the display price the same as the boxed price?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el precio es el mismo.",
+    "rn": "Yes, the price is the same."
   },
   {
     "e": "¿Puedo llevar dos y me hace precio de mayoreo?",
     "n": "Can I take two and get a wholesale price?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, si lleva dos, puedo darle un descuento.",
+    "rn": "Yes, if you take two, I can give you a discount."
   },
   {
     "e": "¿De qué material es este producto?",
     "n": "What material is this product made of?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Está hecho de piel genuina.",
+    "rn": "It is made of genuine leather."
   },
   {
     "e": "¿Es de cuero genuino o sintético?",
     "n": "Is it genuine or synthetic leather?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Es piel genuina.",
+    "rn": "It is genuine leather."
   },
   {
     "e": "¿Tienen otra talla?",
     "n": "Do you have another size?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, déjeme revisar las tallas.",
+    "rn": "Yes, let me check the sizes."
   },
   {
     "e": "¿Tienen otro color?",
     "n": "Do you have another color?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, lo tenemos en negro y azul.",
+    "rn": "Yes, we have it in black and blue."
   },
   {
     "e": "¿Puedo probármelo?",
     "n": "Can I try it on?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por supuesto, aquí está.",
+    "rn": "Yes, of course, here it is."
   },
   {
     "e": "¿Tienen un espejo para verme?",
     "n": "Do you have a mirror so I can see?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay un espejo justo aquí.",
+    "rn": "Yes, there is a mirror right here."
   },
   {
     "e": "¿Este producto es original o réplica?",
     "n": "Is this product original or a replica?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Es un producto original.",
+    "rn": "It is an original product."
   },
   {
     "e": "¿Tiene garantía este producto?",
     "n": "Does this product have a warranty?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tiene 1 año de garantía.",
+    "rn": "Yes, it has a 1-year warranty."
   },
   {
     "e": "¿Cuánto tiempo cubre la garantía?",
     "n": "How long does the warranty last?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "La garantía dura un año.",
+    "rn": "The warranty lasts for one year."
   },
   {
     "e": "¿Cómo se usa este producto?",
     "n": "How do you use this product?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Le mostraré cómo usarlo.",
+    "rn": "I will show you how to use it."
   },
   {
     "e": "¿Tiene instrucciones en español o inglés?",
     "n": "Does it have instructions in Spanish or English?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, incluye instrucciones en ambos idiomas.",
+    "rn": "Yes, it includes instructions in both languages."
   },
   {
     "e": "¿Es apto para piel sensible?",
     "n": "Is it suitable for sensitive skin?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es hipoalergénico.",
+    "rn": "Yes, it is hypoallergenic."
   },
   {
     "e": "¿Tiene fecha de caducidad?",
     "n": "Does it have an expiration date?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está impreso en la caja.",
+    "rn": "Yes, it is printed on the box."
   },
   {
     "e": "¿Es resistente al agua?",
     "n": "Is it water-resistant?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es resistente al agua.",
+    "rn": "Yes, it is water-resistant."
   },
   {
     "e": "¿Puedo devolverlo si no me gusta?",
     "n": "Can I return it if I don't like it?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, con su recibo dentro de los 30 días.",
+    "rn": "Yes, with your receipt within 30 days."
   },
   {
     "e": "¿Cuál es la política de devoluciones?",
     "n": "What is the return policy?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Se aceptan devoluciones dentro de los 30 días.",
+    "rn": "Returns are accepted within 30 days."
   },
   {
     "e": "¿Este producto viene en caja sellada?",
     "n": "Does this product come in a sealed box?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, viene sellado.",
+    "rn": "Yes, it comes sealed."
   },
   {
     "e": "¿Tienen otro modelo de este producto?",
     "n": "Do you have another model of this product?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos el modelo más nuevo.",
+    "rn": "Yes, we have the newer model."
   },
   {
     "e": "¿Puedo ver el producto antes de comprar?",
     "n": "Can I see the product before buying?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, le abriré la caja.",
+    "rn": "Yes, I will open the box for you."
   },
   {
     "e": "¿Tienen este producto en otro tamaño?",
     "n": "Do you have this product in another size?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Déjeme revisar atrás, ¿qué talla necesita?",
+    "rn": "Let me check the back, what size do you need?"
   },
   {
     "e": "¿Este producto tiene algún ingrediente alergénico?",
     "n": "Does this product contain any allergens?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Es libre de gluten y frutos secos.",
+    "rn": "It is gluten-free and nut-free."
   },
   {
     "e": "¿Es un producto hecho a mano?",
     "n": "Is it a handmade product?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es 100% hecho a mano.",
+    "rn": "Yes, it is 100% handmade."
   },
   {
     "e": "¿Este producto es ecológico?",
     "n": "Is this product eco-friendly?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está hecho de materiales reciclados.",
+    "rn": "Yes, it is made from recycled materials."
   },
   {
     "e": "¿Cómo se limpia o se cuida?",
     "n": "How do you clean or care for it?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Solo límpielo con un paño húmedo.",
+    "rn": "Just wipe it with a damp cloth."
   },
   {
     "e": "¿Este producto necesita baterías?",
     "n": "Does this product need batteries?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, usa dos pilas AA.",
+    "rn": "Yes, it uses two AA batteries."
   },
   {
     "e": "¿Es compatible con mi teléfono?",
     "n": "Is it compatible with my phone?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, funciona con iOS y Android.",
+    "rn": "Yes, it works with iOS and Android."
   },
   {
     "e": "¿Tienen el mismo producto en otro material?",
     "n": "Do you have the same product in another material?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Lo tenemos en madera y piel.",
+    "rn": "We have it in wood and leather."
   },
   {
     "e": "¿Este producto está en oferta?",
     "n": "Is this product on sale?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tiene un 20% de descuento hoy.",
+    "rn": "Yes, it is 20% off today."
   },
   {
     "e": "¿Cuál me recomienda entre estos dos?",
     "n": "Which one do you recommend between these two?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Le recomiendo este por su durabilidad.",
+    "rn": "I recommend this one for its durability."
   },
   {
     "e": "¿Este producto es el más nuevo o ya salió otro modelo?",
     "n": "Is this the newest product or has a newer model come out?",
     "c": "producto",
-    "re": "",
-    "rn": ""
+    "re": "Este es el modelo más nuevo.",
+    "rn": "This is the newest model."
   },
   {
     "e": "¡Bienvenidos a nuestro club vacacional! ¿Cómo están hoy?",
     "n": "Welcome to our vacation club! How are you today?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Estamos muy bien, gracias. Emocionados de estar aquí.",
+    "rn": "We are doing great, thank you. Excited to be here."
   },
   {
     "e": "¿Es su primera vez en este destino?",
     "n": "Is this your first time in this destination?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "No, vinimos el año pasado y nos encantó.",
+    "rn": "No, we came last year and loved it."
   },
   {
     "e": "¿Cómo ha sido su experiencia hasta ahora?",
     "n": "How has your experience been so far?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Ha sido increíble, las playas son hermosas.",
+    "rn": "It has been amazing, the beaches are beautiful."
   },
   {
     "e": "¿Vienen de vacaciones o de paso por negocios?",
     "n": "Are you here on vacation or passing through on business?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Estamos de vacaciones celebrando nuestro aniversario.",
+    "rn": "We are on vacation to celebrate our anniversary."
   },
   {
     "e": "Nos encantaría invitarles a conocer nuestro club residencial.",
@@ -7360,22 +7360,22 @@ const db_master = [
     "e": "¿Han disfrutado del clima y las playas del Caribe?",
     "n": "Have you enjoyed the Caribbean weather and beaches?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Absolutamente, el clima es perfecto.",
+    "rn": "Absolutely, the weather is perfect."
   },
   {
     "e": "¿De dónde nos visitan?",
     "n": "Where are you visiting from?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Venimos de Texas.",
+    "rn": "We are visiting from Texas."
   },
   {
     "e": "¿Viajan con familia o en pareja?",
     "n": "Are you traveling with family or as a couple?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Viajamos en pareja.",
+    "rn": "We are traveling as a couple."
   },
   {
     "e": "Esta invitación es sin compromiso, solo para conocer.",
@@ -7395,22 +7395,22 @@ const db_master = [
     "e": "¿Ya conocían nuestro programa de vacaciones?",
     "n": "Were you already familiar with our vacation program?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "No, es la primera vez que escuchamos sobre él.",
+    "rn": "No, it's our first time hearing about it."
   },
   {
     "e": "¿Les gusta viajar con frecuencia?",
     "n": "Do you like to travel frequently?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, intentamos viajar dos veces al año.",
+    "rn": "Yes, we try to travel twice a year."
   },
   {
     "e": "¿Cuál es su destino favorito?",
     "n": "What is your favorite destination?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Nuestro favorito es Hawái, pero Cancún está cerca.",
+    "rn": "Our favorite is Hawaii, but Cancun is close."
   },
   {
     "e": "Queremos que se sientan como en casa.",
@@ -7430,8 +7430,8 @@ const db_master = [
     "e": "¿Quieren algo de tomar antes de comenzar?",
     "n": "Would you like something to drink before we start?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Una botella de agua sería genial, gracias.",
+    "rn": "A bottle of water would be great, thank you."
   },
   {
     "e": "Estamos muy contentos de tenerles aquí.",
@@ -7444,134 +7444,134 @@ const db_master = [
     "e": "¿Cuántas veces al año suelen viajar?",
     "n": "How many times a year do you usually travel?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Viajamos unas 3 veces al año.",
+    "rn": "We travel about 3 times a year."
   },
   {
     "e": "¿Prefieren playa, montaña o ciudad?",
     "n": "Do you prefer beach, mountain, or city?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Definitivamente preferimos la playa.",
+    "rn": "We definitely prefer the beach."
   },
   {
     "e": "¿Suelen viajar en temporada alta o baja?",
     "n": "Do you usually travel in high or low season?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Usualmente en temporada baja para evitar multitudes.",
+    "rn": "Usually in low season to avoid crowds."
   },
   {
     "e": "¿Viajan con niños?",
     "n": "Do you travel with children?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos dos hijos.",
+    "rn": "Yes, we have two kids."
   },
   {
     "e": "¿Cuántas personas viven en su hogar?",
     "n": "How many people live in your household?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Somos cuatro.",
+    "rn": "There are four of us."
   },
   {
     "e": "¿Prefieren resorts todo incluido o ciudades?",
     "n": "Do you prefer all-inclusive resorts or cities?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Preferimos todo incluido, es más relajante.",
+    "rn": "We prefer all-inclusive, it's more relaxing."
   },
   {
     "e": "¿Acostumbran hospedarse en hoteles de lujo?",
     "n": "Do you usually stay at luxury hotels?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, nos gusta hospedarnos en hoteles de 5 estrellas.",
+    "rn": "Yes, we like to stay at 5-star hotels."
   },
   {
     "e": "¿Cuánto destinan al año en vacaciones?",
     "n": "How much do you spend a year on vacations?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Usualmente gastamos alrededor de $5,000 al año.",
+    "rn": "We usually spend around $5,000 a year."
   },
   {
     "e": "¿Les gustaría viajar más seguido?",
     "n": "Would you like to travel more often?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por eso mismo estamos aquí.",
+    "rn": "Yes, that's exactly why we are here."
   },
   {
     "e": "¿Suelen planear sus vacaciones con tiempo?",
     "n": "Do you usually plan your vacations in advance?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, los planeamos con unos 6 meses de anticipación.",
+    "rn": "Yes, we plan them about 6 months ahead."
   },
   {
     "e": "¿Han pensado en tener un lugar fijo para vacacionar?",
     "n": "Have you thought about having a fixed place to vacation?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, lo hemos pensado.",
+    "rn": "Yes, we have thought about it."
   },
   {
     "e": "¿Qué es lo más importante para ustedes al viajar?",
     "n": "What is most important to you when traveling?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "La comodidad y la seguridad son nuestras prioridades.",
+    "rn": "Comfort and safety are our priorities."
   },
   {
     "e": "¿Valoran más la comodidad o la aventura?",
     "n": "Do you value comfort or adventure more?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "La comodidad, definitivamente.",
+    "rn": "Comfort, definitely."
   },
   {
     "e": "¿Suelen viajar en pareja, en familia o con amigos?",
     "n": "Do you usually travel as a couple, with family, or with friends?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Principalmente en familia.",
+    "rn": "Mostly as a family."
   },
   {
     "e": "¿Cuántos días suelen tomar de vacaciones al año?",
     "n": "How many vacation days do you usually take per year?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Tomamos alrededor de 15 días al año.",
+    "rn": "We take about 15 days a year."
   },
   {
     "e": "¿Tienen alguna fecha especial que celebren viajando?",
     "n": "Do you have a special date you celebrate by traveling?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, nuestro aniversario en junio.",
+    "rn": "Yes, our anniversary in June."
   },
   {
     "e": "¿Han viajado fuera del país en el último año?",
     "n": "Have you traveled abroad in the last year?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, fuimos a Europa el verano pasado.",
+    "rn": "Yes, we went to Europe last summer."
   },
   {
     "e": "¿Qué los motiva a viajar?",
     "n": "What motivates you to travel?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Crear recuerdos con nuestra familia.",
+    "rn": "Creating memories with our family."
   },
   {
     "e": "¿Qué es lo que menos les gusta de planear vacaciones?",
     "n": "What do you like least about planning vacations?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "La logística y encontrar hoteles.",
+    "rn": "The logistics and finding hotels."
   },
   {
     "e": "Nuestro club vacacional les da acceso a múltiples destinos.",
@@ -7738,8 +7738,8 @@ const db_master = [
     "e": "¿Qué día y hora les acomoda mejor?",
     "n": "What day and time works best for you?",
     "c": "tour",
-    "re": "",
-    "rn": ""
+    "re": "Mañana por la mañana sería perfecto.",
+    "rn": "Tomorrow morning would be perfect."
   },
   {
     "e": "El tour termina con un desayuno o almuerzo cortesía.",
@@ -7752,8 +7752,8 @@ const db_master = [
     "e": "¿Les gustaría conocer las suites del club?",
     "n": "Would you like to see the club's suites?",
     "c": "tour",
-    "re": "",
-    "rn": ""
+    "re": "Sí, nos encantaría un recorrido.",
+    "rn": "Yes, we would love a tour."
   },
   {
     "e": "Podrán ver las áreas comunes y la playa privada.",
@@ -7773,15 +7773,15 @@ const db_master = [
     "e": "¿Tienen alguna preferencia de horario?",
     "n": "Do you have any time preference?",
     "c": "tour",
-    "re": "",
-    "rn": ""
+    "re": "Preferimos después de las 2 PM.",
+    "rn": "We prefer after 2 PM."
   },
   {
     "e": "El tour dura 90 minutos, ¿les parece bien?",
     "n": "The tour lasts 90 minutes; does that work for you?",
     "c": "tour",
-    "re": "",
-    "rn": ""
+    "re": "Sí, 90 minutos está bien.",
+    "rn": "Yes, 90 minutes is fine."
   },
   {
     "e": "Al final del tour recibirán un obsequio por su tiempo.",
@@ -7815,8 +7815,8 @@ const db_master = [
     "e": "¿Vienen con pareja o viajan solos?",
     "n": "Are you coming with a partner or traveling alone?",
     "c": "tour",
-    "re": "",
-    "rn": ""
+    "re": "Vengo con mi esposo/a.",
+    "rn": "I am coming with my spouse."
   },
   {
     "e": "El tour es una experiencia para conocer el club.",
@@ -7843,8 +7843,8 @@ const db_master = [
     "e": "¿Les gustaría conocer el costo de la membresía?",
     "n": "Would you like to know the cost of the membership?",
     "c": "precio",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor muéstreme las opciones.",
+    "rn": "Yes, please show me the options."
   },
   {
     "e": "El precio depende del paquete de puntos que elijan.",
@@ -7934,8 +7934,8 @@ const db_master = [
     "e": "¿Qué rango de presupuesto tienen pensado invertir?",
     "n": "What budget range do you have in mind?",
     "c": "precio",
-    "re": "",
-    "rn": ""
+    "re": "Estamos buscando gastar menos de $15,000.",
+    "rn": "We are looking to spend under $15,000."
   },
   {
     "e": "La membresía puede heredarse a los hijos.",
@@ -8102,15 +8102,15 @@ const db_master = [
     "e": "¿Les gustaría comenzar con la membresía más pequeña?",
     "n": "Would you like to start with the smallest membership?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, empecemos con el básico.",
+    "rn": "Yes, let's start with the basic one."
   },
   {
     "e": "¿Prefieren pago de contado o en mensualidades?",
     "n": "Do you prefer to pay in full or in monthly installments?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Preferimos pagos mensuales.",
+    "rn": "We prefer monthly installments."
   },
   {
     "e": "Podemos reservar su lugar con un pequeño depósito.",
@@ -8130,8 +8130,8 @@ const db_master = [
     "e": "¿Les gustaría dejar apartada su membresía?",
     "n": "Would you like to set your membership aside?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor apártenosla.",
+    "rn": "Yes, please set it aside for us."
   },
   {
     "e": "Solo necesitamos su identificación y forma de pago.",
@@ -8165,8 +8165,8 @@ const db_master = [
     "e": "¿Podemos avanzar con el contrato de membresía?",
     "n": "Can we move forward with the membership contract?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, avancemos con el contrato.",
+    "rn": "Yes, let's move forward with the contract."
   },
   {
     "e": "El bono de bienvenida incluye noches adicionales.",
@@ -8179,8 +8179,8 @@ const db_master = [
     "e": "¿Empezamos con la firma de documentos?",
     "n": "Shall we start signing the documents?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estamos listos para firmar.",
+    "rn": "Yes, we are ready to sign."
   },
   {
     "e": "Su membresía comienza a partir de hoy.",
@@ -8221,8 +8221,8 @@ const db_master = [
     "e": "¿Alguna pregunta antes de firmar?",
     "n": "Any questions before signing?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "No, todo está muy claro, gracias.",
+    "rn": "No, everything is very clear, thank you."
   },
   {
     "e": "Le entregaremos su tarjeta de miembro digital.",
@@ -8235,8 +8235,8 @@ const db_master = [
     "e": "Bienvenido al club, ¿cómo podemos ayudarle?",
     "n": "Welcome to the club; how can we help you?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Gracias, estamos emocionados de ser miembros.",
+    "rn": "Thank you, we are excited to be members."
   },
   {
     "e": "Su primera reserva la puede hacer desde la app.",
@@ -8249,8 +8249,8 @@ const db_master = [
     "e": "¿Ya descargó la aplicación del club?",
     "n": "Have you downloaded the club app yet?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Todavía no, ¿dónde puedo descargarla?",
+    "rn": "Not yet, where can I download it?"
   },
   {
     "e": "Le enviaremos un correo con sus credenciales.",
@@ -8291,8 +8291,8 @@ const db_master = [
     "e": "¿Le gustaría reservar su próxima visita ahora?",
     "n": "Would you like to book your next visit now?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, queremos reservar para el próximo verano.",
+    "rn": "Yes, we want to book for next summer."
   },
   {
     "e": "Le explicaré cómo usar sus puntos en otros destinos.",
@@ -8319,8 +8319,8 @@ const db_master = [
     "e": "¿Desea actualizar su paquete de puntos más adelante?",
     "n": "Would you like to upgrade your points package later?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Quizás más tarde, lo revisaremos el próximo año.",
+    "rn": "Maybe later, we will check it next year."
   },
   {
     "e": "Existen descuentos para miembros en restaurantes.",
@@ -8333,8 +8333,8 @@ const db_master = [
     "e": "Su opinión es muy importante; ¿cómo calificaría su experiencia?",
     "n": "Your opinion matters; how would you rate your experience?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Lo calificaríamos con un 10 de 10.",
+    "rn": "We would rate it a 10 out of 10."
   },
   {
     "e": "Si trae un referido, ambos reciben puntos extra.",
@@ -8368,22 +8368,22 @@ const db_master = [
     "e": "¡Bienvenido a nuestro resort! ¿Cómo está hoy?",
     "n": "Welcome to our resort! How are you today?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Estamos maravillosos, gracias por preguntar.",
+    "rn": "We are wonderful, thank you for asking."
   },
   {
     "e": "¿Tiene una reservación con nosotros?",
     "n": "Do you have a reservation with us?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos una reservación a nombre de Smith.",
+    "rn": "Yes, we have a reservation under Smith."
   },
   {
     "e": "¿Podría darme su nombre completo, por favor?",
     "n": "Could you give me your full name, please?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es John y Mary Smith.",
+    "rn": "Yes, it is John and Mary Smith."
   },
   {
     "e": "Permítame verificar su reservación en el sistema.",
@@ -8396,8 +8396,8 @@ const db_master = [
     "e": "¿Me permite su pasaporte o identificación?",
     "n": "May I have your passport or ID?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi pasaporte.",
+    "rn": "Yes, here is my passport."
   },
   {
     "e": "Su habitación estará lista en unos 15 minutos.",
@@ -8445,8 +8445,8 @@ const db_master = [
     "e": "¿Desea programar una llamada de despertador?",
     "n": "Would you like to schedule a wake-up call?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una llamada de despertador a las 7 AM por favor.",
+    "rn": "Yes, a wake-up call at 7 AM please."
   },
   {
     "e": "El wifi es gratuito, la contraseña está en su llave.",
@@ -8466,8 +8466,8 @@ const db_master = [
     "e": "Tenemos un mapa del resort, ¿le gustaría uno?",
     "n": "We have a resort map; would you like one?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un mapa sería muy útil.",
+    "rn": "Yes, a map would be very helpful."
   },
   {
     "e": "La playa está justo al final de este pasillo.",
@@ -8487,8 +8487,8 @@ const db_master = [
     "e": "¿Tiene alguna preferencia especial para su habitación?",
     "n": "Do you have any special room preferences?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un piso alto con vista al mar.",
+    "rn": "Yes, a high floor with an ocean view."
   },
   {
     "e": "Le hemos asignado una habitación con vista al mar.",
@@ -8515,8 +8515,8 @@ const db_master = [
     "e": "¿Le gustaría reservar una mesa en nuestro restaurante?",
     "n": "Would you like to book a table at our restaurant?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una mesa para dos a las 8 PM.",
+    "rn": "Yes, a table for two at 8 PM."
   },
   {
     "e": "El servicio a la habitación está disponible hasta las 11.",
@@ -8529,8 +8529,8 @@ const db_master = [
     "e": "¿Tiene alguna alergia alimentaria que debamos saber?",
     "n": "Do you have any food allergies we should know about?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, soy alérgico a los cacahuates.",
+    "rn": "Yes, I am allergic to peanuts."
   },
   {
     "e": "Si necesita algo, marque el 0 desde su teléfono.",
@@ -8557,8 +8557,8 @@ const db_master = [
     "e": "¿Desea que le enviemos la factura por correo?",
     "n": "Would you like us to email you the invoice?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor envíela a mi correo.",
+    "rn": "Yes, please send it to my email."
   },
   {
     "e": "Lamentamos el retraso, estamos teniendo alta ocupación.",
@@ -8571,8 +8571,8 @@ const db_master = [
     "e": "¿Podría confirmarme su correo electrónico?",
     "n": "Could you confirm your email address?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es johnsmith@email.com.",
+    "rn": "Yes, it is johnsmith@email.com."
   },
   {
     "e": "Su reservación incluye desayuno buffet.",
@@ -8599,8 +8599,8 @@ const db_master = [
     "e": "¿Le gustaría dejar su equipaje en consigna?",
     "n": "Would you like to leave your luggage in storage?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor guárdenlo hasta que nuestra habitación esté lista.",
+    "rn": "Yes, please store it until our room is ready."
   },
   {
     "e": "El check-out tardío tiene un costo adicional.",
@@ -8627,8 +8627,8 @@ const db_master = [
     "e": "¿Desea añadir algún servicio a su cuenta?",
     "n": "Would you like to add any service to your account?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "No, todo está bien por ahora.",
+    "rn": "No, everything is fine for now."
   },
   {
     "e": "Hemos recibido una solicitud especial de su parte.",
@@ -8655,8 +8655,8 @@ const db_master = [
     "e": "¿Necesita toallas extra para la playa?",
     "n": "Do you need extra towels for the beach?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, dos toallas extra por favor.",
+    "rn": "Yes, two extra towels please."
   },
   {
     "e": "Puede solicitar toallas en el módulo de la piscina.",
@@ -8690,8 +8690,8 @@ const db_master = [
     "e": "¿Desea un masaje o un tratamiento facial?",
     "n": "Would you like a massage or a facial treatment?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría reservar un masaje.",
+    "rn": "Yes, I would like to book a massage."
   },
   {
     "e": "Le recomiendo reservar el spa con anticipación.",
@@ -8718,8 +8718,8 @@ const db_master = [
     "e": "¿Desea que le preparemos una cena romántica?",
     "n": "Would you like us to prepare a romantic dinner?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, eso sería increíble.",
+    "rn": "Yes, that would be amazing."
   },
   {
     "e": "Tenemos menú vegetariano y sin gluten.",
@@ -8739,8 +8739,8 @@ const db_master = [
     "e": "¿Necesita una cuna en la habitación?",
     "n": "Do you need a crib in the room?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesitamos una cuna para nuestro bebé.",
+    "rn": "Yes, we need a crib for our baby."
   },
   {
     "e": "Podemos proporcionarle una cama adicional.",
@@ -8767,8 +8767,8 @@ const db_master = [
     "e": "¿Le gustaría participar en las clases de baile?",
     "n": "Would you like to join the dance classes?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, suena divertido.",
+    "rn": "Yes, that sounds like fun."
   },
   {
     "e": "La clase de yoga es a las 7 de la mañana en la playa.",
@@ -8788,8 +8788,8 @@ const db_master = [
     "e": "¿Tiene alguna queja o sugerencia?",
     "n": "Do you have any complaint or suggestion?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "No, todo es perfecto hasta ahora.",
+    "rn": "No, everything is perfect so far."
   },
   {
     "e": "Agradecemos mucho su preferencia.",
@@ -8802,8 +8802,8 @@ const db_master = [
     "e": "¿Podría firmar aquí su registro de entrada?",
     "n": "Could you sign your registration here?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por supuesto, aquí está mi firma.",
+    "rn": "Yes, of course, here is my signature."
   },
   {
     "e": "Su habitación está lista, le doy la bienvenida.",
@@ -8830,8 +8830,8 @@ const db_master = [
     "e": "¿Desea dejar una tarjeta de crédito a la habitación?",
     "n": "Would you like to leave a credit card for the room?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi tarjeta de crédito.",
+    "rn": "Yes, here is my credit card."
   },
   {
     "e": "Su cuenta está a nombre de...",
@@ -8858,8 +8858,8 @@ const db_master = [
     "e": "¿Está seguro de que no desea el seguro de viaje?",
     "n": "Are you sure you don't want travel insurance?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estamos seguros, no lo necesitamos.",
+    "rn": "Yes, we are sure, we don't need it."
   },
   {
     "e": "El hotel cuenta con médico disponible.",
@@ -8900,8 +8900,8 @@ const db_master = [
     "e": "¿Quiere que le agende el tour para mañana?",
     "n": "Do you want me to schedule the tour for tomorrow?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor agéndelo para mañana por la mañana.",
+    "rn": "Yes, please schedule it for tomorrow morning."
   },
   {
     "e": "El transporte al aeropuerto sale cada hora.",
@@ -8921,8 +8921,8 @@ const db_master = [
     "e": "¿Desea que le prestemos un adaptador de corriente?",
     "n": "Would you like us to lend you a power adapter?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito un adaptador de corriente, por favor.",
+    "rn": "Yes, I need a power adapter, please."
   },
   {
     "e": "Podemos guardar sus valores en la caja fuerte.",
@@ -8949,8 +8949,8 @@ const db_master = [
     "e": "¿Desea una habitación más tranquila?",
     "n": "Would you like a quieter room?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una habitación más tranquila sería mejor.",
+    "rn": "Yes, a quieter room would be better."
   },
   {
     "e": "La habitación que le asignamos es muy silenciosa.",
@@ -8984,8 +8984,8 @@ const db_master = [
     "e": "¿Necesita planchar su traje?",
     "n": "Do you need to iron your suit?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ¿podrían enviar una plancha a mi habitación?",
+    "rn": "Yes, could you send an iron to my room?"
   },
   {
     "e": "Le enviamos una plancha a su habitación.",
@@ -9005,8 +9005,8 @@ const db_master = [
     "e": "¿Desea que limpiemos la habitación ahora?",
     "n": "Would you like us to clean the room now?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor límpienla ahora, gracias.",
+    "rn": "Yes, please clean it now, thank you."
   },
   {
     "e": "Puede colgar el letrero de 'No molestar'.",
@@ -9040,8 +9040,8 @@ const db_master = [
     "e": "¿Le gustaría una copa de bienvenida?",
     "n": "Would you like a welcome drink?",
     "c": "hostes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una margarita sería genial.",
+    "rn": "Yes, a margarita would be great."
   },
   {
     "e": "¡Disfrute su estancia en el paraíso!",
@@ -9054,8 +9054,8 @@ const db_master = [
     "e": "Buenos días, ¿en qué puedo asistirle hoy?",
     "n": "Good morning, how can I assist you today?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Buenos días, me gustaría reservar un tour.",
+    "rn": "Good morning, I would like to book a tour."
   },
   {
     "e": "Estoy a su disposición para cualquier solicitud.",
@@ -9068,8 +9068,8 @@ const db_master = [
     "e": "¿Desea reservar un tour o una actividad?",
     "n": "Would you like to book a tour or activity?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, queremos ir a hacer snorkel.",
+    "rn": "Yes, we want to go snorkeling."
   },
   {
     "e": "Tenemos tours de snorkel, buceo y catamarán.",
@@ -9089,8 +9089,8 @@ const db_master = [
     "e": "¿Prefiere un tour privado o en grupo?",
     "n": "Do you prefer a private or group tour?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Preferimos un tour privado para nuestra familia.",
+    "rn": "We prefer a private tour for our family."
   },
   {
     "e": "El tour privado tiene un costo adicional.",
@@ -9110,8 +9110,8 @@ const db_master = [
     "e": "¿Le gustaría cenar con vista al mar?",
     "n": "Would you like to dine with an ocean view?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una mesa con vista al mar sería perfecta.",
+    "rn": "Yes, an ocean view table would be perfect."
   },
   {
     "e": "El restaurante requiere código de vestimenta.",
@@ -9145,8 +9145,8 @@ const db_master = [
     "e": "¿Necesita un servicio de niñera para esta noche?",
     "n": "Do you need a babysitting service for tonight?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesitamos una niñera para esta noche.",
+    "rn": "Yes, we need a babysitter for tonight."
   },
   {
     "e": "Nuestra niñera es bilingüe y certificada.",
@@ -9173,8 +9173,8 @@ const db_master = [
     "e": "¿Quiere flores frescas para su habitación?",
     "n": "Would you like fresh flowers for your room?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, unas flores frescas serían encantadoras.",
+    "rn": "Yes, some fresh flowers would be lovely."
   },
   {
     "e": "Le puedo enviar un ramo de rosas.",
@@ -9187,8 +9187,8 @@ const db_master = [
     "e": "¿Desea alquilar una bicicleta?",
     "n": "Would you like to rent a bicycle?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, nos gustaría rentar dos bicicletas.",
+    "rn": "Yes, we would like to rent two bicycles."
   },
   {
     "e": "La renta de bicicletas es por hora.",
@@ -9215,8 +9215,8 @@ const db_master = [
     "e": "¿Le gustaría un masaje en la playa?",
     "n": "Would you like a massage on the beach?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un masaje en la playa suena maravilloso.",
+    "rn": "Yes, a beach massage sounds wonderful."
   },
   {
     "e": "El masaje en pareja es muy popular.",
@@ -9229,8 +9229,8 @@ const db_master = [
     "e": "¿Desea un servicio de mayordomo privado?",
     "n": "Would you like a private butler service?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "No, gracias, no lo necesitamos.",
+    "rn": "No, thank you, we don't need it."
   },
   {
     "e": "El servicio de mayordomo está disponible por día.",
@@ -9257,8 +9257,8 @@ const db_master = [
     "e": "¿Le interesa rentar un yate privado?",
     "n": "Are you interested in renting a private yacht?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, eso es algo que nos encantaría hacer.",
+    "rn": "Yes, that is something we would love to do."
   },
   {
     "e": "El yate incluye capitán y bebidas.",
@@ -9285,8 +9285,8 @@ const db_master = [
     "e": "¿Necesita un auto con chofer?",
     "n": "Do you need a car with a driver?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesitamos un auto para mañana.",
+    "rn": "Yes, we need a car for tomorrow."
   },
   {
     "e": "El chofer habla español, inglés y francés.",
@@ -9306,8 +9306,8 @@ const db_master = [
     "e": "¿Desea un servicio de traslado privado?",
     "n": "Would you like a private transfer service?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, al aeropuerto el domingo.",
+    "rn": "Yes, to the airport on Sunday."
   },
   {
     "e": "El traslado privado es puerta a puerta.",
@@ -9320,8 +9320,8 @@ const db_master = [
     "e": "¿Quiere que le recomiende un dentista?",
     "n": "Would you like me to recommend a dentist?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "No, gracias, no necesito uno.",
+    "rn": "No, thank you, I don't need one."
   },
   {
     "e": "Tenemos contacto con médicos y clínicas.",
@@ -9334,8 +9334,8 @@ const db_master = [
     "e": "¿Necesita un intérprete para una reunión?",
     "n": "Do you need an interpreter for a meeting?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos organizar un intérprete profesional para usted.",
+    "rn": "Yes, we can arrange a professional interpreter for you."
   },
   {
     "e": "Podemos contratar un intérprete profesional.",
@@ -9348,8 +9348,8 @@ const db_master = [
     "e": "¿Desea un espacio para trabajar en el hotel?",
     "n": "Would you like a workspace in the hotel?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos un centro de negocios con Wi-Fi.",
+    "rn": "Yes, we have a business center with Wi-Fi."
   },
   {
     "e": "La sala de negocios tiene impresora y wifi.",
@@ -9376,8 +9376,8 @@ const db_master = [
     "e": "¿Necesita comprar algo específico?",
     "n": "Do you need to buy something specific?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Dígame qué necesita y le ayudaré a encontrarlo.",
+    "rn": "Tell me what you need, and I will help you find it."
   },
   {
     "e": "Puedo enviar a un asistente a comprarlo.",
@@ -9390,8 +9390,8 @@ const db_master = [
     "e": "¿Desea un periódico o una revista?",
     "n": "Would you like a newspaper or magazine?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos periódicos locales e internacionales.",
+    "rn": "Yes, we have local and international newspapers."
   },
   {
     "e": "Puedo pedirle un libro a la biblioteca del hotel.",
@@ -9404,8 +9404,8 @@ const db_master = [
     "e": "¿Le gustaría conocer los restaurantes locales?",
     "n": "Would you like to know the local restaurants?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, le recomiendo mucho los lugares de mariscos en el centro.",
+    "rn": "Yes, I highly recommend the seafood places downtown."
   },
   {
     "e": "Le recomiendo probar la comida típica.",
@@ -9439,8 +9439,8 @@ const db_master = [
     "e": "¿Desea visitar zonas arqueológicas?",
     "n": "Would you like to visit archaeological sites?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, Chichén Itzá y Tulum son increíbles.",
+    "rn": "Yes, Chichen Itza and Tulum are amazing."
   },
   {
     "e": "El tour arqueológico incluye guía bilingüe.",
@@ -9453,8 +9453,8 @@ const db_master = [
     "e": "¿Necesita transportación para el tour?",
     "n": "Do you need transportation for the tour?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos organizar una camioneta privada para el tour.",
+    "rn": "Yes, we can arrange a private van for the tour."
   },
   {
     "e": "El transporte sale desde la entrada principal.",
@@ -9467,8 +9467,8 @@ const db_master = [
     "e": "¿Desea comprar recuerdos típicos?",
     "n": "Would you like to buy typical souvenirs?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el mercado de artesanías está a solo 5 minutos.",
+    "rn": "Yes, the craft market is just 5 minutes away."
   },
   {
     "e": "La tienda de artesanías está a 5 minutos.",
@@ -9481,8 +9481,8 @@ const db_master = [
     "e": "¿Quiere visitar una fábrica de puros o ron?",
     "n": "Would you like to visit a cigar or rum factory?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay excelentes fábricas en la zona.",
+    "rn": "Yes, there are great factories in the area."
   },
   {
     "e": "La degustación de ron es muy interesante.",
@@ -9495,8 +9495,8 @@ const db_master = [
     "e": "¿Le interesa un tour de avistamiento de ballenas?",
     "n": "Are you interested in a whale-watching tour?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la temporada es perfecta para eso ahora mismo.",
+    "rn": "Yes, the season is perfect for that right now."
   },
   {
     "e": "La temporada de ballenas es de enero a marzo.",
@@ -9509,8 +9509,8 @@ const db_master = [
     "e": "¿Desea nadar con delfines?",
     "n": "Would you like to swim with dolphins?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos reservar un encuentro con delfines para usted.",
+    "rn": "Yes, we can book a dolphin encounter for you."
   },
   {
     "e": "El nado con delfines es una actividad familiar.",
@@ -9523,29 +9523,29 @@ const db_master = [
     "e": "¿Necesita protección solar?",
     "n": "Do you need sunscreen?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos protector solar disponible en recepción.",
+    "rn": "Yes, we have sunscreen available at the front desk."
   },
   {
     "e": "Olvidé mi bloqueador, ¿me puede vender uno?",
     "n": "I forgot my sunscreen; can you sell me one?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puedo venderle una botella ahora mismo.",
+    "rn": "Yes, I can sell you a bottle right now."
   },
   {
     "e": "¿Dónde puedo comprar repelente de mosquitos?",
     "n": "Where can I buy mosquito repellent?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Puede comprarlo en la tienda del hotel.",
+    "rn": "You can buy it at the hotel shop."
   },
   {
     "e": "¿Hay un supermercado cerca?",
     "n": "Is there a supermarket nearby?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay un supermercado grande a dos cuadras.",
+    "rn": "Yes, there is a large supermarket two blocks away."
   },
   {
     "e": "El supermercado más cercano abre hasta las 10.",
@@ -9558,8 +9558,8 @@ const db_master = [
     "e": "¿Necesita una silla de ruedas o andadera?",
     "n": "Do you need a wheelchair or walker?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos sillas de ruedas disponibles bajo pedido.",
+    "rn": "Yes, we have wheelchairs available upon request."
   },
   {
     "e": "El hotel cuenta con sillas de ruedas disponibles.",
@@ -9572,8 +9572,8 @@ const db_master = [
     "e": "¿Desea flotadores para los niños?",
     "n": "Would you like floaties for the kids?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos flotadores para los niños en la piscina.",
+    "rn": "Yes, we have floaties for the kids at the pool."
   },
   {
     "e": "Puedo conseguirle juguetes de playa.",
@@ -9586,8 +9586,8 @@ const db_master = [
     "e": "¿Necesita hielo para su bebida?",
     "n": "Do you need ice for your drink?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, enviaré hielo a su habitación de inmediato.",
+    "rn": "Yes, I will send ice to your room immediately."
   },
   {
     "e": "Le enviamos hielo a la habitación.",
@@ -9600,8 +9600,8 @@ const db_master = [
     "e": "¿Desea una botella de vino de la región?",
     "n": "Would you like a bottle of regional wine?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos excelentes vinos locales de Baja California.",
+    "rn": "Yes, we have excellent local wines from Baja California."
   },
   {
     "e": "Tenemos una excelente selección de vinos.",
@@ -9614,8 +9614,8 @@ const db_master = [
     "e": "¿Le gustaría un servicio de fotografía?",
     "n": "Would you like a photography service?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos un fotógrafo profesional disponible.",
+    "rn": "Yes, we have a professional photographer available."
   },
   {
     "e": "El fotógrafo del hotel puede hacerle una sesión.",
@@ -9628,8 +9628,8 @@ const db_master = [
     "e": "¿Desea una sesión de fotos en la playa?",
     "n": "Would you like a photo session on the beach?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una sesión en la playa al atardecer sería perfecta.",
+    "rn": "Yes, a sunset beach session would be perfect."
   },
   {
     "e": "El atardecer es el mejor momento para fotos.",
@@ -9642,8 +9642,8 @@ const db_master = [
     "e": "¿Necesita organizar un cumpleaños?",
     "n": "Do you need to organize a birthday?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos organizar un pastel de cumpleaños sorpresa.",
+    "rn": "Yes, we can organize a surprise birthday cake."
   },
   {
     "e": "Podemos hacer un pastel y decoración.",
@@ -9656,8 +9656,8 @@ const db_master = [
     "e": "¿Quiere un arreglo floral para su aniversario?",
     "n": "Would you like a floral arrangement for your anniversary?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos tener rosas frescas en su habitación.",
+    "rn": "Yes, we can have fresh roses in your room."
   },
   {
     "e": "Podemos enviar una tarjeta personalizada.",
@@ -9670,8 +9670,8 @@ const db_master = [
     "e": "¿Necesita cancelar una reservación?",
     "n": "Do you need to cancel a reservation?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, déjeme ayudarle con el proceso de cancelación.",
+    "rn": "Yes, let me help you with the cancellation process."
   },
   {
     "e": "Cancelamos sin cargo si es antes de 48 horas.",
@@ -9698,8 +9698,8 @@ const db_master = [
     "e": "¿Desea confirmar su transporte al aeropuerto?",
     "n": "Would you like to confirm your airport transportation?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos confirmar su traslado para mañana.",
+    "rn": "Yes, we can confirm your shuttle for tomorrow."
   },
   {
     "e": "Su transporte saldrá a las 3 de la tarde.",
@@ -9712,8 +9712,8 @@ const db_master = [
     "e": "¿Necesita una caja para empacar sus compras?",
     "n": "Do you need a box to pack your purchases?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos proporcionarle una caja resistente para sus cosas.",
+    "rn": "Yes, we can provide a sturdy box for your things."
   },
   {
     "e": "Puedo conseguirle una caja y cinta adhesiva.",
@@ -9726,8 +9726,8 @@ const db_master = [
     "e": "¿Desea que le enviemos un correo con su itinerario?",
     "n": "Would you like us to email you your itinerary?",
     "c": "concierge",
-    "re": "",
-    "rn": ""
+    "re": "Sí, enviaré el itinerario de inmediato.",
+    "rn": "Yes, I will send the itinerary right away."
   },
   {
     "e": "Le enviaré los detalles por correo electrónico.",
@@ -9754,8 +9754,8 @@ const db_master = [
     "e": "¿Tienen autos disponibles para hoy?",
     "n": "Do you have any cars available for today?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos varios autos disponibles hoy.",
+    "rn": "Yes, we have several cars available today."
   },
   {
     "e": "Quisiera reservar un auto por tres días.",
@@ -9768,414 +9768,414 @@ const db_master = [
     "e": "¿Cuál es la tarifa diaria del auto compacto?",
     "n": "What is the daily rate for the compact car?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "La tarifa diaria es de $35 dólares.",
+    "rn": "The daily rate is $35 dollars."
   },
   {
     "e": "¿Necesito tarjeta de crédito para la reserva?",
     "n": "Do I need a credit card for the reservation?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, se requiere una tarjeta de crédito para mantener la reservación.",
+    "rn": "Yes, a credit card is required to hold the reservation."
   },
   {
     "e": "¿Puedo recoger el auto en el aeropuerto y dejarlo en el hotel?",
     "n": "Can I pick up the car at the airport and drop it off at the hotel?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay un pequeño cargo por entrega en diferente lugar.",
+    "rn": "Yes, there is a small fee for different drop-off."
   },
   {
     "e": "¿Qué documentos debo presentar para rentar?",
     "n": "What documents do I need to present to rent?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Necesita licencia de conducir, pasaporte y tarjeta de crédito.",
+    "rn": "You need a driver's license, passport, and credit card."
   },
   {
     "e": "¿Aceptan licencia de conducir internacional?",
     "n": "Do you accept an international driver's license?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aceptamos licencias de conducir internacionales.",
+    "rn": "Yes, we accept international driver's licenses."
   },
   {
     "e": "¿Hay un cargo adicional por conductor extra?",
     "n": "Is there an additional charge for an extra driver?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, son $10 extra por día.",
+    "rn": "Yes, it is $10 extra per day."
   },
   {
     "e": "¿El auto viene con el tanque lleno?",
     "n": "Does the car come with a full tank?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el auto viene con el tanque lleno de gasolina.",
+    "rn": "Yes, the car comes with a full tank of gas."
   },
   {
     "e": "¿Cuál es la política de combustible?",
     "n": "What is the fuel policy?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Devuélvalo con el tanque lleno o pague una tarifa de reabastecimiento.",
+    "rn": "Return it with a full tank or pay a refueling fee."
   },
   {
     "e": "¿Puedo devolver el auto más tarde de la hora acordada?",
     "n": "Can I return the car later than the agreed time?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Una devolución tardía genera un cargo extra por hora.",
+    "rn": "A late return incurs an extra hourly fee."
   },
   {
     "e": "¿Hay límite de kilometraje?",
     "n": "Is there a mileage limit?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "No, ofrecemos kilometraje ilimitado.",
+    "rn": "No, we offer unlimited mileage."
   },
   {
     "e": "¿Puedo llevar el auto a otra ciudad?",
     "n": "Can I take the car to another city?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pero debe informarnos con anticipación.",
+    "rn": "Yes, but you must inform us in advance."
   },
   {
     "e": "¿Tienen sillas para niños disponibles?",
     "n": "Do you have child seats available?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos asientos para niños disponibles por $5.",
+    "rn": "Yes, we have child seats available for $5."
   },
   {
     "e": "¿El seguro está incluido en la tarifa?",
     "n": "Is insurance included in the rate?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "No, el seguro es aparte.",
+    "rn": "No, insurance is separate."
   },
   {
     "e": "¿Puedo pagar en efectivo al momento de la entrega?",
     "n": "Can I pay in cash at pickup?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pero aún requerimos un depósito con tarjeta de crédito.",
+    "rn": "Yes, but we still require a credit card deposit."
   },
   {
     "e": "¿Me pueden enviar la confirmación por correo?",
     "n": "Can you email me the confirmation?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, enviaré la confirmación por correo ahora.",
+    "rn": "Yes, I will email the confirmation now."
   },
   {
     "e": "¿Dónde está el mostrador de renta de autos?",
     "n": "Where is the car rental counter?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Está justo frente al reclamo de equipaje.",
+    "rn": "It is right across from baggage claim."
   },
   {
     "e": "¿El auto tiene GPS integrado?",
     "n": "Does the car have a built-in GPS?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tiene un sistema GPS integrado.",
+    "rn": "Yes, it has a built-in GPS system."
   },
   {
     "e": "¿Puedo cambiar la fecha de devolución sin penalización?",
     "n": "Can I change the return date without a penalty?",
     "c": "renta_reserva",
-    "re": "",
-    "rn": ""
+    "re": "Sí, solo avísenos con 24 horas de anticipación.",
+    "rn": "Yes, just let us know 24 hours in advance."
   },
   {
     "e": "¿Qué tipos de seguro ofrecen?",
     "n": "What types of insurance do you offer?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Ofrecemos básico, cobertura total y premium.",
+    "rn": "We offer basic, full coverage, and premium."
   },
   {
     "e": "¿La cobertura básica cubre daños a terceros?",
     "n": "Does the basic coverage cover third-party damage?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la cobertura básica cubre daños a terceros.",
+    "rn": "Yes, basic coverage covers third-party damage."
   },
   {
     "e": "¿Cuánto cuesta el seguro a todo riesgo?",
     "n": "How much is the full coverage insurance?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Cuesta $15 dólares por día.",
+    "rn": "It costs $15 dollars per day."
   },
   {
     "e": "¿El seguro cubre robo total del vehículo?",
     "n": "Does the insurance cover total theft of the vehicle?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la cobertura total incluye robo total.",
+    "rn": "Yes, full coverage includes total theft."
   },
   {
     "e": "¿Hay deducible en caso de accidente?",
     "n": "Is there a deductible in case of an accident?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el deducible depende de la cobertura que elija.",
+    "rn": "Yes, the deductible depends on the coverage you choose."
   },
   {
     "e": "¿La cobertura incluye asistencia en carretera?",
     "n": "Does the coverage include roadside assistance?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la asistencia en carretera 24/7 está incluida.",
+    "rn": "Yes, 24/7 roadside assistance is included."
   },
   {
     "e": "¿Necesito el seguro si ya tengo uno en mi tarjeta de crédito?",
     "n": "Do I need insurance if I already have coverage through my credit card?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Si su tarjeta lo cubre, puede rechazar nuestro seguro.",
+    "rn": "If your card covers it, you can decline our insurance."
   },
   {
     "e": "¿El seguro cubre llantas y cristales?",
     "n": "Does the insurance cover tires and glass?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el seguro premium cubre llantas y cristales.",
+    "rn": "Yes, the premium insurance covers tires and glass."
   },
   {
     "e": "¿Puedo rechazar el seguro adicional?",
     "n": "Can I decline the additional insurance?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pero usted será responsable de cualquier daño.",
+    "rn": "Yes, but you will be responsible for any damage."
   },
   {
     "e": "¿Qué pasa si rechazo el seguro y tengo un accidente?",
     "n": "What happens if I decline insurance and have an accident?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Tendrá que cubrir el costo total de los daños.",
+    "rn": "You will have to cover the full cost of the damages."
   },
   {
     "e": "¿El seguro cubre daños por fenómenos naturales?",
     "n": "Does insurance cover damage from natural events?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la cobertura total incluye eventos naturales.",
+    "rn": "Yes, full coverage includes natural events."
   },
   {
     "e": "¿La póliza cubre gastos médicos para los ocupantes?",
     "n": "Does the policy cover medical expenses for occupants?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, los gastos médicos para los ocupantes están incluidos.",
+    "rn": "Yes, medical expenses for occupants are included."
   },
   {
     "e": "¿Necesito presentar un reporte policial para el reclamo?",
     "n": "Do I need a police report for a claim?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un reporte policial es obligatorio para cualquier reclamo.",
+    "rn": "Yes, a police report is mandatory for any claim."
   },
   {
     "e": "¿El seguro cubre la pérdida de llaves?",
     "n": "Does insurance cover lost keys?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la cobertura total incluye el reemplazo de llaves.",
+    "rn": "Yes, full coverage includes key replacement."
   },
   {
     "e": "¿Hay un cargo por limpieza si el auto se ensucia mucho?",
     "n": "Is there a cleaning fee if the car gets very dirty?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay un cargo extra por limpieza.",
+    "rn": "Yes, there is an extra cleaning fee."
   },
   {
     "e": "¿Puedo añadir cobertura para mi familia?",
     "n": "Can I add coverage for my family?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos una opción de cobertura familiar adicional.",
+    "rn": "Yes, we have an additional family coverage option."
   },
   {
     "e": "¿El seguro cubre multas de tránsito?",
     "n": "Does the insurance cover traffic tickets?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "No, las multas de tránsito no están cubiertas por el seguro.",
+    "rn": "No, traffic tickets are not covered by insurance."
   },
   {
     "e": "¿Qué compañía de seguros respalda la póliza?",
     "n": "Which insurance company backs the policy?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "La póliza está respaldada por una importante aseguradora internacional.",
+    "rn": "The policy is backed by a major international insurer."
   },
   {
     "e": "¿Me pueden dar una copia de la póliza?",
     "n": "Can you give me a copy of the policy?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, le imprimiré una copia.",
+    "rn": "Yes, I will print a copy for you."
   },
   {
     "e": "¿El seguro se cobra por día o por renta completa?",
     "n": "Is the insurance charged per day or for the entire rental?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Se cobra por día de renta.",
+    "rn": "It is charged per day of rental."
   },
   {
     "e": "Me han puesto una multa de tránsito, ¿qué hago?",
     "n": "I got a traffic ticket; what should I do?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Debe pagarla en la oficina de tránsito o en línea.",
+    "rn": "You must pay it at the transit office or online."
   },
   {
     "e": "¿La empresa paga la multa o la pago yo?",
     "n": "Does the company pay the ticket or do I?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "El conductor es responsable de pagar la multa.",
+    "rn": "The driver is responsible for paying the ticket."
   },
   {
     "e": "¿Puedo pagar la multa en línea?",
     "n": "Can I pay the ticket online?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puede pagarla en el sitio web municipal.",
+    "rn": "Yes, you can pay it on the municipal website."
   },
   {
     "e": "¿Me retuvieron el auto por una infracción?",
     "n": "Was my car towed for a violation?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Déjeme verificar con las autoridades ahora mismo.",
+    "rn": "Let me check with the authorities right now."
   },
   {
     "e": "¿Dónde está el corralón municipal?",
     "n": "Where is the municipal impound lot?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Está ubicado a 20 minutos de aquí.",
+    "rn": "It is located 20 minutes from here."
   },
   {
     "e": "¿Necesito ir a la policía de tránsito?",
     "n": "Do I need to go to the traffic police?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, debe ir para resolver la infracción.",
+    "rn": "Yes, you must go to resolve the violation."
   },
   {
     "e": "¿La empresa cobra un cargo por gestionar la multa?",
     "n": "Does the company charge a fee to process the ticket?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay una tarifa administrativa.",
+    "rn": "Yes, there is an administrative fee."
   },
   {
     "e": "¿Cuánto es la multa por exceso de velocidad?",
     "n": "How much is the fine for speeding?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "La multa por exceso de velocidad es de alrededor de $100.",
+    "rn": "The fine for speeding is around $100."
   },
   {
     "e": "¿Es grave la falta por estacionarme en zona prohibida?",
     "n": "Is parking in a prohibited zone a serious offense?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es una infracción grave y el auto puede ser remolcado.",
+    "rn": "Yes, it is a serious offense and the car may be towed."
   },
   {
     "e": "¿Me pueden quitar la licencia por una infracción?",
     "n": "Can they take away my license for a violation?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Solo por infracciones graves como conducir ebrio.",
+    "rn": "Only for serious violations like drunk driving."
   },
   {
     "e": "¿La multa llega al dueño del auto o al conductor?",
     "n": "Does the ticket go to the car owner or the driver?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Va al conductor responsable en ese momento.",
+    "rn": "It goes to the driver responsible at the time."
   },
   {
     "e": "¿Puedo impugnar la multa?",
     "n": "Can I contest the ticket?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, puede impugnarla en la oficina de tránsito.",
+    "rn": "Yes, you can contest it at the transit office."
   },
   {
     "e": "¿La empresa me cobrará la multa en mi tarjeta?",
     "n": "Will the company charge the ticket to my card?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, lo cobraremos más una tarifa administrativa.",
+    "rn": "Yes, we will charge it plus an admin fee."
   },
   {
     "e": "¿Qué pasa si no pago la multa antes de irme?",
     "n": "What happens if I don't pay the ticket before I leave?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Lo cargaremos a la tarjeta de crédito registrada.",
+    "rn": "We will charge it to your credit card on file."
   },
   {
     "e": "¿Me pueden detener por una infracción de tránsito?",
     "n": "Can I be detained for a traffic violation?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Solo en casos extremos o delitos graves.",
+    "rn": "Only in extreme cases or serious offenses."
   },
   {
     "e": "¿Necesito un abogado para una multa?",
     "n": "Do I need a lawyer for a ticket?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "No, una simple multa de tránsito no requiere abogado.",
+    "rn": "No, a simple traffic ticket does not require a lawyer."
   },
   {
     "e": "¿El seguro cubre la grúa por una infracción?",
     "n": "Does insurance cover towing for a violation?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "No, el remolque por infracciones no está cubierto.",
+    "rn": "No, towing for violations is not covered."
   },
   {
     "e": "¿La empresa puede recoger el auto del corralón?",
     "n": "Can the company pick up the car from the impound lot?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos recogerlo por una tarifa extra.",
+    "rn": "Yes, we can pick it up for an extra fee."
   },
   {
     "e": "¿Hay que pagar para liberar el auto?",
     "n": "Do I have to pay to release the car?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, debe pagar la multa y la tarifa de remolque.",
+    "rn": "Yes, you must pay the fine and the towing fee."
   },
   {
     "e": "¿Dónde puedo ver el estado de mi infracción?",
     "n": "Where can I check the status of my ticket?",
     "c": "renta_infracciones",
-    "re": "",
-    "rn": ""
+    "re": "Puede consultarlo en línea en el portal de tránsito.",
+    "rn": "You can check it online on the transit portal."
   },
   {
     "e": "He tenido un accidente, ¿qué debo hacer?",
     "n": "I had an accident; what should I do?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Mantenga la calma, llame a la policía y luego a nosotros.",
+    "rn": "Stay calm, call the police and then call us."
   },
   {
     "e": "¿Hay algún herido? Necesitamos una ambulancia.",
@@ -10202,8 +10202,8 @@ const db_master = [
     "e": "Se me ponchó una llanta, ¿tienen servicio de grúa?",
     "n": "I got a flat tire; do you have towing service?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, llame a nuestra línea de asistencia 24 horas.",
+    "rn": "Yes, call our 24-hour assistance line."
   },
   {
     "e": "El auto se quedó sin batería, necesito ayuda.",
@@ -10216,8 +10216,8 @@ const db_master = [
     "e": "Se me acabó la gasolina, ¿me pueden auxiliar?",
     "n": "I ran out of gas; can you help me?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos enviar un servicio de entrega de combustible.",
+    "rn": "Yes, we can send a fuel delivery service."
   },
   {
     "e": "El auto tiene una falla en el motor.",
@@ -10230,15 +10230,15 @@ const db_master = [
     "e": "¿Puedo cambiar el auto por uno en mejor estado?",
     "n": "Can I exchange the car for one in better condition?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos cambiarlo en nuestra oficina.",
+    "rn": "Yes, we can exchange it at our office."
   },
   {
     "e": "¿Cómo lleno el reporte de accidente?",
     "n": "How do I fill out the accident report?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Le ayudaré a llenarlo paso a paso.",
+    "rn": "I will help you fill it out step by step."
   },
   {
     "e": "El otro conductor se dio a la fuga.",
@@ -10251,22 +10251,22 @@ const db_master = [
     "e": "¿Necesito tomar fotos del accidente?",
     "n": "Do I need to take photos of the accident?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tome fotos de todos los vehículos y de la escena.",
+    "rn": "Yes, take photos of all vehicles and the scene."
   },
   {
     "e": "¿La empresa cubre los daños del otro auto?",
     "n": "Does the company cover the other car's damage?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, si tiene seguro de cobertura total.",
+    "rn": "Yes, if you have full coverage insurance."
   },
   {
     "e": "¿Hay un cargo por daños menores?",
     "n": "Is there a charge for minor damage?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Si es un raspón pequeño, podemos cobrar una tarifa.",
+    "rn": "If it's a small scratch, we may charge a fee."
   },
   {
     "e": "El parabrisas se rompió con una piedra.",
@@ -10279,29 +10279,29 @@ const db_master = [
     "e": "¿El seguro cubre la reparación del auto?",
     "n": "Does the insurance cover the car repair?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la cobertura total cubre el costo de reparación.",
+    "rn": "Yes, full coverage covers the repair cost."
   },
   {
     "e": "¿Cuánto tiempo tarda la reparación?",
     "n": "How long does the repair take?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Las reparaciones suelen tomar de 3 a 5 días hábiles.",
+    "rn": "Repairs usually take 3 to 5 business days."
   },
   {
     "e": "¿Puedo seguir usando el auto con el daño?",
     "n": "Can I keep using the car with the damage?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Solo si es seguro conducir, de lo contrario lo cambiamos.",
+    "rn": "Only if it's safe to drive, otherwise we swap it."
   },
   {
     "e": "¿Me pueden dar un auto de reemplazo?",
     "n": "Can you give me a replacement car?",
     "c": "renta_percances",
-    "re": "",
-    "rn": ""
+    "re": "Sí, le proporcionaremos un reemplazo de inmediato.",
+    "rn": "Yes, we will provide a replacement right away."
   },
   {
     "e": "Necesito una copia del reporte para mi seguro.",
@@ -10447,15 +10447,15 @@ const db_master = [
     "e": "¿Con quién puedo escalar esta queja?",
     "n": "Who can I escalate this complaint to?",
     "c": "renta_quejas",
-    "re": "",
-    "rn": ""
+    "re": "Puede hablar con el gerente de la sucursal ahora mismo.",
+    "rn": "You can speak with the branch manager right now."
   },
   {
     "e": "¿Está listo para volar sobre la selva?",
     "n": "Are you ready to fly over the jungle?",
     "c": "tirolesa",
-    "re": "",
-    "rn": ""
+    "re": "¡Sí! Estoy un poco nervioso pero muy emocionado.",
+    "rn": "Yes! I am a little nervous but very excited."
   },
   {
     "e": "Nuestra tirolesa principal tiene 300 metros de longitud.",
@@ -10503,8 +10503,8 @@ const db_master = [
     "e": "¿Tiene vértigo o miedo a las alturas?",
     "n": "Do you suffer from vertigo or fear of heights?",
     "c": "tirolesa",
-    "re": "",
-    "rn": ""
+    "re": "No, no tengo problema con las alturas.",
+    "rn": "No, I am fine with heights."
   },
   {
     "e": "La tirolesa ofrece vistas espectaculares de la selva.",
@@ -10657,8 +10657,8 @@ const db_master = [
     "e": "¿Alguna vez ha hecho snorkel o buceo antes?",
     "n": "Have you ever done snorkeling or diving before?",
     "c": "buceo",
-    "re": "",
-    "rn": ""
+    "re": "Sí, he hecho snorkel antes.",
+    "rn": "Yes, I have done snorkeling before."
   },
   {
     "e": "Nadaremos a una profundidad máxima de cinco metros.",
@@ -10797,8 +10797,8 @@ const db_master = [
     "e": "¿Tiene experiencia conduciendo cuatrimotos?",
     "n": "Do you have experience driving ATVs?",
     "c": "cuatrimotos",
-    "re": "",
-    "rn": ""
+    "re": "No, es mi primera vez, pero estoy emocionado.",
+    "rn": "No, this is my first time, but I'm excited."
   },
   {
     "e": "Siéntese con la espalda recta y disfrute el paseo.",
@@ -10993,8 +10993,8 @@ const db_master = [
     "e": "¿Le gustaría reservar para una ocasión especial?",
     "n": "Would you like to book for a special occasion?",
     "c": "yates",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es para nuestro aniversario.",
+    "rn": "Yes, it is for our anniversary."
   },
   {
     "e": "Ofrecemos tarifas preferenciales para grupos grandes.",
@@ -11105,8 +11105,8 @@ const db_master = [
     "e": "¿Le gustaría saber cómo se hace el tequila paso a paso?",
     "n": "Would you like to know how tequila is made step by step?",
     "c": "tequila",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría aprender sobre el proceso.",
+    "rn": "Yes, I would love to learn about the process."
   },
   {
     "e": "Beba despacio, aprecie la suavidad y calidez del destilado.",
@@ -11224,8 +11224,8 @@ const db_master = [
     "e": "¿Tienen alguna duda sobre horarios o precios?",
     "n": "Do you have any questions about schedules or prices?",
     "c": "informacion",
-    "re": "",
-    "rn": ""
+    "re": "No, todo está muy claro, gracias.",
+    "rn": "No, everything is very clear, thank you."
   },
   {
     "e": "Nuestro parque abre todos los días de 8:00 a 18:00 horas.",
@@ -11273,8 +11273,8 @@ const db_master = [
     "e": "¿Tienen alguna condición médica que debamos conocer?",
     "n": "Do you have any medical conditions we should be aware of?",
     "c": "informacion",
-    "re": "",
-    "rn": ""
+    "re": "No, estoy completamente sano.",
+    "rn": "No, I am completely healthy."
   },
   {
     "e": "Gracias por visitarnos, ¡compartan sus fotos con nosotros!",
@@ -11518,8 +11518,8 @@ const db_master = [
     "e": "¿Prefiere un paquete de un día completo o algo más relajado de medio día?",
     "n": "Do you prefer a full-day package or something more relaxed for a half-day?",
     "c": "paquetes",
-    "re": "",
-    "rn": ""
+    "re": "Medio día es mejor para nosotros.",
+    "rn": "A half-day is better for us."
   },
   {
     "e": "La promoción es válida solo si reserva hoy mismo.",
@@ -11567,8 +11567,8 @@ const db_master = [
     "e": "¿Le gustaría agregar el seguro de viaje a su paquete?",
     "n": "Would you like to add travel insurance to your package?",
     "c": "paquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, creo que es una buena idea.",
+    "rn": "Yes, I think it is a good idea."
   },
   {
     "e": "El paquete de aventura es el más popular entre nuestros clientes.",
@@ -11588,8 +11588,8 @@ const db_master = [
     "e": "¿Quiere que le muestre un comparativo de lo que incluye cada paquete?",
     "n": "Would you like me to show you a comparison of what each package includes?",
     "c": "paquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor muéstreme las diferencias.",
+    "rn": "Yes, please show me the differences."
   },
   {
     "e": "El costo del paquete ya incluye los impuestos y propinas.",
@@ -11637,8 +11637,8 @@ const db_master = [
     "e": "¿Desea que le aparte el paquete con un pequeño anticipo?",
     "n": "Would you like me to reserve the package for you with a small deposit?",
     "c": "paquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ¿de cuánto es el depósito?",
+    "rn": "Yes, how much is the deposit?"
   },
   {
     "e": "Nunca bucee si tiene congestión nasal o problemas de oído.",
@@ -11756,8 +11756,8 @@ const db_master = [
     "e": "¿Tiene alguna condición cardíaca o asma que debamos saber?",
     "n": "Do you have any heart condition or asthma we should know about?",
     "c": "buceo",
-    "re": "",
-    "rn": ""
+    "re": "No, no tengo ninguna condición cardíaca.",
+    "rn": "No, I don't have any heart conditions."
   },
   {
     "e": "El traje de neopreno le protegerá del frío y de raspones.",
@@ -12029,8 +12029,8 @@ const db_master = [
     "e": "¿Está listo para dar el primer paso al vacío?",
     "n": "Are you ready to take the first step into the void?",
     "c": "tirolesa",
-    "re": "",
-    "rn": ""
+    "re": "¡Creo que sí, estoy listo!",
+    "rn": "I think so, I'm ready!"
   },
   {
     "e": "No intente sentarse en el aire, deje que el arnés lo sostenga.",
@@ -12344,8 +12344,8 @@ const db_master = [
     "e": "¿Cómo calificaría su experiencia del 1 al 10?",
     "n": "How would you rate your experience from 1 to 10?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Le daría un 10 perfecto.",
+    "rn": "I would give it a perfect 10."
   },
   {
     "e": "Su opinión nos ayuda a mejorar nuestros servicios.",
@@ -12358,15 +12358,15 @@ const db_master = [
     "e": "¿Qué fue lo que más le gustó de su visita?",
     "n": "What did you like most about your visit?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Me encantaron los guías y las hermosas vistas.",
+    "rn": "I loved the guides and the beautiful views."
   },
   {
     "e": "¿Hubo algo que no cumpliera sus expectativas?",
     "n": "Was there anything that didn't meet your expectations?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "No, todo superó mis expectativas.",
+    "rn": "No, everything exceeded my expectations."
   },
   {
     "e": "Nos encantaría que nos deje una reseña en Google Maps.",
@@ -12379,8 +12379,8 @@ const db_master = [
     "e": "¿Recomendaría este tour a sus amigos y familiares?",
     "n": "Would you recommend this tour to your friends and family?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, definitivamente lo recomendaré.",
+    "rn": "Yes, I will definitely recommend it."
   },
   {
     "e": "Lamento mucho que no haya sido perfecto, lo revisaremos.",
@@ -12393,8 +12393,8 @@ const db_master = [
     "e": "¿El guía fue claro y amable durante el recorrido?",
     "n": "Was the guide clear and friendly during the tour?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el guía fue excelente.",
+    "rn": "Yes, the guide was excellent."
   },
   {
     "e": "Valoramos mucho su honestidad para poder mejorar.",
@@ -12407,8 +12407,8 @@ const db_master = [
     "e": "¿La relación calidad-precio le pareció justa?",
     "n": "Did you find the price-quality ratio fair?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, valió la pena cada centavo.",
+    "rn": "Yes, it was worth every penny."
   },
   {
     "e": "Tómese un minuto para llenar esta pequeña encuesta.",
@@ -12428,8 +12428,8 @@ const db_master = [
     "e": "¿Se sintió seguro durante todas las actividades?",
     "n": "Did you feel safe during all the activities?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me sentí muy seguro en todo momento.",
+    "rn": "Yes, I felt very safe at all times."
   },
   {
     "e": "Gracias por su tiempo, su opinión es muy valiosa.",
@@ -12442,29 +12442,29 @@ const db_master = [
     "e": "¿Hubo algún miembro del staff que destacara por su servicio?",
     "n": "Was there any staff member who stood out for their service?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, nuestro guía fue muy atento.",
+    "rn": "Yes, our guide was very attentive."
   },
   {
     "e": "¿El proceso de reserva fue fácil y rápido?",
     "n": "Was the booking process easy and fast?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, fue muy rápido.",
+    "rn": "Yes, it was very quick."
   },
   {
     "e": "¿La comida y las bebidas estuvieron a la altura?",
     "n": "Were the food and drinks up to standard?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la comida estaba deliciosa.",
+    "rn": "Yes, the food was delicious."
   },
   {
     "e": "¿Qué podríamos hacer para ganar sus 5 estrellas la próxima vez?",
     "n": "What could we do to earn your 5 stars next time?",
     "c": "calificacion",
-    "re": "",
-    "rn": ""
+    "re": "Solo sigan haciendo un gran trabajo.",
+    "rn": "Just keep up the great work."
   },
   {
     "e": "Su satisfacción es nuestra prioridad número uno.",
@@ -12533,8 +12533,8 @@ const db_master = [
     "e": "¿Alguien tiene alguna pregunta antes de comenzar?",
     "n": "Does anyone have any questions before we start?",
     "c": "presentacion",
-    "re": "",
-    "rn": ""
+    "re": "No, estamos listos para empezar.",
+    "rn": "No, we are ready to go."
   },
   {
     "e": "Si necesitan algo, no duden en llamarme.",
@@ -12694,8 +12694,8 @@ const db_master = [
     "e": "¿Le parece justo el precio por la experiencia que incluye?",
     "n": "Do you think the price is fair for the experience included?",
     "c": "precio",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es un precio justo.",
+    "rn": "Yes, it is a fair price."
   },
   {
     "e": "El depósito de garantía es de 50 dólares, se regresa al final.",
@@ -12974,8 +12974,8 @@ const db_master = [
     "e": "Comprendo su punto, ¿qué tal si le hago un pequeño descuento?",
     "n": "I understand your point, how about I give you a small discount?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Eso ayudaría, gracias.",
+    "rn": "That would help, thank you."
   },
   {
     "e": "No se arrepentirá, tenemos las mejores reseñas de la zona.",
@@ -13051,8 +13051,8 @@ const db_master = [
     "e": "¿Qué tal si se lleva el paquete básico y luego lo mejora?",
     "n": "How about you take the basic package and upgrade later?",
     "c": "objeciones",
-    "re": "",
-    "rn": ""
+    "re": "Suena como un buen plan.",
+    "rn": "That sounds like a good plan."
   },
   {
     "e": "El transporte desde su hotel ya está incluido, eso le ahorra dinero.",
@@ -13121,8 +13121,8 @@ const db_master = [
     "e": "¿Prefiere pagar en efectivo o con tarjeta?",
     "n": "Do you prefer to pay in cash or by card?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Pagaré con tarjeta, por favor.",
+    "rn": "I will pay by card, please."
   },
   {
     "e": "Perfecto, déjeme generar su recibo de reserva.",
@@ -13135,8 +13135,8 @@ const db_master = [
     "e": "¿Me permite su identificación para registrar la reserva?",
     "n": "May I have your ID to register the booking?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi identificación.",
+    "rn": "Yes, here is my ID."
   },
   {
     "e": "Puede pasar a la caja a realizar el pago, por favor.",
@@ -13156,8 +13156,8 @@ const db_master = [
     "e": "¿Firmaría aquí para confirmar la compra?",
     "n": "Would you sign here to confirm the purchase?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estoy firmando ahora.",
+    "rn": "Yes, I am signing now."
   },
   {
     "e": "Todo listo, el guía los espera en la entrada.",
@@ -13177,8 +13177,8 @@ const db_master = [
     "e": "¿Desea agregar el paquete de fotos antes de cerrar?",
     "n": "Would you like to add the photo package before closing?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, agregue el paquete de fotos.",
+    "rn": "Yes, add the photo package."
   },
   {
     "e": "Con esto queda confirmado, no hay nada más que pagar.",
@@ -13191,15 +13191,15 @@ const db_master = [
     "e": "Le envío el comprobante por correo o WhatsApp, ¿cuál prefiere?",
     "n": "I'll send you the voucher by email or WhatsApp, which do you prefer?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "WhatsApp es mejor para mí.",
+    "rn": "WhatsApp is better for me."
   },
   {
     "e": "¿Es un pago grupal o individual?",
     "n": "Is this a group or individual payment?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Es un pago individual.",
+    "rn": "It is an individual payment."
   },
   {
     "e": "Pase por la tienda a recoger su equipo antes de subir.",
@@ -13261,8 +13261,8 @@ const db_master = [
     "e": "¿Desea dejar una propina para el guía?",
     "n": "Would you like to leave a tip for the guide?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, se lo merecen.",
+    "rn": "Yes, they deserve it."
   },
   {
     "e": "Cualquier duda con el cobro, aquí estoy para ayudarlo.",
@@ -13324,8 +13324,8 @@ const db_master = [
     "e": "¿Quiere que le guarde el lugar mientras busca su tarjeta?",
     "n": "Would you like me to save your spot while you get your card?",
     "c": "cierre",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor guarde mi lugar.",
+    "rn": "Yes, please hold my spot."
   },
   {
     "e": "Todo está pagado. Prepárese para la aventura.",
@@ -13338,8 +13338,8 @@ const db_master = [
     "e": "¿Qué tal le pareció el tour de ayer?",
     "n": "How did you like yesterday's tour?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Fue increíble, nos encantó.",
+    "rn": "It was amazing, we loved it."
   },
   {
     "e": "Espero que haya disfrutado mucho su experiencia.",
@@ -13359,8 +13359,8 @@ const db_master = [
     "e": "¿Olvidó algún objeto en el vehículo?",
     "n": "Did you forget any object in the vehicle?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "No, tengo todas mis cosas.",
+    "rn": "No, I have all my things."
   },
   {
     "e": "Las fotos de su recorrido ya están listas para descargar.",
@@ -13429,8 +13429,8 @@ const db_master = [
     "e": "¿Hubo algo en el servicio que podamos mejorar?",
     "n": "Was there anything in the service we can improve?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "No, todo estuvo perfecto.",
+    "rn": "No, everything was perfect."
   },
   {
     "e": "Su opinión nos ayuda a crecer, gracias por escribirnos.",
@@ -13478,8 +13478,8 @@ const db_master = [
     "e": "¿Recibió el certificado digital de su tour?",
     "n": "Did you receive the digital certificate of your tour?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, lo recibí en mi correo.",
+    "rn": "Yes, I received it in my email."
   },
   {
     "e": "El video del tour se lo envío en un momento.",
@@ -13492,8 +13492,8 @@ const db_master = [
     "e": "¿Pudo compartir las fotos con su familia?",
     "n": "Were you able to share the photos with your family?",
     "c": "postventa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, les encantaron las fotos.",
+    "rn": "Yes, they loved the photos."
   },
   {
     "e": "Cualquier cosa que necesite, aquí tiene mi WhatsApp directo.",
@@ -13569,8 +13569,8 @@ const db_master = [
     "e": "¡Bienvenidos a nuestro paraíso! ¿De dónde nos visitan?",
     "n": "Welcome to our paradise! Where are you visiting from?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Venimos de Canadá.",
+    "rn": "We are visiting from Canada."
   },
   {
     "e": "Espero que hayan tenido un excelente vuelo.",
@@ -13583,8 +13583,8 @@ const db_master = [
     "e": "¿Es su primera vez en la Riviera Maya?",
     "n": "Is this your first time in the Riviera Maya?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es nuestra primera vez aquí.",
+    "rn": "Yes, it is our first time here."
   },
   {
     "e": "Bienvenidos al hotel, estamos para servirles.",
@@ -13597,8 +13597,8 @@ const db_master = [
     "e": "¿Cómo se encuentran hoy? ¿Listos para la aventura?",
     "n": "How are you today? Ready for the adventure?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "¡Estamos muy bien y muy listos!",
+    "rn": "We are great and very ready!"
   },
   {
     "e": "Qué gusto recibirlos, pasen por favor.",
@@ -13639,15 +13639,15 @@ const db_master = [
     "e": "¿Tienen alguna preferencia en particular para su viaje?",
     "n": "Do you have any particular preference for your trip?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Solo queremos relajarnos y disfrutar de la playa.",
+    "rn": "We just want to relax and enjoy the beach."
   },
   {
     "e": "Bienvenidos a nuestra tienda, ¿buscaban algo en especial?",
     "n": "Welcome to our store, were you looking for something special?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estoy buscando un recuerdo.",
+    "rn": "Yes, I am looking for a souvenir."
   },
   {
     "e": "Es un placer tenerlos con nosotros este día.",
@@ -13660,8 +13660,8 @@ const db_master = [
     "e": "¿Vienen solos o con la familia?",
     "n": "Are you coming alone or with family?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Estoy aquí con mi familia.",
+    "rn": "I am here with my family."
   },
   {
     "e": "Pasen, pasen, aquí encontrarán las mejores ofertas.",
@@ -13716,8 +13716,8 @@ const db_master = [
     "e": "¿Necesitan algo para refrescarse antes de comenzar?",
     "n": "Do you need anything to refresh before starting?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Un poco de agua sería genial.",
+    "rn": "Some water would be great."
   },
   {
     "e": "Hola, buenas tardes, bienvenidos a la actividad.",
@@ -13737,8 +13737,8 @@ const db_master = [
     "e": "¿Les puedo ofrecer un mapa de la zona?",
     "n": "Can I offer you a map of the area?",
     "c": "bienvenida",
-    "re": "",
-    "rn": ""
+    "re": "Sí, un mapa sería útil.",
+    "rn": "Yes, a map would be helpful."
   },
   {
     "e": "Bienvenidos a bordo, relájense y disfruten.",
@@ -13849,8 +13849,8 @@ const db_master = [
     "e": "¿Su tarjeta de crédito cubre el seguro de renta?",
     "n": "Does your credit card cover rental insurance?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, mi tarjeta lo cubre, aquí está la carta.",
+    "rn": "Yes, my card covers it, here is the letter."
   },
   {
     "e": "Debe presentar una carta de cobertura de su banco.",
@@ -13919,8 +13919,8 @@ const db_master = [
     "e": "¿Desea agregar el seguro de pérdida de llaves?",
     "n": "Would you like to add key loss insurance?",
     "c": "renta_seguros",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor agregue el seguro de pérdida de llaves.",
+    "rn": "Yes, please add the key loss insurance."
   },
   {
     "e": "El seguro no cubre daños causados por manejar fuera de carretera.",
@@ -14507,8 +14507,8 @@ const db_master = [
     "e": "¿Qué podemos hacer para compensarlo por la molestia?",
     "n": "What can we do to compensate you for the trouble?",
     "c": "renta_quejas",
-    "re": "",
-    "rn": ""
+    "re": "Un descuento en mi próxima renta sería bueno.",
+    "rn": "A discount on my next rental would be nice."
   },
   {
     "e": "Le devolveremos el dinero correspondiente a la falla.",
@@ -14675,8 +14675,8 @@ const db_master = [
     "e": "¿Prefiere un tequila 100% de agave o uno mixto?",
     "n": "Do you prefer a 100% agave tequila or a mixed one?",
     "c": "tequila",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero 100% agave, es mucho mejor.",
+    "rn": "I prefer 100% agave, it is much better."
   },
   {
     "e": "Este tequila tiene notas de vainilla y madera.",
@@ -14731,8 +14731,8 @@ const db_master = [
     "e": "¿Quiere probar el tequila de la casa antes de comprarlo?",
     "n": "Would you like to try the house tequila before buying it?",
     "c": "tequila",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría una muestra.",
+    "rn": "Yes, I would love a sample."
   },
   {
     "e": "La marca es famosa por usar agave de los Altos de Jalisco.",
@@ -14773,8 +14773,8 @@ const db_master = [
     "e": "¿Sabía que el tequila solo se puede producir en ciertas regiones?",
     "n": "Did you know that tequila can only be produced in certain regions?",
     "c": "tequila",
-    "re": "",
-    "rn": ""
+    "re": "No, no lo sabía, es muy interesante.",
+    "rn": "No, I didn't know that, that's very interesting."
   },
   {
     "e": "Pruebe este bañado en chocolate, es una delicia.",
@@ -14815,8 +14815,8 @@ const db_master = [
     "e": "¿Qué tipo de regalo está buscando para esa persona especial?",
     "n": "What kind of gift are you looking for for that special person?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Algo romántico para mi esposa.",
+    "rn": "Something romantic for my wife."
   },
   {
     "e": "Esta artesanía es hecha a mano por locales de la comunidad.",
@@ -14850,8 +14850,8 @@ const db_master = [
     "e": "¿Quiere que le incluyamos una tarjeta con dedicatoria?",
     "n": "Would you like us to include a card with a dedication?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor incluyan una tarjeta.",
+    "rn": "Yes, please include a card."
   },
   {
     "e": "El chocolate local es un excelente regalo comestible.",
@@ -14878,8 +14878,8 @@ const db_master = [
     "e": "¿Busca algo tradicional o algo más moderno?",
     "n": "Are you looking for something traditional or something more modern?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Algo tradicional sería perfecto.",
+    "rn": "Something traditional would be perfect."
   },
   {
     "e": "Los textiles son muy populares entre los turistas.",
@@ -14969,8 +14969,8 @@ const db_master = [
     "e": "¿Le gustaría llevarse un recuerdo de nuestra tierra?",
     "n": "Would you like to take a memory of our land with you?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, absolutamente, me encantan las artesanías locales.",
+    "rn": "Yes, absolutely, I love local crafts."
   },
   {
     "e": "Este plato decorativo puede ir en el equipaje de mano.",
@@ -15004,8 +15004,8 @@ const db_master = [
     "e": "¿Le gustaría que le pusiéramos sus iniciales grabadas?",
     "n": "Would you like us to engrave their initials on it?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, eso sería perfecto.",
+    "rn": "Yes, that would be perfect."
   },
   {
     "e": "El sombrero es un clásico, útil para el sol y como recuerdo.",
@@ -15053,8 +15053,8 @@ const db_master = [
     "e": "La talla de esta playera es estándar, ¿qué talla usa?",
     "n": "The size of this t-shirt is standard, what size do you wear?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Uso talla mediana, por favor.",
+    "rn": "I wear a size medium, please."
   },
   {
     "e": "Este es un recuerdo auténtico, no hecho en China.",
@@ -15088,8 +15088,8 @@ const db_master = [
     "e": "¿Quiere que le separe algo para más tarde?",
     "n": "Would you like me to set something aside for you for later?",
     "c": "regalos",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor apártelo para mí.",
+    "rn": "Yes, please hold it for me."
   },
   {
     "e": "Tenemos llaveros, imanes y playeras de recuerdo.",
@@ -15137,8 +15137,8 @@ const db_master = [
     "e": "¿Le gustaría llevar un recuerdo de nuestro destino?",
     "n": "Would you like to take a souvenir of our destination?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría un souvenir.",
+    "rn": "Yes, I'd love a souvenir."
   },
   {
     "e": "Los souvenirs pequeños caben fácil en la maleta.",
@@ -15179,8 +15179,8 @@ const db_master = [
     "e": "¿Quiere que se lo empachemos para que no se rompa?",
     "n": "Would you like us to pack it so it doesn't break?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor empáquelo con cuidado.",
+    "rn": "Yes, please pack it carefully."
   },
   {
     "e": "El estampado del mapa lo hace ideal para decorar.",
@@ -15214,8 +15214,8 @@ const db_master = [
     "e": "¿Busca algo para regalar a un compañero de trabajo?",
     "n": "Are you looking for something to give to a coworker?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, algo pequeño y bonito.",
+    "rn": "Yes, something small and nice."
   },
   {
     "e": "Tenemos una bolsa para souvenirs de diferentes tamaños.",
@@ -15256,8 +15256,8 @@ const db_master = [
     "e": "¿Desea probarse la gorra de recuerdo?",
     "n": "Would you like to try on the souvenir cap?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Claro, me lo probaré.",
+    "rn": "Sure, I will try it on."
   },
   {
     "e": "Todos nuestros productos son de comercio justo.",
@@ -15277,8 +15277,8 @@ const db_master = [
     "e": "¿Necesita más bolsas para sus compras?",
     "n": "Do you need more bags for your purchases?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "No, una bolsa es suficiente, gracias.",
+    "rn": "No, one bag is enough, thank you."
   },
   {
     "e": "Este juego de posavasos está hecho de madera de la región.",
@@ -15298,8 +15298,8 @@ const db_master = [
     "e": "¿Le gustaría una muestra de nuestro café local?",
     "n": "Would you like a sample of our local coffee?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me encantaría probarlo.",
+    "rn": "Yes, I would love to try it."
   },
   {
     "e": "Los juguetes tradicionales son muy apreciados.",
@@ -15340,8 +15340,8 @@ const db_master = [
     "e": "¿Le envuelvo los souvenirs por separado?",
     "n": "Shall I wrap the souvenirs separately?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por separado por favor.",
+    "rn": "Yes, separately please."
   },
   {
     "e": "Los recuerdos son la mejor forma de revivir el viaje.",
@@ -15361,8 +15361,8 @@ const db_master = [
     "e": "¿Prefiere colores vivos o tonos más neutros?",
     "n": "Do you prefer bright colors or more neutral tones?",
     "c": "souvenirs",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero tonos más neutros.",
+    "rn": "I prefer neutral tones."
   },
   {
     "e": "Le sugiero este imán porque es el más resistente.",
@@ -15508,8 +15508,8 @@ const db_master = [
     "e": "¿Requiere ayuda para llenar el formato de tax free?",
     "n": "Do you need help filling out the tax-free form?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor ayúdeme a llenarlo.",
+    "rn": "Yes, please help me fill it out."
   },
   {
     "e": "Si no sella el papel, no podrá recuperar sus impuestos.",
@@ -15536,8 +15536,8 @@ const db_master = [
     "e": "¿Ya tiene su factura con su RFC o pasaporte?",
     "n": "Do you already have your invoice with your ID or passport?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi pasaporte y factura.",
+    "rn": "Yes, here is my passport and invoice."
   },
   {
     "e": "Puede recibir su reembolso vía transferencia bancaria.",
@@ -15606,8 +15606,8 @@ const db_master = [
     "e": "¿Quiere que le ayude a calcular su devolución?",
     "n": "Would you like me to help you calculate your refund?",
     "c": "taxfree",
-    "re": "",
-    "rn": ""
+    "re": "Sí, eso sería muy útil.",
+    "rn": "Yes, that would be very helpful."
   },
   {
     "e": "Las compras de alimentos no aplican para tax free.",
@@ -15655,8 +15655,8 @@ const db_master = [
     "e": "¿Le parece un precio justo por la calidad que recibe?",
     "n": "Does this seem like a fair price for the quality you receive?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es muy justo.",
+    "rn": "Yes, it is very fair."
   },
   {
     "e": "Tenemos opciones desde los 20 hasta los 100 dólares.",
@@ -15753,8 +15753,8 @@ const db_master = [
     "e": "¿Le gustaría conocer nuestras opciones de financiamiento?",
     "n": "Would you like to know our financing options?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor cuénteme sobre ellas.",
+    "rn": "Yes, please tell me about them."
   },
   {
     "e": "La tarifa de fin de semana es un poco más alta.",
@@ -15816,8 +15816,8 @@ const db_master = [
     "e": "¿Tiene algún cupón de descuento que quiera usar?",
     "n": "Do you have a discount coupon you want to use?",
     "c": "precios",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi cupón.",
+    "rn": "Yes, here is my coupon."
   },
   {
     "e": "El precio varía según el tipo de cambio del día.",
@@ -16145,22 +16145,22 @@ const db_master = [
     "e": "Buenos días, soy del departamento de ama de llaves. ¿Puedo pasar a limpiar?",
     "n": "Good morning, I'm from housekeeping. May I come in to clean?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor pase.",
+    "rn": "Yes, please come in."
   },
   {
     "e": "¿Desea que regrese más tarde para hacer la habitación?",
     "n": "Would you like me to come back later to make up the room?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor regrese en una hora.",
+    "rn": "Yes, please come back in an hour."
   },
   {
     "e": "¿Necesita más toallas o amenidades para el baño?",
     "n": "Do you need more towels or bathroom amenities?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "Sí, más toallas por favor.",
+    "rn": "Yes, more towels please."
   },
   {
     "e": "Dejé su habitación limpia y con toallas frescas.",
@@ -16194,8 +16194,8 @@ const db_master = [
     "e": "¿Desea cambiar las sábanas hoy o mañana?",
     "n": "Would you like the sheets changed today or tomorrow?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "Hoy, por favor.",
+    "rn": "Today, please."
   },
   {
     "e": "Las toallas de playa se piden en el área de la piscina.",
@@ -16215,8 +16215,8 @@ const db_master = [
     "e": "¿Requiere algún artículo de higiene personal adicional?",
     "n": "Do you require any additional personal hygiene items?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "No, estamos bien, gracias.",
+    "rn": "No, we are fine, thank you."
   },
   {
     "e": "La minibar se rellena todos los días a las 2 de la tarde.",
@@ -16243,8 +16243,8 @@ const db_master = [
     "e": "¿Le gustaría que le dejáramos hielo en la habitación?",
     "n": "Would you like us to leave ice in your room?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor dejen hielo.",
+    "rn": "Yes, please leave some ice."
   },
   {
     "e": "El servicio nocturno (turndown) empieza a las 7 PM.",
@@ -16264,8 +16264,8 @@ const db_master = [
     "e": "¿Necesita una cuna o cama extra para niño?",
     "n": "Do you need a crib or extra bed for a child?",
     "c": "housekeeping",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesitamos una cuna, por favor.",
+    "rn": "Yes, we need a crib, please."
   },
   {
     "e": "El área de la piscina cierra a las 10 de la noche.",
@@ -16278,8 +16278,8 @@ const db_master = [
     "e": "¿Dónde puedo conseguir toallas para la alberca?",
     "n": "Where can I get towels for the pool?",
     "c": "areas_publicas",
-    "re": "",
-    "rn": ""
+    "re": "En el escritorio del encargado de la piscina, ellos le darán una.",
+    "rn": "At the pool attendant desk, they will give you one."
   },
   {
     "e": "Los baños públicos están junto al lobby principal.",
@@ -16397,8 +16397,8 @@ const db_master = [
     "e": "Bienvenidos a su evento, ¿tienen una mesa asignada?",
     "n": "Welcome to your event, do you have an assigned table?",
     "c": "banquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estamos en la mesa 5.",
+    "rn": "Yes, we are at table 5."
   },
   {
     "e": "El menú de banquete tiene opción vegetariana.",
@@ -16411,8 +16411,8 @@ const db_master = [
     "e": "¿Alguien de su grupo tiene alergias alimentarias?",
     "n": "Does anyone in your group have food allergies?",
     "c": "banquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una persona es alérgica a los mariscos.",
+    "rn": "Yes, one person is allergic to shellfish."
   },
   {
     "e": "El brindis se servirá en 15 minutos.",
@@ -16446,8 +16446,8 @@ const db_master = [
     "e": "¿Necesitan proyectar algo en la pantalla?",
     "n": "Do you need to project something on the screen?",
     "c": "banquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesitamos mostrar una presentación.",
+    "rn": "Yes, we need to show a presentation."
   },
   {
     "e": "El servicio de meseros será cada 10 minutos.",
@@ -16481,8 +16481,8 @@ const db_master = [
     "e": "¿Desean que les guardemos el pastel para después?",
     "n": "Would you like us to save the cake for later?",
     "c": "banquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor guárdenlo.",
+    "rn": "Yes, please save it."
   },
   {
     "e": "El aire acondicionado está a una temperatura cómoda.",
@@ -16516,15 +16516,15 @@ const db_master = [
     "e": "¿El pastel se corta y se reparte todo a la vez?",
     "n": "Should the cake be cut and served all at once?",
     "c": "banquetes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, todo a la vez por favor.",
+    "rn": "Yes, all at once please."
   },
   {
     "e": "Buenas noches, room service, ¿en qué puedo servirle?",
     "n": "Good evening, room service, how can I help you?",
     "c": "room_service",
-    "re": "",
-    "rn": ""
+    "re": "Buenas noches, me gustaría ordenar la cena.",
+    "rn": "Good evening, I would like to order dinner."
   },
   {
     "e": "Su pedido llegará a la habitación en 30 minutos.",
@@ -16537,8 +16537,8 @@ const db_master = [
     "e": "¿Desea que le llevemos el cargo a la cuenta de la habitación?",
     "n": "Would you like us to charge it to the room account?",
     "c": "room_service",
-    "re": "",
-    "rn": ""
+    "re": "Sí, cárguenlo a la habitación, por favor.",
+    "rn": "Yes, charge it to the room, please."
   },
   {
     "e": "El cargo por servicio de habitación es del 10%.",
@@ -16558,8 +16558,8 @@ const db_master = [
     "e": "¿Cómo desea su carne, término medio o tres cuartos?",
     "n": "How would you like your meat, medium or medium well?",
     "c": "room_service",
-    "re": "",
-    "rn": ""
+    "re": "Tres cuartos, por favor.",
+    "rn": "Medium well, please."
   },
   {
     "e": "Puede dejar la charola afuera de la puerta y la recogemos.",
@@ -16593,8 +16593,8 @@ const db_master = [
     "e": "¿Desea alguna bebida fría con su comida?",
     "n": "Would you like a cold drink with your meal?",
     "c": "room_service",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una cerveza por favor.",
+    "rn": "Yes, a beer please."
   },
   {
     "e": "El desayuno continental incluye jugo y café.",
@@ -16607,8 +16607,8 @@ const db_master = [
     "e": "¿Quiere que le lleve cubiertos para dos personas?",
     "n": "Would you like me to bring cutlery for two people?",
     "c": "room_service",
-    "re": "",
-    "rn": ""
+    "re": "Sí, para dos personas, por favor.",
+    "rn": "Yes, for two people, please."
   },
   {
     "e": "El menú infantil está disponible en room service.",
@@ -16642,15 +16642,15 @@ const db_master = [
     "e": "¿Los huevos los prefiere revueltos, estrellados o tibios?",
     "n": "Do you prefer your eggs scrambled, fried, or soft-boiled?",
     "c": "room_service",
-    "re": "",
-    "rn": ""
+    "re": "Revueltos, por favor.",
+    "rn": "Scrambled, please."
   },
   {
     "e": "Bienvenido al hotel, ¿me permite su equipaje?",
     "n": "Welcome to the hotel, may I take your luggage?",
     "c": "botones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, muchas gracias.",
+    "rn": "Yes, thank you very much."
   },
   {
     "e": "Su habitación es en el edificio B, los acompaño.",
@@ -16677,8 +16677,8 @@ const db_master = [
     "e": "¿Puedo llamarle un taxi o un transporte privado?",
     "n": "Can I call you a taxi or a private transport?",
     "c": "botones",
-    "re": "",
-    "rn": ""
+    "re": "Un taxi, por favor.",
+    "rn": "A taxi, please."
   },
   {
     "e": "El desayuno se sirve en el restaurante de la planta baja.",
@@ -16698,8 +16698,8 @@ const db_master = [
     "e": "¿Necesita ayuda con sus maletas para salir?",
     "n": "Do you need help with your luggage on the way out?",
     "c": "botones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor ayúdeme con mis maletas.",
+    "rn": "Yes, please help me with my bags."
   },
   {
     "e": "Puede dejar el equipaje en custodia si su vuelo es tarde.",
@@ -16726,8 +16726,8 @@ const db_master = [
     "e": "¿Tienen algunas recomendaciones para cenar fuera del hotel?",
     "n": "Do you have any recommendations for dinner outside the hotel?",
     "c": "botones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el lugar de mariscos en el centro es excelente.",
+    "rn": "Yes, the seafood place downtown is great."
   },
   {
     "e": "Los viernes hay una fiesta mexicana en la terraza, no se la pierdan.",
@@ -16747,8 +16747,8 @@ const db_master = [
     "e": "¿Desea que activemos el servicio de despertador?",
     "n": "Would you like us to activate the wake-up call service?",
     "c": "botones",
-    "re": "",
-    "rn": ""
+    "re": "Sí, a las 7 AM, por favor.",
+    "rn": "Yes, at 7 AM, please."
   },
   {
     "e": "Puede rentar un auto con nuestro socio comercial en el lobby.",
@@ -16789,22 +16789,22 @@ const db_master = [
     "e": "Bienvenido, ¿a nombre de quién es la reservación?",
     "n": "Welcome, under what name is the reservation?",
     "c": "recepcion",
-    "re": "",
-    "rn": ""
+    "re": "La reservación está a nombre de Johnson.",
+    "rn": "The reservation is under the name Johnson."
   },
   {
     "e": "¿Podría darme su pasaporte o identificación para el check-in?",
     "n": "Could you give me your passport or ID for check-in?",
     "c": "recepcion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi pasaporte.",
+    "rn": "Yes, here is my passport."
   },
   {
     "e": "El check-in es a las 3 PM, ¿gusta esperar en el lobby bar?",
     "n": "Check-in is at 3 PM, would you like to wait at the lobby bar?",
     "c": "recepcion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, esperaremos en el lobby bar.",
+    "rn": "Yes, we will wait at the lobby bar."
   },
   {
     "e": "La tarjeta se le devuelve al hacer el check-out.",
@@ -16824,8 +16824,8 @@ const db_master = [
     "e": "¿Desea una habitación con vista al mar o a la piscina?",
     "n": "Would you like a room with an ocean or pool view?",
     "c": "recepcion",
-    "re": "",
-    "rn": ""
+    "re": "Una habitación con vista al mar sería increíble.",
+    "rn": "An ocean view room would be amazing."
   },
   {
     "e": "Lamentablemente no tenemos habitaciones disponibles en este momento.",
@@ -16845,8 +16845,8 @@ const db_master = [
     "e": "¿Prefiere el paquete con desayuno incluido o solo la habitación?",
     "n": "Do you prefer the package with breakfast included or just the room?",
     "c": "recepcion",
-    "re": "",
-    "rn": ""
+    "re": "El paquete con desayuno incluido, por favor.",
+    "rn": "The package with breakfast included, please."
   },
   {
     "e": "Su reservación está confirmada para 3 noches, todo listo.",
@@ -16887,8 +16887,8 @@ const db_master = [
     "e": "Su tarjeta no pasó, ¿tiene otra forma de pago?",
     "n": "Your card didn't go through, do you have another payment method?",
     "c": "recepcion",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tengo otra tarjeta de crédito.",
+    "rn": "Yes, I have another credit card."
   },
   {
     "e": "Puede enviar sus maletas y le avisamos cuando esté lista.",
@@ -16901,8 +16901,8 @@ const db_master = [
     "e": "¡Buenos días! ¿Listos para el torneo de voleibol playa?",
     "n": "Good morning! Ready for the beach volleyball tournament?",
     "c": "animacion",
-    "re": "",
-    "rn": ""
+    "re": "¡Sí, estamos listos para jugar!",
+    "rn": "Yes, we are ready to play!"
   },
   {
     "e": "La clase de zumba comienza en 10 minutos en la alberca.",
@@ -16922,8 +16922,8 @@ const db_master = [
     "e": "¿Quiere participar en el concurso de karaoke?",
     "n": "Would you like to participate in the karaoke contest?",
     "c": "animacion",
-    "re": "",
-    "rn": ""
+    "re": "¡Sí, me encanta el karaoke!",
+    "rn": "Yes, I love karaoke!"
   },
   {
     "e": "El mini-club para niños abre a las 9 AM.",
@@ -17006,15 +17006,15 @@ const db_master = [
     "e": "Bienvenido al spa, ¿tiene alguna cita reservada?",
     "n": "Welcome to the spa, do you have an appointment booked?",
     "c": "spa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tengo una cita a las 2 PM.",
+    "rn": "Yes, I have a 2 PM appointment."
   },
   {
     "e": "¿Qué tipo de masaje prefiere, relajante o descontracturante?",
     "n": "What type of massage do you prefer, relaxing or deep tissue?",
     "c": "spa",
-    "re": "",
-    "rn": ""
+    "re": "Un masaje relajante, por favor.",
+    "rn": "A relaxing massage, please."
   },
   {
     "e": "El masaje incluye acceso al jacuzzi y sauna.",
@@ -17055,8 +17055,8 @@ const db_master = [
     "e": "La presión del masaje es la adecuada, ¿sí?",
     "n": "The massage pressure is adequate, right?",
     "c": "spa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es perfecto, gracias.",
+    "rn": "Yes, it is perfect, thank you."
   },
   {
     "e": "Le ofrecemos agua de jamaica o té de manzanilla.",
@@ -17083,8 +17083,8 @@ const db_master = [
     "e": "¿Desea agendar su próximo masaje para mañana?",
     "n": "Would you like to schedule your next massage for tomorrow?",
     "c": "spa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, a la misma hora mañana, por favor.",
+    "rn": "Yes, same time tomorrow please."
   },
   {
     "e": "Por favor, apague su celular para una experiencia más relajante.",
@@ -17118,8 +17118,8 @@ const db_master = [
     "e": "¿Necesita que le quitemos el esmalte de uñas antes de la pedicura?",
     "n": "Do you need us to remove your nail polish before the pedicure?",
     "c": "spa",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor quítelo.",
+    "rn": "Yes, please remove it."
   },
   {
     "e": "Los vestidores están a la derecha, aquí le dejo su llave.",
@@ -17146,267 +17146,267 @@ const db_master = [
     "e": "Disculpe, ¿dónde está el baño?",
     "n": "Excuse me, where is the bathroom?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Está al final del pasillo a su derecha.",
+    "rn": "It is down the hall and to your right."
   },
   {
     "e": "¿Puedo pagar con dólares?",
     "n": "Can I pay with dollars?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aceptamos dólares estadounidenses.",
+    "rn": "Yes, we accept US dollars."
   },
   {
     "e": "¿Tienen cambio para cien dólares?",
     "n": "Do you have change for a hundred dollars?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Déjeme revisar, creo que sí.",
+    "rn": "Let me check, I think we do."
   },
   {
     "e": "¿Hay algún descuento disponible?",
     "n": "Is there any discount available?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos un 10% de descuento hoy.",
+    "rn": "Yes, we have a 10% discount today."
   },
   {
     "e": "¿Cuánto tiempo dura el recorrido?",
     "n": "How long does the tour last?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "El tour dura unas cuatro horas.",
+    "rn": "The tour lasts about four hours."
   },
   {
     "e": "¿A qué hora es la salida?",
     "n": "What time is the departure?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "La salida es a las 9 AM.",
+    "rn": "The departure is at 9 AM."
   },
   {
     "e": "¿Dónde nos recogen?",
     "n": "Where do you pick us up?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Los recogemos en el lobby del hotel.",
+    "rn": "We pick you up at the hotel lobby."
   },
   {
     "e": "¿El transporte está incluido?",
     "n": "Is transportation included?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el transporte está incluido.",
+    "rn": "Yes, transportation is included."
   },
   {
     "e": "¿El agua de la llave es potable?",
     "n": "Is the tap water safe to drink?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Recomendamos beber agua embotellada.",
+    "rn": "We recommend drinking bottled water."
   },
   {
     "e": "¿Es seguro caminar por aquí de noche?",
     "n": "Is it safe to walk around here at night?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, la zona turística es muy segura.",
+    "rn": "Yes, the tourist area is very safe."
   },
   {
     "e": "¿Qué pasa si llueve o hay mal tiempo?",
     "n": "What happens if it rains or the weather is bad?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "El tour se reprograma o se reembolsa.",
+    "rn": "The tour is rescheduled or refunded."
   },
   {
     "e": "¿Necesito saber nadar para hacer esto?",
     "n": "Do I need to know how to swim to do this?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "No, proporcionamos chalecos salvavidas.",
+    "rn": "No, we provide life jackets."
   },
   {
     "e": "¿Dónde puedo comprar protector solar?",
     "n": "Where can I buy sunscreen?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Puede comprarlo en la tienda del hotel.",
+    "rn": "You can buy it at the hotel shop."
   },
   {
     "e": "¿Tienen un botiquín de primeros auxilios?",
     "n": "Do you have a first-aid kit?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos un botiquín de primeros auxilios disponible.",
+    "rn": "Yes, we have a first-aid kit available."
   },
   {
     "e": "¿Hay un hospital o doctor cerca?",
     "n": "Is there a hospital or doctor nearby?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, hay un hospital a 10 minutos.",
+    "rn": "Yes, there is a hospital 10 minutes away."
   },
   {
     "e": "¿Es peligroso nadar en esta playa?",
     "n": "Is it dangerous to swim at this beach?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "No, pero por favor respete las banderas.",
+    "rn": "No, but please respect the flags."
   },
   {
     "e": "¿Cuál es la contraseña del Wi-Fi?",
     "n": "What is the Wi-Fi password?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "La contraseña es 'Resort2024'.",
+    "rn": "The password is 'Resort2024'."
   },
   {
     "e": "¿A qué hora es el desayuno?",
     "n": "What time is breakfast?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "El desayuno es de 7 a 11 AM.",
+    "rn": "Breakfast is from 7 to 11 AM."
   },
   {
     "e": "¿Hasta qué hora está abierta la piscina?",
     "n": "Until what time is the pool open?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "La piscina está abierta hasta las 10 PM.",
+    "rn": "The pool is open until 10 PM."
   },
   {
     "e": "¿Puedo pedir servicio a la habitación?",
     "n": "Can I order room service?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el servicio a la habitación está disponible 24 horas.",
+    "rn": "Yes, room service is available 24 hours."
   },
   {
     "e": "¿A qué hora es el check-out?",
     "n": "What time is check-out?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "El check-out es a las 12 del mediodía.",
+    "rn": "Check-out is at 12 noon."
   },
   {
     "e": "¿Puedo dejar mi equipaje después del check-out?",
     "n": "Can I leave my luggage after check-out?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos guardarlo para usted.",
+    "rn": "Yes, we can store it for you."
   },
   {
     "e": "¿El hotel tiene transporte al aeropuerto?",
     "n": "Does the hotel have airport transportation?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, podemos organizar un transporte para usted.",
+    "rn": "Yes, we can arrange a shuttle for you."
   },
   {
     "e": "¿Cómo puedo llamar a un taxi?",
     "n": "How can I call a taxi?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Puedo llamar uno por usted ahora mismo.",
+    "rn": "I can call one for you right now."
   },
   {
     "e": "¿Es 100% agave este tequila?",
     "n": "Is this tequila 100% agave?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, es 100% agave azul.",
+    "rn": "Yes, it is 100% blue agave."
   },
   {
     "e": "¿Puedo probar antes de comprar?",
     "n": "Can I try it before buying?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tenemos una degustación gratis.",
+    "rn": "Yes, we have a free tasting."
   },
   {
     "e": "¿Tienen este producto en otra talla o color?",
     "n": "Do you have this product in another size or color?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Déjeme revisar el almacén para usted.",
+    "rn": "Let me check the stockroom for you."
   },
   {
     "e": "¿La artesanía es hecha a mano?",
     "n": "Is the handicraft handmade?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, está hecho a mano por artesanos locales.",
+    "rn": "Yes, it is handmade by local artisans."
   },
   {
     "e": "¿Puedo llevar esto en mi equipaje de mano?",
     "n": "Can I take this in my carry-on luggage?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, siempre que no sea líquido.",
+    "rn": "Yes, as long as it's not liquid."
   },
   {
     "e": "¿Me pueden enviar esto a mi país?",
     "n": "Can you ship this to my country?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, ofrecemos envío internacional.",
+    "rn": "Yes, we offer international shipping."
   },
   {
     "e": "¿El tour incluye comida y bebidas?",
     "n": "Does the tour include food and drinks?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, incluye comida y bebidas.",
+    "rn": "Yes, it includes food and drinks."
   },
   {
     "e": "¿Podemos tomar fotos durante el tour?",
     "n": "Can we take photos during the tour?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, pueden tomar fotos.",
+    "rn": "Yes, you can take photos."
   },
   {
     "e": "¿Las fotos están incluidas o se compran aparte?",
     "n": "Are the photos included or bought separately?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Las fotos se venden por separado.",
+    "rn": "The photos are sold separately."
   },
   {
     "e": "¿Cuál es la edad mínima para este tour?",
     "n": "What is the minimum age for this tour?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "La edad mínima es de 8 años.",
+    "rn": "The minimum age is 8 years old."
   },
   {
     "e": "¿Puedo cancelar mi reserva y obtener un reembolso?",
     "n": "Can I cancel my reservation and get a refund?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, con 24 horas de anticipación.",
+    "rn": "Yes, with 24 hours notice."
   },
   {
     "e": "¿Hay algún cargo extra que deba saber?",
     "n": "Are there any extra charges I should know about?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "No, no hay cargos ocultos.",
+    "rn": "No, there are no hidden charges."
   },
   {
     "e": "¿Tienen un mapa de la zona?",
     "n": "Do you have a map of the area?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí tiene un mapa.",
+    "rn": "Yes, here is a map for you."
   },
   {
     "e": "¿Qué me recomienda hacer si tengo un día libre?",
     "n": "What do you recommend I do if I have a free day?",
     "c": "preguntas_clientes",
-    "re": "",
-    "rn": ""
+    "re": "Le recomiendo mucho visitar los sitios arqueológicos o tomar un paseo en barco.",
+    "rn": "I highly recommend visiting the archaeological sites or taking a boat tour."
   },
   {
     "e": "Buenos días, soy su asistente PMR hoy.",
@@ -17419,22 +17419,22 @@ const db_master = [
     "e": "¿A qué vuelo viaja hoy?",
     "n": "What flight are you traveling on today?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Viajo en el vuelo AA123 a Miami.",
+    "rn": "I am traveling on flight AA123 to Miami."
   },
   {
     "e": "¿Me permite ver su pase de abordar?",
     "n": "May I see your boarding pass?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, aquí está mi pase de abordar en mi celular.",
+    "rn": "Yes, here is my boarding pass on my phone."
   },
   {
     "e": "¿Necesita ayuda con su equipaje de mano?",
     "n": "Do you need help with your carry-on luggage?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor, tengo una bolsa pequeña.",
+    "rn": "Yes, please, I have a small bag."
   },
   {
     "e": "Por favor, siéntese, yo me encargo de todo.",
@@ -17447,8 +17447,8 @@ const db_master = [
     "e": "¿Viaja solo o con algún acompañante?",
     "n": "Are you traveling alone or with a companion?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Viajo con mi esposa.",
+    "rn": "I am traveling with my wife."
   },
   {
     "e": "Bienvenido al aeropuerto, estoy aquí para ayudarle.",
@@ -17468,8 +17468,8 @@ const db_master = [
     "e": "¿Cómo se encuentra hoy?",
     "n": "How are you feeling today?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Me siento un poco cansado, pero bien.",
+    "rn": "I am feeling a bit tired, but okay."
   },
   {
     "e": "No se preocupe, vamos con tiempo.",
@@ -17482,8 +17482,8 @@ const db_master = [
     "e": "¿Es la primera vez que usa este servicio?",
     "n": "Is this your first time using this service?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, es la primera vez que uso este servicio.",
+    "rn": "No, this is my first time using this service."
   },
   {
     "e": "Mi nombre es [Nombre], seré su guía hoy.",
@@ -17503,8 +17503,8 @@ const db_master = [
     "e": "¿Desea que le lleve la silla de ruedas o prefiere caminar un poco?",
     "n": "Would you like me to push the wheelchair or do you prefer to walk a bit?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Por favor empuje la silla de ruedas, prefiero no caminar.",
+    "rn": "Please push the wheelchair, I prefer not to walk."
   },
   {
     "e": "Vamos a iniciar su recorrido por el aeropuerto.",
@@ -17517,8 +17517,8 @@ const db_master = [
     "e": "¿Ya tiene su pase de abordar impreso o en el celular?",
     "n": "Do you already have your boarding pass printed or on your phone?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Lo tengo en mi celular, aquí está.",
+    "rn": "I have it on my phone, here it is."
   },
   {
     "e": "Le ayudaré a facturar su equipaje.",
@@ -17531,8 +17531,8 @@ const db_master = [
     "e": "¿Dónde está el mostrador de su aerolínea?",
     "n": "Where is your airline's counter?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Está en la terminal 2, sección B.",
+    "rn": "It is in terminal 2, section B."
   },
   {
     "e": "Por favor, tenga su pasaporte a la mano.",
@@ -17545,8 +17545,8 @@ const db_master = [
     "e": "¿Necesita ayuda para llenar algún formulario?",
     "n": "Do you need help filling out any forms?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, no necesito ayuda con los formularios, gracias.",
+    "rn": "No, I don't need help with forms, thank you."
   },
   {
     "e": "Vamos a pasar por el control de seguridad.",
@@ -17566,8 +17566,8 @@ const db_master = [
     "e": "¿Desea que lo acompañe a la máquina de rayos X?",
     "n": "Would you like me to accompany you to the X-ray machine?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor acompáñeme.",
+    "rn": "Yes, please accompany me."
   },
   {
     "e": "El personal de seguridad le revisará ahora.",
@@ -17580,8 +17580,8 @@ const db_master = [
     "e": "¿Necesita que le ayude a quitarse los zapatos o el cinturón?",
     "n": "Do you need help taking off your shoes or belt?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, quizás necesite ayuda con los zapatos.",
+    "rn": "Yes, I might need help with my shoes."
   },
   {
     "e": "Puede esperar aquí mientras yo recojo sus cosas.",
@@ -17615,8 +17615,8 @@ const db_master = [
     "e": "¿Quiere revisar que tenga todo?",
     "n": "Do you want to check that you have everything?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, déjeme revisar mis bolsillos y mi bolsa.",
+    "rn": "Yes, let me check my pockets and bag."
   },
   {
     "e": "Su vuelo sale de la puerta B12.",
@@ -17636,8 +17636,8 @@ const db_master = [
     "e": "¿Tiene algún objeto de valor en su bolsa?",
     "n": "Do you have any valuables in your bag?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tengo mi computadora y pasaporte en mi bolsa.",
+    "rn": "Yes, I have my laptop and passport in my bag."
   },
   {
     "e": "Vamos a pasar juntos por el escáner.",
@@ -17664,8 +17664,8 @@ const db_master = [
     "e": "¿Prefiere ir por el camino rápido o por la zona comercial?",
     "n": "Do you prefer the fast route or the shopping area?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "La ruta rápida, por favor. Quiero llegar a la puerta.",
+    "rn": "The fast route, please. I want to get to the gate."
   },
   {
     "e": "El aeropuerto tiene ascensores accesibles.",
@@ -17692,22 +17692,22 @@ const db_master = [
     "e": "¿Le gustaría detenerse a comprar algo?",
     "n": "Would you like to stop and buy something?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, gracias, solo quiero llegar a la puerta.",
+    "rn": "No, thank you, I just want to get to the gate."
   },
   {
     "e": "Hay una cafetería cerca, ¿desea un café o agua?",
     "n": "There is a coffee shop nearby, would you like a coffee or water?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Una botella de agua sería genial, gracias.",
+    "rn": "A bottle of water would be great, thank you."
   },
   {
     "e": "¿Necesita ir al baño?",
     "n": "Do you need to use the restroom?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito usar el baño, por favor.",
+    "rn": "Yes, I need to use the restroom, please."
   },
   {
     "e": "El baño accesible está a la vuelta de la esquina.",
@@ -17727,8 +17727,8 @@ const db_master = [
     "e": "¿Quiere que le lleve a una sala VIP?",
     "n": "Would you like me to take you to a VIP lounge?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, no necesito la sala VIP, gracias.",
+    "rn": "No, I don't need the VIP lounge, thank you."
   },
   {
     "e": "Aquí hay una zona de descanso.",
@@ -17783,8 +17783,8 @@ const db_master = [
     "e": "¿Quiere que le avise cuando empiece el abordaje?",
     "n": "Would you like me to let you know when boarding starts?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor avíseme cuando empiece el abordaje.",
+    "rn": "Yes, please let me know when boarding starts."
   },
   {
     "e": "Voy a estar cerca, no se preocupe.",
@@ -17804,8 +17804,8 @@ const db_master = [
     "e": "¿Desea algo de comer mientras espera?",
     "n": "Would you like something to eat while you wait?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, estoy bien por ahora, gracias.",
+    "rn": "No, I am fine for now, thank you."
   },
   {
     "e": "La aerolínea ha informado que hay un ligero retraso.",
@@ -17825,8 +17825,8 @@ const db_master = [
     "e": "¿Tiene alguna conexión después de este vuelo?",
     "n": "Do you have any connections after this flight?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tengo una conexión en Dallas.",
+    "rn": "Yes, I have a connection in Dallas."
   },
   {
     "e": "Le ayudaré a estar atento a las pantallas de información.",
@@ -17846,8 +17846,8 @@ const db_master = [
     "e": "¿Sabía que puede abordar primero?",
     "n": "Did you know you can board first?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, no lo sabía, es genial.",
+    "rn": "Yes, I didn't know that, that's great."
   },
   {
     "e": "Aquí tiene su pase de abordar para revisión.",
@@ -17895,8 +17895,8 @@ const db_master = [
     "e": "¿Se siente cómodo con la silla?",
     "n": "Are you comfortable in the chair?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, estoy muy cómodo, gracias.",
+    "rn": "Yes, I am very comfortable, thank you."
   },
   {
     "e": "El abordaje especial está a la derecha.",
@@ -17909,8 +17909,8 @@ const db_master = [
     "e": "¿Puede caminar hasta su asiento o necesita una silla de transferencia?",
     "n": "Can you walk to your seat or do you need an aisle chair?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Necesito una silla de transferencia para llegar a mi asiento.",
+    "rn": "I need an aisle chair to get to my seat."
   },
   {
     "e": "Voy a ayudarle a transferirse al asiento.",
@@ -17923,15 +17923,15 @@ const db_master = [
     "e": "¿Dónde prefiere sentarse?",
     "n": "Where do you prefer to sit?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero un asiento de ventana, por favor.",
+    "rn": "I prefer a window seat, please."
   },
   {
     "e": "¿Necesita que le abroche el cinturón?",
     "n": "Do you need me to fasten your seatbelt?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor ayúdeme con el cinturón de seguridad.",
+    "rn": "Yes, please help me with the seatbelt."
   },
   {
     "e": "Su silla de ruedas será documentada en la bodega.",
@@ -17965,8 +17965,8 @@ const db_master = [
     "e": "¿Necesita algo antes de que me vaya?",
     "n": "Do you need anything before I go?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, tengo todo lo que necesito, gracias.",
+    "rn": "No, I have everything I need, thank you."
   },
   {
     "e": "Voy a avisar a la tripulación de su llegada.",
@@ -17979,8 +17979,8 @@ const db_master = [
     "e": "¿Prefiere ventana o pasillo?",
     "n": "Do you prefer window or aisle?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Asiento de pasillo, por favor, es más fácil para mí.",
+    "rn": "Aisle seat, please, it's easier for me."
   },
   {
     "e": "El asiento es amplio y cómodo.",
@@ -18007,8 +18007,8 @@ const db_master = [
     "e": "¿Es usted el acompañante del pasajero?",
     "n": "Are you the passenger's companion?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, soy su hija.",
+    "rn": "Yes, I am his daughter."
   },
   {
     "e": "Puede acompañarnos hasta la puerta de embarque.",
@@ -18028,8 +18028,8 @@ const db_master = [
     "e": "¿Tiene alguna preferencia para el traslado?",
     "n": "Do you have any preference for the transfer?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, no tengo ninguna preferencia, usted decida.",
+    "rn": "No, I don't have any preference, you decide."
   },
   {
     "e": "Nos aseguraremos de que el pasajero esté cómodo.",
@@ -18042,8 +18042,8 @@ const db_master = [
     "e": "¿Necesita que le explique cómo funciona el servicio?",
     "n": "Do you need me to explain how the service works?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, entiendo cómo funciona, gracias.",
+    "rn": "No, I understand how it works, thank you."
   },
   {
     "e": "El pasajero está en buenas manos.",
@@ -18056,8 +18056,8 @@ const db_master = [
     "e": "¿Quiere esperar aquí hasta que regresemos?",
     "n": "Do you want to wait here until we return?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, esperaré aquí hasta que regresen.",
+    "rn": "Yes, I will wait here until you return."
   },
   {
     "e": "Por favor, mantenga su equipaje cerca.",
@@ -18070,8 +18070,8 @@ const db_master = [
     "e": "¿Hay algún requisito especial que deba saber?",
     "n": "Is there any special requirement I should know about?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, no hay ningún requisito especial.",
+    "rn": "No, there is no special requirement."
   },
   {
     "e": "Su familiar abordará primero.",
@@ -18091,8 +18091,8 @@ const db_master = [
     "e": "¿Le gustaría ir con él hasta el avión?",
     "n": "Would you like to go with him to the plane?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, me gustaría ir con él.",
+    "rn": "Yes, I would like to go with him."
   },
   {
     "e": "Gracias por su paciencia y ayuda.",
@@ -18126,8 +18126,8 @@ const db_master = [
     "e": "¿Tuvo un buen vuelo?",
     "n": "Did you have a good flight?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, el vuelo fue muy tranquilo, gracias.",
+    "rn": "Yes, the flight was very smooth, thank you."
   },
   {
     "e": "Su silla de ruedas está aquí.",
@@ -18147,8 +18147,8 @@ const db_master = [
     "e": "¿Su equipaje es de color azul?",
     "n": "Is your luggage blue?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, mi equipaje es el azul.",
+    "rn": "Yes, my luggage is the blue one."
   },
   {
     "e": "Vamos a buscar la banda de equipaje.",
@@ -18168,15 +18168,15 @@ const db_master = [
     "e": "¿Necesita ayuda con el equipaje?",
     "n": "Do you need help with the luggage?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor ayúdeme con esta bolsa pesada.",
+    "rn": "Yes, please help me with this heavy bag."
   },
   {
     "e": "¿Hay alguien esperándole?",
     "n": "Is someone waiting for you?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, mi familia está esperando afuera.",
+    "rn": "Yes, my family is waiting outside."
   },
   {
     "e": "Le acompañaremos a la salida.",
@@ -18196,8 +18196,8 @@ const db_master = [
     "e": "¿Desea que le llame un taxi?",
     "n": "Would you like me to call a taxi?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor llame un taxi para mí.",
+    "rn": "Yes, please call a taxi for me."
   },
   {
     "e": "Aquí termina nuestro servicio.",
@@ -18210,22 +18210,22 @@ const db_master = [
     "e": "¿Puedo ayudarle con algo más?",
     "n": "Can I help you with anything else?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, eso es todo, gracias por su ayuda.",
+    "rn": "No, that's all, thank you for your help."
   },
   {
     "e": "¿Se siente bien?",
     "n": "Are you feeling okay?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Me siento un poco mareado.",
+    "rn": "I am feeling a little dizzy."
   },
   {
     "e": "¿Necesita un médico o una enfermera?",
     "n": "Do you need a doctor or a nurse?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito un médico, por favor.",
+    "rn": "Yes, I need a doctor, please."
   },
   {
     "e": "Avíseme si se siente mareado.",
@@ -18259,8 +18259,8 @@ const db_master = [
     "e": "¿Tiene alguna condición médica que deba saber?",
     "n": "Do you have any medical condition I should know about?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, tengo una condición cardíaca.",
+    "rn": "Yes, I have a heart condition."
   },
   {
     "e": "La ambulancia está en camino.",
@@ -18280,8 +18280,8 @@ const db_master = [
     "e": "¿Necesita sus medicamentos?",
     "n": "Do you need your medication?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, mi medicamento está en mi bolsa.",
+    "rn": "Yes, my medication is in my bag."
   },
   {
     "e": "El personal médico le atenderá ahora.",
@@ -18294,8 +18294,8 @@ const db_master = [
     "e": "¿Quiere que llame a su familia?",
     "n": "Do you want me to call your family?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor llame a mi familia.",
+    "rn": "Yes, please call my family."
   },
   {
     "e": "Vamos a un lugar tranquilo a esperar.",
@@ -18308,8 +18308,8 @@ const db_master = [
     "e": "¿Puede respirar bien?",
     "n": "Can you breathe well?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Estoy teniendo problemas para respirar.",
+    "rn": "I am having trouble breathing."
   },
   {
     "e": "Respire profundo, todo está bajo control.",
@@ -18322,15 +18322,15 @@ const db_master = [
     "e": "¿Necesita un intérprete en otro idioma?",
     "n": "Do you need an interpreter in another language?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesito un intérprete de español.",
+    "rn": "Yes, I need a Spanish interpreter."
   },
   {
     "e": "¿Tiene alguna alergia que deba saber?",
     "n": "Do you have any allergies I should know about?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, soy alérgico a la penicilina.",
+    "rn": "Yes, I am allergic to penicillin."
   },
   {
     "e": "El baño adaptado tiene barras de apoyo.",
@@ -18343,15 +18343,15 @@ const db_master = [
     "e": "¿Prefiere la silla manual o eléctrica?",
     "n": "Do you prefer a manual or electric wheelchair?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Prefiero una silla de ruedas manual.",
+    "rn": "I prefer a manual wheelchair."
   },
   {
     "e": "¿Le duele alguna parte del cuerpo?",
     "n": "Does any part of your body hurt?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Me duele un poco la espalda.",
+    "rn": "My back hurts a little."
   },
   {
     "e": "Por favor, no se levante sin ayuda.",
@@ -18364,8 +18364,8 @@ const db_master = [
     "e": "¿Necesita una manta?",
     "n": "Do you need a blanket?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, una cobija sería buena.",
+    "rn": "Yes, a blanket would be nice."
   },
   {
     "e": "El camino hacia el avión está libre de obstáculos.",
@@ -18385,15 +18385,15 @@ const db_master = [
     "e": "¿Necesita ayuda para leer el pase de abordar?",
     "n": "Do you need help reading the boarding pass?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor ayúdeme a leer el número de puerta.",
+    "rn": "Yes, please help me read the gate number."
   },
   {
     "e": "¿Quiere que le repita la información?",
     "n": "Would you like me to repeat the information?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, por favor repita el número de puerta.",
+    "rn": "Yes, please repeat the gate number."
   },
   {
     "e": "El aeropuerto cuenta con servicio de ambulancia.",
@@ -18406,8 +18406,8 @@ const db_master = [
     "e": "¿Hay algún detalle que deba mejorar en mi servicio?",
     "n": "Is there any detail I should improve in my service?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "No, su servicio ha sido excelente.",
+    "rn": "No, your service has been excellent."
   },
   {
     "e": "Estamos en contacto con la torre de control.",
@@ -18427,8 +18427,8 @@ const db_master = [
     "e": "¿Necesita una silla para la ducha en el hotel?",
     "n": "Do you need a shower chair at the hotel?",
     "c": "asistencia_pmr",
-    "re": "",
-    "rn": ""
+    "re": "Sí, necesitaré una silla para la ducha en el hotel.",
+    "rn": "Yes, I will need a shower chair at the hotel."
   },
   {
     "e": "La rampa de acceso está al lado del mostrador.",
