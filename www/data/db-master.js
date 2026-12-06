@@ -7835,133 +7835,133 @@ const db_master = [
   {
     "e": "La membresía incluye un paquete de puntos anuales.",
     "n": "The membership includes an annual points package.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Les gustaría conocer el costo de la membresía?",
     "n": "Would you like to know the cost of the membership?",
-    "c": "precio",
+    "c": "precios",
     "re": "Sí, por favor muéstreme las opciones.",
     "rn": "Yes, please show me the options."
   },
   {
     "e": "El precio depende del paquete de puntos que elijan.",
     "n": "The price depends on the points package you choose.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tenemos diferentes niveles de membresía.",
     "n": "We have different membership levels.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "La cuota de mantenimiento es anual y cubre servicios.",
     "n": "The maintenance fee is annual and covers services.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Existen planes de pago a meses sin intereses.",
     "n": "There are installment plans with no interest.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El enganche puede ser desde un porcentaje bajo.",
     "n": "The down payment can start from a low percentage.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El paquete más accesible incluye noches anuales.",
     "n": "The most affordable package includes annual nights.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El paquete premium incluye puntos ilimitados.",
     "n": "The premium package includes unlimited points.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Sus puntos pueden transferirse a familiares.",
     "n": "Your points can be transferred to family members.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "La membresía es vitalicia y transferible.",
     "n": "The membership is lifetime and transferable.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Podemos ajustar el paquete a su presupuesto.",
     "n": "We can adjust the package to your budget.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los pagos pueden ser mensuales o anuales.",
     "n": "Payments can be monthly or annual.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El precio de la membresía se mantiene fijo de por vida.",
     "n": "The membership price stays fixed for life.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Qué rango de presupuesto tienen pensado invertir?",
     "n": "What budget range do you have in mind?",
-    "c": "precio",
+    "c": "precios",
     "re": "Estamos buscando gastar menos de $15,000.",
     "rn": "We are looking to spend under $15,000."
   },
   {
     "e": "La membresía puede heredarse a los hijos.",
     "n": "The membership can be inherited by your children.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Existen promociones por tiempo limitado.",
     "n": "There are limited-time promotions.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hoy mismo podemos ofrecerles un descuento especial.",
     "n": "Today we can offer you a special discount.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "La cuota de mantenimiento puede pagarse en cuotas.",
     "n": "The maintenance fee can be paid in installments.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
@@ -8367,686 +8367,686 @@ const db_master = [
   {
     "e": "¡Bienvenido a nuestro resort! ¿Cómo está hoy?",
     "n": "Welcome to our resort! How are you today?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Estamos maravillosos, gracias por preguntar.",
     "rn": "We are wonderful, thank you for asking."
   },
   {
     "e": "¿Tiene una reservación con nosotros?",
     "n": "Do you have a reservation with us?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, tenemos una reservación a nombre de Smith.",
     "rn": "Yes, we have a reservation under Smith."
   },
   {
     "e": "¿Podría darme su nombre completo, por favor?",
     "n": "Could you give me your full name, please?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, es John y Mary Smith.",
     "rn": "Yes, it is John and Mary Smith."
   },
   {
     "e": "Permítame verificar su reservación en el sistema.",
     "n": "Let me check your reservation in the system.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Me permite su pasaporte o identificación?",
     "n": "May I have your passport or ID?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, aquí está mi pasaporte.",
     "rn": "Yes, here is my passport."
   },
   {
     "e": "Su habitación estará lista en unos 15 minutos.",
     "n": "Your room will be ready in about 15 minutes.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Mientras espera, puede disfrutar del lobby bar.",
     "n": "While you wait, you can enjoy the lobby bar.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aquí tiene su tarjeta de acceso a la habitación.",
     "n": "Here is your room key card.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Su habitación es la número 402, en el cuarto piso.",
     "n": "Your room is number 402, on the fourth floor.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El desayuno se sirve de 7 a 11 de la mañana.",
     "n": "Breakfast is served from 7 to 11 AM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El check-out es a las 12 del mediodía.",
     "n": "Check-out is at 12 noon.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea programar una llamada de despertador?",
     "n": "Would you like to schedule a wake-up call?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, una llamada de despertador a las 7 AM por favor.",
     "rn": "Yes, a wake-up call at 7 AM please."
   },
   {
     "e": "El wifi es gratuito, la contraseña está en su llave.",
     "n": "Wifi is free; the password is on your key.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Un botones lo acompañará a su habitación.",
     "n": "A bellboy will accompany you to your room.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tenemos un mapa del resort, ¿le gustaría uno?",
     "n": "We have a resort map; would you like one?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, un mapa sería muy útil.",
     "rn": "Yes, a map would be very helpful."
   },
   {
     "e": "La playa está justo al final de este pasillo.",
     "n": "The beach is right at the end of this hallway.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La alberca principal cierra a las 8 de la noche.",
     "n": "The main pool closes at 8 PM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Tiene alguna preferencia especial para su habitación?",
     "n": "Do you have any special room preferences?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, un piso alto con vista al mar.",
     "rn": "Yes, a high floor with an ocean view."
   },
   {
     "e": "Le hemos asignado una habitación con vista al mar.",
     "n": "We have assigned you a room with an ocean view.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Viaja con niños? Tenemos un club infantil.",
     "n": "Are you traveling with children? We have a kids' club.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El gimnasio está abierto las 24 horas.",
     "n": "The gym is open 24 hours.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría reservar una mesa en nuestro restaurante?",
     "n": "Would you like to book a table at our restaurant?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, una mesa para dos a las 8 PM.",
     "rn": "Yes, a table for two at 8 PM."
   },
   {
     "e": "El servicio a la habitación está disponible hasta las 11.",
     "n": "Room service is available until 11 PM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Tiene alguna alergia alimentaria que debamos saber?",
     "n": "Do you have any food allergies we should know about?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, soy alérgico a los cacahuates.",
     "rn": "Yes, I am allergic to peanuts."
   },
   {
     "e": "Si necesita algo, marque el 0 desde su teléfono.",
     "n": "If you need anything, dial 0 from your phone.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aquí tiene el horario de las actividades del día.",
     "n": "Here is the schedule of today's activities.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El spa requiere reservación previa.",
     "n": "The spa requires a prior reservation.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que le enviemos la factura por correo?",
     "n": "Would you like us to email you the invoice?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, por favor envíela a mi correo.",
     "rn": "Yes, please send it to my email."
   },
   {
     "e": "Lamentamos el retraso, estamos teniendo alta ocupación.",
     "n": "We apologize for the delay; we are at high occupancy.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Podría confirmarme su correo electrónico?",
     "n": "Could you confirm your email address?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, es johnsmith@email.com.",
     "rn": "Yes, it is johnsmith@email.com."
   },
   {
     "e": "Su reservación incluye desayuno buffet.",
     "n": "Your reservation includes buffet breakfast.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El estacionamiento es gratuito para huéspedes.",
     "n": "Parking is free for guests.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si necesita un taxi, se lo pedimos en recepción.",
     "n": "If you need a taxi, we can call one at reception.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría dejar su equipaje en consigna?",
     "n": "Would you like to leave your luggage in storage?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, por favor guárdenlo hasta que nuestra habitación esté lista.",
     "rn": "Yes, please store it until our room is ready."
   },
   {
     "e": "El check-out tardío tiene un costo adicional.",
     "n": "Late check-out has an additional cost.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede usar las instalaciones después del check-out.",
     "n": "You can use the facilities after check-out.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aquí está su folio de reservación.",
     "n": "Here is your reservation folio.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea añadir algún servicio a su cuenta?",
     "n": "Would you like to add any service to your account?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "No, todo está bien por ahora.",
     "rn": "No, everything is fine for now."
   },
   {
     "e": "Hemos recibido una solicitud especial de su parte.",
     "n": "We have received a special request from you.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La habitación está equipada con cafetera y minibar.",
     "n": "The room is equipped with a coffee maker and minibar.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El minibar se cobra al momento del check-out.",
     "n": "The minibar is charged at check-out.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita toallas extra para la playa?",
     "n": "Do you need extra towels for the beach?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, dos toallas extra por favor.",
     "rn": "Yes, two extra towels please."
   },
   {
     "e": "Puede solicitar toallas en el módulo de la piscina.",
     "n": "You can request towels at the pool hut.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le informamos que el hotel está en remodelación.",
     "n": "We inform you that the hotel is under renovation.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Disculpe las molestias, es por una mejora.",
     "n": "We apologize for the inconvenience; it's for an improvement.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El área de la piscina es para uso exclusivo de huéspedes.",
     "n": "The pool area is for guests only.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea un masaje o un tratamiento facial?",
     "n": "Would you like a massage or a facial treatment?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, me gustaría reservar un masaje.",
     "rn": "Yes, I would like to book a massage."
   },
   {
     "e": "Le recomiendo reservar el spa con anticipación.",
     "n": "I recommend booking the spa in advance.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El bar de la playa abre a las 10 de la mañana.",
     "n": "The beach bar opens at 10 AM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La cena se sirve en el restaurante principal.",
     "n": "Dinner is served at the main restaurant.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que le preparemos una cena romántica?",
     "n": "Would you like us to prepare a romantic dinner?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, eso sería increíble.",
     "rn": "Yes, that would be amazing."
   },
   {
     "e": "Tenemos menú vegetariano y sin gluten.",
     "n": "We have vegetarian and gluten-free menus.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El servicio de niñera está disponible por horas.",
     "n": "Babysitting service is available by the hour.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita una cuna en la habitación?",
     "n": "Do you need a crib in the room?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, necesitamos una cuna para nuestro bebé.",
     "rn": "Yes, we need a crib for our baby."
   },
   {
     "e": "Podemos proporcionarle una cama adicional.",
     "n": "We can provide an extra bed.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La habitación tiene aire acondicionado y ventilador.",
     "n": "The room has air conditioning and a fan.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si el aire no funciona, envíe un técnico enseguida.",
     "n": "If the AC is not working, I'll send a technician right away.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría participar en las clases de baile?",
     "n": "Would you like to join the dance classes?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, suena divertido.",
     "rn": "Yes, that sounds like fun."
   },
   {
     "e": "La clase de yoga es a las 7 de la mañana en la playa.",
     "n": "The yoga class is at 7 AM on the beach.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El show nocturno es a las 9 en el teatro.",
     "n": "The evening show is at 9 PM in the theater.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Tiene alguna queja o sugerencia?",
     "n": "Do you have any complaint or suggestion?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "No, todo es perfecto hasta ahora.",
     "rn": "No, everything is perfect so far."
   },
   {
     "e": "Agradecemos mucho su preferencia.",
     "n": "We greatly appreciate your preference.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Podría firmar aquí su registro de entrada?",
     "n": "Could you sign your registration here?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, por supuesto, aquí está mi firma.",
     "rn": "Yes, of course, here is my signature."
   },
   {
     "e": "Su habitación está lista, le doy la bienvenida.",
     "n": "Your room is ready; I welcome you.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El ascensor está a la derecha.",
     "n": "The elevator is to your right.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El desayuno se sirve hasta las 11:30.",
     "n": "Breakfast is served until 11:30 AM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea dejar una tarjeta de crédito a la habitación?",
     "n": "Would you like to leave a credit card for the room?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, aquí está mi tarjeta de crédito.",
     "rn": "Yes, here is my credit card."
   },
   {
     "e": "Su cuenta está a nombre de...",
     "n": "Your account is under the name of...",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los cargos extras se liquidan al final.",
     "n": "Extra charges are settled at the end.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La política de cancelación es de 48 horas.",
     "n": "The cancellation policy is 48 hours.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Está seguro de que no desea el seguro de viaje?",
     "n": "Are you sure you don't want travel insurance?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, estamos seguros, no lo necesitamos.",
     "rn": "Yes, we are sure, we don't need it."
   },
   {
     "e": "El hotel cuenta con médico disponible.",
     "n": "The hotel has a doctor available.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si requiere una ambulancia, la llamamos.",
     "n": "If you require an ambulance, we'll call one.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La farmacia más cercana está a 5 minutos.",
     "n": "The nearest pharmacy is 5 minutes away.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede rentar un auto desde recepción.",
     "n": "You can rent a car from reception.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El tour a la isla sale a las 9 de la mañana.",
     "n": "The island tour leaves at 9 AM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Quiere que le agende el tour para mañana?",
     "n": "Do you want me to schedule the tour for tomorrow?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, por favor agéndelo para mañana por la mañana.",
     "rn": "Yes, please schedule it for tomorrow morning."
   },
   {
     "e": "El transporte al aeropuerto sale cada hora.",
     "n": "The airport shuttle leaves every hour.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El último transporte sale a las 6 de la tarde.",
     "n": "The last shuttle leaves at 6 PM.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que le prestemos un adaptador de corriente?",
     "n": "Would you like us to lend you a power adapter?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, necesito un adaptador de corriente, por favor.",
     "rn": "Yes, I need a power adapter, please."
   },
   {
     "e": "Podemos guardar sus valores en la caja fuerte.",
     "n": "We can store your valuables in the safe.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La caja fuerte de la habitación es digital.",
     "n": "The room safe is digital.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si olvida su contraseña, la reseteamos.",
     "n": "If you forget your password, we can reset it.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea una habitación más tranquila?",
     "n": "Would you like a quieter room?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, una habitación más tranquila sería mejor.",
     "rn": "Yes, a quieter room would be better."
   },
   {
     "e": "La habitación que le asignamos es muy silenciosa.",
     "n": "The room we assigned you is very quiet.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El hotel cuenta con servicio de lavandería.",
     "n": "The hotel has a laundry service.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La ropa estará lista en 24 horas.",
     "n": "The clothes will be ready in 24 hours.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede dejar la ropa en la bolsa de la habitación.",
     "n": "You can leave the clothes in the room bag.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita planchar su traje?",
     "n": "Do you need to iron your suit?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, ¿podrían enviar una plancha a mi habitación?",
     "rn": "Yes, could you send an iron to my room?"
   },
   {
     "e": "Le enviamos una plancha a su habitación.",
     "n": "We'll send an iron to your room.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El servicio de mucama es de 9 a 5.",
     "n": "Housekeeping service is from 9 to 5.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que limpiemos la habitación ahora?",
     "n": "Would you like us to clean the room now?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, por favor límpienla ahora, gracias.",
     "rn": "Yes, please clean it now, thank you."
   },
   {
     "e": "Puede colgar el letrero de 'No molestar'.",
     "n": "You can hang the 'Do Not Disturb' sign.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le deseamos una excelente estancia.",
     "n": "We wish you an excellent stay.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "No dude en contactarnos para cualquier cosa.",
     "n": "Do not hesitate to contact us for anything.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Nuestro equipo está para servirle.",
     "n": "Our team is here to serve you.",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría una copa de bienvenida?",
     "n": "Would you like a welcome drink?",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "Sí, una margarita sería genial.",
     "rn": "Yes, a margarita would be great."
   },
   {
     "e": "¡Disfrute su estancia en el paraíso!",
     "n": "Enjoy your stay in paradise!",
-    "c": "hostes",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
@@ -12623,140 +12623,140 @@ const db_master = [
   {
     "e": "El precio por persona es de [Cantidad] dólares.",
     "n": "The price per person is [Amount] dollars.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si paga en efectivo, le damos un 5% de descuento.",
     "n": "If you pay in cash, we give you a 5% discount.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aceptamos tarjetas de crédito y débito Visa y Mastercard.",
     "n": "We accept Visa and Mastercard credit and debit cards.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El costo incluye todo el equipo necesario.",
     "n": "The cost includes all necessary equipment.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Este es el precio final, no hay cargos ocultos.",
     "n": "This is the final price, there are no hidden charges.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si lleva a un niño menor de 10 años, paga mitad de precio.",
     "n": "If you bring a child under 10, they pay half price.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por ese precio, obtiene acceso ilimitado a las instalaciones.",
     "n": "For that price, you get unlimited access to the facilities.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le puedo ofrecer un paquete para que le salga más económico.",
     "n": "I can offer you a package so it's cheaper for you.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El precio varía según la temporada alta o baja.",
     "n": "The price varies depending on high or low season.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los impuestos ya están incluidos en esta cantidad.",
     "n": "Taxes are already included in this amount.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le parece justo el precio por la experiencia que incluye?",
     "n": "Do you think the price is fair for the experience included?",
-    "c": "precio",
+    "c": "precios",
     "re": "Sí, es un precio justo.",
     "rn": "Yes, it is a fair price."
   },
   {
     "e": "El depósito de garantía es de 50 dólares, se regresa al final.",
     "n": "The security deposit is 50 dollars, returned at the end.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si lleva a dos personas más, les hacemos un descuento grupal.",
     "n": "If you bring two more people, we'll give you a group discount.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El costo de las fotos no está incluido en el tour.",
     "n": "The cost of the photos is not included in the tour.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede pagar con transferencia bancaria también.",
     "n": "You can also pay by bank transfer.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "El precio está en dólares para mayor comodidad de los turistas.",
     "n": "The price is in dollars for the convenience of tourists.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Recuerde que el precio puede cambiar si no se reserva hoy.",
     "n": "Remember that the price may change if you don't book today.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por un poco más, puede tener el paquete VIP.",
     "n": "For a little more, you can have the VIP package.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tenemos una tarifa plana por grupo, ideal si son varios.",
     "n": "We have a flat rate per group, ideal if there are several of you.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le entregaré su recibo al finalizar el pago.",
     "n": "I will give you your receipt upon completing the payment.",
-    "c": "precio",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
@@ -16144,126 +16144,126 @@ const db_master = [
   {
     "e": "Buenos días, soy del departamento de ama de llaves. ¿Puedo pasar a limpiar?",
     "n": "Good morning, I'm from housekeeping. May I come in to clean?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "Sí, por favor pase.",
     "rn": "Yes, please come in."
   },
   {
     "e": "¿Desea que regrese más tarde para hacer la habitación?",
     "n": "Would you like me to come back later to make up the room?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "Sí, por favor regrese en una hora.",
     "rn": "Yes, please come back in an hour."
   },
   {
     "e": "¿Necesita más toallas o amenidades para el baño?",
     "n": "Do you need more towels or bathroom amenities?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "Sí, más toallas por favor.",
     "rn": "Yes, more towels please."
   },
   {
     "e": "Dejé su habitación limpia y con toallas frescas.",
     "n": "I left your room clean and with fresh towels.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "El servicio de lavandería se recoge a las 9 de la mañana.",
     "n": "Laundry service is picked up at 9 AM.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si necesita algo extra, marque el 0 a recepción.",
     "n": "If you need anything extra, dial 0 for the front desk.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por favor, deje la tarjeta de 'No molestar' si no quiere servicio.",
     "n": "Please leave the 'Do Not Disturb' sign out if you don't want service.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea cambiar las sábanas hoy o mañana?",
     "n": "Would you like the sheets changed today or tomorrow?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "Hoy, por favor.",
     "rn": "Today, please."
   },
   {
     "e": "Las toallas de playa se piden en el área de la piscina.",
     "n": "Beach towels are requested at the pool area.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "Lamento las molestias, enviaré a alguien a aspirar ahora.",
     "n": "I apologize for the inconvenience, I will send someone to vacuum now.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Requiere algún artículo de higiene personal adicional?",
     "n": "Do you require any additional personal hygiene items?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "No, estamos bien, gracias.",
     "rn": "No, we are fine, thank you."
   },
   {
     "e": "La minibar se rellena todos los días a las 2 de la tarde.",
     "n": "The minibar is restocked every day at 2 PM.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si olvidó su cepillo de dientes, se lo podemos proporcionar.",
     "n": "If you forgot your toothbrush, we can provide one.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estamos haciendo mantenimiento en el pasillo, disculpe el ruido.",
     "n": "We are doing maintenance in the hallway, excuse the noise.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría que le dejáramos hielo en la habitación?",
     "n": "Would you like us to leave ice in your room?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "Sí, por favor dejen hielo.",
     "rn": "Yes, please leave some ice."
   },
   {
     "e": "El servicio nocturno (turndown) empieza a las 7 PM.",
     "n": "Nightly turndown service starts at 7 PM.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "Las cobijas extra están en el clóset superior.",
     "n": "Extra blankets are in the top closet.",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita una cuna o cama extra para niño?",
     "n": "Do you need a crib or extra bed for a child?",
-    "c": "housekeeping",
+    "c": "camarista",
     "re": "Sí, necesitamos una cuna, por favor.",
     "rn": "Yes, we need a crib, please."
   },
@@ -22316,203 +22316,203 @@ const db_master = [
     "re": "¡Gracias, no podemos esperar!"
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a relaxing or deep tissue massage?",
     "e": "¿Desea un masaje relajante o descontracturante?",
     "rn": "A relaxing massage, please.",
     "re": "Un masaje relajante, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a couple massage?",
     "e": "¿Desea un masaje en pareja?",
     "rn": "Yes, it is our anniversary.",
     "re": "Sí, es nuestro aniversario."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a facial treatment?",
     "e": "¿Desea un tratamiento facial?",
     "rn": "Yes, my skin is dry.",
     "re": "Sí, mi piel está seca."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a hot stone massage?",
     "e": "¿Desea un masaje con piedras calientes?",
     "rn": "Yes, that sounds wonderful.",
     "re": "Sí, suena maravilloso."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Do you prefer 60 or 90 minutes?",
     "e": "¿Prefiere 60 o 90 minutos?",
     "rn": "90 minutes, please.",
     "re": "90 minutos, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to add aromatherapy?",
     "e": "¿Desea agregar aromaterapia?",
     "rn": "Yes, lavender please.",
     "re": "Sí, lavanda por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to try our body scrub?",
     "e": "¿Desea probar nuestro exfoliante corporal?",
     "rn": "Yes, please.",
     "re": "Sí, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a pedicure or manicure?",
     "e": "¿Desea un pedicure o manicure?",
     "rn": "A pedicure, please.",
     "re": "Un pedicure, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Do you have any allergies or skin conditions?",
     "e": "¿Tiene alguna alergia o condición en la piel?",
     "rn": "Yes, I have sensitive skin.",
     "re": "Sí, tengo piel sensible."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to try our signature massage?",
     "e": "¿Desea probar nuestro masaje de la casa?",
     "rn": "Yes, what is it?",
     "re": "Sí, ¿cuál es?"
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a facial with vitamin C?",
     "e": "¿Desea un facial con vitamina C?",
     "rn": "Yes, that would be great.",
     "re": "Sí, eso sería genial."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to add a scalp massage?",
     "e": "¿Desea agregar un masaje capilar?",
     "rn": "Yes, please.",
     "re": "Sí, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a hydrating mask?",
     "e": "¿Desea una mascarilla hidratante?",
     "rn": "Yes, my skin is dry.",
     "re": "Sí, mi piel está seca."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a glass of champagne during your treatment?",
     "e": "¿Desea una copa de champán durante su tratamiento?",
     "rn": "Yes, that would be lovely.",
     "re": "Sí, eso sería encantador."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to use the jacuzzi before your massage?",
     "e": "¿Desea usar el jacuzzi antes de su masaje?",
     "rn": "Yes, please.",
     "re": "Sí, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a sauna session?",
     "e": "¿Desea una sesión de sauna?",
     "rn": "Yes, for 20 minutes.",
     "re": "Sí, por 20 minutos."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to book a package with 3 treatments?",
     "e": "¿Desea reservar un paquete con 3 tratamientos?",
     "rn": "Yes, that sounds like a good deal.",
     "re": "Sí, suena como una buena oferta."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to add a foot reflexology session?",
     "e": "¿Desea agregar una sesión de reflexología podal?",
     "rn": "Yes, my feet hurt.",
     "re": "Sí, me duelen los pies."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a body wrap?",
     "e": "¿Desea un envolvente corporal?",
     "rn": "Yes, what does it do?",
     "re": "Sí, ¿qué hace?"
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to schedule your next appointment now?",
     "e": "¿Desea agendar su próxima cita ahora?",
     "rn": "Yes, for next week.",
     "re": "Sí, para la próxima semana."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to take home some spa products?",
     "e": "¿Desea llevarse algunos productos del spa a casa?",
     "rn": "Yes, the lavender oil.",
     "re": "Sí, el aceite de lavanda."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like a gift certificate for the spa?",
     "e": "¿Desea un certificado de regalo para el spa?",
     "rn": "Yes, for my wife.",
     "re": "Sí, para mi esposa."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Do you prefer a male or female therapist?",
     "e": "¿Prefiere terapeuta hombre o mujer?",
     "rn": "A female therapist, please.",
     "re": "Una terapeuta mujer, por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to choose the oil for your massage?",
     "e": "¿Desea elegir el aceite para su masaje?",
     "rn": "Yes, the coconut oil.",
     "re": "Sí, el aceite de coco."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to try our anti-aging treatment?",
     "e": "¿Desea probar nuestro tratamiento anti-edad?",
     "rn": "Yes, I am interested.",
     "re": "Sí, me interesa."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like to book a private spa session?",
     "e": "¿Desea reservar una sesión privada de spa?",
     "rn": "Yes, for two people.",
     "re": "Sí, para dos personas."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "Would you like our spa lunch menu?",
     "e": "¿Desea nuestro menú de almuerzo ligero del spa?",
     "rn": "Yes, something light please.",
     "re": "Sí, algo ligero por favor."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "How was your spa experience?",
     "e": "¿Cómo fue su experiencia en el spa?",
     "rn": "It was amazing, thank you.",
     "re": "Fue increíble, gracias."
   },
   {
-    "c": "ventas_spa",
+    "c": "spa",
     "n": "We hope to see you again at the spa.",
     "e": "Esperamos verlo de nuevo en el spa.",
     "rn": "We will be back, thank you.",

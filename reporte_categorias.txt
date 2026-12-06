@@ -1,0 +1,719 @@
+TOTAL DE FRASES: 3276
+TOTAL DE CATEGORÍAS: 65
+============================================================
+
+
+📂 AEROPUERTO (149 frases)
+------------------------------------------------------------
+  EN: Where is the international arrivals terminal?
+  ES: ¿Dónde está la terminal de llegadas internacionales?
+  EN: What is your flight number?
+  ES: ¿Cuál es el número de su vuelo?
+  EN: Your flight has been delayed 30 minutes.
+  ES: Su vuelo ha sido retrasado 30 minutos.
+  ... (+146 más)
+
+
+📂 ASISTENCIA_PMR (149 frases)
+------------------------------------------------------------
+  EN: Good morning, I am your wheelchair assistant today.
+  ES: Buenos días, soy su asistente PMR hoy.
+  EN: What flight are you traveling on today?
+  ES: ¿A qué vuelo viaja hoy?
+  EN: May I see your boarding pass?
+  ES: ¿Me permite ver su pase de abordar?
+  ... (+146 más)
+
+
+📂 ROOM_SERVICE (116 frases)
+------------------------------------------------------------
+  EN: Good evening, room service, how can I help you?
+  ES: Buenas noches, room service, ¿en qué puedo servirle?
+  EN: Your order will arrive at your room in 30 minutes.
+  ES: Su pedido llegará a la habitación en 30 minutos.
+  EN: Would you like us to charge it to the room account?
+  ES: ¿Desea que le llevemos el cargo a la cuenta de la habitación?
+  ... (+113 más)
+
+
+📂 OPERADOR_CAMIONETA (112 frases)
+------------------------------------------------------------
+  EN: Good morning, I am your driver today.
+  ES: Buenos días, soy su conductor de hoy.
+  EN: Welcome aboard.
+  ES: Bienvenidos a bordo.
+  EN: May I have your name to check the list?
+  ES: ¿Me permite su nombre para verificar la lista?
+  ... (+109 más)
+
+
+📂 BIENVENIDA (100 frases)
+------------------------------------------------------------
+  EN: Good morning! How can I help you today?
+  ES: ¡Buenos días! ¿En qué puedo ayudarle hoy?
+  EN: Welcome, take your time to look around.
+  ES: Bienvenido, tome su tiempo para mirar.
+  EN: Hello, is this your first time with us?
+  ES: Hola, ¿es su primera vez con nosotros?
+  ... (+97 más)
+
+
+📂 OBJECIONES (100 frases)
+------------------------------------------------------------
+  EN: I understand the price is an investment, but the quality is worth it.
+  ES: Entiendo que el precio es una inversión, pero la calidad lo vale.
+  EN: I understand you will think about it, is there anything specific that 
+  ES: Comprendo que lo va a pensar, ¿hay algo específico que le preocupe?
+  EN: It is a bit more expensive, but it will last twice as long as other br
+  ES: Es un poco más caro, pero le durará el doble que otras marcas.
+  ... (+97 más)
+
+
+📂 CIERRE (100 frases)
+------------------------------------------------------------
+  EN: Would you like me to gift-wrap it for you?
+  ES: ¿Le gustaría que se lo envuelva para regalo?
+  EN: Do you prefer to pay by card or cash?
+  ES: ¿Prefiere pagar con tarjeta o efectivo?
+  EN: Shall I put it in a bag or do you prefer a box?
+  ES: ¿Se lo llevo en una bolsa o prefiere caja?
+  ... (+97 más)
+
+
+📂 POSTVENTA (100 frases)
+------------------------------------------------------------
+  EN: Thank you for your purchase, we hope you enjoy it!
+  ES: Gracias por su compra, ¡esperamos que lo disfrute!
+  EN: Did everything go well with your product?
+  ES: ¿Todo salió bien con su producto?
+  EN: We are here for any questions you may have.
+  ES: Estamos aquí para cualquier duda que tenga.
+  ... (+97 más)
+
+
+📂 CONCIERGE (100 frases)
+------------------------------------------------------------
+  EN: Good morning, how can I assist you today?
+  ES: Buenos días, ¿en qué puedo asistirle hoy?
+  EN: I am at your disposal for any request.
+  ES: Estoy a su disposición para cualquier solicitud.
+  EN: Would you like to book a tour or activity?
+  ES: ¿Desea reservar un tour o una actividad?
+  ... (+97 más)
+
+
+📂 HOSTES (98 frases)
+------------------------------------------------------------
+  EN: Welcome to our resort! How are you today?
+  ES: ¡Bienvenido a nuestro resort! ¿Cómo está hoy?
+  EN: Do you have a reservation with us?
+  ES: ¿Tiene una reservación con nosotros?
+  EN: Could you give me your full name, please?
+  ES: ¿Podría darme su nombre completo, por favor?
+  ... (+95 más)
+
+
+📂 REGALOS (70 frases)
+------------------------------------------------------------
+  EN: I'm looking for a typical gift from this country; what do you recommen
+  ES: Busco un regalo típico de este país, ¿qué me recomienda?
+  EN: Do you have something I can take to my family?
+  ES: ¿Tienen algo que pueda llevar a mi familia?
+  EN: Can you gift-wrap it for me?
+  ES: ¿Pueden envolverlo para regalo?
+  ... (+67 más)
+
+
+📂 SOUVENIRS (70 frases)
+------------------------------------------------------------
+  EN: Where can I buy a typical souvenir from here?
+  ES: ¿Dónde puedo comprar un recuerdo típico de aquí?
+  EN: Is this souvenir made in the country?
+  ES: ¿Este recuerdo está hecho en el país?
+  EN: Is it handmade or factory-made?
+  ES: ¿Es artesanal o industrial?
+  ... (+67 más)
+
+
+📂 TAXFREE (70 frases)
+------------------------------------------------------------
+  EN: Do you offer tax-free shopping?
+  ES: ¿Hacen tax free?
+  EN: What is the minimum purchase for tax-free?
+  ES: ¿Cuál es el mínimo de compra para tax free?
+  EN: Can you give me the tax-free form?
+  ES: ¿Me pueden dar el formulario de tax free?
+  ... (+67 más)
+
+
+📂 PRECIOS (70 frases)
+------------------------------------------------------------
+  EN: How much does this cost?
+  ES: ¿Cuánto cuesta esto?
+  EN: Is this the final price?
+  ES: ¿Este es el precio final?
+  EN: Does the price include taxes?
+  ES: ¿El precio incluye impuestos?
+  ... (+67 más)
+
+
+📂 PRODUCTO (60 frases)
+------------------------------------------------------------
+  EN: What material is this product made of?
+  ES: ¿De qué material es este producto?
+  EN: Is it genuine or synthetic leather?
+  ES: ¿Es de cuero genuino o sintético?
+  EN: Do you have another size?
+  ES: ¿Tienen otra talla?
+  ... (+57 más)
+
+
+📂 TEQUILA (51 frases)
+------------------------------------------------------------
+  EN: Welcome to our tasting — let's celebrate Mexican tradition.
+  ES: Bienvenidos a nuestra cata, celebremos la tradición mexicana.
+  EN: This tequila is 100% blue agave, grown in the Jalisco Highlands.
+  ES: Este tequila es 100% agave azul, cultivado en Los Altos de Jalisco.
+  EN: First observe the color: the more aged, the darker and richer.
+  ES: Primero observe el color: entre más añejo, más oscuro y profundo.
+  ... (+48 más)
+
+
+📂 LICORES (50 frases)
+------------------------------------------------------------
+  EN: This whisky has a smoky finish perfect for after dinner.
+  ES: Este whisky tiene un acabado ahumado perfecto para después de la cena.
+  EN: Are you looking for something smooth or with more character for your p
+  ES: ¿Busca algo suave o con más carácter para su paladar?
+  EN: This limited edition is ideal for gifting on special occasions.
+  ES: Esta edición limitada es ideal para regalar en ocasiones especiales.
+  ... (+47 más)
+
+
+📂 PERFUMES (50 frases)
+------------------------------------------------------------
+  EN: This fragrance leaves an unforgettable trail.
+  ES: Esta fragancia deja una estela inolvidable.
+  EN: It is a versatile scent, perfect for day and night.
+  ES: Es un aroma versátil, perfecto para día y noche.
+  EN: Top notes are citrusy, the base is woody.
+  ES: Las notas de salida son cítricas, el fondo es amaderado.
+  ... (+47 más)
+
+
+📂 COSMETICOS (50 frases)
+------------------------------------------------------------
+  EN: This lipstick has long-lasting pigmentation.
+  ES: Este labial tiene pigmentación de larga duración.
+  EN: The formula is waterproof and transfer-proof.
+  ES: La fórmula es resistente al agua y no se transfiere.
+  EN: This foundation adapts to your exact skin tone.
+  ES: Esta base se adapta al tono exacto de su piel.
+  ... (+47 más)
+
+
+📂 SKINCARE (50 frases)
+------------------------------------------------------------
+  EN: This vitamin C serum brightens the face.
+  ES: Este sérum de vitamina C ilumina el rostro.
+  EN: The moisturizer absorbs immediately.
+  ES: La crema hidratante es de absorción inmediata.
+  EN: The sunscreen is dry-touch, no white cast.
+  ES: El protector solar es de toque seco, sin residuo blanco.
+  ... (+47 más)
+
+
+📂 MODA (50 frases)
+------------------------------------------------------------
+  EN: This garment is 100% organic cotton.
+  ES: Esta prenda es de algodón 100% orgánico.
+  EN: The cut is tailored, flattering the figure.
+  ES: El corte es entallado, favorece la figura.
+  EN: It is a timeless piece that never goes out of style.
+  ES: Es una pieza atemporal que nunca pasa de moda.
+  ... (+47 más)
+
+
+📂 CALZADO (50 frases)
+------------------------------------------------------------
+  EN: This shoe has a cushioned insole for comfort.
+  ES: Este zapato tiene una plantilla acolchada para mayor comodidad.
+  EN: The sole is non-slip, very safe.
+  ES: La suela es antideslizante, muy segura.
+  EN: The leather is genuine, softens with use.
+  ES: El cuero es genuino, se suaviza con el uso.
+  ... (+47 más)
+
+
+📂 TECH (50 frases)
+------------------------------------------------------------
+  EN: This phone has a battery that lasts all day.
+  ES: Este celular tiene una batería que dura todo el día.
+  EN: The camera captures professional photos in low light.
+  ES: La cámara captura fotos profesionales con poca luz.
+  EN: These headphones have active noise cancellation.
+  ES: Estos audífonos tienen cancelación de ruido activa.
+  ... (+47 más)
+
+
+📂 HOGAR (50 frases)
+------------------------------------------------------------
+  EN: This lamp creates a warm and cozy atmosphere.
+  ES: Esta lámpara crea un ambiente cálido y acogedor.
+  EN: The sheets are Egyptian cotton, very soft.
+  ES: Las sábanas son de algodón egipcio, muy suaves.
+  EN: This organizer maximizes your closet space.
+  ES: Este organizador maximiza el espacio de su armario.
+  ... (+47 más)
+
+
+📂 SALUD (50 frases)
+------------------------------------------------------------
+  EN: These vitamins are fast-absorbing.
+  ES: Estas vitaminas son de absorción rápida.
+  EN: The supplement is 100% natural, no chemicals.
+  ES: El suplemento es 100% natural, sin químicos.
+  EN: This product strengthens your immune system.
+  ES: Este producto fortalece su sistema inmunológico.
+  ... (+47 más)
+
+
+📂 UPSELLING (50 frases)
+------------------------------------------------------------
+  EN: Would you like to add the extended warranty for a small cost?
+  ES: ¿Le gustaría agregar la garantía extendida por un pequeño costo?
+  EN: This accessory perfectly complements your purchase.
+  ES: Este accesorio complementa perfectamente su compra.
+  EN: Would you like to get the complete set and save 20%?
+  ES: ¿Le gustaría llevar el set completo y ahorrar un 20%?
+  ... (+47 más)
+
+
+📂 RENTA_SEGUROS (50 frases)
+------------------------------------------------------------
+  EN: What types of insurance do you offer?
+  ES: ¿Qué tipos de seguro ofrecen?
+  EN: Does the basic coverage cover third-party damage?
+  ES: ¿La cobertura básica cubre daños a terceros?
+  EN: How much is the full coverage insurance?
+  ES: ¿Cuánto cuesta el seguro a todo riesgo?
+  ... (+47 más)
+
+
+📂 RENTA_INFRACCIONES (50 frases)
+------------------------------------------------------------
+  EN: I got a traffic ticket; what should I do?
+  ES: Me han puesto una multa de tránsito, ¿qué hago?
+  EN: Does the company pay the ticket or do I?
+  ES: ¿La empresa paga la multa o la pago yo?
+  EN: Can I pay the ticket online?
+  ES: ¿Puedo pagar la multa en línea?
+  ... (+47 más)
+
+
+📂 RENTA_PERCANCES (50 frases)
+------------------------------------------------------------
+  EN: I had an accident; what should I do?
+  ES: He tenido un accidente, ¿qué debo hacer?
+  EN: Is anyone injured? We need an ambulance.
+  ES: ¿Hay algún herido? Necesitamos una ambulancia.
+  EN: I need to call the police for the report.
+  ES: Debo llamar a la policía para el reporte.
+  ... (+47 más)
+
+
+📂 RENTA_QUEJAS (50 frases)
+------------------------------------------------------------
+  EN: The car is dirty and smells like smoke.
+  ES: El auto está sucio y huele a humo.
+  EN: The air conditioning doesn't work.
+  ES: El aire acondicionado no funciona.
+  EN: The car makes a strange noise when braking.
+  ES: El auto hace un ruido extraño al frenar.
+  ... (+47 más)
+
+
+📂 YATES (50 frases)
+------------------------------------------------------------
+  EN: Welcome aboard, it's a pleasure to have you today.
+  ES: Bienvenido a bordo, es un placer recibirles hoy.
+  EN: This yacht comfortably accommodates up to 12 people.
+  ES: Este yate tiene capacidad para hasta 12 personas cómodamente.
+  EN: Our captain has over 15 years of sailing experience.
+  ES: Nuestro capitán cuenta con más de 15 años de experiencia navegando.
+  ... (+47 más)
+
+
+📂 JOYERIA (49 frases)
+------------------------------------------------------------
+  EN: This necklace is 925 silver, does not tarnish.
+  ES: Este collar es de plata 925, no se oscurece.
+  EN: The diamond has a cut that maximizes brilliance.
+  ES: El diamante tiene un corte que maximiza el brillo.
+  EN: These earrings are lightweight, do not hurt the ear.
+  ES: Estos aretes son ligeros, no lastiman la oreja.
+  ... (+46 más)
+
+
+📂 TIROLESA (43 frases)
+------------------------------------------------------------
+  EN: Are you ready to fly over the jungle?
+  ES: ¿Está listo para volar sobre la selva?
+  EN: Our main zip line is 300 meters long.
+  ES: Nuestra tirolesa principal tiene 300 metros de longitud.
+  EN: We will explain how to use the safety harness.
+  ES: Le explicaremos cómo usar el arnés de seguridad.
+  ... (+40 más)
+
+
+📂 BUCEO (43 frases)
+------------------------------------------------------------
+  EN: The diving equipment is included in your tour.
+  ES: El equipo de buceo está incluido en su tour.
+  EN: We will show you how to use the equipment before entering the water.
+  ES: Le enseñaremos cómo usar el equipo antes de entrar al agua.
+  EN: Breathe calmly and naturally through the regulator.
+  ES: Respire tranquilo y natural a través del regulador.
+  ... (+40 más)
+
+
+📂 CUATRIMOTOS (43 frases)
+------------------------------------------------------------
+  EN: Adjust your seat and mirrors before starting.
+  ES: Ajuste su asiento y espejos antes de arrancar.
+  EN: Always wear your helmet throughout the tour.
+  ES: Use siempre su casco durante todo el recorrido.
+  EN: Drive slowly on curves, the trail can be slippery.
+  ES: Conduzca despacio en las curvas, el camino puede resbalar.
+  ... (+40 más)
+
+
+📂 CALIFICACION (39 frases)
+------------------------------------------------------------
+  EN: How many times a year do you usually travel?
+  ES: ¿Cuántas veces al año suelen viajar?
+  EN: Do you prefer beach, mountain, or city?
+  ES: ¿Prefieren playa, montaña o ciudad?
+  EN: Do you usually travel in high or low season?
+  ES: ¿Suelen viajar en temporada alta o baja?
+  ... (+36 más)
+
+
+📂 PRESENTACION (39 frases)
+------------------------------------------------------------
+  EN: Our vacation club gives you access to multiple destinations.
+  ES: Nuestro club vacacional les da acceso a múltiples destinos.
+  EN: We're not a timeshare; we're a residential club with points.
+  ES: No somos un timeshare; somos un club residencial con puntos.
+  EN: With our points you can choose when and where to travel.
+  ES: Con nuestros puntos pueden elegir cuándo y dónde viajar.
+  ... (+36 más)
+
+
+📂 PRECIO (39 frases)
+------------------------------------------------------------
+  EN: The membership includes an annual points package.
+  ES: La membresía incluye un paquete de puntos anuales.
+  EN: Would you like to know the cost of the membership?
+  ES: ¿Les gustaría conocer el costo de la membresía?
+  EN: The price depends on the points package you choose.
+  ES: El precio depende del paquete de puntos que elijan.
+  ... (+36 más)
+
+
+📂 TOUR (38 frases)
+------------------------------------------------------------
+  EN: I invite you to a 90-minute tour, no obligation.
+  ES: Les invito a un tour de 90 minutos, sin compromiso.
+  EN: The tour includes a walk through our facilities.
+  ES: El tour incluye un recorrido por nuestras instalaciones.
+  EN: During the tour we'll explain the club's benefits.
+  ES: Durante el tour les explicaremos los beneficios del club.
+  ... (+35 más)
+
+
+📂 PREGUNTAS_CLIENTES (38 frases)
+------------------------------------------------------------
+  EN: Excuse me, where is the bathroom?
+  ES: Disculpe, ¿dónde está el baño?
+  EN: Can I pay with dollars?
+  ES: ¿Puedo pagar con dólares?
+  EN: Do you have change for a hundred dollars?
+  ES: ¿Tienen cambio para cien dólares?
+  ... (+35 más)
+
+
+📂 INFORMACION (33 frases)
+------------------------------------------------------------
+  EN: Do you have any questions about schedules or prices?
+  ES: ¿Tienen alguna duda sobre horarios o precios?
+  EN: Our park is open daily from 8:00 AM to 6:00 PM.
+  ES: Nuestro parque abre todos los días de 8:00 a 18:00 horas.
+  EN: Wear comfortable clothing and bring your sunscreen.
+  ES: Use ropa cómoda y traiga su bloqueador solar.
+  ... (+30 más)
+
+
+📂 PAQUETES (32 frases)
+------------------------------------------------------------
+  EN: We have all-inclusive packages with special discounts.
+  ES: Tenemos paquetes todo incluido con descuento especial.
+  EN: Combine zip lines + diving + yacht in one amazing day.
+  ES: Combine tirolesas + buceo + yate en un solo día increíble.
+  EN: Our star package includes four activities and lunch.
+  ES: El paquete estrella incluye cuatro actividades y almuerzo.
+  ... (+29 más)
+
+
+📂 SEGURIDAD (30 frases)
+------------------------------------------------------------
+  EN: Excuse me, do you have your room key?
+  ES: Disculpe, ¿tiene su llave de habitación?
+  EN: Can you please show me your wristband?
+  ES: ¿Puede mostrarme su pulsera, por favor?
+  EN: I am sorry, this area is for guests only.
+  ES: Lo siento, esta área es solo para huéspedes.
+  ... (+27 más)
+
+
+📂 LAVANDERIA (30 frases)
+------------------------------------------------------------
+  EN: Do you have laundry service?
+  ES: ¿Tienen servicio de lavandería?
+  EN: How much does laundry service cost?
+  ES: ¿Cuánto cuesta el servicio de lavandería?
+  EN: When will my clothes be ready?
+  ES: ¿Cuándo estará lista mi ropa?
+  ... (+27 más)
+
+
+📂 NINERA (30 frases)
+------------------------------------------------------------
+  EN: Do you offer babysitting services?
+  ES: ¿Ofrecen servicio de niñera?
+  EN: How much does the babysitter charge per hour?
+  ES: ¿Cuánto cobra la niñera por hora?
+  EN: Do you have certified babysitters?
+  ES: ¿Tienen niñeras certificadas?
+  ... (+27 más)
+
+
+📂 BARTENDER (30 frases)
+------------------------------------------------------------
+  EN: What can I get you to drink?
+  ES: ¿Qué le puedo servir de tomar?
+  EN: Would you like it frozen or on the rocks?
+  ES: ¿La quiere frappé o con hielo?
+  EN: Do you want salt on the rim?
+  ES: ¿Desea sal en el borde?
+  ... (+27 más)
+
+
+📂 WEDDING_PLANNER (30 frases)
+------------------------------------------------------------
+  EN: Congratulations on your engagement!
+  ES: ¡Felicidades por su compromiso!
+  EN: Do you have a date in mind for the wedding?
+  ES: ¿Tiene una fecha en mente para la boda?
+  EN: How many guests are you planning to invite?
+  ES: ¿Cuántos invitados planean invitar?
+  ... (+27 más)
+
+
+📂 FOTOGRAFO (30 frases)
+------------------------------------------------------------
+  EN: Would you like a photo session during your tour?
+  ES: ¿Desea una sesión de fotos durante su tour?
+  EN: Would you like to buy the photos of your experience?
+  ES: ¿Desea comprar las fotos de su experiencia?
+  EN: Would you like a family photo on the beach?
+  ES: ¿Desea una foto familiar en la playa?
+  ... (+27 más)
+
+
+📂 CAMARISTA (29 frases)
+------------------------------------------------------------
+  EN: Good morning, I am here to clean your room.
+  ES: Buenos días, estoy aquí para limpiar su habitación.
+  EN: Would you like me to come back later?
+  ES: ¿Desea que regrese más tarde?
+  EN: I need to change the bed sheets today.
+  ES: Necesito cambiar las sábanas hoy.
+  ... (+26 más)
+
+
+📂 AUDITORIA_NOCTURNA (29 frases)
+------------------------------------------------------------
+  EN: Good evening, front desk. How can I help you?
+  ES: Buenas noches, recepción. ¿En qué puedo ayudarle?
+  EN: Is there a problem with your key card?
+  ES: ¿Hay un problema con su tarjeta de acceso?
+  EN: I am sorry, the restaurant is closed now.
+  ES: Lo siento, el restaurante está cerrado ahora.
+  ... (+26 más)
+
+
+📂 CHEF (29 frases)
+------------------------------------------------------------
+  EN: How do you want the fish prepared?
+  ES: ¿Cómo desea el pescado preparado?
+  EN: Would you like the dish spicy or mild?
+  ES: ¿Desea el platillo picante o suave?
+  EN: How would you like your eggs?
+  ES: ¿Cómo desea sus huevos?
+  ... (+26 más)
+
+
+📂 GUEST_RELATIONS (29 frases)
+------------------------------------------------------------
+  EN: Welcome to our resort, I am your guest relations manager.
+  ES: Bienvenido a nuestro resort, soy su gerente de relaciones con huéspede
+  EN: How is your stay so far?
+  ES: ¿Cómo va su estancia hasta ahora?
+  EN: Is there anything we can do to improve your experience?
+  ES: ¿Hay algo que podamos hacer para mejorar su experiencia?
+  ... (+26 más)
+
+
+📂 VENTAS_SPA (29 frases)
+------------------------------------------------------------
+  EN: Would you like a relaxing or deep tissue massage?
+  ES: ¿Desea un masaje relajante o descontracturante?
+  EN: Would you like a couple massage?
+  ES: ¿Desea un masaje en pareja?
+  EN: Would you like a facial treatment?
+  ES: ¿Desea un tratamiento facial?
+  ... (+26 más)
+
+
+📂 BEACH_ATTENDANT (29 frases)
+------------------------------------------------------------
+  EN: Would you like a chair and umbrella on the beach?
+  ES: ¿Desea una silla y sombrilla en la playa?
+  EN: Where would you like to sit?
+  ES: ¿Dónde le gustaría sentarse?
+  EN: Would you like a front-row chair?
+  ES: ¿Desea una silla en primera fila?
+  ... (+26 más)
+
+
+📂 MANTENIMIENTO (28 frases)
+------------------------------------------------------------
+  EN: Do you need maintenance in your room?
+  ES: ¿Necesita mantenimiento en su habitación?
+  EN: I am here to fix the air conditioning.
+  ES: Estoy aquí para arreglar el aire acondicionado.
+  EN: I need to check the bathroom faucet.
+  ES: Necesito revisar el grifo del baño.
+  ... (+25 más)
+
+
+📂 MESERO_RESTAURANTE (28 frases)
+------------------------------------------------------------
+  EN: Welcome to our restaurant, do you have a reservation?
+  ES: Bienvenido a nuestro restaurante, ¿tiene reservación?
+  EN: How many people in your party?
+  ES: ¿Cuántas personas en su grupo?
+  EN: Would you prefer a table inside or on the terrace?
+  ES: ¿Prefiere mesa adentro o en la terraza?
+  ... (+25 más)
+
+
+📂 RENTA_RESERVA (20 frases)
+------------------------------------------------------------
+  EN: Do you have any cars available for today?
+  ES: ¿Tienen autos disponibles para hoy?
+  EN: I would like to book a car for three days.
+  ES: Quisiera reservar un auto por tres días.
+  EN: What is the daily rate for the compact car?
+  ES: ¿Cuál es la tarifa diaria del auto compacto?
+  ... (+17 más)
+
+
+📂 BOTONES (20 frases)
+------------------------------------------------------------
+  EN: Welcome to the hotel, may I take your luggage?
+  ES: Bienvenido al hotel, ¿me permite su equipaje?
+  EN: Your room is in building B, I will escort you.
+  ES: Su habitación es en el edificio B, los acompaño.
+  EN: Let me explain how to use the electronic door key.
+  ES: Le explico cómo usar la llave electrónica de la puerta.
+  ... (+17 más)
+
+
+📂 SPA (20 frases)
+------------------------------------------------------------
+  EN: Welcome to the spa, do you have an appointment booked?
+  ES: Bienvenido al spa, ¿tiene alguna cita reservada?
+  EN: What type of massage do you prefer, relaxing or deep tissue?
+  ES: ¿Qué tipo de masaje prefiere, relajante o descontracturante?
+  EN: The massage includes access to the jacuzzi and sauna.
+  ES: El masaje incluye acceso al jacuzzi y sauna.
+  ... (+17 más)
+
+
+📂 DIALOGOS (20 frases)
+------------------------------------------------------------
+  EN: Where is the bathroom?
+  ES: ¿Dónde está el baño?
+  EN: How much does it cost?
+  ES: ¿Cuánto cuesta?
+  EN: Do you accept credit cards?
+  ES: ¿Aceptan tarjeta?
+  ... (+17 más)
+
+
+📂 HOUSEKEEPING (18 frases)
+------------------------------------------------------------
+  EN: Good morning, I'm from housekeeping. May I come in to clean?
+  ES: Buenos días, soy del departamento de ama de llaves. ¿Puedo pasar a lim
+  EN: Would you like me to come back later to make up the room?
+  ES: ¿Desea que regrese más tarde para hacer la habitación?
+  EN: Do you need more towels or bathroom amenities?
+  ES: ¿Necesita más toallas o amenidades para el baño?
+  ... (+15 más)
+
+
+📂 AREAS_PUBLICAS (18 frases)
+------------------------------------------------------------
+  EN: The pool area closes at 10 PM.
+  ES: El área de la piscina cierra a las 10 de la noche.
+  EN: Where can I get towels for the pool?
+  ES: ¿Dónde puedo conseguir toallas para la alberca?
+  EN: The public restrooms are next to the main lobby.
+  ES: Los baños públicos están junto al lobby principal.
+  ... (+15 más)
+
+
+📂 BANQUETES (18 frases)
+------------------------------------------------------------
+  EN: Welcome to your event, do you have an assigned table?
+  ES: Bienvenidos a su evento, ¿tienen una mesa asignada?
+  EN: The banquet menu has a vegetarian option.
+  ES: El menú de banquete tiene opción vegetariana.
+  EN: Does anyone in your group have food allergies?
+  ES: ¿Alguien de su grupo tiene alergias alimentarias?
+  ... (+15 más)
+
+
+📂 RECEPCION (16 frases)
+------------------------------------------------------------
+  EN: Welcome, under what name is the reservation?
+  ES: Bienvenido, ¿a nombre de quién es la reservación?
+  EN: Could you give me your passport or ID for check-in?
+  ES: ¿Podría darme su pasaporte o identificación para el check-in?
+  EN: Check-in is at 3 PM, would you like to wait at the lobby bar?
+  ES: El check-in es a las 3 PM, ¿gusta esperar en el lobby bar?
+  ... (+13 más)
+
+
+📂 ANIMACION (15 frases)
+------------------------------------------------------------
+  EN: Good morning! Ready for the beach volleyball tournament?
+  ES: ¡Buenos días! ¿Listos para el torneo de voleibol playa?
+  EN: Zumba class starts in 10 minutes at the pool.
+  ES: La clase de zumba comienza en 10 minutos en la alberca.
+  EN: At night there is a fire show on the beach.
+  ES: Por la noche hay show de fuego en la playa.
+  ... (+12 más)
+
