@@ -7443,266 +7443,266 @@ const db_master = [
   {
     "e": "¿Cuántas veces al año suelen viajar?",
     "n": "How many times a year do you usually travel?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Viajamos unas 3 veces al año.",
     "rn": "We travel about 3 times a year."
   },
   {
     "e": "¿Prefieren playa, montaña o ciudad?",
     "n": "Do you prefer beach, mountain, or city?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Definitivamente preferimos la playa.",
     "rn": "We definitely prefer the beach."
   },
   {
     "e": "¿Suelen viajar en temporada alta o baja?",
     "n": "Do you usually travel in high or low season?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Usualmente en temporada baja para evitar multitudes.",
     "rn": "Usually in low season to avoid crowds."
   },
   {
     "e": "¿Viajan con niños?",
     "n": "Do you travel with children?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, tenemos dos hijos.",
     "rn": "Yes, we have two kids."
   },
   {
     "e": "¿Cuántas personas viven en su hogar?",
     "n": "How many people live in your household?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Somos cuatro.",
     "rn": "There are four of us."
   },
   {
     "e": "¿Prefieren resorts todo incluido o ciudades?",
     "n": "Do you prefer all-inclusive resorts or cities?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Preferimos todo incluido, es más relajante.",
     "rn": "We prefer all-inclusive, it's more relaxing."
   },
   {
     "e": "¿Acostumbran hospedarse en hoteles de lujo?",
     "n": "Do you usually stay at luxury hotels?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, nos gusta hospedarnos en hoteles de 5 estrellas.",
     "rn": "Yes, we like to stay at 5-star hotels."
   },
   {
     "e": "¿Cuánto destinan al año en vacaciones?",
     "n": "How much do you spend a year on vacations?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Usualmente gastamos alrededor de $5,000 al año.",
     "rn": "We usually spend around $5,000 a year."
   },
   {
     "e": "¿Les gustaría viajar más seguido?",
     "n": "Would you like to travel more often?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, por eso mismo estamos aquí.",
     "rn": "Yes, that's exactly why we are here."
   },
   {
     "e": "¿Suelen planear sus vacaciones con tiempo?",
     "n": "Do you usually plan your vacations in advance?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, los planeamos con unos 6 meses de anticipación.",
     "rn": "Yes, we plan them about 6 months ahead."
   },
   {
     "e": "¿Han pensado en tener un lugar fijo para vacacionar?",
     "n": "Have you thought about having a fixed place to vacation?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, lo hemos pensado.",
     "rn": "Yes, we have thought about it."
   },
   {
     "e": "¿Qué es lo más importante para ustedes al viajar?",
     "n": "What is most important to you when traveling?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "La comodidad y la seguridad son nuestras prioridades.",
     "rn": "Comfort and safety are our priorities."
   },
   {
     "e": "¿Valoran más la comodidad o la aventura?",
     "n": "Do you value comfort or adventure more?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "La comodidad, definitivamente.",
     "rn": "Comfort, definitely."
   },
   {
     "e": "¿Suelen viajar en pareja, en familia o con amigos?",
     "n": "Do you usually travel as a couple, with family, or with friends?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Principalmente en familia.",
     "rn": "Mostly as a family."
   },
   {
     "e": "¿Cuántos días suelen tomar de vacaciones al año?",
     "n": "How many vacation days do you usually take per year?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Tomamos alrededor de 15 días al año.",
     "rn": "We take about 15 days a year."
   },
   {
     "e": "¿Tienen alguna fecha especial que celebren viajando?",
     "n": "Do you have a special date you celebrate by traveling?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, nuestro aniversario en junio.",
     "rn": "Yes, our anniversary in June."
   },
   {
     "e": "¿Han viajado fuera del país en el último año?",
     "n": "Have you traveled abroad in the last year?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, fuimos a Europa el verano pasado.",
     "rn": "Yes, we went to Europe last summer."
   },
   {
     "e": "¿Qué los motiva a viajar?",
     "n": "What motivates you to travel?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Crear recuerdos con nuestra familia.",
     "rn": "Creating memories with our family."
   },
   {
     "e": "¿Qué es lo que menos les gusta de planear vacaciones?",
     "n": "What do you like least about planning vacations?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "La logística y encontrar hoteles.",
     "rn": "The logistics and finding hotels."
   },
   {
     "e": "Nuestro club vacacional les da acceso a múltiples destinos.",
     "n": "Our vacation club gives you access to multiple destinations.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "No somos un timeshare; somos un club residencial con puntos.",
     "n": "We're not a timeshare; we're a residential club with points.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Con nuestros puntos pueden elegir cuándo y dónde viajar.",
     "n": "With our points you can choose when and where to travel.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club les permite disfrutar de hoteles y resorts asociados.",
     "n": "The club allows you to enjoy partner hotels and resorts.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los puntos son flexibles y no caducan tan rápido.",
     "n": "The points are flexible and don't expire so quickly.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Pueden usar sus puntos en temporada alta o baja.",
     "n": "You can use your points in high or low season.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Nuestro club les da acceso preferencial a promociones.",
     "n": "Our club gives you preferential access to promotions.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Formar parte del club es una membresía, no una compra de propiedad.",
     "n": "Being part of the club is a membership, not a property purchase.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "La diferencia es que no están atados a una sola semana.",
     "n": "The difference is that you're not tied to a single week.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Pueden intercambiar sus puntos por noches en otros destinos.",
     "n": "You can exchange your points for nights in other destinations.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club tiene más de cien destinos afiliados.",
     "n": "The club has over a hundred affiliated destinations.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Contamos con un equipo de atención personalizado.",
     "n": "We have a personalized customer service team.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Sus puntos se administran desde una app o página web.",
     "n": "Your points are managed from an app or website.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "También pueden regalar noches a familiares.",
     "n": "You can also gift nights to family members.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club les da beneficios en restaurantes y spas.",
     "n": "The club gives you benefits at restaurants and spas.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "No hay obligación de viajar todos los años.",
     "n": "There is no obligation to travel every year.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hoy en día muchas familias prefieren este modelo.",
     "n": "Nowadays many families prefer this model.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Lo importante es que su inversión se convierta en experiencias.",
     "n": "The important thing is that your investment becomes experiences.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club es ideal para quienes aman viajar con flexibilidad.",
     "n": "The club is ideal for those who love to travel with flexibility.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
@@ -11223,70 +11223,70 @@ const db_master = [
   {
     "e": "¿Tienen alguna duda sobre horarios o precios?",
     "n": "Do you have any questions about schedules or prices?",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "No, todo está muy claro, gracias.",
     "rn": "No, everything is very clear, thank you."
   },
   {
     "e": "Nuestro parque abre todos los días de 8:00 a 18:00 horas.",
     "n": "Our park is open daily from 8:00 AM to 6:00 PM.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Use ropa cómoda y traiga su bloqueador solar.",
     "n": "Wear comfortable clothing and bring your sunscreen.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tenemos regaderas y vestuarios para que se refresquen después.",
     "n": "We have showers and changing rooms so you can freshen up afterwards.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Su seguridad es nuestra prioridad, siga siempre las indicaciones del personal.",
     "n": "Your safety is our priority — always follow staff instructions.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Las fotos oficiales las puede recoger en nuestra tienda de recuerdos.",
     "n": "Official photos can be picked up at our souvenir shop.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aceptamos tarjetas de crédito, débito y efectivo en moneda local y dólares.",
     "n": "We accept credit cards, debit cards, cash in local currency and USD.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Tienen alguna condición médica que debamos conocer?",
     "n": "Do you have any medical conditions we should be aware of?",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "No, estoy completamente sano.",
     "rn": "No, I am completely healthy."
   },
   {
     "e": "Gracias por visitarnos, ¡compartan sus fotos con nosotros!",
     "n": "Thank you for visiting — please share your photos with us!",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "¡Que tengan una experiencia inolvidable en nuestro paraíso!",
     "n": "Wishing you an unforgettable experience in our paradise!",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
@@ -11370,7 +11370,7 @@ const db_master = [
   {
     "e": "Siga nuestras redes sociales para ver fotos y promociones.",
     "n": "Follow our social media for photos and promotions.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
@@ -11426,7 +11426,7 @@ const db_master = [
   {
     "e": "¿Recomendaría nuestro parque a sus amigos y familiares? ¡Gracias por su visita!",
     "n": "Would you recommend our park to friends and family? Thank you for visiting!",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
@@ -11489,7 +11489,7 @@ const db_master = [
   {
     "e": "Todas nuestras actividades incluyen instructores certificados y equipo seguro.",
     "n": "All our activities include certified instructors and safe equipment.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
@@ -12343,280 +12343,280 @@ const db_master = [
   {
     "e": "¿Cómo calificaría su experiencia del 1 al 10?",
     "n": "How would you rate your experience from 1 to 10?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Le daría un 10 perfecto.",
     "rn": "I would give it a perfect 10."
   },
   {
     "e": "Su opinión nos ayuda a mejorar nuestros servicios.",
     "n": "Your feedback helps us improve our services.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Qué fue lo que más le gustó de su visita?",
     "n": "What did you like most about your visit?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Me encantaron los guías y las hermosas vistas.",
     "rn": "I loved the guides and the beautiful views."
   },
   {
     "e": "¿Hubo algo que no cumpliera sus expectativas?",
     "n": "Was there anything that didn't meet your expectations?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "No, todo superó mis expectativas.",
     "rn": "No, everything exceeded my expectations."
   },
   {
     "e": "Nos encantaría que nos deje una reseña en Google Maps.",
     "n": "We would love for you to leave us a review on Google Maps.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Recomendaría este tour a sus amigos y familiares?",
     "n": "Would you recommend this tour to your friends and family?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, definitivamente lo recomendaré.",
     "rn": "Yes, I will definitely recommend it."
   },
   {
     "e": "Lamento mucho que no haya sido perfecto, lo revisaremos.",
     "n": "I am very sorry it was not perfect, we will look into it.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿El guía fue claro y amable durante el recorrido?",
     "n": "Was the guide clear and friendly during the tour?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, el guía fue excelente.",
     "rn": "Yes, the guide was excellent."
   },
   {
     "e": "Valoramos mucho su honestidad para poder mejorar.",
     "n": "We highly value your honesty so we can improve.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿La relación calidad-precio le pareció justa?",
     "n": "Did you find the price-quality ratio fair?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, valió la pena cada centavo.",
     "rn": "Yes, it was worth every penny."
   },
   {
     "e": "Tómese un minuto para llenar esta pequeña encuesta.",
     "n": "Take a minute to fill out this short survey.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si deja 5 estrellas, le regalamos un recuerdo en la tienda.",
     "n": "If you leave 5 stars, we will give you a souvenir at the shop.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Se sintió seguro durante todas las actividades?",
     "n": "Did you feel safe during all the activities?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, me sentí muy seguro en todo momento.",
     "rn": "Yes, I felt very safe at all times."
   },
   {
     "e": "Gracias por su tiempo, su opinión es muy valiosa.",
     "n": "Thank you for your time, your opinion is very valuable.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Hubo algún miembro del staff que destacara por su servicio?",
     "n": "Was there any staff member who stood out for their service?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, nuestro guía fue muy atento.",
     "rn": "Yes, our guide was very attentive."
   },
   {
     "e": "¿El proceso de reserva fue fácil y rápido?",
     "n": "Was the booking process easy and fast?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, fue muy rápido.",
     "rn": "Yes, it was very quick."
   },
   {
     "e": "¿La comida y las bebidas estuvieron a la altura?",
     "n": "Were the food and drinks up to standard?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Sí, la comida estaba deliciosa.",
     "rn": "Yes, the food was delicious."
   },
   {
     "e": "¿Qué podríamos hacer para ganar sus 5 estrellas la próxima vez?",
     "n": "What could we do to earn your 5 stars next time?",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "Solo sigan haciendo un gran trabajo.",
     "rn": "Just keep up the great work."
   },
   {
     "e": "Su satisfacción es nuestra prioridad número uno.",
     "n": "Your satisfaction is our number one priority.",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¡Esperamos volver a verlo pronto por aquí!",
     "n": "We hope to see you again here soon!",
-    "c": "calificacion",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "Buenos días, mi nombre es [Nombre] y seré su guía hoy.",
     "n": "Good morning, my name is [Name] and I will be your guide today.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Bienvenidos a bordo, estamos felices de tenerlos aquí.",
     "n": "Welcome aboard, we are happy to have you here.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Les presento a nuestro equipo de trabajo.",
     "n": "Let me introduce you to our work team.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tengo 5 años de experiencia en este destino.",
     "n": "I have 5 years of experience in this destination.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estoy aquí para asegurarme de que tengan un día increíble.",
     "n": "I am here to make sure you have an amazing day.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Permítanme explicarles cómo funcionará el día de hoy.",
     "n": "Let me explain how today is going to work.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por favor, presten atención a las instrucciones de seguridad.",
     "n": "Please pay attention to the safety instructions.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Alguien tiene alguna pregunta antes de comenzar?",
     "n": "Does anyone have any questions before we start?",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "No, estamos listos para empezar.",
     "rn": "No, we are ready to go."
   },
   {
     "e": "Si necesitan algo, no duden en llamarme.",
     "n": "If you need anything, don't hesitate to call me.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hoy aprenderemos sobre la historia y la cultura local.",
     "n": "Today we will learn about local history and culture.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estamos en contacto con la base por cualquier emergencia.",
     "n": "We are in contact with the base for any emergency.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Este es el asistente que los acompañará en el bote.",
     "n": "This is the assistant who will accompany you on the boat.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Somos un equipo certificado y apasionado por el servicio.",
     "n": "We are a certified team, passionate about service.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Mi objetivo es que se lleven un recuerdo inolvidable.",
     "n": "My goal is for you to take away an unforgettable memory.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Antes de empezar, vamos a conocernos un poco.",
     "n": "Before we start, let's get to know each other a bit.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "A nombre de la empresa, les doy la más cordial bienvenida.",
     "n": "On behalf of the company, I give you the warmest welcome.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Les agradezco su confianza al elegirnos.",
     "n": "I thank you for your trust in choosing us.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estaremos divididos en dos grupos para mayor comodidad.",
     "n": "We will be divided into two groups for greater comfort.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por favor, revisen que tengan todo su equipo.",
     "n": "Please check that you have all your gear.",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "¡Vamos a pasarla muy bien!",
     "n": "We are going to have a great time!",
-    "c": "presentacion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
@@ -12763,140 +12763,140 @@ const db_master = [
   {
     "e": "El horario de atención es de 8 de la mañana a 6 de la tarde.",
     "n": "Our hours of operation are 8 AM to 6 PM.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los baños se encuentran al fondo a la derecha.",
     "n": "The restrooms are located in the back on the right.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hay una tienda de conveniencia a dos cuadras de aquí.",
     "n": "There is a convenience store two blocks from here.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Contamos con servicio de wifi gratuito en el lobby.",
     "n": "We have free Wi-Fi service in the lobby.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "El transporte pasa cada 30 minutos por la entrada.",
     "n": "The shuttle passes every 30 minutes by the entrance.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede dejar su equipaje en la recepción sin costo.",
     "n": "You can leave your luggage at the reception at no cost.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "En caso de extraviar algo, acuda a servicio al cliente.",
     "n": "If you lose something, go to customer service.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "No hay cajero automático dentro, pero sí en la plaza.",
     "n": "There is no ATM inside, but there is one at the plaza.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "La playa es de acceso público y muy segura.",
     "n": "The beach is public access and very safe.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "El hospital más cercano está a 10 minutos en taxi.",
     "n": "The nearest hospital is 10 minutes away by taxi.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita un mapa de la zona? Se lo puedo dar.",
     "n": "Do you need a map of the area? I can give you one.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los niños deben estar acompañados por un adulto.",
     "n": "Children must be accompanied by an adult.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "El agua de la llave es potable, puede tomarla.",
     "n": "The tap water is potable, you can drink it.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Para llamar a un taxi, marque este número.",
     "n": "To call a taxi, dial this number.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "La farmacia abre hasta las 10 de la noche.",
     "n": "The pharmacy is open until 10 PM.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede rentar sillas y sombrillas en la playa.",
     "n": "You can rent chairs and umbrellas on the beach.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "La propina es opcional, pero muy agradecida.",
     "n": "Tipping is optional but highly appreciated.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hay estacionamiento gratuito para clientes.",
     "n": "There is free parking for customers.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "El restaurante principal abre a partir de la 1 PM.",
     "n": "The main restaurant opens from 1 PM onwards.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede cargar su celular en las estaciones de la recepción.",
     "n": "You can charge your phone at the reception stations.",
-    "c": "informacion",
+    "c": "preguntas_generales",
     "re": "",
     "rn": ""
   },
@@ -18454,140 +18454,140 @@ const db_master = [
   {
     "e": "¿Dónde está el baño?",
     "n": "Where is the bathroom?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Está al fondo a la derecha, junto al área de la piscina.",
     "rn": "It is in the back to the right, next to the pool area."
   },
   {
     "e": "¿Cuánto cuesta?",
     "n": "How much does it cost?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "El precio es de 45 dólares por persona, con todo incluido.",
     "rn": "The price is 45 dollars per person, all-inclusive."
   },
   {
     "e": "¿Aceptan tarjeta?",
     "n": "Do you accept credit cards?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, aceptamos Visa, Mastercard y American Express.",
     "rn": "Yes, we accept Visa, Mastercard, and American Express."
   },
   {
     "e": "¿Tienen cambio para 100 dólares?",
     "n": "Do you have change for 100 dollars?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, permítame un momento para revisar la caja.",
     "rn": "Yes, let me check the register for a moment."
   },
   {
     "e": "¿A qué hora sale el tour?",
     "n": "What time does the tour leave?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "La salida es a las 9:00 de la mañana en el lobby principal.",
     "rn": "The departure is at 9:00 AM in the main lobby."
   },
   {
     "e": "¿Qué pasa si llueve?",
     "n": "What happens if it rains?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "El tour se reprograma sin costo o le devolvemos su dinero.",
     "rn": "The tour is rescheduled at no cost or we refund your money."
   },
   {
     "e": "¿Necesito saber nadar?",
     "n": "Do I need to know how to swim?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "No se preocupe, usamos chalecos salvavidas y hay guías en el agua.",
     "rn": "Don't worry, we use life jackets and there are guides in the water."
   },
   {
     "e": "¿Cómo llamo a un taxi?",
     "n": "How do I call a taxi?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Puedo llamarlo por usted, o hay un módulo de taxis en la entrada.",
     "rn": "I can call one for you, or there is a taxi stand at the entrance."
   },
   {
     "e": "¿Tienen esto en otra talla?",
     "n": "Do you have this in another size?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Déjeme revisar el almacén, ¿qué talla necesita?",
     "rn": "Let me check the stockroom, what size do you need?"
   },
   {
     "e": "¿El tour incluye comida?",
     "n": "Does the tour include food?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, incluye un buffet y bebidas ilimitadas durante el recorrido.",
     "rn": "Yes, it includes a buffet and unlimited drinks during the tour."
   },
   {
     "e": "¿Me pueden tomar una foto?",
     "n": "Can you take a picture of me?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "¡Con mucho gusto! Póngase junto a la fuente, por favor.",
     "rn": "With pleasure! Please stand next to the fountain."
   },
   {
     "e": "¿Hay un doctor cerca?",
     "n": "Is there a doctor nearby?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, el hotel cuenta con servicio médico 24 horas.",
     "rn": "Yes, the hotel has a 24-hour medical service."
   },
   {
     "e": "¿Es seguro caminar de noche?",
     "n": "Is it safe to walk at night?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, la zona turística es muy segura y está bien iluminada.",
     "rn": "Yes, the tourist area is very safe and well-lit."
   },
   {
     "e": "¿Dónde está la playa?",
     "n": "Where is the beach?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Saliendo del lobby, cruce el jardín y llegará directo.",
     "rn": "Exit the lobby, cross the garden, and you will arrive directly."
   },
   {
     "e": "¿Tienen toallas para la alberca?",
     "n": "Do you have pool towels?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, el encargado de la alberca se las proporcionará.",
     "rn": "Yes, the pool attendant will provide them to you."
   },
   {
     "e": "¿Puedo dejar mi equipaje?",
     "n": "Can I leave my luggage?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, en recepción se lo guardamos sin costo hasta su vuelo.",
     "rn": "Yes, we can store it at the front desk at no cost until your flight."
   },
   {
     "e": "¿Hacen envíos a mi país?",
     "n": "Do you ship to my country?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, tenemos envío internacional por paquetería exprés.",
     "rn": "Yes, we have international shipping via express courier."
   },
   {
     "e": "¿El agua de la llave es potable?",
     "n": "Is the tap water drinkable?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Le recomendamos tomar agua embotellada, se la llevamos a su mesa.",
     "rn": "We recommend drinking bottled water, we will bring it to your table."
   },
   {
     "e": "¿Hay descuento para niños?",
     "n": "Is there a discount for children?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Sí, los niños menores de 10 años pagan el 50%.",
     "rn": "Yes, children under 10 pay 50%."
   },
   {
     "e": "¿Las fotos están incluidas?",
     "n": "Are the photos included?",
-    "c": "dialogos",
+    "c": "preguntas_generales",
     "re": "Las fotos se venden por separado, el paquete digital cuesta 30 dólares.",
     "rn": "Photos are sold separately, the digital package costs 30 dollars."
   },

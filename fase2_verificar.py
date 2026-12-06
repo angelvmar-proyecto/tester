@@ -1,0 +1,17 @@
+import json
+from collections import Counter
+db = json.loads(open('www/data/db-master.js', encoding='utf-8').read().replace('const db_master = ', '').strip().rstrip(';'))
+counts = Counter(d.get('c') for d in db)
+print('=== CATEGORIAS FUSIONADAS ===')
+print('PREGUNTAS_GENERALES:', counts.get('preguntas_generales', 0), '(esperado 53)')
+print('POSTVENTA:', counts.get('postventa', 0), '(esperado 139)')
+print('BIENVENIDA:', counts.get('bienvenida', 0), '(esperado 139)')
+print()
+print('=== DEBEN ESTAR EN 0 ===')
+print('dialogos:', counts.get('dialogos', 0))
+print('informacion:', counts.get('informacion', 0))
+print('calificacion:', counts.get('calificacion', 0))
+print('presentacion:', counts.get('presentacion', 0))
+print()
+print('TOTAL FRASES:', len(db))
+print('TOTAL CATEGORIAS:', len(counts))
