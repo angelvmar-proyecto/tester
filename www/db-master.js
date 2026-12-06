@@ -18590,5 +18590,1475 @@ const db_master = [
     "c": "dialogos",
     "re": "Las fotos se venden por separado, el paquete digital cuesta 30 dólares.",
     "rn": "Photos are sold separately, the digital package costs 30 dollars."
+  },
+  {
+    "e": "Buenos días, soy su conductor de hoy.",
+    "n": "Good morning, I am your driver today.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos a bordo.",
+    "n": "Welcome aboard.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Me permite su nombre para verificar la lista?",
+    "n": "May I have your name to check the list?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen su boleto o comprobante de reserva?",
+    "n": "Do you have your ticket or reservation voucher?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Ajuste su cinturón de seguridad, por favor.",
+    "n": "Please fasten your seatbelt.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El viaje dura aproximadamente 30 minutos.",
+    "n": "The trip takes about 30 minutes.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El aire acondicionado está encendido.",
+    "n": "The air conditioning is on.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si necesita subir o bajar el aire, avíseme.",
+    "n": "If you need the AC adjusted, let me know.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no consuma alimentos en la camioneta.",
+    "n": "Please do not eat food in the van.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Puede tomar agua, hay hielera al fondo.",
+    "n": "You can drink water, there is a cooler in the back.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Todos tienen su pasaporte a la mano?",
+    "n": "Does everyone have their passport handy?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a recoger a más pasajeros en el siguiente hotel.",
+    "n": "We will pick up more passengers at the next hotel.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, llegue a tiempo al lobby.",
+    "n": "Please be on time in the lobby.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si se queda dormido, no se preocupe, le avisaremos.",
+    "n": "If you fall asleep, don't worry, we will let you know.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay wifi a bordo, la contraseña es TourVan2024.",
+    "n": "There is Wi-Fi on board, the password is TourVan2024.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos llegando al sitio arqueológico.",
+    "n": "We are arriving at the archaeological site.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, regresen a la camioneta a las 3 PM.",
+    "n": "Please return to the van at 3 PM.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Anoten el número de la camioneta.",
+    "n": "Write down the van number.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La camioneta es blanca con azul.",
+    "n": "The van is white with blue.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nos vemos aquí mismo en 2 horas.",
+    "n": "See you right here in 2 hours.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Bienvenidos al club vacacional.",
+    "n": "Welcome to the vacation club.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Solo vamos a un recorrido de 90 minutos.",
+    "n": "We are just going for a 90-minute tour.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es un desayuno de cortesía.",
+    "n": "It is a complimentary breakfast.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No tienen que comprar nada.",
+    "n": "You don't have to buy anything.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El vendedor les mostrará los paquetes.",
+    "n": "The salesperson will show you the packages.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si tienen alguna duda, me avisan.",
+    "n": "If you have any doubts, let me know.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estaré esperando afuera.",
+    "n": "I will be waiting outside.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, regresen en el tiempo acordado.",
+    "n": "Please return at the agreed time.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El chofer pasará por ustedes en 90 minutos.",
+    "n": "The driver will pick you up in 90 minutes.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Alguien necesita silla de ruedas?",
+    "n": "Does anyone need a wheelchair?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Desean escuchar música local o radio?",
+    "n": "Do you want to listen to local music or the radio?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "En esta zona hay muchos mosquitos, use repelente.",
+    "n": "There are many mosquitoes in this area, use repellent.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No olviden su protector solar.",
+    "n": "Don't forget your sunscreen.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La playa está a 5 minutos caminando.",
+    "n": "The beach is a 5-minute walk away.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a pasar por el centro de la ciudad.",
+    "n": "We are going to pass through downtown.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Miren a la derecha, ahí está el monumento.",
+    "n": "Look to your right, there is the monument.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Es un lugar perfecto para tomar fotos.",
+    "n": "It's a perfect place to take photos.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Les daré 15 minutos para fotos.",
+    "n": "I will give you 15 minutes for photos.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Les gustaría parar en una tienda de conveniencia?",
+    "n": "Would you like to stop at a convenience store?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Llegaremos al hotel en 10 minutos.",
+    "n": "We will arrive at the hotel in 10 minutes.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Están listos para la aventura?",
+    "n": "Are you ready for the adventure?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El equipo de tirolesa lo llevamos aparte.",
+    "n": "The zip-lining gear is kept separate.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Dejen sus toallas aquí en la camioneta.",
+    "n": "Leave your towels here in the van.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Manténgase hidratados, el clima es caluroso.",
+    "n": "Stay hydrated, the weather is hot.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El guía los esperará en la entrada.",
+    "n": "The guide will wait for you at the entrance.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, formen una fila.",
+    "n": "Please form a line.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Necesitamos sus nombres completos para el seguro.",
+    "n": "We need your full names for the insurance.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si alguien no va a participar, por favor avísele al guía.",
+    "n": "If someone is not going to participate, please let the guide know.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerden poner sus pertenencias en los casilleros.",
+    "n": "Remember to put your belongings in the lockers.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se permiten celulares durante la tirolesa.",
+    "n": "Cell phones are not allowed during the zip line.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No se asomen por la ventana.",
+    "n": "Do not lean out the window.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, mantengan la mascarilla en áreas cerradas.",
+    "n": "Please keep the mask on in closed areas.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El baño está al fondo a la izquierda.",
+    "n": "The bathroom is in the back on the left.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Si la camioneta se detiene, no abran las puertas.",
+    "n": "If the van stops, do not open the doors.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Manténganse en sus asientos mientras avanza el vehículo.",
+    "n": "Stay in your seats while the vehicle is moving.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay chalecos salvavidas bajo los asientos.",
+    "n": "There are life jackets under the seats.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No fumen dentro de la camioneta.",
+    "n": "Do not smoke inside the van.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Eviten dejar objetos de valor solos.",
+    "n": "Avoid leaving valuables alone.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El botiquín está adelante conmigo.",
+    "n": "The first-aid kit is up front with me.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Alguien tiene mareos?",
+    "n": "Does anyone get carsick?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hemos llegado a su hotel.",
+    "n": "We have arrived at your hotel.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, verifiquen que no olviden nada.",
+    "n": "Please check that you don't forget anything.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El lobby está a la derecha.",
+    "n": "The lobby is on the right.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pasaremos por ustedes mañana a las 8 AM.",
+    "n": "We will pick you up tomorrow at 8 AM.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Fue un placer llevarlos.",
+    "n": "It was a pleasure driving you.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Que tengan un excelente día.",
+    "n": "Have an excellent day.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Recuerden calificar el servicio.",
+    "n": "Remember to rate the service.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Cualquier cosa, aquí está el número de la agencia.",
+    "n": "Anything you need, here is the agency's number.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Nos vemos pronto.",
+    "n": "See you soon.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Buen viaje!",
+    "n": "Have a good trip!",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Todos están cómodos con la temperatura?",
+    "n": "Is everyone comfortable with the temperature?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Estamos esperando a dos pasajeros más.",
+    "n": "We are waiting for two more passengers.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El tour incluye un almuerzo buffet.",
+    "n": "The tour includes a buffet lunch.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, mantenga su identificación con usted en todo momento.",
+    "n": "Please keep your ID with you at all times.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Haremos una parada rápida para el baño.",
+    "n": "We will make a quick stop for the restroom.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La hora estimada de llegada es a las 4 PM.",
+    "n": "The estimated time of arrival is 4 PM.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, eviten usar altavoces ruidosos.",
+    "n": "Please avoid using loud speakers.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por visitar Cancún.",
+    "n": "Thank you for visiting Cancun.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita una bolsa para su ropa mojada?",
+    "n": "Do you need a bag for your wet clothes?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los dejaremos en la entrada principal.",
+    "n": "We will drop you off at the main entrance.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Asegúrense de llevar sus pertenencias.",
+    "n": "Make sure to take your belongings.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La siguiente parada son las ruinas de Tulum.",
+    "n": "The next stop is the Tulum ruins.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos unos minutos tarde.",
+    "n": "We are running a few minutes late.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, permanezcan sentados hasta que la camioneta se detenga por completo.",
+    "n": "Please remain seated until the van stops completely.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Tienen alguna pregunta sobre el itinerario?",
+    "n": "Do you have any questions about the itinerary?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tomaremos una ruta diferente debido al tráfico.",
+    "n": "We will take a different route due to traffic.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Disfruten el paisaje, ya casi llegamos.",
+    "n": "Enjoy the scenery, we are almost there.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Guarden su boleto para el viaje de regreso.",
+    "n": "Keep your ticket for the return trip.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El autobús se irá sin usted si llega tarde.",
+    "n": "The bus will leave without you if you are late.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Puedo ayudarle con sus maletas?",
+    "n": "Can I help you with your bags?",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, tenga cuidado al bajar.",
+    "n": "Please watch your step when getting off.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hemos llegado al restaurante.",
+    "n": "We have arrived at the restaurant.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Tienen una hora para comer.",
+    "n": "You have one hour to eat.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "La hora de regreso es a las 5 PM en punto.",
+    "n": "The return time is at 5 PM sharp.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "No olviden dar propina al guía si disfrutaron el tour.",
+    "n": "Do not forget to tip the guide if you enjoyed the tour.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por elegir nuestra agencia.",
+    "n": "Thank you for choosing our agency.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Espero que hayan tenido una experiencia maravillosa.",
+    "n": "I hope you had a wonderful experience.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¡Buen viaje de regreso a casa!",
+    "n": "Safe travels back home!",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pueden dejar sus pertenencias en el autobús, es seguro.",
+    "n": "You can leave your belongings on the bus, it is safe.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Regresaremos al hotel a las 6 PM.",
+    "n": "We will return to the hotel at 6 PM.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "¿Necesita un paraguas? Parece que va a llover.",
+    "n": "Do you need an umbrella? It looks like rain.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, no bloqueen el pasillo.",
+    "n": "Please do not block the aisle.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Asegúrese de que su cinturón esté abrochado.",
+    "n": "Make sure your seatbelt is fastened.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos a un cenote a continuación.",
+    "n": "We are going to a cenote next.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Pueden nadar en el cenote, traigan su traje de baño.",
+    "n": "You can swim in the cenote, bring your swimsuit.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Hay regaderas en el cenote.",
+    "n": "There are showers at the cenote.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "El agua es muy refrescante.",
+    "n": "The water is very refreshing.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Los esperaremos en la salida.",
+    "n": "We will wait for you at the exit.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Diviértanse y cuídense.",
+    "n": "Have fun and be safe.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Vamos de regreso al hotel.",
+    "n": "We are on our way back to the hotel.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Por favor, guarden silencio para dejar descansar a los demás.",
+    "n": "Please remain quiet to let others rest.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Gracias por su cooperación.",
+    "n": "Thank you for your cooperation.",
+    "c": "operador_camioneta",
+    "re": "",
+    "rn": ""
+  },
+  {
+    "e": "Buenas noches, room service. ¿En qué puedo ayudarle?",
+    "n": "Good evening, room service. How can I help you?",
+    "c": "room_service",
+    "re": "Me gustaría ordenar la cena, por favor.",
+    "rn": "I would like to order dinner, please."
+  },
+  {
+    "e": "¿Le gustaría ver nuestro menú?",
+    "n": "Would you like to see our menu?",
+    "c": "room_service",
+    "re": "Sí, por favor. ¿Qué me recomienda?",
+    "rn": "Yes, please. What do you recommend?"
+  },
+  {
+    "e": "¿Le gustaría empezar con una entrada?",
+    "n": "Would you like to start with an appetizer?",
+    "c": "room_service",
+    "re": "Sí, el coctel de camarones suena genial.",
+    "rn": "Yes, the shrimp cocktail sounds great."
+  },
+  {
+    "e": "¿Cómo desea su corte de carne?",
+    "n": "How would you like your steak cooked?",
+    "c": "room_service",
+    "re": "Término medio, por favor.",
+    "rn": "Medium rare, please."
+  },
+  {
+    "e": "¿Tiene alguna alergia alimentaria?",
+    "n": "Do you have any food allergies?",
+    "c": "room_service",
+    "re": "Sí, soy alérgico a los cacahuates.",
+    "rn": "Yes, I am allergic to peanuts."
+  },
+  {
+    "e": "¿Desea agregar un postre a su pedido?",
+    "n": "Would you like to add a dessert to your order?",
+    "c": "room_service",
+    "re": "Sí, el pastel de chocolate por favor.",
+    "rn": "Yes, the chocolate cake please."
+  },
+  {
+    "e": "¿Desea agrandar su porción?",
+    "n": "Would you like to supersize your portion?",
+    "c": "room_service",
+    "re": "Sí, tengo mucha hambre.",
+    "rn": "Yes, I am very hungry."
+  },
+  {
+    "e": "Nuestro especial de hoy es pescado a la parrilla, ¿le gustaría probarlo?",
+    "n": "Our special today is grilled fish, would you like to try it?",
+    "c": "room_service",
+    "re": "Suena delicioso, lo tomaré.",
+    "rn": "That sounds delicious, I will take it."
+  },
+  {
+    "e": "¿Desea agua con gas o sin gas?",
+    "n": "Would you like sparkling or still water?",
+    "c": "room_service",
+    "re": "Agua sin gas, por favor.",
+    "rn": "Still water, please."
+  },
+  {
+    "e": "¿Prefiere arroz blanco o verduras como guarnición?",
+    "n": "Do you prefer white rice or vegetables as a side?",
+    "c": "room_service",
+    "re": "Verduras, por favor.",
+    "rn": "Vegetables, please."
+  },
+  {
+    "e": "¿Desea que llevemos cubiertos para dos personas?",
+    "n": "Would you like us to bring cutlery for two people?",
+    "c": "room_service",
+    "re": "Sí, para dos personas, por favor.",
+    "rn": "Yes, for two people, please."
+  },
+  {
+    "e": "¿Desea la salsa aparte?",
+    "n": "Do you want the sauce on the side?",
+    "c": "room_service",
+    "re": "Sí, aparte por favor.",
+    "rn": "Yes, on the side please."
+  },
+  {
+    "e": "¿Desea una botella de vino para acompañar su cena?",
+    "n": "Would you like a bottle of wine to accompany your dinner?",
+    "c": "room_service",
+    "re": "Sí, un vino tinto sería genial.",
+    "rn": "Yes, a red wine would be great."
+  },
+  {
+    "e": "¿Desea agregar una porción de papas fritas?",
+    "n": "Would you like to add a side of french fries?",
+    "c": "room_service",
+    "re": "Sí, por favor.",
+    "rn": "Yes, please."
+  },
+  {
+    "e": "¿Le interesa nuestro postre del día?",
+    "n": "Can I interest you in our dessert of the day?",
+    "c": "room_service",
+    "re": "¿Cuál es el postre del día?",
+    "rn": "What is the dessert of the day?"
+  },
+  {
+    "e": "¿Desea servilletas y condimentos extra?",
+    "n": "Would you like extra napkins and condiments?",
+    "c": "room_service",
+    "re": "Sí, por favor envíen servilletas extra.",
+    "rn": "Yes, please send extra napkins."
+  },
+  {
+    "e": "¿Desea una opción vegetariana?",
+    "n": "Would you like a vegetarian option?",
+    "c": "room_service",
+    "re": "Sí, ¿qué platillos vegetarianos tienen?",
+    "rn": "Yes, what vegetarian dishes do you have?"
+  },
+  {
+    "e": "¿Necesita una silla alta para un niño?",
+    "n": "Do you need a high chair for a child?",
+    "c": "room_service",
+    "re": "Sí, tenemos un bebé con nosotros.",
+    "rn": "Yes, we have a baby with us."
+  },
+  {
+    "e": "Su pedido llegará en unos 30 minutos.",
+    "n": "Your order will arrive in about 30 minutes.",
+    "c": "room_service",
+    "re": "Perfecto, gracias.",
+    "rn": "Perfect, thank you."
+  },
+  {
+    "e": "Lamento informarle que la cocina tiene un retraso.",
+    "n": "I apologize, the kitchen is experiencing a delay.",
+    "c": "room_service",
+    "re": "Está bien, por favor avísenos cuando esté listo.",
+    "rn": "That's fine, please let us know when it's ready."
+  },
+  {
+    "e": "¿Desea cargar esto a su habitación?",
+    "n": "Would you like to charge this to your room?",
+    "c": "room_service",
+    "re": "Sí, por favor cárguelo a la habitación 402.",
+    "rn": "Yes, please charge it to room 402."
+  },
+  {
+    "e": "¿Puedo dejar la charola afuera de la puerta?",
+    "n": "Can I leave the tray outside the door?",
+    "c": "room_service",
+    "re": "Sí, la recogeremos en breve.",
+    "rn": "Yes, we will pick it up shortly."
+  },
+  {
+    "e": "Nuestro servicio a la habitación está disponible 24 horas.",
+    "n": "Our room service is available 24 hours.",
+    "c": "room_service",
+    "re": "Es bueno saberlo, gracias.",
+    "rn": "That is great to know, thank you."
+  },
+  {
+    "e": "Hay un cargo por servicio del 10% para room service.",
+    "n": "There is a 10% service charge for room service.",
+    "c": "room_service",
+    "re": "Está bien, gracias.",
+    "rn": "That is fine, thank you."
+  },
+  {
+    "e": "El mesero va en camino a su habitación ahora.",
+    "n": "The waiter is on his way to your room now.",
+    "c": "room_service",
+    "re": "Gracias, abriremos la puerta.",
+    "rn": "Thank you, we will open the door."
+  },
+  {
+    "e": "Por favor asegúrese de que la puerta esté abierta.",
+    "n": "Please make sure the door is unlocked.",
+    "c": "room_service",
+    "re": "Está abierta, pase.",
+    "rn": "It is unlocked, come in."
+  },
+  {
+    "e": "¿Desea que le pongamos la mesa?",
+    "n": "Would you like us to set up the table for you?",
+    "c": "room_service",
+    "re": "Sí, por favor póngala en el balcón.",
+    "rn": "Yes, please set it up on the balcony."
+  },
+  {
+    "e": "¿Necesita hielo para sus bebidas?",
+    "n": "Do you need ice for your drinks?",
+    "c": "room_service",
+    "re": "Sí, un cubeta de hielo por favor.",
+    "rn": "Yes, a bucket of ice please."
+  },
+  {
+    "e": "Recogeremos la charola en una hora.",
+    "n": "We will pick up the tray in one hour.",
+    "c": "room_service",
+    "re": "Está bien, la dejaremos afuera.",
+    "rn": "Okay, we will leave it outside."
+  },
+  {
+    "e": "¿Hay algo más que pueda traerle?",
+    "n": "Is there anything else I can bring you?",
+    "c": "room_service",
+    "re": "No, eso es todo por ahora.",
+    "rn": "No, that is all for now."
+  },
+  {
+    "e": "La cocina cierra a las 11 PM para comida caliente.",
+    "n": "The kitchen closes at 11 PM for hot food.",
+    "c": "room_service",
+    "re": "Ordenaré antes de esa hora.",
+    "rn": "I will order before that."
+  },
+  {
+    "e": "Estamos enviando el postre ahora mismo.",
+    "n": "We are sending the dessert right now.",
+    "c": "room_service",
+    "re": "Perfecto, gracias.",
+    "rn": "Perfect, thank you."
+  },
+  {
+    "e": "Su desayuno será entregado a las 7 AM.",
+    "n": "Your breakfast will be delivered at 7 AM.",
+    "c": "room_service",
+    "re": "Justo a tiempo, gracias.",
+    "rn": "Right on time, thank you."
+  },
+  {
+    "e": "Por favor confirme su número de habitación.",
+    "n": "Please confirm your room number.",
+    "c": "room_service",
+    "re": "Habitación 505.",
+    "rn": "Room 505."
+  },
+  {
+    "e": "¿Desea que retiremos la charola ahora?",
+    "n": "Would you like us to remove the tray now?",
+    "c": "room_service",
+    "re": "Sí, por favor, ya terminamos.",
+    "rn": "Yes, please, we are finished."
+  },
+  {
+    "e": "El elevador está un poco lento, por favor tenga paciencia.",
+    "n": "The elevator is a bit slow, please bear with us.",
+    "c": "room_service",
+    "re": "No hay problema, esperaremos.",
+    "rn": "No problem, we will wait."
+  },
+  {
+    "e": "Necesitamos su firma en la cuenta.",
+    "n": "We need your signature on the bill.",
+    "c": "room_service",
+    "re": "Sí, aquí está mi firma.",
+    "rn": "Yes, here is my signature."
+  },
+  {
+    "e": "Gracias por su paciencia, aquí está su pedido.",
+    "n": "Thank you for your patience, here is your order.",
+    "c": "room_service",
+    "re": "Se ve delicioso, gracias.",
+    "rn": "It looks delicious, thank you."
+  },
+  {
+    "e": "Lamento que su comida llegara fría. Enviaremos una nueva.",
+    "n": "I am sorry, your food arrived cold. We will send a new one.",
+    "c": "room_service",
+    "re": "Gracias, se lo agradezco.",
+    "rn": "Thank you, I appreciate that."
+  },
+  {
+    "e": "Le ofrezco disculpas por el retraso de su pedido.",
+    "n": "I apologize for the delay in your order.",
+    "c": "room_service",
+    "re": "Está bien, estas cosas pasan.",
+    "rn": "It's okay, these things happen."
+  },
+  {
+    "e": "Olvidamos su bebida, se la envío ahora mismo.",
+    "n": "We forgot your drink, I am sending it right now.",
+    "c": "room_service",
+    "re": "Gracias.",
+    "rn": "Thank you."
+  },
+  {
+    "e": "Hubo un error con su cuenta, lo corregiremos.",
+    "n": "There was a mistake with your bill, we will fix it.",
+    "c": "room_service",
+    "re": "Agradezco que lo solucionen.",
+    "rn": "I appreciate you fixing it."
+  },
+  {
+    "e": "¿Le gustaría un postre de cortesía por las molestias?",
+    "n": "Would you like a complimentary dessert for the inconvenience?",
+    "c": "room_service",
+    "re": "Eso sería muy amable, gracias.",
+    "rn": "That would be very nice, thank you."
+  },
+  {
+    "e": "Lamento informarle que nos quedamos sin ese platillo.",
+    "n": "I am sorry, we are out of that dish.",
+    "c": "room_service",
+    "re": "¿Qué más me recomienda?",
+    "rn": "What else do you recommend?"
+  },
+  {
+    "e": "La cocina cometió un error con su pedido, lo corregiremos.",
+    "n": "The kitchen made a mistake with your order, we will correct it.",
+    "c": "room_service",
+    "re": "Está bien, por favor dense prisa, tengo hambre.",
+    "rn": "Okay, please hurry, I am hungry."
+  },
+  {
+    "e": "Me disculpo si la comida no fue de su agrado.",
+    "n": "I apologize if the food was not to your liking.",
+    "c": "room_service",
+    "re": "Estaba un poco salada.",
+    "rn": "It was a bit too salty."
+  },
+  {
+    "e": "Permítame hablar con el gerente para ver qué podemos hacer.",
+    "n": "Let me speak to the manager to see what we can do.",
+    "c": "room_service",
+    "re": "Sí, por favor, se lo agradecería.",
+    "rn": "Yes, please, I would appreciate it."
+  },
+  {
+    "e": "No le cobraremos el platillo que no le gustó.",
+    "n": "We will not charge you for the dish you didn't like.",
+    "c": "room_service",
+    "re": "Gracias por comprender.",
+    "rn": "Thank you for understanding."
+  },
+  {
+    "e": "Lamento que el mesero fuera grosero, lo atenderemos.",
+    "n": "I'm sorry the waiter was rude, we will address it.",
+    "c": "room_service",
+    "re": "Gracias, eso espero.",
+    "rn": "Thank you, I hope so."
+  },
+  {
+    "e": "Me disculpo por el ruido del pasillo.",
+    "n": "I apologize for the noise from the hallway.",
+    "c": "room_service",
+    "re": "Está bien, no es su culpa.",
+    "rn": "It's okay, it's not your fault."
+  },
+  {
+    "e": "¿Puedo ofrecerle una bebida gratis mientras espera?",
+    "n": "Can I offer you a free drink while you wait?",
+    "c": "room_service",
+    "re": "Sí, una copa de vino blanco por favor.",
+    "rn": "Yes, a glass of white wine please."
+  },
+  {
+    "e": "El cargo se duplicó por error, lo estamos reembolsando.",
+    "n": "The charge was duplicated by mistake, we are refunding it.",
+    "c": "room_service",
+    "re": "Gracias por avisarme.",
+    "rn": "Thank you for letting me know."
+  },
+  {
+    "e": "Enviaremos a alguien a limpiar la charola de inmediato.",
+    "n": "We will send someone to clean the tray immediately.",
+    "c": "room_service",
+    "re": "Gracias, por favor.",
+    "rn": "Thank you, please do."
+  },
+  {
+    "e": "Lamento que faltaran los cubiertos.",
+    "n": "I am sorry the cutlery was missing.",
+    "c": "room_service",
+    "re": "Sí, necesito un tenedor y un cuchillo.",
+    "rn": "Yes, I need a fork and knife."
+  },
+  {
+    "e": "Déjeme revisar con la cocina y le devolveré la llamada.",
+    "n": "Let me check with the kitchen and I will call you back.",
+    "c": "room_service",
+    "re": "Está bien, esperaré su llamada.",
+    "rn": "Okay, I will wait for your call."
+  },
+  {
+    "e": "Lamento mucho la mala experiencia, lo arreglaremos.",
+    "n": "I am very sorry for the bad experience, we will make it right.",
+    "c": "room_service",
+    "re": "Se lo agradezco.",
+    "rn": "I appreciate it."
+  },
+  {
+    "e": "Estamos enviando una nueva charola con su pedido.",
+    "n": "We are sending a new tray with your order.",
+    "c": "room_service",
+    "re": "Gracias, es muy amable.",
+    "rn": "Thank you, that is very kind."
+  },
+  {
+    "e": "¿Le gustaría hablar con el gerente sobre esto?",
+    "n": "Would you like to speak to the manager about this?",
+    "c": "room_service",
+    "re": "Sí, por favor llame al gerente.",
+    "rn": "Yes, please call the manager."
+  },
+  {
+    "e": "¿Tienen menú para niños?",
+    "n": "Do you have a kids' menu?",
+    "c": "room_service",
+    "re": "Sí, tenemos nuggets de pollo y macarrones con queso.",
+    "rn": "Yes, we have chicken nuggets and mac and cheese."
+  },
+  {
+    "e": "¿Tienen opciones sin gluten?",
+    "n": "Do you have gluten-free options?",
+    "c": "room_service",
+    "re": "Sí, tenemos pan y pasta sin gluten.",
+    "rn": "Yes, we have gluten-free bread and pasta."
+  },
+  {
+    "e": "¿La sopa es vegetariana?",
+    "n": "Is the soup vegetarian?",
+    "c": "room_service",
+    "re": "Sí, está hecha con caldo de verduras.",
+    "rn": "Yes, it is made with vegetable broth."
+  },
+  {
+    "e": "¿Tienen opciones veganas?",
+    "n": "Do you have any vegan options?",
+    "c": "room_service",
+    "re": "Sí, la ensalada y el curry de verduras son veganos.",
+    "rn": "Yes, the salad and the vegetable curry are vegan."
+  },
+  {
+    "e": "¿Este platillo contiene lácteos?",
+    "n": "Does this dish contain dairy?",
+    "c": "room_service",
+    "re": "Sí, tiene queso y crema.",
+    "rn": "Yes, it has cheese and cream."
+  },
+  {
+    "e": "¿Pueden preparar este platillo sin cebolla?",
+    "n": "Can you make this dish without onions?",
+    "c": "room_service",
+    "re": "Sí, podemos prepararlo sin cebolla.",
+    "rn": "Yes, we can prepare it without onions."
+  },
+  {
+    "e": "¿Tienen postres sin azúcar?",
+    "n": "Do you have sugar-free desserts?",
+    "c": "room_service",
+    "re": "Tenemos una ensalada de frutas sin azúcar.",
+    "rn": "We have a sugar-free fruit salad."
+  },
+  {
+    "e": "¿La carne es halal?",
+    "n": "Is the meat halal?",
+    "c": "room_service",
+    "re": "No, no tenemos carne halal.",
+    "rn": "No, we don't have halal meat."
+  },
+  {
+    "e": "¿Tienen opciones bajas en sodio?",
+    "n": "Do you have low-sodium options?",
+    "c": "room_service",
+    "re": "Sí, podemos prepararlo con menos sal.",
+    "rn": "Yes, we can prepare it with less salt."
+  },
+  {
+    "e": "Estoy en una dieta estricta, ¿qué me sugiere?",
+    "n": "I am on a strict diet, what do you suggest?",
+    "c": "room_service",
+    "re": "Le recomiendo el pollo a la parrilla con verduras al vapor.",
+    "rn": "I recommend the grilled chicken with steamed vegetables."
+  },
+  {
+    "e": "¿Tienen jugo de fruta fresca?",
+    "n": "Do you have fresh fruit juice?",
+    "c": "room_service",
+    "re": "Sí, tenemos jugo de naranja, sandía y papaya.",
+    "rn": "Yes, we have orange, watermelon, and papaya juice."
+  },
+  {
+    "e": "¿Los mariscos son frescos?",
+    "n": "Is the seafood fresh?",
+    "c": "room_service",
+    "re": "Sí, son pescados diariamente.",
+    "rn": "Yes, they are caught daily."
+  },
+  {
+    "e": "¿Me pueden dar una porción extra de verduras?",
+    "n": "Can I get an extra side of vegetables?",
+    "c": "room_service",
+    "re": "Sí, por supuesto.",
+    "rn": "Yes, of course."
+  },
+  {
+    "e": "¿Tienen menú para diabéticos?",
+    "n": "Do you have a diabetic menu?",
+    "c": "room_service",
+    "re": "Tenemos algunas opciones ligeras sin azúcar.",
+    "rn": "We have some light options without sugar."
+  },
+  {
+    "e": "¿Este platillo es picante?",
+    "n": "Is this dish spicy?",
+    "c": "room_service",
+    "re": "Es un poco picante, pero podemos hacerlo suave.",
+    "rn": "It is a little spicy, but we can make it mild."
+  },
+  {
+    "e": "¿Tienen postre para niños?",
+    "n": "Do you have a children's dessert?",
+    "c": "room_service",
+    "re": "Sí, tenemos helado y gelatina.",
+    "rn": "Yes, we have ice cream and jello."
+  },
+  {
+    "e": "¿La hamburguesa viene con papas?",
+    "n": "Does the burger come with fries?",
+    "c": "room_service",
+    "re": "Sí, viene con papas fritas.",
+    "rn": "Yes, it comes with french fries."
+  },
+  {
+    "e": "¿Puedo tener el aderezo de la ensalada aparte?",
+    "n": "Can I have the salad dressing on the side?",
+    "c": "room_service",
+    "re": "Sí, aparte.",
+    "rn": "Yes, on the side."
+  },
+  {
+    "e": "¿Tienen opciones orgánicas?",
+    "n": "Do you have any organic options?",
+    "c": "room_service",
+    "re": "Sí, nuestras verduras son orgánicas.",
+    "rn": "Yes, our vegetables are organic."
+  },
+  {
+    "e": "¿La pasta es hecha al momento?",
+    "n": "Is the pasta freshly made?",
+    "c": "room_service",
+    "re": "Sí, es hecha en casa.",
+    "rn": "Yes, it is homemade."
+  },
+  {
+    "e": "El total es de $45, ¿cómo desea pagar?",
+    "n": "The total is $45, how would you like to pay?",
+    "c": "room_service",
+    "re": "Pagaré con mi tarjeta de crédito.",
+    "rn": "I will pay with my credit card."
+  },
+  {
+    "e": "¿Desea agregar propina para el mesero?",
+    "n": "Would you like to add a tip for the waiter?",
+    "c": "room_service",
+    "re": "Sí, agregue el 15% por favor.",
+    "rn": "Yes, add 15% please."
+  },
+  {
+    "e": "Por favor firme aquí.",
+    "n": "Please sign here.",
+    "c": "room_service",
+    "re": "Está bien, aquí está mi firma.",
+    "rn": "Okay, here is my signature."
+  },
+  {
+    "e": "Aquí está su recibo.",
+    "n": "Here is your receipt.",
+    "c": "room_service",
+    "re": "Muchas gracias.",
+    "rn": "Thank you very much."
+  },
+  {
+    "e": "¿Desea una copia del recibo?",
+    "n": "Would you like a copy of the receipt?",
+    "c": "room_service",
+    "re": "Sí, por favor, para mis gastos.",
+    "rn": "Yes, please, for my expenses."
+  },
+  {
+    "e": "Podemos cargarlo a su habitación y pagar al salir.",
+    "n": "We can charge it to your room and you can pay at checkout.",
+    "c": "room_service",
+    "re": "Es muy conveniente, hagámoslo.",
+    "rn": "That's very convenient, let's do that."
+  },
+  {
+    "e": "El cargo por servicio ya está incluido.",
+    "n": "The service charge is already included.",
+    "c": "room_service",
+    "re": "Bueno saberlo, gracias.",
+    "rn": "Good to know, thank you."
+  },
+  {
+    "e": "¿Desea pagar en efectivo o con tarjeta?",
+    "n": "Would you like to pay with cash or card?",
+    "c": "room_service",
+    "re": "Pagaré en efectivo.",
+    "rn": "I will pay in cash."
+  },
+  {
+    "e": "¿Necesita una factura para su empresa?",
+    "n": "Do you need an invoice for your company?",
+    "c": "room_service",
+    "re": "Sí, por favor, con los datos de mi empresa.",
+    "rn": "Yes, please, with my company's details."
+  },
+  {
+    "e": "Llevaré el terminal de tarjeta a su habitación.",
+    "n": "I will bring the card terminal to your room.",
+    "c": "room_service",
+    "re": "Genial, gracias.",
+    "rn": "Great, thank you."
+  },
+  {
+    "e": "Su tarjeta fue rechazada, ¿tiene otra?",
+    "n": "Your card was declined, do you have another one?",
+    "c": "room_service",
+    "re": "Sí, déjeme probar esta.",
+    "rn": "Yes, let me try this one."
+  },
+  {
+    "e": "El total incluye la tarifa de servicio del 10%.",
+    "n": "The total includes the 10% service fee.",
+    "c": "room_service",
+    "re": "Entendido, gracias.",
+    "rn": "Understood, thank you."
+  },
+  {
+    "e": "¿Desea dejar la propina en efectivo?",
+    "n": "Would you like to leave the tip in cash?",
+    "c": "room_service",
+    "re": "Sí, aquí tiene.",
+    "rn": "Yes, here you go."
+  },
+  {
+    "e": "Enviaré el recibo a su correo electrónico.",
+    "n": "I will send the receipt to your email.",
+    "c": "room_service",
+    "re": "Perfecto, gracias.",
+    "rn": "Perfect, thank you."
+  },
+  {
+    "e": "Por favor confirme su número de habitación para la cuenta.",
+    "n": "Please confirm your room number for the bill.",
+    "c": "room_service",
+    "re": "Habitación 402, gracias.",
+    "rn": "Room 402, thank you."
+  },
+  {
+    "e": "Su cuenta ha sido cargada a su habitación.",
+    "n": "Your bill has been charged to your room.",
+    "c": "room_service",
+    "re": "Gracias por avisarme.",
+    "rn": "Thank you for letting me know."
+  },
+  {
+    "e": "¿Tiene algún cupón o descuento?",
+    "n": "Do you have any coupons or discounts?",
+    "c": "room_service",
+    "re": "Sí, tengo un cupón del 10%.",
+    "rn": "Yes, I have a 10% coupon."
+  },
+  {
+    "e": "Reembolsaremos la diferencia de inmediato.",
+    "n": "We will refund the difference immediately.",
+    "c": "room_service",
+    "re": "Se lo agradezco, gracias.",
+    "rn": "I appreciate it, thank you."
+  },
+  {
+    "e": "Gracias por ordenar con room service.",
+    "n": "Thank you for ordering with room service.",
+    "c": "room_service",
+    "re": "De nada, estuvo delicioso.",
+    "rn": "You're welcome, it was delicious."
+  },
+  {
+    "e": "Que tenga una agradable noche.",
+    "n": "Have a pleasant evening.",
+    "c": "room_service",
+    "re": "Igualmente, gracias.",
+    "rn": "You too, thank you."
   }
 ];
