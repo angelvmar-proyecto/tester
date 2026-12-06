@@ -1,0 +1,20 @@
+wedding_catering|Would you like a plated dinner or a buffet?|¿Desea una cena servida o buffet?|A plated dinner for elegance, please.|Una cena servida para más elegancia, por favor.
+wedding_catering|Do you have a preference for the main course?|¿Tiene preferencia por el plato principal?|Beef tenderloin and grilled salmon.|Filete de res y salmón a la parrilla.
+wedding_catering|Would you like a vegetarian option?|¿Desea una opción vegetariana?|Yes, for about 10 guests.|Sí, para unos 10 invitados.
+wedding_catering|Are there any food allergies we should know about?|¿Hay alguna alergia alimentaria que debamos saber?|Yes, two guests are gluten-free.|Sí, dos invitados son sin gluten.
+wedding_catering|Would you like a cocktail hour with appetizers?|¿Desea una hora de cóctel con botanas?|Yes, with Mexican and international options.|Sí, con opciones mexicanas e internacionales.
+wedding_catering|How many courses would you like?|¿Cuántos tiempos desea?|Three courses: appetizer, main, dessert.|Tres tiempos: entrada, principal, postre.
+wedding_catering|Would you like an open bar or a limited bar?|¿Desea barra libre o barra limitada?|Open bar with premium brands, please.|Barra libre con marcas premium, por favor.
+wedding_catering|Should we include a signature cocktail for the couple?|¿Debemos incluir un cóctel signature para la pareja?|Yes, a mango margarita please.|Sí, una margarita de mango, por favor.
+wedding_catering|Do you want a coffee station after dinner?|¿Desea una estación de café después de la cena?|Yes, with dessert pairing.|Sí, con maridaje de postres.
+wedding_catering|Would you like a late-night snack station?|¿Desea una estación de botanas nocturnas?|Yes, tacos and churros please.|Sí, tacos y churros, por favor.
+wedding_catering|Do you have a preference for the salad course?|¿Tiene preferencia para la ensalada?|Caesar salad or a tropical fruit salad.|Ensalada César o una ensalada tropical.
+wedding_catering|Should we prepare a kids' menu?|¿Debemos preparar un menú infantil?|Yes, for the 5 children attending.|Sí, para los 5 niños que asistirán.
+wedding_catering|Would you like a champagne toast?|¿Desea un brindis con champán?|Yes, for all guests.|Sí, para todos los invitados.
+wedding_catering|Do you want a wine pairing with each course?|¿Desea maridaje de vinos con cada tiempo?|Yes, red and white selection.|Sí, selección de tinto y blanco.
+wedding_catering|Would you like a vegan dessert option?|¿Desea una opción de postre vegano?|Yes, please, for a couple of guests.|Sí, por favor, para un par de invitados.
+wedding_catering|Should we serve dinner at 8 PM?|¿Debemos servir la cena a las 8 PM?|Yes, that gives time for cocktail hour.|Sí, eso da tiempo para el cóctel.
+wedding_catering|Do you prefer buffet-style or family-style service?|¿Prefiere servicio buffet o estilo familiar?|Family-style is more intimate.|El estilo familiar es más íntimo.
+wedding_catering|Would you like a dessert table with local sweets?|¿Desea una mesa de postres con dulces locales?|Yes, with Mexican candies and pastries.|Sí, con dulces y panes mexicanos.
+wedding_catering|Should we offer a non-alcoholic cocktail option?|¿Debemos ofrecer una opción de cóctel sin alcohol?|Yes, for pregnant guests and kids.|Sí, para invitadas embarazadas y niños.
+wedding_catering|The chef has prepared a tasting menu for next Thursday.|El chef ha preparado un menú de degustación para el próximo jueves.|We look forward to trying it.|Esperamos probarlo.

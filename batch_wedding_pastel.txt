@@ -1,0 +1,20 @@
+wedding_pastel|How many tiers would you like for the wedding cake?|¿Cuántos pisos desea para el pastel de bodas?|Three tiers, please.|Tres pisos, por favor.
+wedding_pastel|What flavor would you like for the cake?|¿Qué sabor desea para el pastel?|Vanilla with strawberry filling.|Vainilla con relleno de fresa.
+wedding_pastel|Do you prefer buttercream or fondant icing?|¿Prefiere betún de mantequilla o fondant?|Buttercream, it tastes better.|Betún de mantequilla, sabe mejor.
+wedding_pastel|Would you like a cake topper with your names?|¿Desea un adorno con sus nombres para el pastel?|Yes, in gold lettering please.|Sí, en letras doradas, por favor.
+wedding_pastel|Do you want a groom's cake as well?|¿Desea también un pastel del novio?|Yes, chocolate please.|Sí, de chocolate, por favor.
+wedding_pastel|Would you like a dessert table with local sweets?|¿Desea una mesa de postres con dulces locales?|Yes, with Mexican candies and pastries.|Sí, con dulces y panes mexicanos.
+wedding_pastel|Should we include a cutting cake ceremony?|¿Debemos incluir la ceremonia de cortar el pastel?|Yes, right after dinner.|Sí, justo después de la cena.
+wedding_pastel|Do you have any dietary restrictions for the cake?|¿Tiene alguna restricción alimentaria para el pastel?|Yes, one tier gluten-free please.|Sí, un piso sin gluten, por favor.
+wedding_pastel|Would you like a champagne toast after the cake cutting?|¿Desea un brindis con champán después de cortar el pastel?|Yes, for all guests.|Sí, para todos los invitados.
+wedding_pastel|What time should we serve the cake?|¿A qué hora debemos servir el pastel?|At 10 PM, before the dancing.|A las 10 PM, antes de bailar.
+wedding_pastel|Would you like a thank-you note with each cake slice?|¿Desea una nota de agradecimiento con cada rebanada de pastel?|Yes, with your names and date.|Sí, con sus nombres y la fecha.
+wedding_pastel|Do you want the cake to match your color theme?|¿Desea que el pastel combine con su tema de colores?|Yes, white and gold please.|Sí, blanco y dorado, por favor.
+wedding_pastel|Would you like fresh flowers on the cake?|¿Desea flores frescas en el pastel?|Yes, orchids and roses.|Sí, orquídeas y rosas.
+wedding_pastel|Do you need a cake box for guests to take home?|¿Necesita cajas para que los invitados lleven pastel a casa?|Yes, personalized boxes please.|Sí, cajas personalizadas, por favor.
+wedding_pastel|Would you like a welcome bag for out-of-town guests?|¿Desea bolsas de bienvenida para los invitados de fuera?|Yes, with local souvenirs and a map.|Sí, con souvenirs locales y un mapa.
+wedding_pastel|Do you want a final send-off with sparklers?|¿Desea una despedida final con chispas frías?|Yes, for a magical exit.|Sí, para una salida mágica.
+wedding_pastel|Would you like a wedding favor for each guest?|¿Desea un recuerdo de boda para cada invitado?|Yes, small bottles of local tequila.|Sí, pequeñas botellas de tequila local.
+wedding_pastel|Should we prepare a thank-you card for each table?|¿Debemos preparar una tarjeta de agradecimiento para cada mesa?|Yes, handwritten please.|Sí, escrita a mano, por favor.
+wedding_pastel|Do you have a song for the cake cutting moment?|¿Tiene una canción para el momento de cortar el pastel?|Yes, "Sugar" by Maroon 5.|Sí, "Sugar" de Maroon 5.
+wedding_pastel|Congratulations, your wedding will be unforgettable!|¡Felicidades, su boda será inolvidable!|Thank you, we are so excited!|¡Gracias, estamos muy emocionados!

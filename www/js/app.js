@@ -1,6 +1,6 @@
 // === GRUPOS DE CATEGORÍAS Y PERFILES ===
 const CATEGORY_GROUPS = {
-  hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant'] },
+  hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel'] },
   transporte: { icon: '🚐', label: 'Transporte y Renta', cats: ['aeropuerto', 'operador_camioneta', 'asistencia_pmr', 'renta_reserva', 'renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas'] },
   tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
   ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria'] },
@@ -26,8 +26,8 @@ const PROFILES = {
   spa: { name: '💆 Vendedor de Spa', cats: ['spa', 'bienvenida', 'precios', 'objeciones', 'cierre'] },
   renta: { name: '🚗 Agente de Renta', cats: ['renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas', 'recepcion'] },
   mesero: { name: '🍽️ Mesero / Rest.', cats: ['room_service', 'producto', 'bienvenida', 'cierre'] },
-  tequila: { name: '🥂 Vendedor Tequila', cats: ['tequila', 'producto', 'precios', 'cierre', 'objeciones'] },
-  atencion: { name: '🙋‍♂️ Atención al Cliente', cats: ['preguntas_clientes', 'objeciones', 'preguntas_generales', 'cierre'] },
+  tequila: { name: '🥂 Vendedor Tequila', cats: ['tequila', 'precios', 'cierre', 'objeciones'] },
+  atencion: { name: '🙋‍♂️ Atención al Cliente', cats: ['preguntas_clientes', 'objeciones', 'preguntas_generales', 'postventa', 'cierre'] },
   pmr: { name: '♿ Asistente PMR', cats: ['asistencia_pmr', 'aeropuerto', 'preguntas_generales', 'preguntas_clientes'] },
   camarista: { name: '🧹 Camarista', cats: ['camarista', 'areas_publicas', 'lavanderia'] },
   seguridad: { name: '🛡️ Seguridad', cats: ['seguridad', 'areas_publicas', 'mantenimiento', 'auditoria_nocturna'] },
@@ -39,9 +39,9 @@ const PROFILES = {
   chef: { name: '👨‍🍳 Chef / Cocina', cats: ['chef', 'mesero_restaurante', 'room_service', 'producto'] },
   guest: { name: '🎩 Guest Relations', cats: ['guest_relations', 'botones', 'recepcion', 'concierge'] },
   butler: { name: '🤵 Butler / Mayordomo VIP', cats: ['butler', 'concierge', 'guest_relations', 'room_service', 'wedding_planner'] },
-  wedding: { name: '💒 Wedding Planner', cats: ['wedding_planner', 'banquetes', 'guest_relations', 'botones'] },
+  wedding: { name: '💒 Wedding Planner', cats: ['wedding_planner', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'banquetes', 'guest_relations'] },
   spa_manager: { name: '💆‍♀️ Ventas Spa', cats: ['spa', 'precios', 'cierre'] },
-  fotografo: { name: '📸 Fotógrafo', cats: ['fotografo', 'tour', 'bienvenida', 'cierre'] },
+  fotografo: { name: '📸 Fotógrafo', cats: ['fotografo', 'tour', 'cierre'] },
   beach: { name: '🏖️ Beach Attendant', cats: ['beach_attendant', 'areas_publicas', 'seguridad'] },
   driver: { name: '🚐 Operador Camioneta', cats: ['operador_camioneta', 'aeropuerto', 'bienvenida', 'preguntas_generales'] }
 };
@@ -87,6 +87,11 @@ const CATEGORY_META = {
   guest_relations: { icon:'🎩', label:'Guest Relations' },
   butler: { icon:'🤵', label:'Butler / Mayordomo VIP' },
   wedding_planner: { icon:'💒', label:'Wedding Planner' },
+  wedding_flores: { icon:'💐', label:'Wedding - Flores' },
+  wedding_musica: { icon:'🎵', label:'Wedding - Música' },
+  wedding_catering: { icon:'🍽️', label:'Wedding - Catering' },
+  wedding_decoracion: { icon:'🎀', label:'Wedding - Decoración' },
+  wedding_pastel: { icon:'🎂', label:'Wedding - Pastel y Detalles' },
   fotografo: { icon:'📸', label:'Fotógrafo' },
   beach_attendant: { icon:'🏖️', label:'Beach Attendant' },
   preguntas_generales: { icon:'💬', label:'Preguntas Generales' },

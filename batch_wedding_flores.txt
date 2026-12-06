@@ -1,0 +1,20 @@
+wedding_flores|What flowers would you like for your bouquet?|¿Qué flores desea para su ramo?|White roses and tropical orchids, please.|Rosas blancas y orquídeas tropicales, por favor.
+wedding_flores|Would you like a tropical or classic floral theme?|¿Desea un tema floral tropical o clásico?|Tropical, it fits the beach setting.|Tropical, va con la playa.
+wedding_flores|Do you have a favorite flower we should include?|¿Tiene alguna flor favorita que debamos incluir?|Yes, sunflowers for the centerpieces.|Sí, girasoles para los centros de mesa.
+wedding_flores|Would you like a flower arch for the ceremony?|¿Desea un arco de flores para la ceremonia?|Yes, with white and pink roses.|Sí, con rosas blancas y rosas.
+wedding_flores|What color palette for the bridesmaids' bouquets?|¿Qué paleta de colores para los ramos de las damas?|Soft peach and cream tones.|Tonos durazno suave y crema.
+wedding_flores|Would you like flowers on the aisle runner?|¿Desea flores en la alfombra del pasillo?|Yes, rose petals scattered please.|Sí, pétalos de rosa esparcidos, por favor.
+wedding_flores|Do you want a floral crown for the bride?|¿Desea una corona floral para la novia?|Yes, a delicate baby's breath crown.|Sí, una corona delicada de nube.
+wedding_flores|Would you like centerpieces on every table?|¿Desea centros de mesa en cada mesa?|Yes, elegant low arrangements.|Sí, arreglos bajos y elegantes.
+wedding_flores|Do you prefer fresh or artificial flowers?|¿Prefiere flores frescas o artificiales?|Fresh flowers, definitely.|Flores frescas, definitivamente.
+wedding_flores|Would you like boutonnieres for the groom and groomsmen?|¿Desea boutonnières para el novio y los padrinos?|Yes, matching the bride's flowers.|Sí, a juego con las flores de la novia.
+wedding_flores|Should we include tropical plants like hibiscus and palms?|¿Debemos incluir plantas tropicales como hibiscus y palmas?|Yes, that would be perfect for the beach.|Sí, eso sería perfecto para la playa.
+wedding_flores|Would you like a flower girl basket with petals?|¿Desea una canasta de pétalos para la niña de las flores?|Yes, with white and pink petals.|Sí, con pétalos blancos y rosas.
+wedding_flores|How tall would you like the reception centerpieces?|¿Qué tan altos desea los centros de mesa de la recepción?|Medium height so guests can talk.|Altura media para que los invitados conversen.
+wedding_flores|Would you like flowers on the wedding cake?|¿Desea flores en el pastel de bodas?|Yes, fresh orchids please.|Sí, orquídeas frescas, por favor.
+wedding_flores|Do you want a floral backdrop for the photos?|¿Desea un fondo floral para las fotos?|Yes, an arch with tropical flowers.|Sí, un arco con flores tropicales.
+wedding_flores|Should we use candles with the floral arrangements?|¿Debemos usar velas con los arreglos florales?|Yes, floating candles please.|Sí, velas flotantes, por favor.
+wedding_flores|Would you like flowers at the entrance of the venue?|¿Desea flores en la entrada del lugar?|Yes, two tall arrangements.|Sí, dos arreglos altos.
+wedding_flores|Do you prefer a natural or structured floral design?|¿Prefiere un diseño floral natural o estructurado?|Natural and organic, please.|Natural y orgánico, por favor.
+wedding_flores|Would you like a memorial flower arrangement for loved ones?|¿Desea un arreglo floral en memoria de sus seres queridos?|Yes, white lilies please.|Sí, lirios blancos, por favor.
+wedding_flores|The florist will send you the flower samples tomorrow.|La florista le enviará las muestras de flores mañana.|Perfect, we cannot wait to see them.|Perfecto, no podemos esperar a verlas.

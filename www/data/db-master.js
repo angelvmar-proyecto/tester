@@ -23518,5 +23518,684 @@ const db_master = [
     "e": "Cada detalle ha sido coordinado para su comodidad y privacidad.",
     "rn": "You have been outstanding, thank you.",
     "re": "Ha sido sobresaliente, gracias."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "What flowers would you like for your bouquet?",
+    "e": "¿Qué flores desea para su ramo?",
+    "rn": "White roses and tropical orchids, please.",
+    "re": "Rosas blancas y orquídeas tropicales, por favor."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like a tropical or classic floral theme?",
+    "e": "¿Desea un tema floral tropical o clásico?",
+    "rn": "Tropical, it fits the beach setting.",
+    "re": "Tropical, va con la playa."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Do you have a favorite flower we should include?",
+    "e": "¿Tiene alguna flor favorita que debamos incluir?",
+    "rn": "Yes, sunflowers for the centerpieces.",
+    "re": "Sí, girasoles para los centros de mesa."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like a flower arch for the ceremony?",
+    "e": "¿Desea un arco de flores para la ceremonia?",
+    "rn": "Yes, with white and pink roses.",
+    "re": "Sí, con rosas blancas y rosas."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "What color palette for the bridesmaids' bouquets?",
+    "e": "¿Qué paleta de colores para los ramos de las damas?",
+    "rn": "Soft peach and cream tones.",
+    "re": "Tonos durazno suave y crema."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like flowers on the aisle runner?",
+    "e": "¿Desea flores en la alfombra del pasillo?",
+    "rn": "Yes, rose petals scattered please.",
+    "re": "Sí, pétalos de rosa esparcidos, por favor."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Do you want a floral crown for the bride?",
+    "e": "¿Desea una corona floral para la novia?",
+    "rn": "Yes, a delicate baby's breath crown.",
+    "re": "Sí, una corona delicada de nube."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like centerpieces on every table?",
+    "e": "¿Desea centros de mesa en cada mesa?",
+    "rn": "Yes, elegant low arrangements.",
+    "re": "Sí, arreglos bajos y elegantes."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Do you prefer fresh or artificial flowers?",
+    "e": "¿Prefiere flores frescas o artificiales?",
+    "rn": "Fresh flowers, definitely.",
+    "re": "Flores frescas, definitivamente."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like boutonnieres for the groom and groomsmen?",
+    "e": "¿Desea boutonnières para el novio y los padrinos?",
+    "rn": "Yes, matching the bride's flowers.",
+    "re": "Sí, a juego con las flores de la novia."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Should we include tropical plants like hibiscus and palms?",
+    "e": "¿Debemos incluir plantas tropicales como hibiscus y palmas?",
+    "rn": "Yes, that would be perfect for the beach.",
+    "re": "Sí, eso sería perfecto para la playa."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like a flower girl basket with petals?",
+    "e": "¿Desea una canasta de pétalos para la niña de las flores?",
+    "rn": "Yes, with white and pink petals.",
+    "re": "Sí, con pétalos blancos y rosas."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "How tall would you like the reception centerpieces?",
+    "e": "¿Qué tan altos desea los centros de mesa de la recepción?",
+    "rn": "Medium height so guests can talk.",
+    "re": "Altura media para que los invitados conversen."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like flowers on the wedding cake?",
+    "e": "¿Desea flores en el pastel de bodas?",
+    "rn": "Yes, fresh orchids please.",
+    "re": "Sí, orquídeas frescas, por favor."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Do you want a floral backdrop for the photos?",
+    "e": "¿Desea un fondo floral para las fotos?",
+    "rn": "Yes, an arch with tropical flowers.",
+    "re": "Sí, un arco con flores tropicales."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Should we use candles with the floral arrangements?",
+    "e": "¿Debemos usar velas con los arreglos florales?",
+    "rn": "Yes, floating candles please.",
+    "re": "Sí, velas flotantes, por favor."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like flowers at the entrance of the venue?",
+    "e": "¿Desea flores en la entrada del lugar?",
+    "rn": "Yes, two tall arrangements.",
+    "re": "Sí, dos arreglos altos."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Do you prefer a natural or structured floral design?",
+    "e": "¿Prefiere un diseño floral natural o estructurado?",
+    "rn": "Natural and organic, please.",
+    "re": "Natural y orgánico, por favor."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "Would you like a memorial flower arrangement for loved ones?",
+    "e": "¿Desea un arreglo floral en memoria de sus seres queridos?",
+    "rn": "Yes, white lilies please.",
+    "re": "Sí, lirios blancos, por favor."
+  },
+  {
+    "c": "wedding_flores",
+    "n": "The florist will send you the flower samples tomorrow.",
+    "e": "La florista le enviará las muestras de flores mañana.",
+    "rn": "Perfect, we cannot wait to see them.",
+    "re": "Perfecto, no podemos esperar a verlas."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a live band or a DJ for the reception?",
+    "e": "¿Desea una banda en vivo o un DJ para la recepción?",
+    "rn": "A live band for cocktail hour and DJ for dancing.",
+    "re": "Banda en vivo para el cóctel y DJ para bailar."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "What kind of music do you want for the ceremony?",
+    "e": "¿Qué tipo de música desea para la ceremonia?",
+    "rn": "Classical music, something romantic.",
+    "re": "Música clásica, algo romántico."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you have a song for your first dance?",
+    "e": "¿Tienen una canción para su primer baile?",
+    "rn": "Yes, \"Perfect\" by Ed Sheeran.",
+    "re": "Sí, \"Perfect\" de Ed Sheeran."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a mariachi band for the cocktail hour?",
+    "e": "¿Desea un mariachi para el cóctel?",
+    "rn": "Yes, that would be very Mexican.",
+    "re": "Sí, eso sería muy mexicano."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you want live music during the ceremony?",
+    "e": "¿Desea música en vivo durante la ceremonia?",
+    "rn": "Yes, a solo guitarist please.",
+    "re": "Sí, un guitarrista solista, por favor."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a saxophonist for the cocktail reception?",
+    "e": "¿Desea un saxofonista para el cóctel?",
+    "rn": "Yes, jazz would be perfect.",
+    "re": "Sí, jazz sería perfecto."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you need a microphone system for the ceremony?",
+    "e": "¿Necesita un sistema de micrófonos para la ceremonia?",
+    "rn": "Yes, two wireless microphones please.",
+    "re": "Sí, dos micrófonos inalámbricos, por favor."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "What is the entrance song for the bride?",
+    "e": "¿Cuál es la canción de entrada de la novia?",
+    "rn": "The traditional wedding march.",
+    "re": "La marcha nupcial tradicional."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like fireworks or cold sparks at the end of the night?",
+    "e": "¿Desea fuegos artificiales o chispas frías al final de la noche?",
+    "rn": "Cold sparks would be safer, yes.",
+    "re": "Chispas frías serían más seguras, sí."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you need a sound system for speeches?",
+    "e": "¿Necesita un sistema de sonido para los discursos?",
+    "rn": "Yes, with wireless microphones.",
+    "re": "Sí, con micrófonos inalámbricos."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a DJ to take requests from guests?",
+    "e": "¿Desea que el DJ acepte peticiones de los invitados?",
+    "rn": "Yes, but keep the playlist family-friendly.",
+    "re": "Sí, pero mantén la lista familiar."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "What time should the music stop?",
+    "e": "¿A qué hora debe terminar la música?",
+    "rn": "At midnight, please.",
+    "re": "A medianoche, por favor."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a three-piece band for the cocktail hour?",
+    "e": "¿Desea un trío para la hora del cóctel?",
+    "rn": "Yes, something elegant and classic.",
+    "re": "Sí, algo elegante y clásico."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you want a pianist for the dinner?",
+    "e": "¿Desea un pianista para la cena?",
+    "rn": "Yes, soft piano music during dinner.",
+    "re": "Sí, música de piano suave durante la cena."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a special performance from a local dance group?",
+    "e": "¿Desea una presentación especial de un grupo de danza local?",
+    "rn": "Yes, traditional Mexican folk dance.",
+    "re": "Sí, danza folclórica mexicana tradicional."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you want ambient music during the ceremony?",
+    "e": "¿Desea música ambiental durante la ceremonia?",
+    "rn": "Yes, soft acoustic guitar.",
+    "re": "Sí, guitarra acústica suave."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Should the music be in English or Spanish?",
+    "e": "¿La música debe ser en inglés o en español?",
+    "rn": "A mix of both, please.",
+    "re": "Una mezcla de ambas, por favor."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Would you like a drummer for the entrance?",
+    "e": "¿Desea un tamborilero para la entrada?",
+    "rn": "Yes, for a grand entrance.",
+    "re": "Sí, para una gran entrada."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "Do you need a music coordinator on-site?",
+    "e": "¿Necesita un coordinador de música en el lugar?",
+    "rn": "Yes, to keep everything on schedule.",
+    "re": "Sí, para mantener todo según el plan."
+  },
+  {
+    "c": "wedding_musica",
+    "n": "I will confirm the music lineup by next week.",
+    "e": "Confirmaré el line-up musical para la próxima semana.",
+    "rn": "Perfect, we trust your choices.",
+    "re": "Perfecto, confiamos en sus elecciones."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Would you like a plated dinner or a buffet?",
+    "e": "¿Desea una cena servida o buffet?",
+    "rn": "A plated dinner for elegance, please.",
+    "re": "Una cena servida para más elegancia, por favor."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Do you have a preference for the main course?",
+    "e": "¿Tiene preferencia por el plato principal?",
+    "rn": "Beef tenderloin and grilled salmon.",
+    "re": "Filete de res y salmón a la parrilla."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Are there any food allergies we should know about?",
+    "e": "¿Hay alguna alergia alimentaria que debamos saber?",
+    "rn": "Yes, two guests are gluten-free.",
+    "re": "Sí, dos invitados son sin gluten."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Would you like a cocktail hour with appetizers?",
+    "e": "¿Desea una hora de cóctel con botanas?",
+    "rn": "Yes, with Mexican and international options.",
+    "re": "Sí, con opciones mexicanas e internacionales."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "How many courses would you like?",
+    "e": "¿Cuántos tiempos desea?",
+    "rn": "Three courses: appetizer, main, dessert.",
+    "re": "Tres tiempos: entrada, principal, postre."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Would you like an open bar or a limited bar?",
+    "e": "¿Desea barra libre o barra limitada?",
+    "rn": "Open bar with premium brands, please.",
+    "re": "Barra libre con marcas premium, por favor."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Should we include a signature cocktail for the couple?",
+    "e": "¿Debemos incluir un cóctel signature para la pareja?",
+    "rn": "Yes, a mango margarita please.",
+    "re": "Sí, una margarita de mango, por favor."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Do you want a coffee station after dinner?",
+    "e": "¿Desea una estación de café después de la cena?",
+    "rn": "Yes, with dessert pairing.",
+    "re": "Sí, con maridaje de postres."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Would you like a late-night snack station?",
+    "e": "¿Desea una estación de botanas nocturnas?",
+    "rn": "Yes, tacos and churros please.",
+    "re": "Sí, tacos y churros, por favor."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Do you have a preference for the salad course?",
+    "e": "¿Tiene preferencia para la ensalada?",
+    "rn": "Caesar salad or a tropical fruit salad.",
+    "re": "Ensalada César o una ensalada tropical."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Should we prepare a kids' menu?",
+    "e": "¿Debemos preparar un menú infantil?",
+    "rn": "Yes, for the 5 children attending.",
+    "re": "Sí, para los 5 niños que asistirán."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Do you want a wine pairing with each course?",
+    "e": "¿Desea maridaje de vinos con cada tiempo?",
+    "rn": "Yes, red and white selection.",
+    "re": "Sí, selección de tinto y blanco."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Would you like a vegan dessert option?",
+    "e": "¿Desea una opción de postre vegano?",
+    "rn": "Yes, please, for a couple of guests.",
+    "re": "Sí, por favor, para un par de invitados."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Should we serve dinner at 8 PM?",
+    "e": "¿Debemos servir la cena a las 8 PM?",
+    "rn": "Yes, that gives time for cocktail hour.",
+    "re": "Sí, eso da tiempo para el cóctel."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Do you prefer buffet-style or family-style service?",
+    "e": "¿Prefiere servicio buffet o estilo familiar?",
+    "rn": "Family-style is more intimate.",
+    "re": "El estilo familiar es más íntimo."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Would you like a dessert table with local sweets?",
+    "e": "¿Desea una mesa de postres con dulces locales?",
+    "rn": "Yes, with Mexican candies and pastries.",
+    "re": "Sí, con dulces y panes mexicanos."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "Should we offer a non-alcoholic cocktail option?",
+    "e": "¿Debemos ofrecer una opción de cóctel sin alcohol?",
+    "rn": "Yes, for pregnant guests and kids.",
+    "re": "Sí, para invitadas embarazadas y niños."
+  },
+  {
+    "c": "wedding_catering",
+    "n": "The chef has prepared a tasting menu for next Thursday.",
+    "e": "El chef ha preparado un menú de degustación para el próximo jueves.",
+    "rn": "We look forward to trying it.",
+    "re": "Esperamos probarlo."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "What theme would you like for the wedding?",
+    "e": "¿Qué tema desea para la boda?",
+    "rn": "A tropical beach theme with elegant touches.",
+    "re": "Un tema tropical de playa con toques elegantes."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like an arch for the ceremony?",
+    "e": "¿Desea un arco para la ceremonia?",
+    "rn": "Yes, a wooden arch with white fabric.",
+    "re": "Sí, un arco de madera con tela blanca."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you prefer round tables or rectangular ones?",
+    "e": "¿Prefiere mesas redondas o rectangulares?",
+    "rn": "Round tables for a more intimate feel.",
+    "re": "Mesas redondas para un ambiente más íntimo."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "How many guests will be at each table?",
+    "e": "¿Cuántos invitados habrá en cada mesa?",
+    "rn": "Eight guests per table, please.",
+    "re": "Ocho invitados por mesa, por favor."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like a dance floor on the beach?",
+    "e": "¿Desea una pista de baile en la playa?",
+    "rn": "Yes, a wooden dance floor please.",
+    "re": "Sí, una pista de baile de madera, por favor."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you want string lights or lanterns for ambiance?",
+    "e": "¿Desea luces colgantes o farolillos para la ambientación?",
+    "rn": "String lights, they look magical at night.",
+    "re": "Luces colgantes, se ven mágicas de noche."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like a seating chart displayed at the entrance?",
+    "e": "¿Desea un plano de mesas en la entrada?",
+    "rn": "Yes, on an elegant wooden board.",
+    "re": "Sí, en un tablero de madera elegante."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you prefer a rustic or modern decoration style?",
+    "e": "¿Prefiere un estilo rústico o moderno?",
+    "rn": "Rustic-elegant with natural elements.",
+    "re": "Rústico-elegante con elementos naturales."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Should we set up a welcome sign with your names?",
+    "e": "¿Debemos colocar un letrero de bienvenida con sus nombres?",
+    "rn": "Yes, in calligraphy please.",
+    "re": "Sí, en caligrafía, por favor."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like candles on the tables?",
+    "e": "¿Desea velas en las mesas?",
+    "rn": "Yes, floating candles in glass bowls.",
+    "re": "Sí, velas flotantes en cuencos de vidrio."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you want a backdrop for the ceremony photos?",
+    "e": "¿Desea un fondo para las fotos de la ceremonia?",
+    "rn": "Yes, with fabric and tropical flowers.",
+    "re": "Sí, con tela y flores tropicales."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like a lounge area for cocktail hour?",
+    "e": "¿Desea un área lounge para el cóctel?",
+    "rn": "Yes, with white sofas and low tables.",
+    "re": "Sí, con sofás blancos y mesas bajas."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you prefer natural wood or white furniture?",
+    "e": "¿Prefiere muebles de madera natural o blancos?",
+    "rn": "White furniture for a clean look.",
+    "re": "Muebles blancos para un look limpio."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Should we use lanterns or candles at the ceremony?",
+    "e": "¿Usamos farolillos o velas en la ceremonia?",
+    "rn": "Lanterns along the aisle, please.",
+    "re": "Farolillos a lo largo del pasillo, por favor."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like a photo booth area set up?",
+    "e": "¿Desea un área de photo booth?",
+    "rn": "Yes, with props and a tropical backdrop.",
+    "re": "Sí, con accesorios y un fondo tropical."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you want a gift table with a decorated box?",
+    "e": "¿Desea una mesa de regalos con una caja decorada?",
+    "rn": "Yes, with your names engraved.",
+    "re": "Sí, con sus nombres grabados."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Would you like a signature cocktail station?",
+    "e": "¿Desea una estación de cóctel signature?",
+    "rn": "Yes, with a bartender and tropical fruits.",
+    "re": "Sí, con bartender y frutas tropicales."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Do you want an escort card display?",
+    "e": "¿Desea un exhibidor de tarjetas de asignación?",
+    "rn": "Yes, on a hanging display.",
+    "re": "Sí, en un exhibidor colgante."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Should we set up a \"just married\" sign for photos?",
+    "e": "¿Debemos colocar un letrero de \"recién casados\" para las fotos?",
+    "rn": "Yes, for the send-off photos.",
+    "re": "Sí, para las fotos de despedida."
+  },
+  {
+    "c": "wedding_decoracion",
+    "n": "Our team will set everything up the morning of the wedding.",
+    "e": "Nuestro equipo montará todo la mañana de la boda.",
+    "rn": "Perfect, we trust your team.",
+    "re": "Perfecto, confiamos en su equipo."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "How many tiers would you like for the wedding cake?",
+    "e": "¿Cuántos pisos desea para el pastel de bodas?",
+    "rn": "Three tiers, please.",
+    "re": "Tres pisos, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "What flavor would you like for the cake?",
+    "e": "¿Qué sabor desea para el pastel?",
+    "rn": "Vanilla with strawberry filling.",
+    "re": "Vainilla con relleno de fresa."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you prefer buttercream or fondant icing?",
+    "e": "¿Prefiere betún de mantequilla o fondant?",
+    "rn": "Buttercream, it tastes better.",
+    "re": "Betún de mantequilla, sabe mejor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Would you like a cake topper with your names?",
+    "e": "¿Desea un adorno con sus nombres para el pastel?",
+    "rn": "Yes, in gold lettering please.",
+    "re": "Sí, en letras doradas, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you want a groom's cake as well?",
+    "e": "¿Desea también un pastel del novio?",
+    "rn": "Yes, chocolate please.",
+    "re": "Sí, de chocolate, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Should we include a cutting cake ceremony?",
+    "e": "¿Debemos incluir la ceremonia de cortar el pastel?",
+    "rn": "Yes, right after dinner.",
+    "re": "Sí, justo después de la cena."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you have any dietary restrictions for the cake?",
+    "e": "¿Tiene alguna restricción alimentaria para el pastel?",
+    "rn": "Yes, one tier gluten-free please.",
+    "re": "Sí, un piso sin gluten, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Would you like a champagne toast after the cake cutting?",
+    "e": "¿Desea un brindis con champán después de cortar el pastel?",
+    "rn": "Yes, for all guests.",
+    "re": "Sí, para todos los invitados."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "What time should we serve the cake?",
+    "e": "¿A qué hora debemos servir el pastel?",
+    "rn": "At 10 PM, before the dancing.",
+    "re": "A las 10 PM, antes de bailar."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Would you like a thank-you note with each cake slice?",
+    "e": "¿Desea una nota de agradecimiento con cada rebanada de pastel?",
+    "rn": "Yes, with your names and date.",
+    "re": "Sí, con sus nombres y la fecha."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you want the cake to match your color theme?",
+    "e": "¿Desea que el pastel combine con su tema de colores?",
+    "rn": "Yes, white and gold please.",
+    "re": "Sí, blanco y dorado, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Would you like fresh flowers on the cake?",
+    "e": "¿Desea flores frescas en el pastel?",
+    "rn": "Yes, orchids and roses.",
+    "re": "Sí, orquídeas y rosas."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you need a cake box for guests to take home?",
+    "e": "¿Necesita cajas para que los invitados lleven pastel a casa?",
+    "rn": "Yes, personalized boxes please.",
+    "re": "Sí, cajas personalizadas, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Would you like a welcome bag for out-of-town guests?",
+    "e": "¿Desea bolsas de bienvenida para los invitados de fuera?",
+    "rn": "Yes, with local souvenirs and a map.",
+    "re": "Sí, con souvenirs locales y un mapa."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you want a final send-off with sparklers?",
+    "e": "¿Desea una despedida final con chispas frías?",
+    "rn": "Yes, for a magical exit.",
+    "re": "Sí, para una salida mágica."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Would you like a wedding favor for each guest?",
+    "e": "¿Desea un recuerdo de boda para cada invitado?",
+    "rn": "Yes, small bottles of local tequila.",
+    "re": "Sí, pequeñas botellas de tequila local."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Should we prepare a thank-you card for each table?",
+    "e": "¿Debemos preparar una tarjeta de agradecimiento para cada mesa?",
+    "rn": "Yes, handwritten please.",
+    "re": "Sí, escrita a mano, por favor."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Do you have a song for the cake cutting moment?",
+    "e": "¿Tiene una canción para el momento de cortar el pastel?",
+    "rn": "Yes, \"Sugar\" by Maroon 5.",
+    "re": "Sí, \"Sugar\" de Maroon 5."
+  },
+  {
+    "c": "wedding_pastel",
+    "n": "Congratulations, your wedding will be unforgettable!",
+    "e": "¡Felicidades, su boda será inolvidable!",
+    "rn": "Thank you, we are so excited!",
+    "re": "¡Gracias, estamos muy emocionados!"
   }
 ];

@@ -1,0 +1,20 @@
+wedding_decoracion|What theme would you like for the wedding?|¿Qué tema desea para la boda?|A tropical beach theme with elegant touches.|Un tema tropical de playa con toques elegantes.
+wedding_decoracion|Would you like an arch for the ceremony?|¿Desea un arco para la ceremonia?|Yes, a wooden arch with white fabric.|Sí, un arco de madera con tela blanca.
+wedding_decoracion|Do you prefer round tables or rectangular ones?|¿Prefiere mesas redondas o rectangulares?|Round tables for a more intimate feel.|Mesas redondas para un ambiente más íntimo.
+wedding_decoracion|How many guests will be at each table?|¿Cuántos invitados habrá en cada mesa?|Eight guests per table, please.|Ocho invitados por mesa, por favor.
+wedding_decoracion|Would you like a dance floor on the beach?|¿Desea una pista de baile en la playa?|Yes, a wooden dance floor please.|Sí, una pista de baile de madera, por favor.
+wedding_decoracion|Do you want string lights or lanterns for ambiance?|¿Desea luces colgantes o farolillos para la ambientación?|String lights, they look magical at night.|Luces colgantes, se ven mágicas de noche.
+wedding_decoracion|Would you like a seating chart displayed at the entrance?|¿Desea un plano de mesas en la entrada?|Yes, on an elegant wooden board.|Sí, en un tablero de madera elegante.
+wedding_decoracion|Do you prefer a rustic or modern decoration style?|¿Prefiere un estilo rústico o moderno?|Rustic-elegant with natural elements.|Rústico-elegante con elementos naturales.
+wedding_decoracion|Should we set up a welcome sign with your names?|¿Debemos colocar un letrero de bienvenida con sus nombres?|Yes, in calligraphy please.|Sí, en caligrafía, por favor.
+wedding_decoracion|Would you like candles on the tables?|¿Desea velas en las mesas?|Yes, floating candles in glass bowls.|Sí, velas flotantes en cuencos de vidrio.
+wedding_decoracion|Do you want a backdrop for the ceremony photos?|¿Desea un fondo para las fotos de la ceremonia?|Yes, with fabric and tropical flowers.|Sí, con tela y flores tropicales.
+wedding_decoracion|Would you like a lounge area for cocktail hour?|¿Desea un área lounge para el cóctel?|Yes, with white sofas and low tables.|Sí, con sofás blancos y mesas bajas.
+wedding_decoracion|Do you prefer natural wood or white furniture?|¿Prefiere muebles de madera natural o blancos?|White furniture for a clean look.|Muebles blancos para un look limpio.
+wedding_decoracion|Should we use lanterns or candles at the ceremony?|¿Usamos farolillos o velas en la ceremonia?|Lanterns along the aisle, please.|Farolillos a lo largo del pasillo, por favor.
+wedding_decoracion|Would you like a photo booth area set up?|¿Desea un área de photo booth?|Yes, with props and a tropical backdrop.|Sí, con accesorios y un fondo tropical.
+wedding_decoracion|Do you want a gift table with a decorated box?|¿Desea una mesa de regalos con una caja decorada?|Yes, with your names engraved.|Sí, con sus nombres grabados.
+wedding_decoracion|Would you like a signature cocktail station?|¿Desea una estación de cóctel signature?|Yes, with a bartender and tropical fruits.|Sí, con bartender y frutas tropicales.
+wedding_decoracion|Do you want an escort card display?|¿Desea un exhibidor de tarjetas de asignación?|Yes, on a hanging display.|Sí, en un exhibidor colgante.
+wedding_decoracion|Should we set up a "just married" sign for photos?|¿Debemos colocar un letrero de "recién casados" para las fotos?|Yes, for the send-off photos.|Sí, para las fotos de despedida.
+wedding_decoracion|Our team will set everything up the morning of the wedding.|Nuestro equipo montará todo la mañana de la boda.|Perfect, we trust your team.|Perfecto, confiamos en su equipo.

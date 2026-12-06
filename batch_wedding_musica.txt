@@ -1,0 +1,20 @@
+wedding_musica|Would you like a live band or a DJ for the reception?|¿Desea una banda en vivo o un DJ para la recepción?|A live band for cocktail hour and DJ for dancing.|Banda en vivo para el cóctel y DJ para bailar.
+wedding_musica|What kind of music do you want for the ceremony?|¿Qué tipo de música desea para la ceremonia?|Classical music, something romantic.|Música clásica, algo romántico.
+wedding_musica|Do you have a song for your first dance?|¿Tienen una canción para su primer baile?|Yes, "Perfect" by Ed Sheeran.|Sí, "Perfect" de Ed Sheeran.
+wedding_musica|Would you like a mariachi band for the cocktail hour?|¿Desea un mariachi para el cóctel?|Yes, that would be very Mexican.|Sí, eso sería muy mexicano.
+wedding_musica|Do you want live music during the ceremony?|¿Desea música en vivo durante la ceremonia?|Yes, a solo guitarist please.|Sí, un guitarrista solista, por favor.
+wedding_musica|Would you like a saxophonist for the cocktail reception?|¿Desea un saxofonista para el cóctel?|Yes, jazz would be perfect.|Sí, jazz sería perfecto.
+wedding_musica|Do you need a microphone system for the ceremony?|¿Necesita un sistema de micrófonos para la ceremonia?|Yes, two wireless microphones please.|Sí, dos micrófonos inalámbricos, por favor.
+wedding_musica|What is the entrance song for the bride?|¿Cuál es la canción de entrada de la novia?|The traditional wedding march.|La marcha nupcial tradicional.
+wedding_musica|Would you like fireworks or cold sparks at the end of the night?|¿Desea fuegos artificiales o chispas frías al final de la noche?|Cold sparks would be safer, yes.|Chispas frías serían más seguras, sí.
+wedding_musica|Do you need a sound system for speeches?|¿Necesita un sistema de sonido para los discursos?|Yes, with wireless microphones.|Sí, con micrófonos inalámbricos.
+wedding_musica|Would you like a DJ to take requests from guests?|¿Desea que el DJ acepte peticiones de los invitados?|Yes, but keep the playlist family-friendly.|Sí, pero mantén la lista familiar.
+wedding_musica|What time should the music stop?|¿A qué hora debe terminar la música?|At midnight, please.|A medianoche, por favor.
+wedding_musica|Would you like a three-piece band for the cocktail hour?|¿Desea un trío para la hora del cóctel?|Yes, something elegant and classic.|Sí, algo elegante y clásico.
+wedding_musica|Do you want a pianist for the dinner?|¿Desea un pianista para la cena?|Yes, soft piano music during dinner.|Sí, música de piano suave durante la cena.
+wedding_musica|Would you like a special performance from a local dance group?|¿Desea una presentación especial de un grupo de danza local?|Yes, traditional Mexican folk dance.|Sí, danza folclórica mexicana tradicional.
+wedding_musica|Do you want ambient music during the ceremony?|¿Desea música ambiental durante la ceremonia?|Yes, soft acoustic guitar.|Sí, guitarra acústica suave.
+wedding_musica|Should the music be in English or Spanish?|¿La música debe ser en inglés o en español?|A mix of both, please.|Una mezcla de ambas, por favor.
+wedding_musica|Would you like a drummer for the entrance?|¿Desea un tamborilero para la entrada?|Yes, for a grand entrance.|Sí, para una gran entrada.
+wedding_musica|Do you need a music coordinator on-site?|¿Necesita un coordinador de música en el lugar?|Yes, to keep everything on schedule.|Sí, para mantener todo según el plan.
+wedding_musica|I will confirm the music lineup by next week.|Confirmaré el line-up musical para la próxima semana.|Perfect, we trust your choices.|Perfecto, confiamos en sus elecciones.
