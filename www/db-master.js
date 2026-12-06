@@ -20060,5 +20060,1237 @@ const db_master = [
     "c": "room_service",
     "re": "Igualmente, gracias.",
     "rn": "You too, thank you."
+  },
+  {
+    "e": "Buenos días, estoy aquí para limpiar su habitación.",
+    "n": "Good morning, I am here to clean your room.",
+    "c": "camarista",
+    "re": "Sí, por favor pase.",
+    "rn": "Yes, please come in."
+  },
+  {
+    "e": "¿Desea que regrese más tarde?",
+    "n": "Would you like me to come back later?",
+    "c": "camarista",
+    "re": "Sí, por favor regrese en una hora.",
+    "rn": "Yes, please come back in an hour."
+  },
+  {
+    "e": "Necesito cambiar las sábanas hoy.",
+    "n": "I need to change the bed sheets today.",
+    "c": "camarista",
+    "re": "Está bien, adelante.",
+    "rn": "That is fine, go ahead."
+  },
+  {
+    "e": "¿Necesita más toallas?",
+    "n": "Do you need more towels?",
+    "c": "camarista",
+    "re": "Sí, dos más por favor.",
+    "rn": "Yes, two more please."
+  },
+  {
+    "e": "¿Necesita más papel higiénico?",
+    "n": "Do you need more toilet paper?",
+    "c": "camarista",
+    "re": "Sí, nos queda poco.",
+    "rn": "Yes, we are running low."
+  },
+  {
+    "e": "¿Necesita más champú o jabón?",
+    "n": "Do you need more shampoo or soap?",
+    "c": "camarista",
+    "re": "Sí, más jabón por favor.",
+    "rn": "Yes, more soap please."
+  },
+  {
+    "e": "¿Debo reemplazar los artículos del minibar?",
+    "n": "Should I replace the minibar items?",
+    "c": "camarista",
+    "re": "Sí, por favor reabastézcalo.",
+    "rn": "Yes, please restock it."
+  },
+  {
+    "e": "¿Desea que cambie las fundas de las almohadas?",
+    "n": "Would you like me to change the pillowcases?",
+    "c": "camarista",
+    "re": "Sí, están sucias.",
+    "rn": "Yes, they are dirty."
+  },
+  {
+    "e": "¿Necesita cobijas extra?",
+    "n": "Do you need extra blankets?",
+    "c": "camarista",
+    "re": "Sí, hace un poco de frío.",
+    "rn": "Yes, it is a little cold."
+  },
+  {
+    "e": "¿Desea que aspire la habitación?",
+    "n": "Would you like me to vacuum the room?",
+    "c": "camarista",
+    "re": "Sí, por favor aspire.",
+    "rn": "Yes, please vacuum."
+  },
+  {
+    "e": "¿Está bien si limpio el baño ahora?",
+    "n": "Is it okay if I clean the bathroom now?",
+    "c": "camarista",
+    "re": "Sí, adelante.",
+    "rn": "Yes, go ahead."
+  },
+  {
+    "e": "Regresaré a limpiar en 30 minutos.",
+    "n": "I will be back to clean in 30 minutes.",
+    "c": "camarista",
+    "re": "Perfecto, estaremos fuera.",
+    "rn": "Perfect, we will be out."
+  },
+  {
+    "e": "Por favor no molestar, estoy descansando.",
+    "n": "Please do not disturb, I am resting.",
+    "c": "camarista",
+    "re": "No hay problema, regresaré más tarde.",
+    "rn": "No problem, I will come back later."
+  },
+  {
+    "e": "¿Desea que deje las toallas en la cama?",
+    "n": "Do you want me to leave the towels on the bed?",
+    "c": "camarista",
+    "re": "Sí, está bien.",
+    "rn": "Yes, that is fine."
+  },
+  {
+    "e": "¿Desea flores frescas en la habitación?",
+    "n": "Would you like fresh flowers in the room?",
+    "c": "camarista",
+    "re": "Sí, eso sería encantador.",
+    "rn": "Yes, that would be lovely."
+  },
+  {
+    "e": "Le dejé botellas de agua fresca.",
+    "n": "I left fresh water bottles for you.",
+    "c": "camarista",
+    "re": "Muchas gracias.",
+    "rn": "Thank you very much."
+  },
+  {
+    "e": "¿Necesita una almohada extra?",
+    "n": "Do you need an extra pillow?",
+    "c": "camarista",
+    "re": "Sí, una más por favor.",
+    "rn": "Yes, one more please."
+  },
+  {
+    "e": "Hay una mancha en la alfombra, la limpiaré.",
+    "n": "There is a stain on the carpet, I will clean it.",
+    "c": "camarista",
+    "re": "Gracias por avisarme.",
+    "rn": "Thank you for letting me know."
+  },
+  {
+    "e": "¿Puedo dejar los artículos de limpieza aquí?",
+    "n": "Can I leave the cleaning supplies here?",
+    "c": "camarista",
+    "re": "Sí, no hay problema.",
+    "rn": "Yes, no problem."
+  },
+  {
+    "e": "¿Olvidó algo en el baño?",
+    "n": "Did you forget something in the bathroom?",
+    "c": "camarista",
+    "re": "No, tengo todo.",
+    "rn": "No, I have everything."
+  },
+  {
+    "e": "¿Desea que limpie el balcón?",
+    "n": "Would you like me to clean the balcony?",
+    "c": "camarista",
+    "re": "Sí, por favor barra.",
+    "rn": "Yes, please sweep it."
+  },
+  {
+    "e": "Reemplazaré el foco que está fundido.",
+    "n": "I will replace the light bulb that is burnt out.",
+    "c": "camarista",
+    "re": "Gracias, estaba oscuro.",
+    "rn": "Thank you, it was dark."
+  },
+  {
+    "e": "¿Desea que abra las ventanas?",
+    "n": "Do you need the windows opened?",
+    "c": "camarista",
+    "re": "Sí, un poco de aire fresco sería bueno.",
+    "rn": "Yes, some fresh air would be nice."
+  },
+  {
+    "e": "Por favor avíseme si necesita algo más.",
+    "n": "Please let me know if you need anything else.",
+    "c": "camarista",
+    "re": "Lo haremos, gracias.",
+    "rn": "We will, thank you."
+  },
+  {
+    "e": "Su habitación está lista, terminé de limpiarla.",
+    "n": "Your room is ready, I finished cleaning it.",
+    "c": "camarista",
+    "re": "Se ve perfecta, gracias.",
+    "rn": "It looks perfect, thank you."
+  },
+  {
+    "e": "¿Desea que regrese mañana?",
+    "n": "Would you like me to come back tomorrow?",
+    "c": "camarista",
+    "re": "Sí, a la misma hora por favor.",
+    "rn": "Yes, same time please."
+  },
+  {
+    "e": "¿Hay algo que no quiere que toque?",
+    "n": "Is there anything you don't want me to touch?",
+    "c": "camarista",
+    "re": "Por favor no toque mi laptop.",
+    "rn": "Please don't touch my laptop."
+  },
+  {
+    "e": "Lamento el ruido, ya estoy terminando.",
+    "n": "I am sorry for the noise, I am finishing up.",
+    "c": "camarista",
+    "re": "Está bien, tómese su tiempo.",
+    "rn": "It is okay, take your time."
+  },
+  {
+    "e": "Que tenga un día maravilloso, su habitación está lista.",
+    "n": "Have a wonderful day, your room is ready.",
+    "c": "camarista",
+    "re": "Gracias, igualmente.",
+    "rn": "Thank you, you too."
+  },
+  {
+    "e": "Buenas noches, recepción. ¿En qué puedo ayudarle?",
+    "n": "Good evening, front desk. How can I help you?",
+    "c": "auditoria_nocturna",
+    "re": "Necesito ayuda con la llave de mi habitación.",
+    "rn": "I need help with my room key."
+  },
+  {
+    "e": "¿Hay un problema con su tarjeta de acceso?",
+    "n": "Is there a problem with your key card?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, no está funcionando.",
+    "rn": "Yes, it is not working."
+  },
+  {
+    "e": "Lo siento, el restaurante está cerrado ahora.",
+    "n": "I am sorry, the restaurant is closed now.",
+    "c": "auditoria_nocturna",
+    "re": "¿Puedo ordenar room service?",
+    "rn": "Can I order room service?"
+  },
+  {
+    "e": "¿Necesita algo para su habitación?",
+    "n": "Do you need anything for your room?",
+    "c": "auditoria_nocturna",
+    "re": "Un poco de agua, por favor.",
+    "rn": "Some water, please."
+  },
+  {
+    "e": "Lamento el ruido de la fiesta.",
+    "n": "I am sorry for the noise from the party.",
+    "c": "auditoria_nocturna",
+    "re": "¿Puede pedirles que lo bajen?",
+    "rn": "Can you ask them to lower it?"
+  },
+  {
+    "e": "Por favor bajen el volumen después de las 11 PM.",
+    "n": "Please keep the volume down after 11 PM.",
+    "c": "auditoria_nocturna",
+    "re": "Lo sentimos, lo haremos.",
+    "rn": "We are sorry, we will."
+  },
+  {
+    "e": "Lo siento, la alberca está cerrada después de las 10 PM.",
+    "n": "I am sorry, the pool is closed after 10 PM.",
+    "c": "auditoria_nocturna",
+    "re": "Entiendo, gracias.",
+    "rn": "I understand, thank you."
+  },
+  {
+    "e": "¿Hay un número de emergencia al que pueda llamar?",
+    "n": "Is there an emergency number I can call?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, marque 911 o 0 para recepción.",
+    "rn": "Yes, dial 911 or 0 for the front desk."
+  },
+  {
+    "e": "¿Tienen un botiquín de primeros auxilios disponible?",
+    "n": "Do you have a first-aid kit available?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, enviaré uno a su habitación.",
+    "rn": "Yes, I will send one to your room."
+  },
+  {
+    "e": "¿Hay un médico de guardia esta noche?",
+    "n": "Is there a doctor on call tonight?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, puedo llamar a uno para usted.",
+    "rn": "Yes, I can call one for you."
+  },
+  {
+    "e": "Lo siento, la tienda de regalos está cerrada.",
+    "n": "I am sorry, the gift shop is closed.",
+    "c": "auditoria_nocturna",
+    "re": "Regresaré mañana.",
+    "rn": "I will come back tomorrow."
+  },
+  {
+    "e": "¿Puedo conseguir una botella de agua del bar?",
+    "n": "Can I get a bottle of water from the bar?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, enviaré una.",
+    "rn": "Yes, I will send one up."
+  },
+  {
+    "e": "Lo siento, el spa está cerrado a esta hora.",
+    "n": "I am sorry, the spa is closed at this hour.",
+    "c": "auditoria_nocturna",
+    "re": "Está bien, reservaré para mañana.",
+    "rn": "Okay, I will book for tomorrow."
+  },
+  {
+    "e": "¿Desea que le llame un taxi?",
+    "n": "Would you like me to call you a taxi?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, al aeropuerto por favor.",
+    "rn": "Yes, to the airport please."
+  },
+  {
+    "e": "El bar del lobby está abierto hasta medianoche.",
+    "n": "The lobby bar is open until midnight.",
+    "c": "auditoria_nocturna",
+    "re": "Perfecto, gracias.",
+    "rn": "Perfect, thank you."
+  },
+  {
+    "e": "¿Necesita algo del menú nocturno?",
+    "n": "Do you need anything from the night menu?",
+    "c": "auditoria_nocturna",
+    "re": "¿Qué hay disponible?",
+    "rn": "What is available?"
+  },
+  {
+    "e": "Lo siento, el elevador está en mantenimiento.",
+    "n": "I am sorry, the elevator is under maintenance.",
+    "c": "auditoria_nocturna",
+    "re": "¿Cómo puedo llegar a mi habitación?",
+    "rn": "How can I get to my room?"
+  },
+  {
+    "e": "Por favor use las escaleras de la izquierda.",
+    "n": "Please use the stairs on the left.",
+    "c": "auditoria_nocturna",
+    "re": "Gracias por la información.",
+    "rn": "Thank you for the information."
+  },
+  {
+    "e": "¿Hay algún problema con el aire acondicionado?",
+    "n": "Is there any problem with the air conditioning?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, no está enfriando bien.",
+    "rn": "Yes, it is not cooling well."
+  },
+  {
+    "e": "Enviaré a mantenimiento a su habitación.",
+    "n": "I will send maintenance to your room.",
+    "c": "auditoria_nocturna",
+    "re": "Gracias, se lo agradezco.",
+    "rn": "Thank you, I appreciate it."
+  },
+  {
+    "e": "¿Podría hablar más despacio, por favor?",
+    "n": "Could you speak more slowly, please?",
+    "c": "auditoria_nocturna",
+    "re": "Por supuesto, lo haré.",
+    "rn": "Of course, I will."
+  },
+  {
+    "e": "Lo siento, no hablo español.",
+    "n": "I am sorry, I don't speak Spanish.",
+    "c": "auditoria_nocturna",
+    "re": "Está bien, yo hablo inglés.",
+    "rn": "That's fine, I speak English."
+  },
+  {
+    "e": "¿Hay una caja fuerte en la habitación?",
+    "n": "Is there a safe in the room?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, está en el clóset.",
+    "rn": "Yes, it is in the closet."
+  },
+  {
+    "e": "Olvidé la combinación de la caja fuerte.",
+    "n": "I forgot the safe combination.",
+    "c": "auditoria_nocturna",
+    "re": "Le ayudaré a abrirla.",
+    "rn": "I will help you open it."
+  },
+  {
+    "e": "Lamento mucho las molestias.",
+    "n": "I am very sorry for the inconvenience.",
+    "c": "auditoria_nocturna",
+    "re": "Gracias por su ayuda.",
+    "rn": "Thank you for your help."
+  },
+  {
+    "e": "¿Puedo obtener un check-out tardío?",
+    "n": "Can I get a late check-out?",
+    "c": "auditoria_nocturna",
+    "re": "Déjeme revisar la disponibilidad.",
+    "rn": "Let me check availability."
+  },
+  {
+    "e": "¿Hay una farmacia abierta a esta hora?",
+    "n": "Is there a pharmacy open at this hour?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, hay una farmacia 24 horas cerca.",
+    "rn": "Yes, there is a 24-hour pharmacy nearby."
+  },
+  {
+    "e": "¿Tienen una silla de ruedas disponible?",
+    "n": "Do you have a wheelchair available?",
+    "c": "auditoria_nocturna",
+    "re": "Sí, puedo llevarla al lobby.",
+    "rn": "Yes, I can bring it to the lobby."
+  },
+  {
+    "e": "Que tenga buena noche, gracias por hospedarse con nosotros.",
+    "n": "Have a good night, thank you for staying with us.",
+    "c": "auditoria_nocturna",
+    "re": "Gracias, buenas noches.",
+    "rn": "Thank you, good night."
+  },
+  {
+    "e": "Disculpe, ¿tiene su llave de habitación?",
+    "n": "Excuse me, do you have your room key?",
+    "c": "seguridad",
+    "re": "Sí, aquí está.",
+    "rn": "Yes, here it is."
+  },
+  {
+    "e": "¿Puede mostrarme su pulsera, por favor?",
+    "n": "Can you please show me your wristband?",
+    "c": "seguridad",
+    "re": "Sí, aquí está mi pulsera.",
+    "rn": "Yes, here is my wristband."
+  },
+  {
+    "e": "Lo siento, esta área es solo para huéspedes.",
+    "n": "I am sorry, this area is for guests only.",
+    "c": "seguridad",
+    "re": "Entiendo, soy huésped.",
+    "rn": "I understand, I am a guest."
+  },
+  {
+    "e": "Por favor mantenga sus pertenencias con usted.",
+    "n": "Please keep your belongings with you.",
+    "c": "seguridad",
+    "re": "Gracias, lo haré.",
+    "rn": "Thank you, I will."
+  },
+  {
+    "e": "No deje su bolsa sin vigilancia.",
+    "n": "Do not leave your bag unattended.",
+    "c": "seguridad",
+    "re": "No lo haré, gracias.",
+    "rn": "I won't, thank you."
+  },
+  {
+    "e": "Por favor no nade de noche.",
+    "n": "Please do not swim at night.",
+    "c": "seguridad",
+    "re": "¿Por qué no? ¿Es peligroso?",
+    "rn": "Why not? Is it dangerous?"
+  },
+  {
+    "e": "La bandera roja significa corrientes fuertes, por favor no entre.",
+    "n": "The red flag means strong currents, please stay out.",
+    "c": "seguridad",
+    "re": "Está bien, no entraremos.",
+    "rn": "Okay, we will stay out."
+  },
+  {
+    "e": "Por su seguridad, por favor use el paso peatonal.",
+    "n": "For your safety, please use the crosswalk.",
+    "c": "seguridad",
+    "re": "Gracias, lo haremos.",
+    "rn": "Thank you, we will."
+  },
+  {
+    "e": "¿Desea que lo acompañe a su habitación?",
+    "n": "Would you like me to walk you to your room?",
+    "c": "seguridad",
+    "re": "Sí, gracias, es tarde.",
+    "rn": "Yes, thank you, it is late."
+  },
+  {
+    "e": "Lo siento, esta puerta está cerrada después de las 10 PM.",
+    "n": "I am sorry, this gate is closed after 10 PM.",
+    "c": "seguridad",
+    "re": "¿Cómo puedo entrar a la playa?",
+    "rn": "How can I enter the beach?"
+  },
+  {
+    "e": "Por favor use la entrada principal.",
+    "n": "Please use the main entrance.",
+    "c": "seguridad",
+    "re": "Gracias, lo haré.",
+    "rn": "Thank you, I will."
+  },
+  {
+    "e": "¿Sabe dónde están sus hijos?",
+    "n": "Do you know where your children are?",
+    "c": "seguridad",
+    "re": "Sí, están en la piscina.",
+    "rn": "Yes, they are at the pool."
+  },
+  {
+    "e": "No es seguro que los niños estén solos aquí.",
+    "n": "It is not safe for children to be alone here.",
+    "c": "seguridad",
+    "re": "Gracias por avisarme.",
+    "rn": "Thank you for telling me."
+  },
+  {
+    "e": "¿Necesita ayuda para encontrar algo?",
+    "n": "Do you need help finding something?",
+    "c": "seguridad",
+    "re": "Sí, estoy buscando el lobby.",
+    "rn": "Yes, I am looking for the lobby."
+  },
+  {
+    "e": "Lo siento, no puede entrar con comida.",
+    "n": "I am sorry, you cannot enter with food.",
+    "c": "seguridad",
+    "re": "No lo sabía, lo dejaré aquí.",
+    "rn": "I didn't know, I will leave it here."
+  },
+  {
+    "e": "Por favor no fume en esta área.",
+    "n": "Please do not smoke in this area.",
+    "c": "seguridad",
+    "re": "Lo siento, no vi el letrero.",
+    "rn": "Sorry, I didn't see the sign."
+  },
+  {
+    "e": "Hay un área designada para fumar allá.",
+    "n": "There is a designated smoking area over there.",
+    "c": "seguridad",
+    "re": "Gracias, me moveré.",
+    "rn": "Thank you, I will move."
+  },
+  {
+    "e": "¿Necesita una revisión de bolsa?",
+    "n": "Do you need a bag check?",
+    "c": "seguridad",
+    "re": "Claro, adelante.",
+    "rn": "Sure, go ahead."
+  },
+  {
+    "e": "Necesito revisar su bolsa, ¿está bien?",
+    "n": "I need to check your bag, is that okay?",
+    "c": "seguridad",
+    "re": "Sí, no hay problema.",
+    "rn": "Yes, no problem."
+  },
+  {
+    "e": "¿Todo está bien, señor?",
+    "n": "Is everything okay, sir?",
+    "c": "seguridad",
+    "re": "Sí, solo espero a mi esposa.",
+    "rn": "Yes, I am just waiting for my wife."
+  },
+  {
+    "e": "Lo siento, la piscina está cerrada.",
+    "n": "I am sorry, the pool is closed.",
+    "c": "seguridad",
+    "re": "¿A qué hora abre?",
+    "rn": "What time does it open?"
+  },
+  {
+    "e": "Por favor respete la privacidad de los huéspedes.",
+    "n": "Please respect the guests' privacy.",
+    "c": "seguridad",
+    "re": "Por supuesto, lo siento.",
+    "rn": "Of course, I am sorry."
+  },
+  {
+    "e": "No hay salvavidas de guardia en este momento.",
+    "n": "There is no lifeguard on duty right now.",
+    "c": "seguridad",
+    "re": "Está bien, tendremos cuidado.",
+    "rn": "Okay, we will be careful."
+  },
+  {
+    "e": "Lo siento, la playa está cerrada por el clima.",
+    "n": "I am sorry, the beach is closed due to weather.",
+    "c": "seguridad",
+    "re": "Entiendo, gracias.",
+    "rn": "I understand, thank you."
+  },
+  {
+    "e": "¿Ha visto a un niño perdido?",
+    "n": "Have you seen a lost child?",
+    "c": "seguridad",
+    "re": "Sí, vi uno en la piscina.",
+    "rn": "Yes, I saw one at the pool."
+  },
+  {
+    "e": "Encontraremos a su hijo, por favor mantenga la calma.",
+    "n": "We will find your child, please stay calm.",
+    "c": "seguridad",
+    "re": "Gracias, por favor dense prisa.",
+    "rn": "Thank you, please hurry."
+  },
+  {
+    "e": "Por favor describa la ropa de su hijo.",
+    "n": "Please describe your child's clothing.",
+    "c": "seguridad",
+    "re": "Lleva una camiseta roja.",
+    "rn": "He is wearing a red shirt."
+  },
+  {
+    "e": "Llamaré a la policía si es necesario.",
+    "n": "I will call the police if necessary.",
+    "c": "seguridad",
+    "re": "Gracias por su ayuda.",
+    "rn": "Thank you for your help."
+  },
+  {
+    "e": "Hay una emergencia médica, llame al 911.",
+    "n": "There is a medical emergency, call 911.",
+    "c": "seguridad",
+    "re": "Estoy llamando ahora mismo.",
+    "rn": "I am calling right now."
+  },
+  {
+    "e": "¿Necesita una ambulancia?",
+    "n": "Do you need an ambulance?",
+    "c": "seguridad",
+    "re": "Sí, alguien se desmayó.",
+    "rn": "Yes, someone fainted."
+  },
+  {
+    "e": "¿Necesita mantenimiento en su habitación?",
+    "n": "Do you need maintenance in your room?",
+    "c": "mantenimiento",
+    "re": "Sí, el aire acondicionado no funciona.",
+    "rn": "Yes, the AC is not working."
+  },
+  {
+    "e": "Estoy aquí para arreglar el aire acondicionado.",
+    "n": "I am here to fix the air conditioning.",
+    "c": "mantenimiento",
+    "re": "Por favor pase.",
+    "rn": "Please come in."
+  },
+  {
+    "e": "Necesito revisar el grifo del baño.",
+    "n": "I need to check the bathroom faucet.",
+    "c": "mantenimiento",
+    "re": "Adelante, está goteando.",
+    "rn": "Go ahead, it is dripping."
+  },
+  {
+    "e": "El inodoro está tapado, lo arreglaré.",
+    "n": "The toilet is clogged, I will fix it.",
+    "c": "mantenimiento",
+    "re": "Gracias, por favor dense prisa.",
+    "rn": "Thank you, please hurry."
+  },
+  {
+    "e": "Necesito cambiar el foco.",
+    "n": "I need to change the light bulb.",
+    "c": "mantenimiento",
+    "re": "Gracias, estaba oscuro.",
+    "rn": "Thank you, it was dark."
+  },
+  {
+    "e": "El televisor no funciona, lo revisaré.",
+    "n": "The TV is not working, I will check it.",
+    "c": "mantenimiento",
+    "re": "No tiene señal.",
+    "rn": "It has no signal."
+  },
+  {
+    "e": "Hay una fuga en el techo.",
+    "n": "There is a leak in the ceiling.",
+    "c": "mantenimiento",
+    "re": "Lo revisaré de inmediato.",
+    "rn": "I will check it immediately."
+  },
+  {
+    "e": "El lavabo está goteando, necesito arreglarlo.",
+    "n": "The sink is leaking, I need to fix it.",
+    "c": "mantenimiento",
+    "re": "Por favor arréglelo, gracias.",
+    "rn": "Please fix it, thank you."
+  },
+  {
+    "e": "Lamento el ruido, estamos reparando.",
+    "n": "I am sorry for the noise, we are repairing.",
+    "c": "mantenimiento",
+    "re": "Está bien, lo entendemos.",
+    "rn": "That is okay, we understand."
+  },
+  {
+    "e": "El elevador está fuera de servicio.",
+    "n": "The elevator is out of service.",
+    "c": "mantenimiento",
+    "re": "¿Cuánto tiempo tomará?",
+    "rn": "How long will it take?"
+  },
+  {
+    "e": "Estamos trabajando para arreglarlo lo antes posible.",
+    "n": "We are working to fix it as soon as possible.",
+    "c": "mantenimiento",
+    "re": "Gracias, tomaré las escaleras.",
+    "rn": "Thank you, I will take the stairs."
+  },
+  {
+    "e": "La luz del pasillo está parpadeando.",
+    "n": "The light in the hallway is flickering.",
+    "c": "mantenimiento",
+    "re": "Lo reemplazaré, gracias.",
+    "rn": "I will replace it, thank you."
+  },
+  {
+    "e": "¿Necesita un control remoto nuevo?",
+    "n": "Do you need a new remote control?",
+    "c": "mantenimiento",
+    "re": "Sí, el de aquí está roto.",
+    "rn": "Yes, the one here is broken."
+  },
+  {
+    "e": "Estoy aquí para reparar la puerta del balcón.",
+    "n": "I am here to repair the balcony door.",
+    "c": "mantenimiento",
+    "re": "Sí, no cierra bien.",
+    "rn": "Yes, it is not closing well."
+  },
+  {
+    "e": "La regadera tiene baja presión de agua.",
+    "n": "The shower has low water pressure.",
+    "c": "mantenimiento",
+    "re": "Revisaré las tuberías.",
+    "rn": "I will check the pipes."
+  },
+  {
+    "e": "No hay agua caliente, lo revisaré.",
+    "n": "There is no hot water, I will check it.",
+    "c": "mantenimiento",
+    "re": "Gracias, la necesitamos.",
+    "rn": "Thank you, we need it."
+  },
+  {
+    "e": "Necesito revisar el panel eléctrico.",
+    "n": "I need to check the electrical panel.",
+    "c": "mantenimiento",
+    "re": "Adelante, se fue la luz.",
+    "rn": "Go ahead, the power went out."
+  },
+  {
+    "e": "El router del WiFi necesita reiniciarse.",
+    "n": "The WiFi router needs to be reset.",
+    "c": "mantenimiento",
+    "re": "Por favor hágalo, el WiFi está lento.",
+    "rn": "Please do it, the WiFi is slow."
+  },
+  {
+    "e": "Lo siento, la reparación tomará una hora.",
+    "n": "I am sorry, the repair will take an hour.",
+    "c": "mantenimiento",
+    "re": "Está bien, esperaremos.",
+    "rn": "That is fine, we will wait."
+  },
+  {
+    "e": "¿Necesita que arreglemos algo más?",
+    "n": "Do you need anything else fixed?",
+    "c": "mantenimiento",
+    "re": "Sí, la manija de la puerta está suelta.",
+    "rn": "Yes, the door handle is loose."
+  },
+  {
+    "e": "La bomba de la piscina está siendo reparada.",
+    "n": "The pool pump is being repaired.",
+    "c": "mantenimiento",
+    "re": "¿Cuándo estará lista?",
+    "rn": "When will it be ready?"
+  },
+  {
+    "e": "La piscina estará lista en dos horas.",
+    "n": "The pool will be ready in two hours.",
+    "c": "mantenimiento",
+    "re": "Gracias por avisarme.",
+    "rn": "Thank you for letting me know."
+  },
+  {
+    "e": "Los aspersores del jardín están siendo reparados.",
+    "n": "The garden sprinklers are being fixed.",
+    "c": "mantenimiento",
+    "re": "Está bien, evitaremos esa área.",
+    "rn": "Okay, we will avoid that area."
+  },
+  {
+    "e": "Regresaré con las herramientas necesarias.",
+    "n": "I will come back with the necessary tools.",
+    "c": "mantenimiento",
+    "re": "Gracias, aquí estaremos.",
+    "rn": "Thank you, we will be here."
+  },
+  {
+    "e": "La reparación está completa, todo funciona ahora.",
+    "n": "The repair is complete, everything works now.",
+    "c": "mantenimiento",
+    "re": "Gracias por su rápida ayuda.",
+    "rn": "Thank you for your quick help."
+  },
+  {
+    "e": "Lamento las molestias.",
+    "n": "I am sorry for the inconvenience.",
+    "c": "mantenimiento",
+    "re": "Está bien, gracias.",
+    "rn": "That is okay, thank you."
+  },
+  {
+    "e": "¿Desea que limpie el desorden?",
+    "n": "Do you want me to clean up the mess?",
+    "c": "mantenimiento",
+    "re": "Sí, por favor límpielo.",
+    "rn": "Yes, please clean it up."
+  },
+  {
+    "e": "Las reparaciones están hechas, que tenga buen día.",
+    "n": "The repairs are done, have a nice day.",
+    "c": "mantenimiento",
+    "re": "Gracias, igualmente.",
+    "rn": "Thank you, you too."
+  },
+  {
+    "e": "¿Tienen servicio de lavandería?",
+    "n": "Do you have laundry service?",
+    "c": "lavanderia",
+    "re": "Sí, lo tenemos, aquí está la bolsa.",
+    "rn": "Yes, we do, here is the bag."
+  },
+  {
+    "e": "¿Cuánto cuesta el servicio de lavandería?",
+    "n": "How much does laundry service cost?",
+    "c": "lavanderia",
+    "re": "Son $10 por prenda.",
+    "rn": "It is $10 per item."
+  },
+  {
+    "e": "¿Cuándo estará lista mi ropa?",
+    "n": "When will my clothes be ready?",
+    "c": "lavanderia",
+    "re": "Mañana por la mañana antes de las 10 AM.",
+    "rn": "Tomorrow morning before 10 AM."
+  },
+  {
+    "e": "¿Ofrecen servicio de lavandería exprés?",
+    "n": "Do you offer express laundry service?",
+    "c": "lavanderia",
+    "re": "Sí, por $15 extra.",
+    "rn": "Yes, for an extra $15."
+  },
+  {
+    "e": "Necesito este traje limpio y planchado.",
+    "n": "I need this suit cleaned and pressed.",
+    "c": "lavanderia",
+    "re": "Podemos tenerlo listo a las 5 PM.",
+    "rn": "We can have it ready by 5 PM."
+  },
+  {
+    "e": "¿Lavan prendas delicadas a mano?",
+    "n": "Do you wash delicate items by hand?",
+    "c": "lavanderia",
+    "re": "Sí, lo hacemos.",
+    "rn": "Yes, we do."
+  },
+  {
+    "e": "¿Plancharán mi ropa?",
+    "n": "Will you iron my clothes?",
+    "c": "lavanderia",
+    "re": "Sí, el planchado está incluido.",
+    "rn": "Yes, ironing is included."
+  },
+  {
+    "e": "¿Pueden quitar esta mancha?",
+    "n": "Can you remove this stain?",
+    "c": "lavanderia",
+    "re": "Haremos lo mejor que podamos.",
+    "rn": "We will do our best."
+  },
+  {
+    "e": "¿Hay una bolsa de lavandería en mi clóset?",
+    "n": "Is there a laundry bag in my closet?",
+    "c": "lavanderia",
+    "re": "Sí, con la lista de precios.",
+    "rn": "Yes, with the price list."
+  },
+  {
+    "e": "Por favor llene este formulario para lavandería.",
+    "n": "Please fill out this form for laundry.",
+    "c": "lavanderia",
+    "re": "Está bien, lo haré.",
+    "rn": "Okay, I will do it."
+  },
+  {
+    "e": "¿Tienen servicio para el mismo día?",
+    "n": "Do you have a same-day service?",
+    "c": "lavanderia",
+    "re": "Sí, si lo envía antes de las 9 AM.",
+    "rn": "Yes, if you send it before 9 AM."
+  },
+  {
+    "e": "¿Dónde dejo mi ropa sucia?",
+    "n": "Where do I leave my dirty clothes?",
+    "c": "lavanderia",
+    "re": "En la bolsa, afuera de la puerta.",
+    "rn": "In the bag, outside the door."
+  },
+  {
+    "e": "¿Devolverán la ropa a mi habitación?",
+    "n": "Will you return the clothes to my room?",
+    "c": "lavanderia",
+    "re": "Sí, la entregaremos.",
+    "rn": "Yes, we will deliver it."
+  },
+  {
+    "e": "Necesito estas camisas planchadas para la cena.",
+    "n": "I need these shirts pressed for dinner.",
+    "c": "lavanderia",
+    "re": "Las traeremos antes de las 6 PM.",
+    "rn": "We will bring them by 6 PM."
+  },
+  {
+    "e": "¿Tienen limpieza en seco?",
+    "n": "Do you have dry cleaning?",
+    "c": "lavanderia",
+    "re": "Sí, la limpieza en seco está disponible.",
+    "rn": "Yes, dry cleaning is available."
+  },
+  {
+    "e": "¿Cómo manejan las telas delicadas?",
+    "n": "How do you handle delicate fabrics?",
+    "c": "lavanderia",
+    "re": "Usamos detergentes especiales.",
+    "rn": "We use special detergents."
+  },
+  {
+    "e": "¿Puedo obtener un recibo por la lavandería?",
+    "n": "Can I get a receipt for the laundry?",
+    "c": "lavanderia",
+    "re": "Sí, aquí está.",
+    "rn": "Yes, here it is."
+  },
+  {
+    "e": "Mi ropa regresó dañada.",
+    "n": "My clothes came back damaged.",
+    "c": "lavanderia",
+    "re": "Lo sentimos mucho, lo arreglaremos.",
+    "rn": "We are very sorry, we will fix it."
+  },
+  {
+    "e": "Me falta un calcetín.",
+    "n": "I am missing a sock.",
+    "c": "lavanderia",
+    "re": "Lo buscaremos.",
+    "rn": "We will look for it."
+  },
+  {
+    "e": "Hay un error en la cuenta de lavandería.",
+    "n": "There is a mistake in the laundry bill.",
+    "c": "lavanderia",
+    "re": "Lo revisaremos de inmediato.",
+    "rn": "We will check it right away."
+  },
+  {
+    "e": "¿Tienen un precio especial por varias prendas?",
+    "n": "Do you have a special price for multiple items?",
+    "c": "lavanderia",
+    "re": "Sí, tenemos un descuento por paquete.",
+    "rn": "Yes, we have a package discount."
+  },
+  {
+    "e": "Necesito mi vestido limpio antes de mañana.",
+    "n": "I need my dress cleaned before tomorrow.",
+    "c": "lavanderia",
+    "re": "Estará listo esta noche.",
+    "rn": "It will be ready tonight."
+  },
+  {
+    "e": "Por favor maneje esto con cuidado.",
+    "n": "Please handle this with care.",
+    "c": "lavanderia",
+    "re": "Lo haremos, es delicado.",
+    "rn": "We will, it is delicate."
+  },
+  {
+    "e": "¿El servicio de lavandería está incluido en mi paquete?",
+    "n": "Is the laundry service included in my package?",
+    "c": "lavanderia",
+    "re": "Déjeme revisar su reservación.",
+    "rn": "Let me check your reservation."
+  },
+  {
+    "e": "¿Planchan los jeans?",
+    "n": "Do you iron jeans?",
+    "c": "lavanderia",
+    "re": "Sí, lo hacemos.",
+    "rn": "Yes, we do."
+  },
+  {
+    "e": "¿Cuántas piezas hay en mi bolsa?",
+    "n": "How many pieces are in my bag?",
+    "c": "lavanderia",
+    "re": "Déjeme contarlas.",
+    "rn": "Let me count them for you."
+  },
+  {
+    "e": "Necesito que laven estas toallas.",
+    "n": "I need these towels washed.",
+    "c": "lavanderia",
+    "re": "Las enviaremos más tarde.",
+    "rn": "We will send them up later."
+  },
+  {
+    "e": "¿Ofrecen limpieza de zapatos?",
+    "n": "Do you offer shoe cleaning?",
+    "c": "lavanderia",
+    "re": "Sí, lo hacemos.",
+    "rn": "Yes, we do."
+  },
+  {
+    "e": "La bolsa de lavandería está muy pesada.",
+    "n": "The laundry bag is very heavy.",
+    "c": "lavanderia",
+    "re": "Le ayudaré con ella.",
+    "rn": "I will help you with it."
+  },
+  {
+    "e": "Gracias por su lavandería, que tenga buen día.",
+    "n": "Thank you for your laundry, have a nice day.",
+    "c": "lavanderia",
+    "re": "Gracias, igualmente.",
+    "rn": "Thank you, same to you."
+  },
+  {
+    "e": "¿Ofrecen servicio de niñera?",
+    "n": "Do you offer babysitting services?",
+    "c": "ninera",
+    "re": "Sí, lo ofrecemos, ¿cuántos niños?",
+    "rn": "Yes, we do, how many children?"
+  },
+  {
+    "e": "¿Cuánto cobra la niñera por hora?",
+    "n": "How much does the babysitter charge per hour?",
+    "c": "ninera",
+    "re": "Son $15 por hora.",
+    "rn": "It is $15 per hour."
+  },
+  {
+    "e": "¿Tienen niñeras certificadas?",
+    "n": "Do you have certified babysitters?",
+    "c": "ninera",
+    "re": "Sí, todas están certificadas.",
+    "rn": "Yes, all are certified."
+  },
+  {
+    "e": "¿Puede la niñera venir a nuestra habitación?",
+    "n": "Can the babysitter come to our room?",
+    "c": "ninera",
+    "re": "Sí, puede.",
+    "rn": "Yes, she can."
+  },
+  {
+    "e": "¿A qué hora necesita la niñera?",
+    "n": "What time do you need the babysitter?",
+    "c": "ninera",
+    "re": "A las 7 PM por favor.",
+    "rn": "At 7 PM please."
+  },
+  {
+    "e": "¿Se quedará la niñera toda la noche?",
+    "n": "Will the babysitter stay overnight?",
+    "c": "ninera",
+    "re": "Sí, si lo necesita.",
+    "rn": "Yes, if you need it."
+  },
+  {
+    "e": "¿Tienen actividades para niños?",
+    "n": "Do you have activities for children?",
+    "c": "ninera",
+    "re": "Sí, tenemos un club infantil.",
+    "rn": "Yes, we have a kids' club."
+  },
+  {
+    "e": "¿Cuál es la edad mínima para el club infantil?",
+    "n": "What is the minimum age for the kids' club?",
+    "c": "ninera",
+    "re": "De 4 a 12 años.",
+    "rn": "From 4 to 12 years old."
+  },
+  {
+    "e": "¿La niñera tiene antecedentes verificados?",
+    "n": "Is the babysitter background checked?",
+    "c": "ninera",
+    "re": "Sí, todo nuestro personal está verificado.",
+    "rn": "Yes, all our staff is verified."
+  },
+  {
+    "e": "¿La niñera habla inglés?",
+    "n": "Can the babysitter speak English?",
+    "c": "ninera",
+    "re": "Sí, habla inglés y español.",
+    "rn": "Yes, she speaks English and Spanish."
+  },
+  {
+    "e": "¿Tienen una lista de referencias?",
+    "n": "Do you have a list of references?",
+    "c": "ninera",
+    "re": "Sí, podemos proporcionarla.",
+    "rn": "Yes, we can provide it."
+  },
+  {
+    "e": "¿Puede la niñera llevar a los niños a la piscina?",
+    "n": "Can the babysitter take the kids to the pool?",
+    "c": "ninera",
+    "re": "Sí, puede.",
+    "rn": "Yes, she can."
+  },
+  {
+    "e": "¿Tienen cámara de seguridad para la niñera?",
+    "n": "Do you have a nanny cam?",
+    "c": "ninera",
+    "re": "No, pero podemos arreglarlo.",
+    "rn": "No, but we can arrange it."
+  },
+  {
+    "e": "¿Qué incluye el servicio de niñera?",
+    "n": "What is included in the babysitting service?",
+    "c": "ninera",
+    "re": "Comidas, juegos y supervisión.",
+    "rn": "Meals, games, and supervision."
+  },
+  {
+    "e": "¿Puedo reservar una niñera para esta noche?",
+    "n": "Can I book a babysitter for tonight?",
+    "c": "ninera",
+    "re": "Sí, déjeme revisar la disponibilidad.",
+    "rn": "Yes, let me check availability."
+  },
+  {
+    "e": "¿Hay una tarifa de cancelación por la niñera?",
+    "n": "Is there a cancellation fee for the babysitter?",
+    "c": "ninera",
+    "re": "Sí, si se cancela con menos de 4 horas.",
+    "rn": "Yes, if cancelled less than 4 hours before."
+  },
+  {
+    "e": "¿Puede la niñera administrar medicamentos?",
+    "n": "Can the babysitter administer medicine?",
+    "c": "ninera",
+    "re": "Solo con autorización por escrito.",
+    "rn": "Only with written authorization."
+  },
+  {
+    "e": "¿La niñera sabe RCP?",
+    "n": "Does the babysitter know CPR?",
+    "c": "ninera",
+    "re": "Sí, está certificada en RCP.",
+    "rn": "Yes, she is CPR certified."
+  },
+  {
+    "e": "¿Puedo dejar instrucciones específicas?",
+    "n": "Can I leave specific instructions?",
+    "c": "ninera",
+    "re": "Sí, por supuesto.",
+    "rn": "Yes, of course."
+  },
+  {
+    "e": "¿Tienen una sala de juegos?",
+    "n": "Do you have a playroom?",
+    "c": "ninera",
+    "re": "Sí, tenemos una sala de juegos.",
+    "rn": "Yes, we have a playroom."
+  },
+  {
+    "e": "¿Los juguetes están desinfectados?",
+    "n": "Are the toys sanitized?",
+    "c": "ninera",
+    "re": "Sí, después de cada uso.",
+    "rn": "Yes, after every use."
+  },
+  {
+    "e": "¿Puedo conocer a la niñera primero?",
+    "n": "Can I meet the babysitter first?",
+    "c": "ninera",
+    "re": "Sí, puede venir a conocerlos.",
+    "rn": "Yes, she can come to meet you."
+  },
+  {
+    "e": "¿Cómo pago a la niñera?",
+    "n": "How do I pay for the babysitter?",
+    "c": "ninera",
+    "re": "Se cargará a su habitación.",
+    "rn": "It will be charged to your room."
+  },
+  {
+    "e": "¿Le doy propina a la niñera?",
+    "n": "Do I tip the babysitter?",
+    "c": "ninera",
+    "re": "Se agradecen las propinas, pero no son obligatorias.",
+    "rn": "Tips are appreciated but not required."
+  },
+  {
+    "e": "¿Qué pasa si mi hijo no quiere quedarse?",
+    "n": "What if my child doesn't want to stay?",
+    "c": "ninera",
+    "re": "Puede cancelar sin penalización.",
+    "rn": "You can cancel without penalty."
+  },
+  {
+    "e": "¿Puede la niñera bañar a mi hijo?",
+    "n": "Can the babysitter give my child a bath?",
+    "c": "ninera",
+    "re": "Sí, si lo autoriza.",
+    "rn": "Yes, if you authorize it."
+  },
+  {
+    "e": "¿Tienen niñera nocturna?",
+    "n": "Do you have a night nanny?",
+    "c": "ninera",
+    "re": "Sí, tenemos niñeras nocturnas.",
+    "rn": "Yes, we have night nannies."
+  },
+  {
+    "e": "¿Hay descuento para hermanos?",
+    "n": "Is there a sibling discount?",
+    "c": "ninera",
+    "re": "Sí, el segundo hijo paga la mitad.",
+    "rn": "Yes, the second child is half price."
+  },
+  {
+    "e": "¿Puede la niñera llevar a los niños a cenar?",
+    "n": "Can the babysitter take the kids to dinner?",
+    "c": "ninera",
+    "re": "Sí, puede.",
+    "rn": "Yes, she can."
+  },
+  {
+    "e": "Gracias por confiar en nuestro servicio de niñera.",
+    "n": "Thank you for trusting our babysitting service.",
+    "c": "ninera",
+    "re": "Gracias por cuidar a nuestros hijos.",
+    "rn": "Thank you for taking care of our kids."
   }
 ];

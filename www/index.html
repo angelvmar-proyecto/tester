@@ -276,7 +276,13 @@ const PROFILES = {
   mesero: { name: '🍽️ Mesero / Rest.', cats: ['room_service', 'producto', 'bienvenida', 'cierre'] },
   tequila: { name: '🥂 Vendedor Tequila', cats: ['tequila', 'producto', 'precios', 'cierre', 'objeciones'] },
   atencion: { name: '🙋‍♂️ Atención al Cliente', cats: ['preguntas_clientes', 'objeciones', 'informacion', 'cierre'] },
-  pmr: { name: '♿ Asistente PMR', cats: ['asistencia_pmr', 'aeropuerto', 'informacion', 'preguntas_clientes'] }
+  pmr: { name: '♿ Asistente PMR', cats: ['asistencia_pmr', 'aeropuerto', 'informacion', 'preguntas_clientes'] },
+  camarista: { name: '🧹 Camarista', cats: ['camarista', 'housekeeping', 'areas_publicas', 'lavanderia'] },
+  seguridad: { name: '🛡️ Seguridad', cats: ['seguridad', 'areas_publicas', 'mantenimiento', 'auditoria_nocturna'] },
+  mantenimiento: { name: '🔧 Mantenimiento', cats: ['mantenimiento', 'seguridad', 'areas_publicas'] },
+  night: { name: '🌙 Turno Nocturno', cats: ['auditoria_nocturna', 'recepcion', 'seguridad', 'informacion'] },
+  ninera: { name: '👶 Niñera', cats: ['ninera', 'animacion', 'housekeeping', 'bienvenida'] },
+  driver: { name: '🚐 Operador Camioneta', cats: ['operador_camioneta', 'aeropuerto', 'bienvenida', 'informacion'] }
 };
 
 const CATEGORY_META = {
@@ -307,7 +313,14 @@ const CATEGORY_META = {
   animacion:     { icon:'🎉', label:'Animación' },
   spa:           { icon:'💆', label:'Spa' },
   preguntas_clientes: { icon:'🙋‍♂️', label:'Preguntas del Cliente' },
+  camarista: { icon:'🧹', label:'Camarista' },
+  auditoria_nocturna: { icon:'🌙', label:'Auditoría Nocturna' },
+  seguridad: { icon:'🛡️', label:'Seguridad' },
+  mantenimiento: { icon:'🔧', label:'Mantenimiento' },
+  lavanderia: { icon:'👕', label:'Lavandería' },
+  ninera: { icon:'👶', label:'Niñera' },
   asistencia_pmr: { icon:'♿', label:'Asistencia PMR' },
+  operador_camioneta: { icon:'🚐', label:'Operador de Camioneta' },
   dialogos: { icon:'🗣️', label:'Preguntas y Respuestas' },
   custom:        { icon:'⭐', label:'Personalizadas' }
 };
