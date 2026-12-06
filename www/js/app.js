@@ -626,6 +626,71 @@ function closeAccordions() {
   // ============================================
   // === SISTEMA DE AUDIO POR CATEGORÍA/PERFIL ===
   // ============================================
+  
+  // ============================================
+  // === SISTEMA DE VOCES DIFERENCIADAS ===
+  // ============================================
+  let cachedVoices = [];
+  
+  function refreshVoices() {
+    if (window.speechSynthesis) {
+      cachedVoices = window.speechSynthesis.getVoices();
+    }
+  }
+  
+  if (window.speechSynthesis) {
+    refreshVoices();
+    window.speechSynthesis.onvoiceschanged = refreshVoices;
+  }
+
+  async function ttsSpeakWithStyle(text, lang, style) {
+    if (!text) return;
+    
+    // Intentar con Capacitor nativo primero (sin diferenciación)
+    try {
+      if (hasCap && Plugins.TextToSpeech) {
+        await Plugins.TextToSpeech.speak({ text, lang: lang === 'en' ? 'en-US' : 'es-ES', rate: 0.95, category: 'playback' });
+        return;
+      }
+    } catch(e) {}
+    
+    // Fallback a Web Speech API con diferenciación de voces
+    if (!('speechSynthesis' in window)) return;
+    
+    return new Promise((resolve) => {
+      const u = new SpeechSynthesisUtterance(text);
+      const targetLang = lang === 'en' ? 'en-US' : 'es-ES';
+      u.lang = targetLang;
+      
+      // Buscar voces del idioma correspondiente
+      const langCode = targetLang.split('-')[0];
+      const langVoices = cachedVoices.filter(v => v.lang.toLowerCase().startsWith(langCode));
+      
+      if (style === 'answer') {
+        // Voz de respuesta: más grave y pausada
+        u.pitch = 0.85;
+        u.rate = 0.9;
+        // Si hay más de una voz instalada, usar la segunda para la respuesta
+        if (langVoices.length > 1) {
+          u.voice = langVoices[1];
+        } else if (langVoices.length === 1) {
+          u.voice = langVoices[0];
+        }
+      } else {
+        // Voz de pregunta/frase: normal
+        u.pitch = 1.1;
+        u.rate = 0.95;
+        if (langVoices.length > 0) {
+          u.voice = langVoices[0];
+        }
+      }
+      
+      u.onend = resolve;
+      u.onerror = resolve;
+      window.speechSynthesis.speak(u);
+    });
+  }
+
   const audioPlayer = {
     isPlaying: false,
     isPaused: false,
@@ -675,11 +740,32 @@ function closeAccordions() {
 
   async function speakPhrase(p) {
     if (audioPlayer.mode === 'both') {
-      await ttsSpeak(p.translation, 'en');
+      // Pregunta en inglés
+      await ttsSpeakWithStyle(p.translation, 'en', 'question');
+      await new Promise(r => setTimeout(r, 500));
+      
+      // Pregunta en español
+      await ttsSpeakWithStyle(p.text, 'es', 'question');
       await new Promise(r => setTimeout(r, 600));
-      await ttsSpeak(p.text, 'es');
+      
+      // Respuesta en inglés (si existe)
+      if (p.reply_en) {
+        await ttsSpeakWithStyle(p.reply_en, 'en', 'answer');
+        await new Promise(r => setTimeout(r, 500));
+      }
+      
+      // Respuesta en español (si existe)
+      if (p.reply_es) {
+        await ttsSpeakWithStyle(p.reply_es, 'es', 'answer');
+      }
     } else {
-      await ttsSpeak(p.translation, 'en');
+      // Modo solo inglés: pregunta + respuesta
+      await ttsSpeakWithStyle(p.translation, 'en', 'question');
+      await new Promise(r => setTimeout(r, 500));
+      
+      if (p.reply_en) {
+        await ttsSpeakWithStyle(p.reply_en, 'en', 'answer');
+      }
     }
   }
 
