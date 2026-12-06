@@ -1,0 +1,20 @@
+spa_paquetes|Would you like to book a spa package?|¿Desea reservar un paquete de spa?|Yes, what packages do you have?|Si, que paquetes tienen?
+spa_paquetes|We have a half-day and a full-day package.|Tenemos paquete de medio dia y dia completo.|The half-day package, please.|El de medio dia, por favor.
+spa_paquetes|Our half-day package includes massage and facial.|Nuestro paquete de medio dia incluye masaje y facial.|That sounds perfect.|Suena perfecto.
+spa_paquetes|Our full-day package includes 3 treatments and lunch.|Nuestro paquete de dia completo incluye 3 tratamientos y almuerzo.|That is a great value.|Es una gran oferta.
+spa_paquetes|Would you like a couples package?|¿Desea un paquete para parejas?|Yes, for our honeymoon.|Si, para nuestra luna de miel.
+spa_paquetes|The couples package includes 2 massages and a private bath.|El paquete de parejas incluye 2 masajes y un bano privado.|That sounds romantic.|Suena romantico.
+spa_paquetes|Would you like a bridal package?|¿Desea un paquete de novia?|Yes, for my wedding next week.|Si, para mi boda la proxima semana.
+spa_paquetes|The bridal package includes facial, massage, and manicure.|El paquete de novia incluye facial, masaje y manicure.|That is exactly what I need.|Eso es exactamente lo que necesito.
+spa_paquetes|Would you like a wellness package?|¿Desea un paquete de bienestar?|Yes, something holistic please.|Si, algo holistico, por favor.
+spa_paquetes|Our wellness package includes yoga, massage, and healthy lunch.|Nuestro paquete de bienestar incluye yoga, masaje y almuerzo saludable.|That sounds nourishing.|Suena nutritivo.
+spa_paquetes|Would you like a mother-daughter spa package?|¿Desea un paquete de spa madre e hija?|Yes, that sounds lovely.|Si, suena encantador.
+spa_paquetes|We have a package for two with a shared treatment room.|Tenemos un paquete para dos con sala de tratamiento compartida.|That is perfect for us.|Es perfecto para nosotros.
+spa_paquetes|Would you like a gentlemen's package?|¿Desea un paquete para caballeros?|Yes, deep tissue and facial please.|Si, masaje descontracturante y facial, por favor.
+spa_paquetes|Our gentlemen's package includes a sports massage and grooming.|Nuestro paquete para caballeros incluye masaje deportivo y arreglo personal.|That is exactly what I need.|Eso es exactamente lo que necesito.
+spa_paquetes|Would you like to add a spa lunch to your package?|¿Desea agregar un almuerzo de spa a su paquete?|Yes, something light please.|Si, algo ligero, por favor.
+spa_paquetes|Our spa lunch includes a salad, fresh juice, and fruit.|Nuestro almuerzo de spa incluye ensalada, jugo fresco y fruta.|That sounds healthy.|Suena saludable.
+spa_paquetes|Would you like a 3-day spa pass?|¿Desea un pase de spa de 3 dias?|Yes, I want to relax all week.|Si, quiero relajarme toda la semana.
+spa_paquetes|The 3-day pass includes daily massage and pool access.|El pase de 3 dias incluye masaje diario y acceso a la alberca.|That is a great deal.|Es una gran oferta.
+spa_paquetes|Would you like to prepay for your package?|¿Desea pagar su paquete por adelantado?|Yes, that is easier.|Si, eso es mas facil.
+spa_paquetes|I will send you the package details by email.|Le enviare los detalles del paquete por correo.|Perfect, thank you.|Perfecto, gracias.

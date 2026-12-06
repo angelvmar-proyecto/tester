@@ -1,0 +1,15 @@
+tequila_maridaje|Would you like to pair your tequila with food?|¿Desea maridar su tequila con comida?|Yes, what do you recommend?|Sí, ¿qué me recomienda?
+tequila_maridaje|A blanco tequila pairs well with seafood and ceviche.|Un tequila blanco marida bien con mariscos y ceviche.|That sounds perfect, I love seafood.|Suena perfecto, me encantan los mariscos.
+tequila_maridaje|A reposado tequila goes well with grilled meats and tacos.|Un tequila reposado va bien con carnes a la parrilla y tacos.|I will try the reposado with tacos.|Probaré el reposado con tacos.
+tequila_maridaje|Añejo pairs beautifully with chocolate desserts.|El añejo marida hermosamente con postres de chocolate.|Chocolate and tequila, I love it!|¡Chocolate y tequila, me encanta!
+tequila_maridaje|Would you like to try our tequila and chocolate tasting?|¿Desea probar nuestra cata de tequila y chocolate?|Yes, that sounds amazing.|Sí, suena increíble.
+tequila_maridaje|We also have a tequila and cheese pairing.|También tenemos un maridaje de tequila y queso.|That is unique, I will try it.|Eso es único, lo probaré.
+tequila_maridaje|Would you like a margarita with your meal?|¿Desea una margarita con su comida?|Yes, with Tajín on the rim please.|Sí, con Tajín en el borde, por favor.
+tequila_maridaje|Our signature margarita is made with fresh lime juice.|Nuestra margarita signature está hecha con jugo de limón fresco.|That sounds refreshing.|Suena refrescante.
+tequila_maridaje|Would you like a paloma instead of a margarita?|¿Desea una paloma en lugar de una margarita?|Yes, I have heard great things.|Sí, he escuchado cosas buenas.
+tequila_maridaje|A paloma is tequila with grapefruit soda and lime.|Una paloma es tequila con refresco de toronja y limón.|That sounds delicious.|Suena delicioso.
+tequila_maridaje|Would you like a tequila flight with appetizers?|¿Desea un vuelo de tequila con botanas?|Yes, that is a great experience.|Sí, esa es una gran experiencia.
+tequila_maridaje|Do you want to try our tequila with a cigar?|¿Desea probar nuestro tequila con un puro?|Yes, that would be very Mexican.|Sí, eso sería muy mexicano.
+tequila_maridaje|Would you like a chocolate truffle with your añejo?|¿Desea una trufa de chocolate con su añejo?|Yes, please, that sounds wonderful.|Sí, por favor, suena maravilloso.
+tequila_maridaje|Do you want a fruit platter to accompany your tequila?|¿Desea un plato de frutas para acompañar su tequila?|Mango and pineapple, please.|Mango y piña, por favor.
+tequila_maridaje|Would you like to take a bottle home to pair with dinner?|¿Desea llevar una botella a casa para maridar con la cena?|Yes, the reposado please.|Sí, el reposado, por favor.

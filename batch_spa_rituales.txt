@@ -1,0 +1,20 @@
+spa_rituales|Would you like to experience our Mayan ritual?|¿Desea experimentar nuestro ritual maya?|Yes, that sounds unique.|Si, suena unico.
+spa_rituales|Our Mayan ritual includes copal incense and a clay mask.|Nuestro ritual maya incluye incienso de copal y mascarilla de barro.|That sounds authentic.|Suena autentico.
+spa_rituales|Would you like a couples ritual with champagne?|¿Desea un ritual en pareja con champan?|Yes, for our honeymoon.|Si, para nuestra luna de miel.
+spa_rituales|We offer a sunset ritual on the beach.|Ofrecemos un ritual al atardecer en la playa.|That would be magical.|Eso seria magico.
+spa_rituales|Would you like a detox ritual?|¿Desea un ritual detox?|Yes, I have been eating a lot.|Si, he comido mucho.
+spa_rituales|Our detox ritual includes green tea and lymphatic massage.|Nuestro ritual detox incluye te verde y masaje linfatico.|That sounds healthy.|Suena saludable.
+spa_rituales|Would you like a full moon ritual?|¿Desea un ritual de luna llena?|Yes, that sounds mystical.|Si, suena mistico.
+spa_rituales|Would you like a chocolate ritual?|¿Desea un ritual de chocolate?|Yes, I love chocolate.|Si, me encanta el chocolate.
+spa_rituales|Our chocolate ritual includes a body mask and bath.|Nuestro ritual de chocolate incluye mascarilla corporal y bano.|That sounds delicious.|Suena delicioso.
+spa_rituales|Would you like a tequila ritual?|¿Desea un ritual de tequila?|Yes, that is very Mexican.|Si, eso es muy mexicano.
+spa_rituales|Our tequila ritual uses real blue agave.|Nuestro ritual de tequila usa agave azul real.|I would love to try that.|Me encantaria probarlo.
+spa_rituales|Would you like a couples bath ritual?|¿Desea un ritual de bano en pareja?|Yes, with rose petals please.|Si, con petalos de rosa, por favor.
+spa_rituales|We offer a 90-minute full body ritual.|Ofrecemos un ritual de cuerpo completo de 90 minutos.|That sounds perfect.|Suena perfecto.
+spa_rituales|Would you like a relaxing evening ritual?|¿Desea un ritual relajante nocturno?|Yes, after dinner please.|Si, despues de la cena, por favor.
+spa_rituales|Our evening ritual includes candlelight and aromatherapy.|Nuestro ritual nocturno incluye luz de velas y aromaterapia.|That sounds very relaxing.|Suena muy relajante.
+spa_rituales|Would you like a bridal spa ritual before your wedding?|¿Desea un ritual de spa para novia antes de su boda?|Yes, the day before the wedding.|Si, el dia antes de la boda.
+spa_rituales|We have a special package for the bride and bridesmaids.|Tenemos un paquete especial para la novia y damas.|That is a great idea.|Es una gran idea.
+spa_rituales|Would you like a post-sun ritual for sunburned skin?|¿Desea un ritual post-sol para piel quemada?|Yes, I got too much sun.|Si, me dio mucho el sol.
+spa_rituales|Our post-sun ritual uses aloe vera and cold stones.|Nuestro ritual post-sol usa aloe vera y piedras frias.|That sounds soothing.|Suena reconfortante.
+spa_rituales|Would you like to book your next ritual now?|¿Desea reservar su proximo ritual ahora?|Yes, for the day before checkout.|Si, para el dia antes de la salida.

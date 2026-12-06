@@ -1,0 +1,15 @@
+tequila_cata|Would you like to join our tequila tasting?|¿Desea unirse a nuestra cata de tequila?|Yes, I would love to.|Sí, me encantaría.
+tequila_cata|The tasting lasts about 45 minutes.|La cata dura aproximadamente 45 minutos.|Perfect, we have time.|Perfecto, tenemos tiempo.
+tequila_cata|First, we will smell the aroma before tasting.|Primero, oleremos el aroma antes de probar.|That is very professional.|Eso es muy profesional.
+tequila_cata|Notice the agave notes in this blanco.|Note las notas de agave en este blanco.|Yes, I can smell it.|Sí, puedo olerlo.
+tequila_cata|Take a small sip and let it sit on your tongue.|Tome un pequeño sorbo y déjelo en su lengua.|Okay, I can taste the sweetness.|Está bien, puedo probar la dulzura.
+tequila_cata|Would you like to cleanse your palate with lime?|¿Desea limpiar su paladar con limón?|Yes, please.|Sí, por favor.
+tequila_cata|The salt should be a small pinch, not a handful.|La sal debe ser una pizca, no un puñado.|That is good to know.|Es bueno saberlo.
+tequila_cata|Would you like to try the tequila neat or with a chaser?|¿Desea probar el tequila solo o con un chaser?|Neat, please, to taste it properly.|Solo, por favor, para probarlo correctamente.
+tequila_cata|A chaser can be sangrita, a traditional tomato juice.|Un chaser puede ser sangrita, un jugo de tomate tradicional.|Sangrita sounds interesting.|La sangrita suena interesante.
+tequila_cata|Would you like to write tasting notes?|¿Desea escribir notas de cata?|Yes, that would be fun.|Sí, eso sería divertido.
+tequila_cata|Which one was your favorite so far?|¿Cuál ha sido su favorito hasta ahora?|The añejo, without a doubt.|El añejo, sin duda.
+tequila_cata|Would you like to try a limited edition tequila?|¿Desea probar un tequila de edición limitada?|Yes, please, I am curious.|Sí, por favor, tengo curiosidad.
+tequila_cata|Our master distiller has prepared a special tasting.|Nuestro maestro destilador ha preparado una cata especial.|We are honored.|Estamos honrados.
+tequila_cata|Would you like a certificate of your tasting?|¿Desea un certificado de su cata?|Yes, as a souvenir.|Sí, como recuerdo.
+tequila_cata|I hope you enjoyed the tasting, come back soon!|Espero que haya disfrutado la cata, ¡vuelva pronto!|Thank you, we will.|Gracias, lo haremos.

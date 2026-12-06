@@ -1,0 +1,15 @@
+tequila_tipos|Do you know the difference between blanco, reposado, and añejo?|¿Conoce la diferencia entre blanco, reposado y añejo?|No, could you explain?|No, ¿podría explicarme?
+tequila_tipos|Blanco is clear and has a fresh agave flavor.|El blanco es transparente y tiene un sabor fresco a agave.|That sounds refreshing.|Suena refrescante.
+tequila_tipos|Reposado is aged 2 to 12 months in oak barrels.|El reposado se añeja de 2 a 12 meses en barricas de roble.|So it has a smoother flavor?|¿Así que tiene un sabor más suave?
+tequila_tipos|Añejo is aged at least one year and has notes of vanilla and caramel.|El añejo se añeja al menos un año y tiene notas de vainilla y caramelo.|That sounds delicious.|Suena delicioso.
+tequila_tipos|Extra añejo is aged over three years and is very smooth.|El extra añejo se añeja más de tres años y es muy suave.|I would love to try it.|Me encantaría probarlo.
+tequila_tipos|Cristalino is filtered añejo, clear and smooth.|El cristalino es un añejo filtrado, transparente y suave.|Very interesting, I will try it.|Muy interesante, lo probaré.
+tequila_tipos|Do you prefer a 100% agave tequila or a mixto?|¿Prefiere un tequila 100% agave o un mixto?|100% agave, please, I want the best.|100% agave, por favor, quiero lo mejor.
+tequila_tipos|A 100% agave tequila is smoother and higher quality.|Un tequila 100% agave es más suave y de mayor calidad.|I can taste the difference.|Puedo notar la diferencia.
+tequila_tipos|Would you like to try a flight of three tequilas?|¿Desea probar un vuelo de tres tequilas?|Yes, that would be perfect.|Sí, eso sería perfecto.
+tequila_tipos|We have a flight with blanco, reposado, and añejo.|Tenemos un vuelo con blanco, reposado y añejo.|That is exactly what I want.|Eso es exactamente lo que quiero.
+tequila_tipos|Would you like to try our premium reserve tequila?|¿Desea probar nuestro tequila reserva premium?|Yes, please, I am celebrating.|Sí, por favor, estoy celebrando.
+tequila_tipos|This tequila is from the highlands of Jalisco, known for its sweetness.|Este tequila es de los Altos de Jalisco, conocido por su dulzura.|That is very interesting.|Eso es muy interesante.
+tequila_tipos|Would you like a tequila from a small-batch producer?|¿Desea un tequila de un productor de pequeña escala?|Yes, I love artisanal products.|Sí, me encantan los productos artesanales.
+tequila_tipos|Do you want to see the bottle before we open it?|¿Desea ver la botella antes de que la abramos?|Yes, please.|Sí, por favor.
+tequila_tipos|Which one would you like to try first?|¿Cuál le gustaría probar primero?|The reposado, please.|El reposado, por favor.

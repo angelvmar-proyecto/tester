@@ -24596,5 +24596,705 @@ const db_master = [
     "e": "¿Desea una bolsa para llevar sus botanas?",
     "rn": "Yes, please.",
     "re": "Sí, por favor."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Do you know the difference between blanco, reposado, and añejo?",
+    "e": "¿Conoce la diferencia entre blanco, reposado y añejo?",
+    "rn": "No, could you explain?",
+    "re": "No, ¿podría explicarme?"
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Blanco is clear and has a fresh agave flavor.",
+    "e": "El blanco es transparente y tiene un sabor fresco a agave.",
+    "rn": "That sounds refreshing.",
+    "re": "Suena refrescante."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Reposado is aged 2 to 12 months in oak barrels.",
+    "e": "El reposado se añeja de 2 a 12 meses en barricas de roble.",
+    "rn": "So it has a smoother flavor?",
+    "re": "¿Así que tiene un sabor más suave?"
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Añejo is aged at least one year and has notes of vanilla and caramel.",
+    "e": "El añejo se añeja al menos un año y tiene notas de vainilla y caramelo.",
+    "rn": "That sounds delicious.",
+    "re": "Suena delicioso."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Extra añejo is aged over three years and is very smooth.",
+    "e": "El extra añejo se añeja más de tres años y es muy suave.",
+    "rn": "I would love to try it.",
+    "re": "Me encantaría probarlo."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Cristalino is filtered añejo, clear and smooth.",
+    "e": "El cristalino es un añejo filtrado, transparente y suave.",
+    "rn": "Very interesting, I will try it.",
+    "re": "Muy interesante, lo probaré."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Do you prefer a 100% agave tequila or a mixto?",
+    "e": "¿Prefiere un tequila 100% agave o un mixto?",
+    "rn": "100% agave, please, I want the best.",
+    "re": "100% agave, por favor, quiero lo mejor."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "A 100% agave tequila is smoother and higher quality.",
+    "e": "Un tequila 100% agave es más suave y de mayor calidad.",
+    "rn": "I can taste the difference.",
+    "re": "Puedo notar la diferencia."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Would you like to try a flight of three tequilas?",
+    "e": "¿Desea probar un vuelo de tres tequilas?",
+    "rn": "Yes, that would be perfect.",
+    "re": "Sí, eso sería perfecto."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "We have a flight with blanco, reposado, and añejo.",
+    "e": "Tenemos un vuelo con blanco, reposado y añejo.",
+    "rn": "That is exactly what I want.",
+    "re": "Eso es exactamente lo que quiero."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Would you like to try our premium reserve tequila?",
+    "e": "¿Desea probar nuestro tequila reserva premium?",
+    "rn": "Yes, please, I am celebrating.",
+    "re": "Sí, por favor, estoy celebrando."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "This tequila is from the highlands of Jalisco, known for its sweetness.",
+    "e": "Este tequila es de los Altos de Jalisco, conocido por su dulzura.",
+    "rn": "That is very interesting.",
+    "re": "Eso es muy interesante."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Would you like a tequila from a small-batch producer?",
+    "e": "¿Desea un tequila de un productor de pequeña escala?",
+    "rn": "Yes, I love artisanal products.",
+    "re": "Sí, me encantan los productos artesanales."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Do you want to see the bottle before we open it?",
+    "e": "¿Desea ver la botella antes de que la abramos?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "tequila_tipos",
+    "n": "Which one would you like to try first?",
+    "e": "¿Cuál le gustaría probar primero?",
+    "rn": "The reposado, please.",
+    "re": "El reposado, por favor."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like to pair your tequila with food?",
+    "e": "¿Desea maridar su tequila con comida?",
+    "rn": "Yes, what do you recommend?",
+    "re": "Sí, ¿qué me recomienda?"
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "A blanco tequila pairs well with seafood and ceviche.",
+    "e": "Un tequila blanco marida bien con mariscos y ceviche.",
+    "rn": "That sounds perfect, I love seafood.",
+    "re": "Suena perfecto, me encantan los mariscos."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "A reposado tequila goes well with grilled meats and tacos.",
+    "e": "Un tequila reposado va bien con carnes a la parrilla y tacos.",
+    "rn": "I will try the reposado with tacos.",
+    "re": "Probaré el reposado con tacos."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Añejo pairs beautifully with chocolate desserts.",
+    "e": "El añejo marida hermosamente con postres de chocolate.",
+    "rn": "Chocolate and tequila, I love it!",
+    "re": "¡Chocolate y tequila, me encanta!"
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like to try our tequila and chocolate tasting?",
+    "e": "¿Desea probar nuestra cata de tequila y chocolate?",
+    "rn": "Yes, that sounds amazing.",
+    "re": "Sí, suena increíble."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "We also have a tequila and cheese pairing.",
+    "e": "También tenemos un maridaje de tequila y queso.",
+    "rn": "That is unique, I will try it.",
+    "re": "Eso es único, lo probaré."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like a margarita with your meal?",
+    "e": "¿Desea una margarita con su comida?",
+    "rn": "Yes, with Tajín on the rim please.",
+    "re": "Sí, con Tajín en el borde, por favor."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Our signature margarita is made with fresh lime juice.",
+    "e": "Nuestra margarita signature está hecha con jugo de limón fresco.",
+    "rn": "That sounds refreshing.",
+    "re": "Suena refrescante."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like a paloma instead of a margarita?",
+    "e": "¿Desea una paloma en lugar de una margarita?",
+    "rn": "Yes, I have heard great things.",
+    "re": "Sí, he escuchado cosas buenas."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "A paloma is tequila with grapefruit soda and lime.",
+    "e": "Una paloma es tequila con refresco de toronja y limón.",
+    "rn": "That sounds delicious.",
+    "re": "Suena delicioso."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like a tequila flight with appetizers?",
+    "e": "¿Desea un vuelo de tequila con botanas?",
+    "rn": "Yes, that is a great experience.",
+    "re": "Sí, esa es una gran experiencia."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Do you want to try our tequila with a cigar?",
+    "e": "¿Desea probar nuestro tequila con un puro?",
+    "rn": "Yes, that would be very Mexican.",
+    "re": "Sí, eso sería muy mexicano."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like a chocolate truffle with your añejo?",
+    "e": "¿Desea una trufa de chocolate con su añejo?",
+    "rn": "Yes, please, that sounds wonderful.",
+    "re": "Sí, por favor, suena maravilloso."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Do you want a fruit platter to accompany your tequila?",
+    "e": "¿Desea un plato de frutas para acompañar su tequila?",
+    "rn": "Mango and pineapple, please.",
+    "re": "Mango y piña, por favor."
+  },
+  {
+    "c": "tequila_maridaje",
+    "n": "Would you like to take a bottle home to pair with dinner?",
+    "e": "¿Desea llevar una botella a casa para maridar con la cena?",
+    "rn": "Yes, the reposado please.",
+    "re": "Sí, el reposado, por favor."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Would you like to join our tequila tasting?",
+    "e": "¿Desea unirse a nuestra cata de tequila?",
+    "rn": "Yes, I would love to.",
+    "re": "Sí, me encantaría."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "The tasting lasts about 45 minutes.",
+    "e": "La cata dura aproximadamente 45 minutos.",
+    "rn": "Perfect, we have time.",
+    "re": "Perfecto, tenemos tiempo."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "First, we will smell the aroma before tasting.",
+    "e": "Primero, oleremos el aroma antes de probar.",
+    "rn": "That is very professional.",
+    "re": "Eso es muy profesional."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Notice the agave notes in this blanco.",
+    "e": "Note las notas de agave en este blanco.",
+    "rn": "Yes, I can smell it.",
+    "re": "Sí, puedo olerlo."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Take a small sip and let it sit on your tongue.",
+    "e": "Tome un pequeño sorbo y déjelo en su lengua.",
+    "rn": "Okay, I can taste the sweetness.",
+    "re": "Está bien, puedo probar la dulzura."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Would you like to cleanse your palate with lime?",
+    "e": "¿Desea limpiar su paladar con limón?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "The salt should be a small pinch, not a handful.",
+    "e": "La sal debe ser una pizca, no un puñado.",
+    "rn": "That is good to know.",
+    "re": "Es bueno saberlo."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Would you like to try the tequila neat or with a chaser?",
+    "e": "¿Desea probar el tequila solo o con un chaser?",
+    "rn": "Neat, please, to taste it properly.",
+    "re": "Solo, por favor, para probarlo correctamente."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "A chaser can be sangrita, a traditional tomato juice.",
+    "e": "Un chaser puede ser sangrita, un jugo de tomate tradicional.",
+    "rn": "Sangrita sounds interesting.",
+    "re": "La sangrita suena interesante."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Would you like to write tasting notes?",
+    "e": "¿Desea escribir notas de cata?",
+    "rn": "Yes, that would be fun.",
+    "re": "Sí, eso sería divertido."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Which one was your favorite so far?",
+    "e": "¿Cuál ha sido su favorito hasta ahora?",
+    "rn": "The añejo, without a doubt.",
+    "re": "El añejo, sin duda."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Would you like to try a limited edition tequila?",
+    "e": "¿Desea probar un tequila de edición limitada?",
+    "rn": "Yes, please, I am curious.",
+    "re": "Sí, por favor, tengo curiosidad."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Our master distiller has prepared a special tasting.",
+    "e": "Nuestro maestro destilador ha preparado una cata especial.",
+    "rn": "We are honored.",
+    "re": "Estamos honrados."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "Would you like a certificate of your tasting?",
+    "e": "¿Desea un certificado de su cata?",
+    "rn": "Yes, as a souvenir.",
+    "re": "Sí, como recuerdo."
+  },
+  {
+    "c": "tequila_cata",
+    "n": "I hope you enjoyed the tasting, come back soon!",
+    "e": "Espero que haya disfrutado la cata, ¡vuelva pronto!",
+    "rn": "Thank you, we will.",
+    "re": "Gracias, lo haremos."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Our signature massage uses local essential oils.",
+    "e": "Nuestro masaje signature usa aceites esenciales locales.",
+    "rn": "That sounds wonderful.",
+    "re": "Suena maravilloso."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "We offer a 60 or 90 minute massage.",
+    "e": "Ofrecemos masaje de 60 o 90 minutos.",
+    "rn": "90 minutes, please.",
+    "re": "90 minutos, por favor."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "We have anti-aging and brightening facials.",
+    "e": "Tenemos faciales anti-edad y luminosidad.",
+    "rn": "The brightening one, please.",
+    "re": "El de luminosidad, por favor."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Would you like a body scrub?",
+    "e": "¿Desea un exfoliante corporal?",
+    "rn": "Yes, with coffee or sea salt?",
+    "re": "Sí, con cafe o sal marina?"
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Our coffee scrub is great for circulation.",
+    "e": "Nuestro exfoliante de cafe es excelente para la circulacion.",
+    "rn": "I will try the coffee one.",
+    "re": "Probare el de cafe."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "We offer a seaweed wrap and a chocolate wrap.",
+    "e": "Ofrecemos envolvente de algas y de chocolate.",
+    "rn": "The chocolate one sounds fun.",
+    "re": "El de chocolate suena divertido."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Would you like a manicure and pedicure?",
+    "e": "¿Desea manicure y pedicure?",
+    "rn": "A pedicure only, please.",
+    "re": "Solo pedicure, por favor."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "We use vegan and cruelty-free products.",
+    "e": "Usamos productos veganos y libres de crueldad.",
+    "rn": "That is important to me.",
+    "re": "Eso es importante para mi."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Would you like a foot reflexology session?",
+    "e": "¿Desea una sesión de reflexología podal?",
+    "rn": "Yes, my feet hurt from walking.",
+    "re": "Si, me duelen los pies de caminar."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Our reflexology focuses on pressure points.",
+    "e": "Nuestra reflexología se enfoca en puntos de presión.",
+    "rn": "That sounds relaxing.",
+    "re": "Suena relajante."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Would you like a scalp massage?",
+    "e": "¿Desea un masaje capilar?",
+    "rn": "Yes, please, that would be relaxing.",
+    "re": "Si, por favor, seria relajante."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "We offer a prenatal massage for expecting mothers.",
+    "e": "Ofrecemos masaje prenatal para futuras mamas.",
+    "rn": "That is perfect, I am 6 months pregnant.",
+    "re": "Eso es perfecto, tengo 6 meses de embarazo."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Would you like a couple's massage?",
+    "e": "¿Desea un masaje en pareja?",
+    "rn": "Yes, for our anniversary.",
+    "re": "Si, para nuestro aniversario."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "We have a private couple's suite.",
+    "e": "Tenemos una suite privada para parejas.",
+    "rn": "That sounds romantic.",
+    "re": "Suena romantico."
+  },
+  {
+    "c": "spa_tratamientos",
+    "n": "Would you like to add aromatherapy to your massage?",
+    "e": "¿Desea agregar aromaterapia a su masaje?",
+    "rn": "Yes, lavender please.",
+    "re": "Si, lavanda, por favor."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like to experience our Mayan ritual?",
+    "e": "¿Desea experimentar nuestro ritual maya?",
+    "rn": "Yes, that sounds unique.",
+    "re": "Si, suena unico."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Our Mayan ritual includes copal incense and a clay mask.",
+    "e": "Nuestro ritual maya incluye incienso de copal y mascarilla de barro.",
+    "rn": "That sounds authentic.",
+    "re": "Suena autentico."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a couples ritual with champagne?",
+    "e": "¿Desea un ritual en pareja con champan?",
+    "rn": "Yes, for our honeymoon.",
+    "re": "Si, para nuestra luna de miel."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "We offer a sunset ritual on the beach.",
+    "e": "Ofrecemos un ritual al atardecer en la playa.",
+    "rn": "That would be magical.",
+    "re": "Eso seria magico."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a detox ritual?",
+    "e": "¿Desea un ritual detox?",
+    "rn": "Yes, I have been eating a lot.",
+    "re": "Si, he comido mucho."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Our detox ritual includes green tea and lymphatic massage.",
+    "e": "Nuestro ritual detox incluye te verde y masaje linfatico.",
+    "rn": "That sounds healthy.",
+    "re": "Suena saludable."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a full moon ritual?",
+    "e": "¿Desea un ritual de luna llena?",
+    "rn": "Yes, that sounds mystical.",
+    "re": "Si, suena mistico."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a chocolate ritual?",
+    "e": "¿Desea un ritual de chocolate?",
+    "rn": "Yes, I love chocolate.",
+    "re": "Si, me encanta el chocolate."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Our chocolate ritual includes a body mask and bath.",
+    "e": "Nuestro ritual de chocolate incluye mascarilla corporal y bano.",
+    "rn": "That sounds delicious.",
+    "re": "Suena delicioso."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a tequila ritual?",
+    "e": "¿Desea un ritual de tequila?",
+    "rn": "Yes, that is very Mexican.",
+    "re": "Si, eso es muy mexicano."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Our tequila ritual uses real blue agave.",
+    "e": "Nuestro ritual de tequila usa agave azul real.",
+    "rn": "I would love to try that.",
+    "re": "Me encantaria probarlo."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a couples bath ritual?",
+    "e": "¿Desea un ritual de bano en pareja?",
+    "rn": "Yes, with rose petals please.",
+    "re": "Si, con petalos de rosa, por favor."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "We offer a 90-minute full body ritual.",
+    "e": "Ofrecemos un ritual de cuerpo completo de 90 minutos.",
+    "rn": "That sounds perfect.",
+    "re": "Suena perfecto."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a relaxing evening ritual?",
+    "e": "¿Desea un ritual relajante nocturno?",
+    "rn": "Yes, after dinner please.",
+    "re": "Si, despues de la cena, por favor."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Our evening ritual includes candlelight and aromatherapy.",
+    "e": "Nuestro ritual nocturno incluye luz de velas y aromaterapia.",
+    "rn": "That sounds very relaxing.",
+    "re": "Suena muy relajante."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a bridal spa ritual before your wedding?",
+    "e": "¿Desea un ritual de spa para novia antes de su boda?",
+    "rn": "Yes, the day before the wedding.",
+    "re": "Si, el dia antes de la boda."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "We have a special package for the bride and bridesmaids.",
+    "e": "Tenemos un paquete especial para la novia y damas.",
+    "rn": "That is a great idea.",
+    "re": "Es una gran idea."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like a post-sun ritual for sunburned skin?",
+    "e": "¿Desea un ritual post-sol para piel quemada?",
+    "rn": "Yes, I got too much sun.",
+    "re": "Si, me dio mucho el sol."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Our post-sun ritual uses aloe vera and cold stones.",
+    "e": "Nuestro ritual post-sol usa aloe vera y piedras frias.",
+    "rn": "That sounds soothing.",
+    "re": "Suena reconfortante."
+  },
+  {
+    "c": "spa_rituales",
+    "n": "Would you like to book your next ritual now?",
+    "e": "¿Desea reservar su proximo ritual ahora?",
+    "rn": "Yes, for the day before checkout.",
+    "re": "Si, para el dia antes de la salida."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like to book a spa package?",
+    "e": "¿Desea reservar un paquete de spa?",
+    "rn": "Yes, what packages do you have?",
+    "re": "Si, que paquetes tienen?"
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "We have a half-day and a full-day package.",
+    "e": "Tenemos paquete de medio dia y dia completo.",
+    "rn": "The half-day package, please.",
+    "re": "El de medio dia, por favor."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Our half-day package includes massage and facial.",
+    "e": "Nuestro paquete de medio dia incluye masaje y facial.",
+    "rn": "That sounds perfect.",
+    "re": "Suena perfecto."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Our full-day package includes 3 treatments and lunch.",
+    "e": "Nuestro paquete de dia completo incluye 3 tratamientos y almuerzo.",
+    "rn": "That is a great value.",
+    "re": "Es una gran oferta."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like a couples package?",
+    "e": "¿Desea un paquete para parejas?",
+    "rn": "Yes, for our honeymoon.",
+    "re": "Si, para nuestra luna de miel."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "The couples package includes 2 massages and a private bath.",
+    "e": "El paquete de parejas incluye 2 masajes y un bano privado.",
+    "rn": "That sounds romantic.",
+    "re": "Suena romantico."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like a bridal package?",
+    "e": "¿Desea un paquete de novia?",
+    "rn": "Yes, for my wedding next week.",
+    "re": "Si, para mi boda la proxima semana."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "The bridal package includes facial, massage, and manicure.",
+    "e": "El paquete de novia incluye facial, masaje y manicure.",
+    "rn": "That is exactly what I need.",
+    "re": "Eso es exactamente lo que necesito."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like a wellness package?",
+    "e": "¿Desea un paquete de bienestar?",
+    "rn": "Yes, something holistic please.",
+    "re": "Si, algo holistico, por favor."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Our wellness package includes yoga, massage, and healthy lunch.",
+    "e": "Nuestro paquete de bienestar incluye yoga, masaje y almuerzo saludable.",
+    "rn": "That sounds nourishing.",
+    "re": "Suena nutritivo."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like a mother-daughter spa package?",
+    "e": "¿Desea un paquete de spa madre e hija?",
+    "rn": "Yes, that sounds lovely.",
+    "re": "Si, suena encantador."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "We have a package for two with a shared treatment room.",
+    "e": "Tenemos un paquete para dos con sala de tratamiento compartida.",
+    "rn": "That is perfect for us.",
+    "re": "Es perfecto para nosotros."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like a gentlemen's package?",
+    "e": "¿Desea un paquete para caballeros?",
+    "rn": "Yes, deep tissue and facial please.",
+    "re": "Si, masaje descontracturante y facial, por favor."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Our gentlemen's package includes a sports massage and grooming.",
+    "e": "Nuestro paquete para caballeros incluye masaje deportivo y arreglo personal.",
+    "rn": "That is exactly what I need.",
+    "re": "Eso es exactamente lo que necesito."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like to add a spa lunch to your package?",
+    "e": "¿Desea agregar un almuerzo de spa a su paquete?",
+    "rn": "Yes, something light please.",
+    "re": "Si, algo ligero, por favor."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Our spa lunch includes a salad, fresh juice, and fruit.",
+    "e": "Nuestro almuerzo de spa incluye ensalada, jugo fresco y fruta.",
+    "rn": "That sounds healthy.",
+    "re": "Suena saludable."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like a 3-day spa pass?",
+    "e": "¿Desea un pase de spa de 3 dias?",
+    "rn": "Yes, I want to relax all week.",
+    "re": "Si, quiero relajarme toda la semana."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "The 3-day pass includes daily massage and pool access.",
+    "e": "El pase de 3 dias incluye masaje diario y acceso a la alberca.",
+    "rn": "That is a great deal.",
+    "re": "Es una gran oferta."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "Would you like to prepay for your package?",
+    "e": "¿Desea pagar su paquete por adelantado?",
+    "rn": "Yes, that is easier.",
+    "re": "Si, eso es mas facil."
+  },
+  {
+    "c": "spa_paquetes",
+    "n": "I will send you the package details by email.",
+    "e": "Le enviare los detalles del paquete por correo.",
+    "rn": "Perfect, thank you.",
+    "re": "Perfecto, gracias."
   }
 ];

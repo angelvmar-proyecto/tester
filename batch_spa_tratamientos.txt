@@ -1,0 +1,20 @@
+spa_tratamientos|Would you like a relaxing or deep tissue massage?|¿Desea un masaje relajante o descontracturante?|A deep tissue massage, please.|Un masaje descontracturante, por favor.
+spa_tratamientos|Our signature massage uses local essential oils.|Nuestro masaje signature usa aceites esenciales locales.|That sounds wonderful.|Suena maravilloso.
+spa_tratamientos|Would you like a hot stone massage?|¿Desea un masaje con piedras calientes?|Yes, my muscles are tense.|Sí, mis músculos están tensos.
+spa_tratamientos|We offer a 60 or 90 minute massage.|Ofrecemos masaje de 60 o 90 minutos.|90 minutes, please.|90 minutos, por favor.
+spa_tratamientos|Would you like a facial treatment?|¿Desea un tratamiento facial?|Yes, a hydrating facial please.|Sí, un facial hidratante, por favor.
+spa_tratamientos|We have anti-aging and brightening facials.|Tenemos faciales anti-edad y luminosidad.|The brightening one, please.|El de luminosidad, por favor.
+spa_tratamientos|Would you like a body scrub?|¿Desea un exfoliante corporal?|Yes, with coffee or sea salt?|Sí, con cafe o sal marina?
+spa_tratamientos|Our coffee scrub is great for circulation.|Nuestro exfoliante de cafe es excelente para la circulacion.|I will try the coffee one.|Probare el de cafe.
+spa_tratamientos|Would you like a body wrap?|¿Desea un envolvente corporal?|Yes, an algae wrap please.|Sí, un envolvente de algas, por favor.
+spa_tratamientos|We offer a seaweed wrap and a chocolate wrap.|Ofrecemos envolvente de algas y de chocolate.|The chocolate one sounds fun.|El de chocolate suena divertido.
+spa_tratamientos|Would you like a manicure and pedicure?|¿Desea manicure y pedicure?|A pedicure only, please.|Solo pedicure, por favor.
+spa_tratamientos|We use vegan and cruelty-free products.|Usamos productos veganos y libres de crueldad.|That is important to me.|Eso es importante para mi.
+spa_tratamientos|Would you like a foot reflexology session?|¿Desea una sesión de reflexología podal?|Yes, my feet hurt from walking.|Si, me duelen los pies de caminar.
+spa_tratamientos|Our reflexology focuses on pressure points.|Nuestra reflexología se enfoca en puntos de presión.|That sounds relaxing.|Suena relajante.
+spa_tratamientos|Would you like a scalp massage?|¿Desea un masaje capilar?|Yes, please, that would be relaxing.|Si, por favor, seria relajante.
+spa_tratamientos|We offer a prenatal massage for expecting mothers.|Ofrecemos masaje prenatal para futuras mamas.|That is perfect, I am 6 months pregnant.|Eso es perfecto, tengo 6 meses de embarazo.
+spa_tratamientos|Would you like a couple's massage?|¿Desea un masaje en pareja?|Yes, for our anniversary.|Si, para nuestro aniversario.
+spa_tratamientos|We have a private couple's suite.|Tenemos una suite privada para parejas.|That sounds romantic.|Suena romantico.
+spa_tratamientos|Do you have any allergies or skin conditions?|¿Tiene alguna alergia o condición en la piel?|I have sensitive skin.|Tengo piel sensible.
+spa_tratamientos|Would you like to add aromatherapy to your massage?|¿Desea agregar aromaterapia a su masaje?|Yes, lavender please.|Si, lavanda, por favor.
