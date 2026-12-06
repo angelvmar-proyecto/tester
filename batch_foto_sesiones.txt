@@ -1,0 +1,15 @@
+foto_sesiones|Would you like a beach photo session?|¿Desea una sesion de fotos en la playa?|Yes, at sunset please.|Si, al atardecer, por favor.
+foto_sesiones|Would you like a family photo session?|¿Desea una sesion de fotos familiar?|Yes, with our two kids.|Si, con nuestros dos hijos.
+foto_sesiones|Would you like a couple's photo session?|¿Desea una sesion de fotos en pareja?|Yes, for our anniversary.|Si, para nuestro aniversario.
+foto_sesiones|Would you like a maternity photo session?|¿Desea una sesion de fotos de maternidad?|Yes, I am 7 months pregnant.|Si, tengo 7 meses de embarazo.
+foto_sesiones|Would you like a newborn photo session?|¿Desea una sesion de fotos de recien nacido?|Yes, our baby is 2 weeks old.|Si, nuestro bebe tiene 2 semanas.
+foto_sesiones|Would you like a quinceanera photo session?|¿Desea una sesion de fotos de quinceanera?|Yes, my daughter is turning 15.|Si, mi hija cumple 15.
+foto_sesiones|Would you like a wedding photo session?|¿Desea una sesion de fotos de boda?|Yes, for the ceremony and reception.|Si, para la ceremonia y recepcion.
+foto_sesiones|Would you like a trash the dress session?|¿Desea una sesion de trash the dress?|Yes, in the ocean please.|Si, en el oceano, por favor.
+foto_sesiones|Would you like a solo portrait session?|¿Desea una sesion de retratos individual?|Yes, I want professional headshots.|Si, quiero fotos profesionales.
+foto_sesiones|Would you like a photo session at the cenote?|¿Desea una sesion de fotos en el cenote?|Yes, that sounds magical.|Si, suena magico.
+foto_sesiones|Would you like a photo session at the resort?|¿Desea una sesion de fotos en el resort?|Yes, by the pool please.|Si, junto a la alberca, por favor.
+foto_sesiones|Would you like a photo session on a yacht?|¿Desea una sesion de fotos en un yate?|Yes, that would be luxurious.|Si, eso seria lujoso.
+foto_sesiones|Would you like a photo session in the jungle?|¿Desea una sesion de fotos en la selva?|Yes, something adventurous.|Si, algo aventurero.
+foto_sesiones|Would you like a sunrise photo session?|¿Desea una sesion de fotos al amanecer?|Yes, the light is beautiful then.|Si, la luz es hermosa entonces.
+foto_sesiones|Would you like a 30-minute or a 60-minute session?|¿Desea una sesion de 30 o 60 minutos?|60 minutes, please, we want more photos.|60 minutos, por favor, queremos mas fotos.

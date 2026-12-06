@@ -1,0 +1,15 @@
+foto_entregas|Would you like to see the photos now?|¿Desea ver las fotos ahora?|Yes, please, I want to pick my favorites.|Si, por favor, quiero elegir mis favoritas.
+foto_entregas|Here is the gallery of your session.|Aqui esta la galeria de su sesion.|Wow, they are beautiful!|Vaya, son hermosas!
+foto_entregas|Would you like to choose 10 photos for the package?|¿Desea elegir 10 fotos para el paquete?|Yes, let me see all of them first.|Si, dejeme ver todas primero.
+foto_entregas|Would you like the photos in a digital album?|¿Desea las fotos en un album digital?|Yes, that is convenient.|Si, eso es conveniente.
+foto_entregas|We can send the photos within 24 hours.|Podemos enviar las fotos en 24 horas.|That is very fast, thank you.|Eso es muy rapido, gracias.
+foto_entregas|Would you like a USB drive with the high-resolution files?|¿Desea una memoria USB con los archivos en alta resolucion?|Yes, I want to print them at home.|Si, quiero imprimirlas en casa.
+foto_entregas|Would you like us to print the photos today?|¿Desea que imprimamos las fotos hoy?|Yes, before we leave.|Si, antes de que nos vayamos.
+foto_entregas|We offer same-day printing service.|Ofrecemos servicio de impresion el mismo dia.|That is perfect, thank you.|Eso es perfecto, gracias.
+foto_entregas|Would you like the photos sent to your email?|¿Desea las fotos enviadas a su correo?|Yes, please, to my personal email.|Si, por favor, a mi correo personal.
+foto_entregas|Would you like a digital frame with the photos?|¿Desea un marco digital con las fotos?|Yes, that would be a nice souvenir.|Si, seria un bonito recuerdo.
+foto_entregas|Would you like to share the photos on social media?|¿Desea compartir las fotos en redes sociales?|Yes, tag us please!|Si, ¡etiquetenos por favor!
+foto_entregas|Would you like a printed photo book?|¿Desea un libro de fotos impreso?|Yes, a small one please.|Si, uno pequeño, por favor.
+foto_entregas|We can also print on canvas or metal.|Tambien podemos imprimir en lienzo o metal.|Canvas please, for our living room.|Lienzo, por favor, para nuestra sala.
+foto_entregas|Do you want a backup copy of the photos?|¿Desea una copia de respaldo de las fotos?|Yes, on a cloud drive please.|Si, en la nube, por favor.
+foto_entregas|Thank you for choosing our photography service.|Gracias por elegir nuestro servicio de fotografia.|Thank you for the beautiful memories.|Gracias por los hermosos recuerdos.

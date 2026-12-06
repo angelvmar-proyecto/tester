@@ -25296,5 +25296,299 @@ const db_master = [
     "e": "Le enviare los detalles del paquete por correo.",
     "rn": "Perfect, thank you.",
     "re": "Perfecto, gracias."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Would you like to see our photo packages?",
+    "e": "¿Desea ver nuestros paquetes de fotos?",
+    "rn": "Yes, what do you offer?",
+    "re": "Si, que ofrecen?"
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "We have a basic, premium, and luxury package.",
+    "e": "Tenemos paquete basico, premium y de lujo.",
+    "rn": "The premium package, please.",
+    "re": "El paquete premium, por favor."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "The basic package includes 10 digital photos.",
+    "e": "El paquete basico incluye 10 fotos digitales.",
+    "rn": "What does the premium include?",
+    "re": "Que incluye el premium?"
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "The premium includes 30 photos and a photo album.",
+    "e": "El premium incluye 30 fotos y un album.",
+    "rn": "That sounds like a good deal.",
+    "re": "Suena como una buena oferta."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "The luxury package includes 50 photos, album, and canvas print.",
+    "e": "El paquete de lujo incluye 50 fotos, album e impresion en lienzo.",
+    "rn": "That is perfect for us.",
+    "re": "Eso es perfecto para nosotros."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Would you like to add a video to your package?",
+    "e": "¿Desea agregar un video a su paquete?",
+    "rn": "Yes, a short video please.",
+    "re": "Si, un video corto, por favor."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "We also offer a drone video package.",
+    "e": "Tambien ofrecemos paquete de video con dron.",
+    "rn": "That would be amazing.",
+    "re": "Eso seria increible."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Would you like to see a sample album?",
+    "e": "¿Desea ver un album de muestra?",
+    "rn": "Yes, please, I want to see the quality.",
+    "re": "Si, por favor, quiero ver la calidad."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Our albums are handmade with premium materials.",
+    "e": "Nuestros albumes son hechos a mano con materiales premium.",
+    "rn": "That is very impressive.",
+    "re": "Es muy impresionante."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Would you like the photos sent by email or WhatsApp?",
+    "e": "¿Desea las fotos por correo o WhatsApp?",
+    "rn": "WhatsApp, please, it is faster.",
+    "re": "WhatsApp, por favor, es mas rapido."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "We can also deliver them on a USB drive.",
+    "e": "Tambien podemos entregarlas en una memoria USB.",
+    "rn": "That is convenient, thank you.",
+    "re": "Es conveniente, gracias."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Would you like a printed canvas of your favorite photo?",
+    "e": "¿Desea un lienzo impreso de su foto favorita?",
+    "rn": "Yes, the sunset one please.",
+    "re": "Si, la del atardecer, por favor."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Would you like a photo book for your family?",
+    "e": "¿Desea un libro de fotos para su familia?",
+    "rn": "Yes, as a souvenir of our trip.",
+    "re": "Si, como recuerdo de nuestro viaje."
+  },
+  {
+    "c": "foto_paquetes",
+    "n": "Do you want to prepay for the package?",
+    "e": "¿Desea pagar el paquete por adelantado?",
+    "rn": "Yes, that is easier for us.",
+    "re": "Si, eso es mas facil para nosotros."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a beach photo session?",
+    "e": "¿Desea una sesion de fotos en la playa?",
+    "rn": "Yes, at sunset please.",
+    "re": "Si, al atardecer, por favor."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a family photo session?",
+    "e": "¿Desea una sesion de fotos familiar?",
+    "rn": "Yes, with our two kids.",
+    "re": "Si, con nuestros dos hijos."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a couple's photo session?",
+    "e": "¿Desea una sesion de fotos en pareja?",
+    "rn": "Yes, for our anniversary.",
+    "re": "Si, para nuestro aniversario."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a maternity photo session?",
+    "e": "¿Desea una sesion de fotos de maternidad?",
+    "rn": "Yes, I am 7 months pregnant.",
+    "re": "Si, tengo 7 meses de embarazo."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a newborn photo session?",
+    "e": "¿Desea una sesion de fotos de recien nacido?",
+    "rn": "Yes, our baby is 2 weeks old.",
+    "re": "Si, nuestro bebe tiene 2 semanas."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a quinceanera photo session?",
+    "e": "¿Desea una sesion de fotos de quinceanera?",
+    "rn": "Yes, my daughter is turning 15.",
+    "re": "Si, mi hija cumple 15."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a wedding photo session?",
+    "e": "¿Desea una sesion de fotos de boda?",
+    "rn": "Yes, for the ceremony and reception.",
+    "re": "Si, para la ceremonia y recepcion."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a trash the dress session?",
+    "e": "¿Desea una sesion de trash the dress?",
+    "rn": "Yes, in the ocean please.",
+    "re": "Si, en el oceano, por favor."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a solo portrait session?",
+    "e": "¿Desea una sesion de retratos individual?",
+    "rn": "Yes, I want professional headshots.",
+    "re": "Si, quiero fotos profesionales."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a photo session at the cenote?",
+    "e": "¿Desea una sesion de fotos en el cenote?",
+    "rn": "Yes, that sounds magical.",
+    "re": "Si, suena magico."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a photo session at the resort?",
+    "e": "¿Desea una sesion de fotos en el resort?",
+    "rn": "Yes, by the pool please.",
+    "re": "Si, junto a la alberca, por favor."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a photo session on a yacht?",
+    "e": "¿Desea una sesion de fotos en un yate?",
+    "rn": "Yes, that would be luxurious.",
+    "re": "Si, eso seria lujoso."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a sunrise photo session?",
+    "e": "¿Desea una sesion de fotos al amanecer?",
+    "rn": "Yes, the light is beautiful then.",
+    "re": "Si, la luz es hermosa entonces."
+  },
+  {
+    "c": "foto_sesiones",
+    "n": "Would you like a 30-minute or a 60-minute session?",
+    "e": "¿Desea una sesion de 30 o 60 minutos?",
+    "rn": "60 minutes, please, we want more photos.",
+    "re": "60 minutos, por favor, queremos mas fotos."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like to see the photos now?",
+    "e": "¿Desea ver las fotos ahora?",
+    "rn": "Yes, please, I want to pick my favorites.",
+    "re": "Si, por favor, quiero elegir mis favoritas."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Here is the gallery of your session.",
+    "e": "Aqui esta la galeria de su sesion.",
+    "rn": "Wow, they are beautiful!",
+    "re": "Vaya, son hermosas!"
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like to choose 10 photos for the package?",
+    "e": "¿Desea elegir 10 fotos para el paquete?",
+    "rn": "Yes, let me see all of them first.",
+    "re": "Si, dejeme ver todas primero."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like the photos in a digital album?",
+    "e": "¿Desea las fotos en un album digital?",
+    "rn": "Yes, that is convenient.",
+    "re": "Si, eso es conveniente."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "We can send the photos within 24 hours.",
+    "e": "Podemos enviar las fotos en 24 horas.",
+    "rn": "That is very fast, thank you.",
+    "re": "Eso es muy rapido, gracias."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like a USB drive with the high-resolution files?",
+    "e": "¿Desea una memoria USB con los archivos en alta resolucion?",
+    "rn": "Yes, I want to print them at home.",
+    "re": "Si, quiero imprimirlas en casa."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like us to print the photos today?",
+    "e": "¿Desea que imprimamos las fotos hoy?",
+    "rn": "Yes, before we leave.",
+    "re": "Si, antes de que nos vayamos."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "We offer same-day printing service.",
+    "e": "Ofrecemos servicio de impresion el mismo dia.",
+    "rn": "That is perfect, thank you.",
+    "re": "Eso es perfecto, gracias."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like a digital frame with the photos?",
+    "e": "¿Desea un marco digital con las fotos?",
+    "rn": "Yes, that would be a nice souvenir.",
+    "re": "Si, seria un bonito recuerdo."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like to share the photos on social media?",
+    "e": "¿Desea compartir las fotos en redes sociales?",
+    "rn": "Yes, tag us please!",
+    "re": "Si, ¡etiquetenos por favor!"
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Would you like a printed photo book?",
+    "e": "¿Desea un libro de fotos impreso?",
+    "rn": "Yes, a small one please.",
+    "re": "Si, uno pequeño, por favor."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "We can also print on canvas or metal.",
+    "e": "Tambien podemos imprimir en lienzo o metal.",
+    "rn": "Canvas please, for our living room.",
+    "re": "Lienzo, por favor, para nuestra sala."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Do you want a backup copy of the photos?",
+    "e": "¿Desea una copia de respaldo de las fotos?",
+    "rn": "Yes, on a cloud drive please.",
+    "re": "Si, en la nube, por favor."
+  },
+  {
+    "c": "foto_entregas",
+    "n": "Thank you for choosing our photography service.",
+    "e": "Gracias por elegir nuestro servicio de fotografia.",
+    "rn": "Thank you for the beautiful memories.",
+    "re": "Gracias por los hermosos recuerdos."
   }
 ];

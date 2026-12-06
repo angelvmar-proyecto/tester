@@ -3,7 +3,7 @@ const CATEGORY_GROUPS = {
   hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes'] },
   transporte: { icon: '🚐', label: 'Transporte y Renta', cats: ['aeropuerto', 'operador_camioneta', 'asistencia_pmr', 'renta_reserva', 'renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas'] },
   tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
-  ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria', 'deli_comida', 'deli_bebidas', 'deli_snacks', 'tequila_tipos', 'tequila_maridaje', 'tequila_cata'] },
+  ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria', 'deli_comida', 'deli_bebidas', 'deli_snacks', 'tequila_tipos', 'tequila_maridaje', 'tequila_cata', 'foto_paquetes', 'foto_sesiones', 'foto_entregas'] },
   atencion: { icon: '💬', label: 'Atención al Cliente', cats: ['preguntas_clientes', 'preguntas_generales', 'preguntas_generales', 'postventa', 'bienvenida'] },
   experiencias: { icon: '🥂', label: 'Experiencias', cats: ['tequila'] }
 };
@@ -41,7 +41,7 @@ const PROFILES = {
   butler: { name: '🤵 Butler / Mayordomo VIP', cats: ['butler', 'concierge', 'guest_relations', 'room_service', 'wedding_planner'] },
   wedding: { name: '💒 Wedding Planner', cats: ['wedding_planner', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'banquetes', 'guest_relations'] },
   spa_manager: { name: '💆‍♀️ Ventas Spa', cats: ['spa', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes', 'precios', 'cierre'] },
-  fotografo: { name: '📸 Fotógrafo', cats: ['fotografo', 'tour', 'cierre'] },
+  fotografo: { name: '📸 Fotógrafo', cats: ['fotografo', 'foto_paquetes', 'foto_sesiones', 'foto_entregas', 'tour', 'cierre'] },
   beach: { name: '🏖️ Beach Attendant', cats: ['beach_attendant', 'areas_publicas', 'seguridad'] },
   driver: { name: '🚐 Operador Camioneta', cats: ['operador_camioneta', 'aeropuerto', 'bienvenida', 'preguntas_generales'] }
 };
@@ -122,6 +122,9 @@ const CATEGORY_META = {
   spa_tratamientos: { icon:'💆', label:'Spa - Tratamientos' },
   spa_rituales: { icon:'🌿', label:'Spa - Rituales' },
   spa_paquetes: { icon:'🎁', label:'Spa - Paquetes' },
+  foto_paquetes: { icon:'📸', label:'Foto - Paquetes' },
+  foto_sesiones: { icon:'🌅', label:'Foto - Sesiones' },
+  foto_entregas: { icon:'🖼️', label:'Foto - Entregas' },
   custom:        { icon:'⭐', label:'Personalizadas' }
 };
 function catMeta(c){

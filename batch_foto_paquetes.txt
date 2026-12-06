@@ -1,0 +1,15 @@
+foto_paquetes|Would you like to see our photo packages?|¿Desea ver nuestros paquetes de fotos?|Yes, what do you offer?|Si, que ofrecen?
+foto_paquetes|We have a basic, premium, and luxury package.|Tenemos paquete basico, premium y de lujo.|The premium package, please.|El paquete premium, por favor.
+foto_paquetes|The basic package includes 10 digital photos.|El paquete basico incluye 10 fotos digitales.|What does the premium include?|Que incluye el premium?
+foto_paquetes|The premium includes 30 photos and a photo album.|El premium incluye 30 fotos y un album.|That sounds like a good deal.|Suena como una buena oferta.
+foto_paquetes|The luxury package includes 50 photos, album, and canvas print.|El paquete de lujo incluye 50 fotos, album e impresion en lienzo.|That is perfect for us.|Eso es perfecto para nosotros.
+foto_paquetes|Would you like to add a video to your package?|¿Desea agregar un video a su paquete?|Yes, a short video please.|Si, un video corto, por favor.
+foto_paquetes|Would you like the photos in high resolution?|¿Desea las fotos en alta resolucion?|Yes, for printing at home.|Si, para imprimir en casa.
+foto_paquetes|We also offer a drone video package.|Tambien ofrecemos paquete de video con dron.|That would be amazing.|Eso seria increible.
+foto_paquetes|Would you like to see a sample album?|¿Desea ver un album de muestra?|Yes, please, I want to see the quality.|Si, por favor, quiero ver la calidad.
+foto_paquetes|Our albums are handmade with premium materials.|Nuestros albumes son hechos a mano con materiales premium.|That is very impressive.|Es muy impresionante.
+foto_paquetes|Would you like the photos sent by email or WhatsApp?|¿Desea las fotos por correo o WhatsApp?|WhatsApp, please, it is faster.|WhatsApp, por favor, es mas rapido.
+foto_paquetes|We can also deliver them on a USB drive.|Tambien podemos entregarlas en una memoria USB.|That is convenient, thank you.|Es conveniente, gracias.
+foto_paquetes|Would you like a printed canvas of your favorite photo?|¿Desea un lienzo impreso de su foto favorita?|Yes, the sunset one please.|Si, la del atardecer, por favor.
+foto_paquetes|Would you like a photo book for your family?|¿Desea un libro de fotos para su familia?|Yes, as a souvenir of our trip.|Si, como recuerdo de nuestro viaje.
+foto_paquetes|Do you want to prepay for the package?|¿Desea pagar el paquete por adelantado?|Yes, that is easier for us.|Si, eso es mas facil para nosotros.
