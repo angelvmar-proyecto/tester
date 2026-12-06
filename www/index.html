@@ -94,10 +94,26 @@
 
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; margin-top:20px;">
       <div class="categories-title" style="margin:0;">Listado</div>
-      <button id="playAllBtn" style="background:#b8860b;color:#fff;border:none;padding:8px 12px;border-radius:20px;font-weight:600;font-size:13px;cursor:pointer;display:flex;align-items:center;gap:4px;">🔊 Escuchar Todo</button>
+      <button id="audioToggleBtn" style="background:#059669;color:#fff;border:none;padding:8px 12px;border-radius:20px;font-weight:600;font-size:13px;cursor:pointer;display:flex;align-items:center;gap:4px;">🔊 Escuchar</button>
     </div>
 
-    <div class="saved-list-section" id="savedListSection"><div id="savedList"></div></div>
+    <div id="audioPlayerPanel" style="display:none; background:#fffbeb; border:1px solid #fcd34d; border-radius:12px; padding:12px; margin-bottom:16px;">
+  <div style="margin-bottom:10px;">
+    <div style="font-size:11px; font-weight:700; color:#92400e; text-transform:uppercase; margin-bottom:6px;">Modo de audio:</div>
+    <div style="display:flex; gap:6px;">
+      <button id="modeEn" class="audio-mode-btn" style="flex:1; padding:8px; border:1px solid #fcd34d; background:#fff; border-radius:8px; font-size:12px; font-weight:600; cursor:pointer;">🔊 Solo EN</button>
+      <button id="modeBoth" class="audio-mode-btn" style="flex:1; padding:8px; border:1px solid #fcd34d; background:#fff; border-radius:8px; font-size:12px; font-weight:600; cursor:pointer;">🔊 EN + ES</button>
+    </div>
+  </div>
+  <div style="display:flex; gap:6px;">
+    <button id="btnPlayAudio" style="flex:1; padding:10px; border:none; background:#059669; color:#fff; border-radius:8px; font-weight:700; font-size:13px; cursor:pointer;">▶️ Iniciar</button>
+    <button id="btnPauseAudio" style="flex:1; padding:10px; border:none; background:#f59e0b; color:#fff; border-radius:8px; font-weight:700; font-size:13px; cursor:pointer; display:none;">⏸️ Pausar</button>
+    <button id="btnStopAudio" style="flex:1; padding:10px; border:none; background:#ef4444; color:#fff; border-radius:8px; font-weight:700; font-size:13px; cursor:pointer; display:none;">⏹️ Detener</button>
+  </div>
+  <div id="audioProgress" style="margin-top:8px; font-size:11px; color:#92400e; text-align:center; font-weight:600;"></div>
+</div>
+
+<div class="saved-list-section" id="savedListSection"><div id="savedList"></div></div>
     <button class="add-btn" id="addPhraseBtn">➕ Añadir frase</button>
     
   </div>

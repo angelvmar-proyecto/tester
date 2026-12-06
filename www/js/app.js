@@ -621,6 +621,198 @@ function closeAccordions() {
     if(confirm('¿Borrar todo el historial?')){ state.history = []; try{localStorage.setItem('tvp_history','[]')}catch(e){}; el.historyList.innerHTML = '<p class="empty-state">Sin historial</p>'; }
   });
   el.historyModal.addEventListener('click', e => { if(e.target === el.historyModal) el.historyModal.classList.add('hidden'); });
+
+
+  // ============================================
+  // === SISTEMA DE AUDIO POR CATEGORÍA/PERFIL ===
+  // ============================================
+  const audioPlayer = {
+    isPlaying: false,
+    isPaused: false,
+    currentIndex: 0,
+    playlist: [],
+    mode: 'en', // 'en' o 'both'
+    timer: null
+  };
+
+  const audioEl = {
+    toggleBtn: document.getElementById('audioToggleBtn'),
+    panel: document.getElementById('audioPlayerPanel'),
+    modeEn: document.getElementById('modeEn'),
+    modeBoth: document.getElementById('modeBoth'),
+    btnPlay: document.getElementById('btnPlayAudio'),
+    btnPause: document.getElementById('btnPauseAudio'),
+    btnStop: document.getElementById('btnStopAudio'),
+    progress: document.getElementById('audioProgress')
+  };
+
+  function updateModeButtons() {
+    if (!audioEl.modeEn || !audioEl.modeBoth) return;
+    if (audioPlayer.mode === 'en') {
+      audioEl.modeEn.style.background = '#059669';
+      audioEl.modeEn.style.color = '#fff';
+      audioEl.modeBoth.style.background = '#fff';
+      audioEl.modeBoth.style.color = '#92400e';
+    } else {
+      audioEl.modeBoth.style.background = '#059669';
+      audioEl.modeBoth.style.color = '#fff';
+      audioEl.modeEn.style.background = '#fff';
+      audioEl.modeEn.style.color = '#92400e';
+    }
+  }
+
+  function updateProgress() {
+    if (!audioEl.progress) return;
+    if (!audioPlayer.isPlaying && !audioPlayer.isPaused) {
+      audioEl.progress.textContent = '';
+      return;
+    }
+    const current = audioPlayer.currentIndex + 1;
+    const total = audioPlayer.playlist.length;
+    const status = audioPlayer.isPaused ? '⏸️ Pausado' : '▶️ Reproduciendo';
+    audioEl.progress.textContent = status + ' — ' + current + ' / ' + total;
+  }
+
+  async function speakPhrase(p) {
+    if (audioPlayer.mode === 'both') {
+      await ttsSpeak(p.translation, 'en');
+      await new Promise(r => setTimeout(r, 600));
+      await ttsSpeak(p.text, 'es');
+    } else {
+      await ttsSpeak(p.translation, 'en');
+    }
+  }
+
+  function playCurrentPhrase() {
+    if (!audioPlayer.isPlaying || audioPlayer.isPaused) return;
+    if (audioPlayer.currentIndex >= audioPlayer.playlist.length) {
+      stopAudioPlayback();
+      return;
+    }
+
+    const p = audioPlayer.playlist[audioPlayer.currentIndex];
+    const itemEl = document.querySelector('.saved-item[data-id="' + p.id + '"]');
+    if (itemEl) itemEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+    updateProgress();
+
+    speakPhrase(p).then(() => {
+      if (!audioPlayer.isPlaying || audioPlayer.isPaused) return;
+      audioPlayer.currentIndex++;
+      audioPlayer.timer = setTimeout(playCurrentPhrase, 3000);
+    });
+  }
+
+  function startAudioPlayback() {
+    const playlist = getVisiblePhrases();
+    if (playlist.length === 0) {
+      alert('Por favor, selecciona una categoría o perfil primero.');
+      return;
+    }
+    if (state.currentCategory === 'todas' && !state.activeProfile) {
+      alert('Selecciona una categoría o perfil específico para practicar.');
+      return;
+    }
+
+    audioPlayer.playlist = playlist;
+    audioPlayer.currentIndex = 0;
+    audioPlayer.isPlaying = true;
+    audioPlayer.isPaused = false;
+
+    audioEl.btnPlay.style.display = 'none';
+    audioEl.btnPause.style.display = 'block';
+    audioEl.btnStop.style.display = 'block';
+
+    playCurrentPhrase();
+  }
+
+  function pauseAudioPlayback() {
+    audioPlayer.isPaused = true;
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    if (audioPlayer.timer) {
+      clearTimeout(audioPlayer.timer);
+      audioPlayer.timer = null;
+    }
+    audioEl.btnPause.style.display = 'none';
+    audioEl.btnPlay.style.display = 'block';
+    audioEl.btnPlay.textContent = '▶️ Reanudar';
+    updateProgress();
+  }
+
+  function stopAudioPlayback() {
+    audioPlayer.isPlaying = false;
+    audioPlayer.isPaused = false;
+    audioPlayer.currentIndex = 0;
+    if (audioPlayer.timer) {
+      clearTimeout(audioPlayer.timer);
+      audioPlayer.timer = null;
+    }
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    if (audioEl.btnPlay) {
+      audioEl.btnPlay.style.display = 'block';
+      audioEl.btnPlay.textContent = '▶️ Iniciar';
+    }
+    if (audioEl.btnPause) audioEl.btnPause.style.display = 'none';
+    if (audioEl.btnStop) audioEl.btnStop.style.display = 'none';
+    if (audioEl.progress) audioEl.progress.textContent = '';
+  }
+
+  if (audioEl.toggleBtn) {
+    audioEl.toggleBtn.addEventListener('click', () => {
+      const isVisible = audioEl.panel.style.display !== 'none';
+      audioEl.panel.style.display = isVisible ? 'none' : 'block';
+      audioEl.toggleBtn.textContent = isVisible ? '🔊 Escuchar' : '🔊 Ocultar';
+    });
+  }
+
+  if (audioEl.modeEn) {
+    audioEl.modeEn.addEventListener('click', () => {
+      audioPlayer.mode = 'en';
+      updateModeButtons();
+      if (audioPlayer.isPlaying && !audioPlayer.isPaused) {
+        // Reiniciar para aplicar el nuevo modo
+        pauseAudioPlayback();
+        audioEl.btnPlay.textContent = '▶️ Reanudar';
+      }
+    });
+  }
+
+  if (audioEl.modeBoth) {
+    audioEl.modeBoth.addEventListener('click', () => {
+      audioPlayer.mode = 'both';
+      updateModeButtons();
+      if (audioPlayer.isPlaying && !audioPlayer.isPaused) {
+        pauseAudioPlayback();
+        audioEl.btnPlay.textContent = '▶️ Reanudar';
+      }
+    });
+  }
+
+  if (audioEl.btnPlay) {
+    audioEl.btnPlay.addEventListener('click', () => {
+      if (audioPlayer.isPaused) {
+        audioPlayer.isPaused = false;
+        audioEl.btnPause.style.display = 'block';
+        audioEl.btnPlay.style.display = 'none';
+        playCurrentPhrase();
+      } else {
+        startAudioPlayback();
+      }
+    });
+  }
+
+  if (audioEl.btnPause) {
+    audioEl.btnPause.addEventListener('click', pauseAudioPlayback);
+  }
+
+  if (audioEl.btnStop) {
+    audioEl.btnStop.addEventListener('click', stopAudioPlayback);
+  }
+
+  // Inicializar
+  updateModeButtons();
+
+
 }
 
   // === LÓGICA DE TRADUCCIÓN SIMULTÁNEA (TURNOS ESTRICTOS) ===
