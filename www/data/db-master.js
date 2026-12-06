@@ -24197,5 +24197,404 @@ const db_master = [
     "e": "¡Felicidades, su boda será inolvidable!",
     "rn": "Thank you, we are so excited!",
     "re": "¡Gracias, estamos muy emocionados!"
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like a sandwich for here or to go?",
+    "e": "¿Desea el sándwich para aquí o para llevar?",
+    "rn": "To go, please.",
+    "re": "Para llevar, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "What kind of bread would you like?",
+    "e": "¿Qué tipo de pan desea?",
+    "rn": "Whole wheat, please.",
+    "re": "Pan integral, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like your sandwich toasted?",
+    "e": "¿Desea su sándwich tostado?",
+    "rn": "Yes, please, lightly toasted.",
+    "re": "Sí, por favor, ligeramente tostado."
+  },
+  {
+    "c": "deli_comida",
+    "n": "What protein would you like in your sandwich?",
+    "e": "¿Qué proteína desea en su sándwich?",
+    "rn": "Turkey and cheese, please.",
+    "re": "Pavo y queso, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like lettuce, tomato, and onion?",
+    "e": "¿Desea lechuga, tomate y cebolla?",
+    "rn": "Yes, everything except onion.",
+    "re": "Sí, todo excepto cebolla."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Do you want any sauces or dressings?",
+    "e": "¿Desea alguna salsa o aderezo?",
+    "rn": "Mayonnaise and mustard, please.",
+    "re": "Mayonesa y mostaza, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like a side of chips or a salad?",
+    "e": "¿Desea una porción de papas o una ensalada?",
+    "rn": "A small salad, please.",
+    "re": "Una ensalada pequeña, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like a wrap instead of a sandwich?",
+    "e": "¿Desea un wrap en lugar de sándwich?",
+    "rn": "Yes, a chicken wrap please.",
+    "re": "Sí, un wrap de pollo, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Do you want your sandwich cut in half?",
+    "e": "¿Desea su sándwich cortado a la mitad?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like a hot dog or a burger?",
+    "e": "¿Desea un hot dog o una hamburguesa?",
+    "rn": "A burger, please.",
+    "re": "Una hamburguesa, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "How would you like your burger cooked?",
+    "e": "¿Cómo desea su hamburguesa?",
+    "rn": "Medium well, please.",
+    "re": "Tres cuartos, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like cheese on your burger?",
+    "e": "¿Desea queso en su hamburguesa?",
+    "rn": "Yes, cheddar cheese please.",
+    "re": "Sí, queso cheddar, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Do you want bacon on your burger?",
+    "e": "¿Desea tocino en su hamburguesa?",
+    "rn": "Yes, extra bacon please.",
+    "re": "Sí, tocino extra, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like a bag of chips with your meal?",
+    "e": "¿Desea una bolsa de papas con su comida?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like a gluten-free sandwich?",
+    "e": "¿Desea un sándwich sin gluten?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Would you like extra cheese for a small charge?",
+    "e": "¿Desea queso extra por un pequeño cargo?",
+    "rn": "Yes, extra cheese please.",
+    "re": "Sí, queso extra, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Do you want your food wrapped separately?",
+    "e": "¿Desea su comida envuelta por separado?",
+    "rn": "Yes, separately please.",
+    "re": "Sí, por separado, por favor."
+  },
+  {
+    "c": "deli_comida",
+    "n": "Your sandwich will be ready in 5 minutes.",
+    "e": "Su sándwich estará listo en 5 minutos.",
+    "rn": "Perfect, thank you.",
+    "re": "Perfecto, gracias."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a coffee or a cold drink?",
+    "e": "¿Desea un café o una bebida fría?",
+    "rn": "An iced coffee, please.",
+    "re": "Un café helado, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "How would you like your coffee?",
+    "e": "¿Cómo desea su café?",
+    "rn": "With milk and sugar, please.",
+    "re": "Con leche y azúcar, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like it hot or iced?",
+    "e": "¿Lo desea caliente o helado?",
+    "rn": "Iced, please, it is very hot today.",
+    "re": "Helado, por favor, hace mucho calor hoy."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Do you want a single or double espresso?",
+    "e": "¿Desea un espresso sencillo o doble?",
+    "rn": "Double, please.",
+    "re": "Doble, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a cappuccino or a latte?",
+    "e": "¿Desea un capuchino o un latte?",
+    "rn": "A cappuccino, please.",
+    "re": "Un capuchino, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like whipped cream on top?",
+    "e": "¿Desea crema batida encima?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a flavor shot in your coffee?",
+    "e": "¿Desea un shot de sabor en su café?",
+    "rn": "Vanilla, please.",
+    "re": "Vainilla, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a fresh juice?",
+    "e": "¿Desea un jugo fresco?",
+    "rn": "Yes, orange juice please.",
+    "re": "Sí, jugo de naranja, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "We have orange, watermelon, and papaya juice.",
+    "e": "Tenemos jugo de naranja, sandía y papaya.",
+    "rn": "Papaya juice, please.",
+    "re": "Jugo de papaya, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a smoothie?",
+    "e": "¿Desea un smoothie?",
+    "rn": "Yes, with strawberry and banana.",
+    "re": "Sí, con fresa y plátano."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a bottle of water or a soda?",
+    "e": "¿Desea una botella de agua o un refresco?",
+    "rn": "A bottle of water, please.",
+    "re": "Una botella de agua, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Do you prefer sparkling or still water?",
+    "e": "¿Prefiere agua con gas o sin gas?",
+    "rn": "Still water, please.",
+    "re": "Agua sin gas, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a cold beer?",
+    "e": "¿Desea una cerveza fría?",
+    "rn": "Yes, a local beer please.",
+    "re": "Sí, una cerveza local, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a glass of wine?",
+    "e": "¿Desea una copa de vino?",
+    "rn": "White wine, please.",
+    "re": "Vino blanco, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a fresh lemonade?",
+    "e": "¿Desea una limonada fresca?",
+    "rn": "Yes, with less sugar please.",
+    "re": "Sí, con menos azúcar, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a hot tea?",
+    "e": "¿Desea un té caliente?",
+    "rn": "Chamomile tea, please.",
+    "re": "Té de manzanilla, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Do you want a large or small cup?",
+    "e": "¿Desea un vaso grande o pequeño?",
+    "rn": "Large, please.",
+    "re": "Grande, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Would you like a straw?",
+    "e": "¿Desea un popote?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_bebidas",
+    "n": "Your drink will be ready in 3 minutes.",
+    "e": "Su bebida estará lista en 3 minutos.",
+    "rn": "Perfect, thank you.",
+    "re": "Perfecto, gracias."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a snack or a dessert?",
+    "e": "¿Desea una botana o un postre?",
+    "rn": "A dessert, please.",
+    "re": "Un postre, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a bag of chips?",
+    "e": "¿Desea una bolsa de papas?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "We have salted, barbecue, and cheese chips.",
+    "e": "Tenemos papas saladas, BBQ y de queso.",
+    "rn": "Barbecue chips, please.",
+    "re": "Papas BBQ, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like some cookies?",
+    "e": "¿Desea algunas galletas?",
+    "rn": "Yes, chocolate chip please.",
+    "re": "Sí, con chispas de chocolate, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a chocolate bar?",
+    "e": "¿Desea una barra de chocolate?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Do you want a piece of cake?",
+    "e": "¿Desea un trozo de pastel?",
+    "rn": "Chocolate cake, please.",
+    "re": "Pastel de chocolate, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a slice of pie?",
+    "e": "¿Desea una rebanada de pay?",
+    "rn": "Apple pie, please.",
+    "re": "Pay de manzana, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like some ice cream?",
+    "e": "¿Desea helado?",
+    "rn": "Yes, vanilla please.",
+    "re": "Sí, de vainilla, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Which flavor would you like?",
+    "e": "¿Qué sabor desea?",
+    "rn": "Strawberry, please.",
+    "re": "Fresa, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a cup or a cone?",
+    "e": "¿Desea un vaso o un cono?",
+    "rn": "A cone, please.",
+    "re": "Un cono, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like some local Mexican candies?",
+    "e": "¿Desea algunos dulces mexicanos?",
+    "rn": "Yes, a small bag please.",
+    "re": "Sí, una bolsa pequeña, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like some fresh fruit?",
+    "e": "¿Desea fruta fresca?",
+    "rn": "Yes, a fruit cup please.",
+    "re": "Sí, un vaso de fruta, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "We have mango, watermelon, and pineapple.",
+    "e": "Tenemos mango, sandía y piña.",
+    "rn": "Mango, please.",
+    "re": "Mango, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like some nuts or trail mix?",
+    "e": "¿Desea nueces o mezcla de frutos secos?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a pastry?",
+    "e": "¿Desea un pan dulce?",
+    "rn": "Yes, a croissant please.",
+    "re": "Sí, un croissant, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like some popcorn?",
+    "e": "¿Desea palomitas?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like it sweet or salty?",
+    "e": "¿Lo desea dulce o salado?",
+    "rn": "Sweet, please.",
+    "re": "Dulce, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a bottled snack for the beach?",
+    "e": "¿Desea una botana envasada para la playa?",
+    "rn": "Yes, something easy to carry.",
+    "re": "Sí, algo fácil de llevar."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a brownie or a cookie?",
+    "e": "¿Desea un brownie o una galleta?",
+    "rn": "A brownie, please.",
+    "re": "Un brownie, por favor."
+  },
+  {
+    "c": "deli_snacks",
+    "n": "Would you like a bag to carry your snacks?",
+    "e": "¿Desea una bolsa para llevar sus botanas?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
   }
 ];

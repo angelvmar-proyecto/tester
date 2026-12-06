@@ -1,0 +1,20 @@
+deli_comida|Would you like a sandwich for here or to go?|¿Desea el sándwich para aquí o para llevar?|To go, please.|Para llevar, por favor.
+deli_comida|What kind of bread would you like?|¿Qué tipo de pan desea?|Whole wheat, please.|Pan integral, por favor.
+deli_comida|Would you like your sandwich toasted?|¿Desea su sándwich tostado?|Yes, please, lightly toasted.|Sí, por favor, ligeramente tostado.
+deli_comida|What protein would you like in your sandwich?|¿Qué proteína desea en su sándwich?|Turkey and cheese, please.|Pavo y queso, por favor.
+deli_comida|Would you like lettuce, tomato, and onion?|¿Desea lechuga, tomate y cebolla?|Yes, everything except onion.|Sí, todo excepto cebolla.
+deli_comida|Do you want any sauces or dressings?|¿Desea alguna salsa o aderezo?|Mayonnaise and mustard, please.|Mayonesa y mostaza, por favor.
+deli_comida|Would you like a side of chips or a salad?|¿Desea una porción de papas o una ensalada?|A small salad, please.|Una ensalada pequeña, por favor.
+deli_comida|Would you like a wrap instead of a sandwich?|¿Desea un wrap en lugar de sándwich?|Yes, a chicken wrap please.|Sí, un wrap de pollo, por favor.
+deli_comida|Do you want your sandwich cut in half?|¿Desea su sándwich cortado a la mitad?|Yes, please.|Sí, por favor.
+deli_comida|Would you like a hot dog or a burger?|¿Desea un hot dog o una hamburguesa?|A burger, please.|Una hamburguesa, por favor.
+deli_comida|How would you like your burger cooked?|¿Cómo desea su hamburguesa?|Medium well, please.|Tres cuartos, por favor.
+deli_comida|Would you like cheese on your burger?|¿Desea queso en su hamburguesa?|Yes, cheddar cheese please.|Sí, queso cheddar, por favor.
+deli_comida|Do you want bacon on your burger?|¿Desea tocino en su hamburguesa?|Yes, extra bacon please.|Sí, tocino extra, por favor.
+deli_comida|Would you like a bag of chips with your meal?|¿Desea una bolsa de papas con su comida?|Yes, please.|Sí, por favor.
+deli_comida|Do you have any dietary restrictions?|¿Tiene alguna restricción alimentaria?|I am vegetarian.|Soy vegetariano.
+deli_comida|Would you like a vegetarian option?|¿Desea una opción vegetariana?|Yes, what do you have?|Sí, ¿qué tiene?
+deli_comida|Would you like a gluten-free sandwich?|¿Desea un sándwich sin gluten?|Yes, please.|Sí, por favor.
+deli_comida|Would you like extra cheese for a small charge?|¿Desea queso extra por un pequeño cargo?|Yes, extra cheese please.|Sí, queso extra, por favor.
+deli_comida|Do you want your food wrapped separately?|¿Desea su comida envuelta por separado?|Yes, separately please.|Sí, por separado, por favor.
+deli_comida|Your sandwich will be ready in 5 minutes.|Su sándwich estará listo en 5 minutos.|Perfect, thank you.|Perfecto, gracias.

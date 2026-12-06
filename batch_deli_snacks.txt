@@ -1,0 +1,20 @@
+deli_snacks|Would you like a snack or a dessert?|¿Desea una botana o un postre?|A dessert, please.|Un postre, por favor.
+deli_snacks|Would you like a bag of chips?|¿Desea una bolsa de papas?|Yes, please.|Sí, por favor.
+deli_snacks|We have salted, barbecue, and cheese chips.|Tenemos papas saladas, BBQ y de queso.|Barbecue chips, please.|Papas BBQ, por favor.
+deli_snacks|Would you like some cookies?|¿Desea algunas galletas?|Yes, chocolate chip please.|Sí, con chispas de chocolate, por favor.
+deli_snacks|Would you like a chocolate bar?|¿Desea una barra de chocolate?|Yes, please.|Sí, por favor.
+deli_snacks|Do you want a piece of cake?|¿Desea un trozo de pastel?|Chocolate cake, please.|Pastel de chocolate, por favor.
+deli_snacks|Would you like a slice of pie?|¿Desea una rebanada de pay?|Apple pie, please.|Pay de manzana, por favor.
+deli_snacks|Would you like some ice cream?|¿Desea helado?|Yes, vanilla please.|Sí, de vainilla, por favor.
+deli_snacks|Which flavor would you like?|¿Qué sabor desea?|Strawberry, please.|Fresa, por favor.
+deli_snacks|Would you like a cup or a cone?|¿Desea un vaso o un cono?|A cone, please.|Un cono, por favor.
+deli_snacks|Would you like some local Mexican candies?|¿Desea algunos dulces mexicanos?|Yes, a small bag please.|Sí, una bolsa pequeña, por favor.
+deli_snacks|Would you like some fresh fruit?|¿Desea fruta fresca?|Yes, a fruit cup please.|Sí, un vaso de fruta, por favor.
+deli_snacks|We have mango, watermelon, and pineapple.|Tenemos mango, sandía y piña.|Mango, please.|Mango, por favor.
+deli_snacks|Would you like some nuts or trail mix?|¿Desea nueces o mezcla de frutos secos?|Yes, please.|Sí, por favor.
+deli_snacks|Would you like a pastry?|¿Desea un pan dulce?|Yes, a croissant please.|Sí, un croissant, por favor.
+deli_snacks|Would you like some popcorn?|¿Desea palomitas?|Yes, please.|Sí, por favor.
+deli_snacks|Would you like it sweet or salty?|¿Lo desea dulce o salado?|Sweet, please.|Dulce, por favor.
+deli_snacks|Would you like a bottled snack for the beach?|¿Desea una botana envasada para la playa?|Yes, something easy to carry.|Sí, algo fácil de llevar.
+deli_snacks|Would you like a brownie or a cookie?|¿Desea un brownie o una galleta?|A brownie, please.|Un brownie, por favor.
+deli_snacks|Would you like a bag to carry your snacks?|¿Desea una bolsa para llevar sus botanas?|Yes, please.|Sí, por favor.

@@ -1,0 +1,20 @@
+deli_bebidas|Would you like a coffee or a cold drink?|¿Desea un café o una bebida fría?|An iced coffee, please.|Un café helado, por favor.
+deli_bebidas|How would you like your coffee?|¿Cómo desea su café?|With milk and sugar, please.|Con leche y azúcar, por favor.
+deli_bebidas|Would you like it hot or iced?|¿Lo desea caliente o helado?|Iced, please, it is very hot today.|Helado, por favor, hace mucho calor hoy.
+deli_bebidas|Do you want a single or double espresso?|¿Desea un espresso sencillo o doble?|Double, please.|Doble, por favor.
+deli_bebidas|Would you like a cappuccino or a latte?|¿Desea un capuchino o un latte?|A cappuccino, please.|Un capuchino, por favor.
+deli_bebidas|Would you like whipped cream on top?|¿Desea crema batida encima?|Yes, please.|Sí, por favor.
+deli_bebidas|Would you like a flavor shot in your coffee?|¿Desea un shot de sabor en su café?|Vanilla, please.|Vainilla, por favor.
+deli_bebidas|Would you like a fresh juice?|¿Desea un jugo fresco?|Yes, orange juice please.|Sí, jugo de naranja, por favor.
+deli_bebidas|We have orange, watermelon, and papaya juice.|Tenemos jugo de naranja, sandía y papaya.|Papaya juice, please.|Jugo de papaya, por favor.
+deli_bebidas|Would you like a smoothie?|¿Desea un smoothie?|Yes, with strawberry and banana.|Sí, con fresa y plátano.
+deli_bebidas|Would you like a bottle of water or a soda?|¿Desea una botella de agua o un refresco?|A bottle of water, please.|Una botella de agua, por favor.
+deli_bebidas|Do you prefer sparkling or still water?|¿Prefiere agua con gas o sin gas?|Still water, please.|Agua sin gas, por favor.
+deli_bebidas|Would you like a cold beer?|¿Desea una cerveza fría?|Yes, a local beer please.|Sí, una cerveza local, por favor.
+deli_bebidas|Would you like a glass of wine?|¿Desea una copa de vino?|White wine, please.|Vino blanco, por favor.
+deli_bebidas|Would you like a fresh lemonade?|¿Desea una limonada fresca?|Yes, with less sugar please.|Sí, con menos azúcar, por favor.
+deli_bebidas|Would you like a hot tea?|¿Desea un té caliente?|Chamomile tea, please.|Té de manzanilla, por favor.
+deli_bebidas|Do you want a large or small cup?|¿Desea un vaso grande o pequeño?|Large, please.|Grande, por favor.
+deli_bebidas|Would you like ice in your drink?|¿Desea hielo en su bebida?|Yes, plenty of ice please.|Sí, bastante hielo, por favor.
+deli_bebidas|Would you like a straw?|¿Desea un popote?|Yes, please.|Sí, por favor.
+deli_bebidas|Your drink will be ready in 3 minutes.|Su bebida estará lista en 3 minutos.|Perfect, thank you.|Perfecto, gracias.

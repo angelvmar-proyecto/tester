@@ -3,7 +3,7 @@ const CATEGORY_GROUPS = {
   hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel'] },
   transporte: { icon: '🚐', label: 'Transporte y Renta', cats: ['aeropuerto', 'operador_camioneta', 'asistencia_pmr', 'renta_reserva', 'renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas'] },
   tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
-  ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria'] },
+  ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria', 'deli_comida', 'deli_bebidas', 'deli_snacks'] },
   atencion: { icon: '💬', label: 'Atención al Cliente', cats: ['preguntas_clientes', 'preguntas_generales', 'preguntas_generales', 'postventa', 'bienvenida'] },
   experiencias: { icon: '🥂', label: 'Experiencias', cats: ['tequila'] }
 };
@@ -17,7 +17,7 @@ const PROFILE_GROUPS = {
 
 
 const PROFILES = {
-  deli: { name: '🛒 Deli / Tienda', cats: ['bienvenida', 'producto', 'precios', 'objeciones', 'cierre'] },
+  deli: { name: '🛒 Deli / Tienda', cats: ['deli_comida', 'deli_bebidas', 'deli_snacks', 'bienvenida', 'precios', 'objeciones', 'cierre'] },
   ama_llaves: { name: '🧹 Ama de Llaves', cats: ['camarista', 'areas_publicas', 'recepcion', 'preguntas_generales'] },
   botones: { name: '🧳 Botones/Concierge', cats: ['botones', 'recepcion', 'tour', 'preguntas_generales', 'taxfree'] },
   roomservice: { name: '🛎️ Room Service', cats: ['room_service', 'producto', 'precios', 'cierre'] },
@@ -113,6 +113,9 @@ const CATEGORY_META = {
   taxfree: { icon:'🧾', label:'Taxfree' },
   tour: { icon:'🏝️', label:'Tour' },
   upselling: { icon:'📈', label:'Upselling' },
+  deli_comida: { icon:'🥪', label:'Deli - Comida' },
+  deli_bebidas: { icon:'🥤', label:'Deli - Bebidas' },
+  deli_snacks: { icon:'🍪', label:'Deli - Snacks' },
   custom:        { icon:'⭐', label:'Personalizadas' }
 };
 function catMeta(c){
