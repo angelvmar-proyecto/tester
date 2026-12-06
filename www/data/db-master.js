@@ -22930,5 +22930,425 @@ const db_master = [
     "e": "Gracias por visitar nuestra playa, que tenga un gran dia.",
     "rn": "Thank you, see you tomorrow.",
     "re": "Gracias, nos vemos manana."
+  },
+  {
+    "c": "butler",
+    "n": "Welcome to your penthouse, I am your personal butler.",
+    "e": "Bienvenido a su penthouse, soy su mayordomo personal.",
+    "rn": "Thank you, it is a pleasure to meet you.",
+    "re": "Gracias, es un placer conocerlo."
+  },
+  {
+    "c": "butler",
+    "n": "I am available 24 hours a day for anything you need.",
+    "e": "Estoy disponible las 24 horas para cualquier cosa que necesite.",
+    "rn": "That is very kind of you.",
+    "re": "Es muy amable de su parte."
+  },
+  {
+    "c": "butler",
+    "n": "May I unpack your luggage for you?",
+    "e": "¿Puedo desempacar su equipaje por usted?",
+    "rn": "Yes, please, that would be lovely.",
+    "re": "Sí, por favor, eso sería encantador."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to press your clothes for tonight?",
+    "e": "¿Desea que planche su ropa para esta noche?",
+    "rn": "Yes, I have a dinner reservation.",
+    "re": "Sí, tengo una reservación para cenar."
+  },
+  {
+    "c": "butler",
+    "n": "I have prepared a welcome amenity in your suite.",
+    "e": "He preparado una amenidad de bienvenida en su suite.",
+    "rn": "How thoughtful, thank you.",
+    "re": "Qué atento, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a bottle of champagne on ice?",
+    "e": "¿Desea una botella de champán en hielo?",
+    "rn": "Yes, the finest you have.",
+    "re": "Sí, la mejor que tenga."
+  },
+  {
+    "c": "butler",
+    "n": "I have selected a red wine for your dinner tonight.",
+    "e": "He seleccionado un vino tinto para su cena de esta noche.",
+    "rn": "Excellent choice, thank you.",
+    "re": "Excelente elección, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to draw a bubble bath for you?",
+    "e": "¿Desea que le prepare un baño de burbujas?",
+    "rn": "Yes, at 7 PM please.",
+    "re": "Sí, a las 7 PM por favor."
+  },
+  {
+    "c": "butler",
+    "n": "Your breakfast will be served on the terrace at 8 AM.",
+    "e": "Su desayuno será servido en la terraza a las 8 AM.",
+    "rn": "Perfect, we will be there.",
+    "re": "Perfecto, allí estaremos."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like fresh flowers in your suite daily?",
+    "e": "¿Desea flores frescas en su suite diariamente?",
+    "rn": "Yes, white roses please.",
+    "re": "Sí, rosas blancas por favor."
+  },
+  {
+    "c": "butler",
+    "n": "I will coordinate with housekeeping to clean while you are out.",
+    "e": "Coordinaré con limpieza para limpiar mientras usted está fuera.",
+    "rn": "That is very considerate.",
+    "re": "Eso es muy considerado."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to arrange a private car for your stay?",
+    "e": "¿Desea que organice un auto privado para su estancia?",
+    "rn": "Yes, a luxury sedan please.",
+    "re": "Sí, un sedán de lujo por favor."
+  },
+  {
+    "c": "butler",
+    "n": "I have made a reservation at our finest restaurant for 8 PM.",
+    "e": "He hecho una reservación en nuestro mejor restaurante para las 8 PM.",
+    "rn": "Wonderful, thank you.",
+    "re": "Maravilloso, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a massage in your suite tonight?",
+    "e": "¿Desea un masaje en su suite esta noche?",
+    "rn": "Yes, that sounds perfect.",
+    "re": "Sí, eso suena perfecto."
+  },
+  {
+    "c": "butler",
+    "n": "The spa has prepared a couple treatment for you at 4 PM.",
+    "e": "El spa ha preparado un tratamiento en pareja para las 4 PM.",
+    "rn": "We are looking forward to it.",
+    "re": "Estamos ansiosos por ello."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to turn down your bed with chocolates?",
+    "e": "¿Desea que prepare su cama con chocolates?",
+    "rn": "Yes, please.",
+    "re": "Sí, por favor."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged a private tour of the city for tomorrow.",
+    "e": "He organizado un recorrido privado por la ciudad para mañana.",
+    "rn": "That is exactly what we wanted.",
+    "re": "Eso es exactamente lo que queríamos."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a wake-up call with breakfast in bed?",
+    "e": "¿Desea una llamada de despertador con desayuno en la cama?",
+    "rn": "Yes, at 7 AM please.",
+    "re": "Sí, a las 7 AM por favor."
+  },
+  {
+    "c": "butler",
+    "n": "I will have your newspaper delivered to your suite daily.",
+    "e": "Haré que su periódico sea entregado en su suite diariamente.",
+    "rn": "Thank you, that is a nice touch.",
+    "re": "Gracias, es un bonito detalle."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to pack your belongings for departure?",
+    "e": "¿Desea que empaque sus pertenencias para la salida?",
+    "rn": "Yes, on Saturday morning.",
+    "re": "Sí, el sábado por la mañana."
+  },
+  {
+    "c": "butler",
+    "n": "I have reserved a table for two at the beach restaurant.",
+    "e": "He reservado una mesa para dos en el restaurante de la playa.",
+    "rn": "How romantic, thank you.",
+    "re": "Qué romántico, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a selection of fresh fruit in your suite?",
+    "e": "¿Desea una selección de frutas frescas en su suite?",
+    "rn": "Yes, tropical fruits please.",
+    "re": "Sí, frutas tropicales por favor."
+  },
+  {
+    "c": "butler",
+    "n": "Your shoes have been polished and are ready.",
+    "e": "Sus zapatos han sido lustrados y están listos.",
+    "rn": "Excellent service, thank you.",
+    "re": "Excelente servicio, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to organize a private dinner on the rooftop?",
+    "e": "¿Desea que organice una cena privada en la azotea?",
+    "rn": "Yes, for our anniversary.",
+    "re": "Sí, para nuestro aniversario."
+  },
+  {
+    "c": "butler",
+    "n": "I have chilled your champagne for the sunset.",
+    "e": "He enfriado su champán para el atardecer.",
+    "rn": "You read my mind.",
+    "re": "Me leyó la mente."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a yoga mat and instructor in your suite?",
+    "e": "¿Desea un tapete de yoga e instructor en su suite?",
+    "rn": "Yes, at sunrise please.",
+    "re": "Sí, al amanecer por favor."
+  },
+  {
+    "c": "butler",
+    "n": "I will ensure absolute privacy during your stay.",
+    "e": "Aseguraré absoluta privacidad durante su estancia.",
+    "rn": "We appreciate that very much.",
+    "re": "Lo apreciamos mucho."
+  },
+  {
+    "c": "butler",
+    "n": "Your car is waiting at the main entrance whenever you are ready.",
+    "e": "Su auto está esperando en la entrada principal cuando esté listo.",
+    "rn": "We will be down in five minutes.",
+    "re": "Estaremos abajo en cinco minutos."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a late check-out on your final day?",
+    "e": "¿Desea un check-out tardío en su último día?",
+    "rn": "Yes, if possible.",
+    "re": "Sí, si es posible."
+  },
+  {
+    "c": "butler",
+    "n": "It has been an honor to serve you. We hope to see you again.",
+    "e": "Ha sido un honor servirle. Esperamos verlo de nuevo.",
+    "rn": "Thank you, we will definitely return.",
+    "re": "Gracias, definitivamente volveremos."
+  },
+  {
+    "c": "butler",
+    "n": "I sincerely apologize for the inconvenience, I will fix it immediately.",
+    "e": "Lamento sinceramente las molestias, lo solucionaré de inmediato.",
+    "rn": "Thank you, we appreciate your quick response.",
+    "re": "Gracias, apreciamos su rápida respuesta."
+  },
+  {
+    "c": "butler",
+    "n": "The chef has prepared a special dish for you tonight.",
+    "e": "El chef ha preparado un platillo especial para usted esta noche.",
+    "rn": "How wonderful, we are honored.",
+    "re": "Qué maravilloso, estamos honrados."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged for the nanny to arrive at 6 PM.",
+    "e": "He arreglado que la niñera llegue a las 6 PM.",
+    "rn": "Perfect, the children will be happy.",
+    "re": "Perfecto, los niños estarán felices."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a children's menu for the little ones?",
+    "e": "¿Desea un menú infantil para los más pequeños?",
+    "rn": "Yes, please, they are picky eaters.",
+    "re": "Sí, por favor, son exigentes para comer."
+  },
+  {
+    "c": "butler",
+    "n": "I have prepared a special activity for your children this afternoon.",
+    "e": "He preparado una actividad especial para sus hijos esta tarde.",
+    "rn": "They will love that, thank you.",
+    "re": "Les encantará, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Your suite has been equipped with a crib and baby amenities.",
+    "e": "Su suite ha sido equipada con cuna y amenidades para bebé.",
+    "rn": "That is very thoughtful.",
+    "re": "Es muy considerado."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged a private cooking class with our chef.",
+    "e": "He organizado una clase privada de cocina con nuestro chef.",
+    "rn": "That sounds amazing, thank you.",
+    "re": "Suena increíble, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a fireworks show from your terrace tonight?",
+    "e": "¿Desea un espectáculo de fuegos artificiales desde su terraza esta noche?",
+    "rn": "Yes, that would be spectacular.",
+    "re": "Sí, eso sería espectacular."
+  },
+  {
+    "c": "butler",
+    "n": "I have organized a surprise for your wife's birthday.",
+    "e": "He organizado una sorpresa para el cumpleaños de su esposa.",
+    "rn": "You are incredible, thank you.",
+    "re": "Es increíble, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "The rose petals have been placed in the bathtub as requested.",
+    "e": "Los pétalos de rosa han sido colocados en la bañera como pidió.",
+    "rn": "She will love it, thank you.",
+    "re": "Le encantará, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I apologize for the noise from the pool, I will address it.",
+    "e": "Me disculpo por el ruido de la piscina, lo atenderé.",
+    "rn": "We appreciate your attention.",
+    "re": "Apreciamos su atención."
+  },
+  {
+    "c": "butler",
+    "n": "Your privacy is our priority, I will ensure no interruptions.",
+    "e": "Su privacidad es nuestra prioridad, me aseguraré de que no haya interrupciones.",
+    "rn": "Thank you, that means a lot.",
+    "re": "Gracias, eso significa mucho."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged a helicopter tour of the Riviera Maya for you.",
+    "e": "He organizado un tour en helicóptero por la Riviera Maya para usted.",
+    "rn": "That sounds extraordinary.",
+    "re": "Eso suena extraordinario."
+  },
+  {
+    "c": "butler",
+    "n": "The private yacht is ready for your sunset cruise.",
+    "e": "El yate privado está listo para su crucero al atardecer.",
+    "rn": "We cannot wait.",
+    "re": "No podemos esperar."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a personal trainer in your suite tomorrow?",
+    "e": "¿Desea un entrenador personal en su suite mañana?",
+    "rn": "Yes, at 6 AM please.",
+    "re": "Sí, a las 6 AM por favor."
+  },
+  {
+    "c": "butler",
+    "n": "I have reserved the spa exclusively for you from 4 to 6 PM.",
+    "e": "He reservado el spa exclusivamente para usted de 4 a 6 PM.",
+    "rn": "That is incredibly generous.",
+    "re": "Eso es increíblemente generoso."
+  },
+  {
+    "c": "butler",
+    "n": "The florist has prepared a bouquet of your wife's favorites.",
+    "e": "El florista ha preparado un ramo con las flores favoritas de su esposa.",
+    "rn": "She will be thrilled, thank you.",
+    "re": "Estará encantada, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged for a photographer for your anniversary dinner.",
+    "e": "He organizado un fotógrafo para su cena de aniversario.",
+    "rn": "How thoughtful, thank you.",
+    "re": "Qué atento, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a private sommelier for tonight's dinner?",
+    "e": "¿Desea un sommelier privado para la cena de esta noche?",
+    "rn": "Yes, that would elevate the experience.",
+    "re": "Sí, eso elevaría la experiencia."
+  },
+  {
+    "c": "butler",
+    "n": "I have prepared a list of exclusive boutiques for your shopping day.",
+    "e": "He preparado una lista de boutiques exclusivas para su día de compras.",
+    "rn": "Very helpful, thank you.",
+    "re": "Muy útil, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "The car will take you to the private beach club at 10 AM.",
+    "e": "El auto lo llevará al club de playa privado a las 10 AM.",
+    "rn": "Perfect, we will be ready.",
+    "re": "Perfecto, estaremos listos."
+  },
+  {
+    "c": "butler",
+    "n": "Your preferred pillows have been placed on the bed.",
+    "e": "Sus almohadas preferidas han sido colocadas en la cama.",
+    "rn": "You remembered, thank you.",
+    "re": "Lo recordó, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged for a doctor to visit if you need one.",
+    "e": "He organizado que un médico visite si lo necesita.",
+    "rn": "Thank goodness, we hope not to need it.",
+    "re": "Gracias a Dios, esperamos no necesitarlo."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like me to coordinate a video call in your suite?",
+    "e": "¿Desea que coordine una videollamada en su suite?",
+    "rn": "Yes, at 3 PM for my business meeting.",
+    "re": "Sí, a las 3 PM para mi reunión de negocios."
+  },
+  {
+    "c": "butler",
+    "n": "The private jet has been confirmed for your departure.",
+    "e": "El jet privado ha sido confirmado para su salida.",
+    "rn": "Excellent, thank you for handling it.",
+    "re": "Excelente, gracias por encargarse."
+  },
+  {
+    "c": "butler",
+    "n": "I have arranged a private wine tasting in your suite.",
+    "e": "He organizado una cata de vinos privada en su suite.",
+    "rn": "That sounds delightful.",
+    "re": "Eso suena delicioso."
+  },
+  {
+    "c": "butler",
+    "n": "Would you like a personal shopper for your afternoon?",
+    "e": "¿Desea un personal shopper para su tarde?",
+    "rn": "Yes, that would be very helpful.",
+    "re": "Sí, eso sería muy útil."
+  },
+  {
+    "c": "butler",
+    "n": "Your anniversary dinner is confirmed on the beach at 7 PM.",
+    "e": "Su cena de aniversario está confirmada en la playa a las 7 PM.",
+    "rn": "We are so excited.",
+    "re": "Estamos muy emocionados."
+  },
+  {
+    "c": "butler",
+    "n": "I noticed you enjoy cigars, I have selected a Cuban for you.",
+    "e": "Noté que disfruta los puros, le he seleccionado un cubano.",
+    "rn": "How observant, thank you.",
+    "re": "Qué observador, gracias."
+  },
+  {
+    "c": "butler",
+    "n": "Please do not hesitate to call me for anything, I am here to serve you.",
+    "e": "Por favor no dude en llamarme para cualquier cosa, estoy aquí para servirle.",
+    "rn": "You have been exceptional, thank you.",
+    "re": "Ha sido excepcional, gracias."
   }
 ];

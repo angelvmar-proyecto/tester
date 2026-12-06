@@ -1,0 +1,30 @@
+butler|Welcome to your penthouse, I am your personal butler.|Bienvenido a su penthouse, soy su mayordomo personal.|Thank you, it is a pleasure to meet you.|Gracias, es un placer conocerlo.
+butler|I am available 24 hours a day for anything you need.|Estoy disponible las 24 horas para cualquier cosa que necesite.|That is very kind of you.|Es muy amable de su parte.
+butler|May I unpack your luggage for you?|¿Puedo desempacar su equipaje por usted?|Yes, please, that would be lovely.|Sí, por favor, eso sería encantador.
+butler|Would you like me to press your clothes for tonight?|¿Desea que planche su ropa para esta noche?|Yes, I have a dinner reservation.|Sí, tengo una reservación para cenar.
+butler|I have prepared a welcome amenity in your suite.|He preparado una amenidad de bienvenida en su suite.|How thoughtful, thank you.|Qué atento, gracias.
+butler|Would you like a bottle of champagne on ice?|¿Desea una botella de champán en hielo?|Yes, the finest you have.|Sí, la mejor que tenga.
+butler|I have selected a red wine for your dinner tonight.|He seleccionado un vino tinto para su cena de esta noche.|Excellent choice, thank you.|Excelente elección, gracias.
+butler|Would you like me to draw a bubble bath for you?|¿Desea que le prepare un baño de burbujas?|Yes, at 7 PM please.|Sí, a las 7 PM por favor.
+butler|Your breakfast will be served on the terrace at 8 AM.|Su desayuno será servido en la terraza a las 8 AM.|Perfect, we will be there.|Perfecto, allí estaremos.
+butler|Would you like fresh flowers in your suite daily?|¿Desea flores frescas en su suite diariamente?|Yes, white roses please.|Sí, rosas blancas por favor.
+butler|I will coordinate with housekeeping to clean while you are out.|Coordinaré con limpieza para limpiar mientras usted está fuera.|That is very considerate.|Eso es muy considerado.
+butler|Would you like me to arrange a private car for your stay?|¿Desea que organice un auto privado para su estancia?|Yes, a luxury sedan please.|Sí, un sedán de lujo por favor.
+butler|I have made a reservation at our finest restaurant for 8 PM.|He hecho una reservación en nuestro mejor restaurante para las 8 PM.|Wonderful, thank you.|Maravilloso, gracias.
+butler|Would you like a massage in your suite tonight?|¿Desea un masaje en su suite esta noche?|Yes, that sounds perfect.|Sí, eso suena perfecto.
+butler|The spa has prepared a couple treatment for you at 4 PM.|El spa ha preparado un tratamiento en pareja para las 4 PM.|We are looking forward to it.|Estamos ansiosos por ello.
+butler|Would you like me to turn down your bed with chocolates?|¿Desea que prepare su cama con chocolates?|Yes, please.|Sí, por favor.
+butler|I have arranged a private tour of the city for tomorrow.|He organizado un recorrido privado por la ciudad para mañana.|That is exactly what we wanted.|Eso es exactamente lo que queríamos.
+butler|Would you like a wake-up call with breakfast in bed?|¿Desea una llamada de despertador con desayuno en la cama?|Yes, at 7 AM please.|Sí, a las 7 AM por favor.
+butler|I will have your newspaper delivered to your suite daily.|Haré que su periódico sea entregado en su suite diariamente.|Thank you, that is a nice touch.|Gracias, es un bonito detalle.
+butler|Would you like me to pack your belongings for departure?|¿Desea que empaque sus pertenencias para la salida?|Yes, on Saturday morning.|Sí, el sábado por la mañana.
+butler|I have reserved a table for two at the beach restaurant.|He reservado una mesa para dos en el restaurante de la playa.|How romantic, thank you.|Qué romántico, gracias.
+butler|Would you like a selection of fresh fruit in your suite?|¿Desea una selección de frutas frescas en su suite?|Yes, tropical fruits please.|Sí, frutas tropicales por favor.
+butler|Your shoes have been polished and are ready.|Sus zapatos han sido lustrados y están listos.|Excellent service, thank you.|Excelente servicio, gracias.
+butler|Would you like me to organize a private dinner on the rooftop?|¿Desea que organice una cena privada en la azotea?|Yes, for our anniversary.|Sí, para nuestro aniversario.
+butler|I have chilled your champagne for the sunset.|He enfriado su champán para el atardecer.|You read my mind.|Me leyó la mente.
+butler|Would you like a yoga mat and instructor in your suite?|¿Desea un tapete de yoga e instructor en su suite?|Yes, at sunrise please.|Sí, al amanecer por favor.
+butler|I will ensure absolute privacy during your stay.|Aseguraré absoluta privacidad durante su estancia.|We appreciate that very much.|Lo apreciamos mucho.
+butler|Your car is waiting at the main entrance whenever you are ready.|Su auto está esperando en la entrada principal cuando esté listo.|We will be down in five minutes.|Estaremos abajo en cinco minutos.
+butler|Would you like a late check-out on your final day?|¿Desea un check-out tardío en su último día?|Yes, if possible.|Sí, si es posible.
+butler|It has been an honor to serve you. We hope to see you again.|Ha sido un honor servirle. Esperamos verlo de nuevo.|Thank you, we will definitely return.|Gracias, definitivamente volveremos.
