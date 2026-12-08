@@ -1138,23 +1138,23 @@ function closeAccordions() {
 document.addEventListener('DOMContentLoaded', async () => {
   alert("ALERT-2-DOM-LISTO: DOMContentLoaded se ejecutó");
   // === INICIALIZACIÓN DEL SISTEMA DE LICENCIAS ===
-  if (typeof checkLicenseStatus === 'function') {
-    try {
-      const status = await checkLicenseStatus();
-      console.log('Estado de licencia:', status);
+  // DESACTIVADO: if (typeof checkLicenseStatus === 'function') {
+  // DESACTIVADO: try {
+  // DESACTIVADO: const status = await checkLicenseStatus();
+  // DESACTIVADO: console.log('Estado de licencia:', status);
       
-      if (status === 'EXPIRED') {
-        document.getElementById('licenseBlocker').classList.add('active');
-      } else if (status === 'TRIAL') {
+  // DESACTIVADO: if (status === 'EXPIRED') {
+  // DESACTIVADO: document.getElementById('licenseBlocker').classList.add('active');
+  // DESACTIVADO: } else if (status === 'TRIAL') {
         // Opcional: Mostrar un pequeño banner o alerta con los días restantes
         // alert('Estás en período de prueba. Quedan X días.');
-      }
+  // DESACTIVADO: }
       // Si es 'LICENSED', no hace nada y deja pasar.
       
-    } catch (e) {
-      console.error('Error al verificar licencia:', e);
-    }
-  }
+  // DESACTIVADO: } catch (e) {
+  // DESACTIVADO: console.error('Error al verificar licencia:', e);
+  // DESACTIVADO: }
+  // DESACTIVADO: }
 
   // Botón de activación
   const activateBtn = document.getElementById('activateLicenseBtn');
@@ -1206,13 +1206,25 @@ document.addEventListener('DOMContentLoaded', async () => {
   // === EL RESTO DE TU LÓGICA DE LA APP ===
   el.audioStatus.textContent = hasCap ? '✅ Capacitor nativo' : '✅ Modo web';
   el.audioStatus.textContent = hasCap ? '✅ Capacitor nativo' : '✅ Modo web';
+  alert("ALERT-A: antes de loadAllData");
   loadAllData();
+  alert("ALERT-B: despues de loadAllData");
   try { state.history = JSON.parse(localStorage.getItem('tvp_history') || '[]'); } catch(e){ state.history = []; }
+  alert("ALERT-C: antes de renderCategories");
   renderCategories();
+  alert("ALERT-D: despues de renderCategories");
+  alert("ALERT-E: antes de renderPhrases");
   renderPhrases();
+  alert("ALERT-F: despues de renderPhrases");
+  alert("ALERT-G: antes de updateLangUI");
   updateLangUI();
+  alert("ALERT-H: despues de updateLangUI");
+  alert("ALERT-I: antes de updateLiveUI");
   updateLiveUI();
+  alert("ALERT-J: despues de updateLiveUI");
   alert("ALERT-3-ANTES-SETUP: llegó antes de setupEvents");
+  alert("ALERT-K: antes de setupEvents");
   setupEvents();
+  alert("ALERT-L: despues de setupEvents");
   alert("ALERT-4-DESPUES-SETUP: setupEvents terminó OK");
 });
