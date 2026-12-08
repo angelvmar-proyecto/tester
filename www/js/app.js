@@ -1,3 +1,4 @@
+alert("ALERT-1-JS-CARGADO: el archivo app.js se cargó");
 // === GRUPOS DE CATEGORÍAS Y PERFILES ===
 const CATEGORY_GROUPS = {
   hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes'] },
@@ -1135,6 +1136,7 @@ function closeAccordions() {
   }
 
 document.addEventListener('DOMContentLoaded', async () => {
+  alert("ALERT-2-DOM-LISTO: DOMContentLoaded se ejecutó");
   // === INICIALIZACIÓN DEL SISTEMA DE LICENCIAS ===
   if (typeof checkLicenseStatus === 'function') {
     try {
@@ -1210,5 +1212,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   renderPhrases();
   updateLangUI();
   updateLiveUI();
+  alert("ALERT-3-ANTES-SETUP: llegó antes de setupEvents");
   setupEvents();
+  alert("ALERT-4-DESPUES-SETUP: setupEvents terminó OK");
 });
