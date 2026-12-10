@@ -1,0 +1,30 @@
+housekeeping|We must follow the hotel's cleaning standards at all times.|Debemos seguir los estándares de limpieza del hotel en todo momento.|Understood, I will follow the standards.|Entendido, seguiré los estándares.
+housekeeping|All rooms must be cleaned within 30 minutes.|Todas las habitaciones deben limpiarse en 30 minutos.|I will finish on time.|Terminaré a tiempo.
+housekeeping|Always knock three times before entering a room.|Siempre toque tres veces antes de entrar a una habitación.|I always knock three times.|Siempre toco tres veces.
+housekeeping|Do not enter if the "Do Not Disturb" sign is on.|No entre si el letrero de "No Molestar" está puesto.|Understood, I will skip that room.|Entendido, omitiré esa habitación.
+housekeeping|Report any broken items to maintenance immediately.|Reporte cualquier artículo roto a mantenimiento de inmediato.|I will report it right away.|Lo reportaré de inmediato.
+housekeeping|Always use the checklist for every room.|Siempre use la lista de verificación para cada habitación.|I have my checklist ready.|Tengo mi lista lista.
+housekeeping|Do not use the guest's bathroom or amenities.|No use el baño ni las amenidades del huésped.|I never use guest amenities.|Nunca uso las amenidades del huésped.
+housekeeping|Report lost and found items to the supervisor.|Reporte los objetos perdidos y encontrados al supervisor.|I will report them now.|Los reportaré ahora.
+housekeeping|Wear your uniform and name tag at all times.|Use su uniforme y gafete en todo momento.|My uniform is complete.|Mi uniforme está completo.
+housekeeping|Keep your cart clean and organized.|Mantenga su carrito limpio y organizado.|My cart is always organized.|Mi carrito siempre está organizado.
+housekeeping|Do not discuss guest information with anyone.|No comente información del huésped con nadie.|I always respect confidentiality.|Siempre respeto la confidencialidad.
+housekeeping|Use eco-friendly products when possible.|Use productos ecológicos cuando sea posible.|I prefer eco-friendly products.|Prefiero los productos ecológicos.
+housekeeping|Turn off lights and AC when leaving a clean room.|Apague las luces y el aire al salir de una habitación limpia.|I always turn them off.|Siempre los apago.
+housekeeping|Do not leave cleaning supplies in the hallway.|No deje los artículos de limpieza en el pasillo.|I keep them in my cart.|Los mantengo en mi carrito.
+housekeeping|Always close the door when you leave.|Siempre cierre la puerta al salir.|I always close it.|Siempre la cierro.
+housekeeping|Report any suspicious activity to security.|Reporte cualquier actividad sospechosa a seguridad.|I will report it immediately.|Lo reportaré de inmediato.
+housekeeping|Do not accept tips without informing the supervisor.|No acepte propinas sin informar al supervisor.|I will inform my supervisor.|Informaré a mi supervisor.
+housekeeping|Use the service elevator, not the guest elevators.|Use el elevador de servicio, no los de huéspedes.|I always use the service elevator.|Siempre uso el elevador de servicio.
+housekeeping|Keep the linen closet locked at all times.|Mantenga el clóset de blancos cerrado con llave siempre.|I check it every hour.|Lo reviso cada hora.
+housekeeping|Coordinate with the front desk before cleaning occupied rooms.|Coordine con recepción antes de limpiar habitaciones ocupadas.|I will call the front desk.|Llamaré a recepción.
+housekeeping|Always check the room twice before marking it as ready.|Siempre revise la habitación dos veces antes de marcarla como lista.|I do a final inspection.|Hago una inspección final.
+housekeeping|Do not throw away items that look personal.|No tire objetos que parezcan personales.|I leave them on the desk.|Los dejo en el escritorio.
+housekeeping|Always restock the minibar according to the list.|Siempre reabastezca el minibar según la lista.|I follow the list exactly.|Sigo la lista al pie de la letra.
+housekeeping|Report any stains that cannot be removed.|Reporte cualquier mancha que no se pueda quitar.|I will report it to my supervisor.|Lo reportaré a mi supervisor.
+housekeeping|Do not mix cleaning chemicals without authorization.|No mezcle químicos de limpieza sin autorización.|I never mix them.|Nunca los mezclo.
+housekeeping|Keep the ice machine clean and full.|Mantenga la máquina de hielo limpia y llena.|I check it every morning.|La reviso cada mañana.
+housekeeping|Always fold towels uniformly for presentation.|Siempre doble las toallas de manera uniforme para presentación.|I follow the hotel standard.|Sigo el estándar del hotel.
+housekeeping|Report any guest complaint to the supervisor immediately.|Reporte cualquier queja del huésped al supervisor de inmediato.|I report it right away.|Lo reporto de inmediato.
+housekeeping|Use gloves when handling cleaning products.|Use guantes al manipular productos de limpieza.|I always wear gloves.|Siempre uso guantes.
+housekeeping|Always leave the room with a fresh, clean smell.|Siempre deje la habitación con un aroma fresco y limpio.|I use the air freshener.|Uso el ambientador.

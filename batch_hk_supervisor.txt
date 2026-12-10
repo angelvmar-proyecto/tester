@@ -1,0 +1,25 @@
+housekeeping_supervisor|I need to inspect room 402 before marking it ready.|Necesito inspeccionar la habitación 402 antes de marcarla lista.|I will inspect it now.|La inspeccionaré ahora.
+housekeeping_supervisor|The cleanliness of this room is not up to standard.|La limpieza de esta habitación no está a la altura del estándar.|I will send the camarista to redo it.|Enviaré a la camarista a rehacerlo.
+housekeeping_supervisor|Assign camarista Maria to floors 3 and 4.|Asigne a la camarista María a los pisos 3 y 4.|Understood, I will assign her.|Entendido, la asignaré.
+housekeeping_supervisor|We have 15 rooms pending for check-in.|Tenemos 15 habitaciones pendientes para check-in.|I will prioritize them.|Las priorizaré.
+housekeeping_supervisor|Report any damaged furniture to the front desk.|Reporte cualquier mueble dañado a recepción.|I will report it right away.|Lo reportaré de inmediato.
+housekeeping_supervisor|Please check that all amenities are in place.|Por favor verifique que todas las amenidades estén en su lugar.|I will do the check now.|Haré la verificación ahora.
+housekeeping_supervisor|The guest in room 210 complained about the bathroom.|El huésped de la habitación 210 se quejó del baño.|I will inspect and resolve it.|Lo inspeccionaré y resolveré.
+housekeeping_supervisor|We need to do a deep clean of room 305.|Necesitamos hacer una limpieza profunda de la habitación 305.|I will assign a team of two.|Asignaré un equipo de dos.
+housekeeping_supervisor|The VIP suite needs special attention today.|La suite VIP necesita atención especial hoy.|I will inspect it personally.|La inspeccionaré personalmente.
+housekeeping_supervisor|Make sure all the towels are folded uniformly.|Asegúrese de que todas las toallas estén dobladas uniformemente.|I will check each one.|Revisaré cada una.
+housekeeping_supervisor|Schedule extra staff for the weekend.|Programe personal extra para el fin de semana.|I will adjust the schedule.|Ajustaré el horario.
+housekeeping_supervisor|The room was marked clean, but the bed wasn't made.|La habitación estaba marcada como limpia, pero la cama no estaba hecha.|I will investigate and fix it.|Investigaré y lo corregiré.
+housekeeping_supervisor|Report any items left behind by guests.|Reporte cualquier artículo olvidado por los huéspedes.|I will send them to lost and found.|Los enviaré a objetos perdidos.
+housekeeping_supervisor|We need to close the floor for maintenance.|Necesitamos cerrar el piso por mantenimiento.|I will inform the front desk.|Informaré a recepción.
+housekeeping_supervisor|Make sure all staff clock in on time.|Asegúrese de que todo el personal registre entrada a tiempo.|I will check the attendance.|Revisaré la asistencia.
+housekeeping_supervisor|The guest requested an early cleaning.|El huésped solicitó limpieza temprana.|I will assign someone right away.|Asignaré a alguien de inmediato.
+housekeeping_supervisor|Coordinate with maintenance for the broken AC in 508.|Coordine con mantenimiento por el aire roto en 508.|I already called them.|Ya los llamé.
+housekeeping_supervisor|The minibar wasn't restocked in room 412.|No se reabasteció el minibar en la habitación 412.|I will send the runner.|Enviaré al runner.
+housekeeping_supervisor|We need to train the new camarista on standards.|Necesitamos capacitar a la nueva camarista en estándares.|I will schedule the training.|Programaré la capacitación.
+housekeeping_supervisor|All rooms must be inspected before 3 PM.|Todas las habitaciones deben ser inspeccionadas antes de las 3 PM.|I will finish in time.|Terminaré a tiempo.
+housekeeping_supervisor|Please provide feedback to your team every morning.|Por favor dé retroalimentación a su equipo cada mañana.|I will do the briefing at 7 AM.|Haré la reunión a las 7 AM.
+housekeeping_supervisor|The guest in 220 requested extra pillows.|El huésped de la 220 solicitó almohadas extra.|I will send the runner.|Enviaré al runner.
+housekeeping_supervisor|Log all cleaning products used today.|Registre todos los productos de limpieza usados hoy.|I will fill out the log.|Llenaré el registro.
+housekeeping_supervisor|We are running low on cleaning supplies.|Nos estamos quedando sin artículos de limpieza.|I will place the order today.|Haré el pedido hoy.
+housekeeping_supervisor|Thank you team, we finished all rooms on time.|Gracias equipo, terminamos todas las habitaciones a tiempo.|Excellent work, supervisor.|Excelente trabajo, supervisor.

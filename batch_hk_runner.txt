@@ -1,0 +1,20 @@
+housekeeping_runner|I need to restock my cart with towels.|Necesito reabastecer mi carrito con toallas.|I will bring you more towels.|Le traeré más toallas.
+housekeeping_runner|The linen closet is running low on sheets.|El clóset de blancos se está quedando sin sábanas.|I will refill it right away.|Lo reabasteceré ahora mismo.
+housekeeping_runner|Please bring 20 clean towels to the third floor.|Por favor traiga 20 toallas limpias al tercer piso.|I will deliver them in 10 minutes.|Las entregaré en 10 minutos.
+housekeeping_runner|I need more pillowcases for floor 5.|Necesito más fundas de almohada para el piso 5.|I will bring them immediately.|Las traeré de inmediato.
+housekeeping_runner|The dirty linen needs to go to the laundry room.|La ropa sucia debe ir al cuarto de lavandería.|I will take it now.|La llevaré ahora.
+housekeeping_runner|Can you bring more toilet paper to room 402?|¿Puede traer más papel higiénico a la habitación 402?|On my way right now.|Voy en camino ahora mismo.
+housekeeping_runner|The cart is full, I need to empty it.|El carrito está lleno, necesito vaciarlo.|I will help you empty it.|Le ayudaré a vaciarlo.
+housekeeping_runner|Please deliver these amenities to the VIP floor.|Por favor entregue estas amenidades al piso VIP.|I will take them immediately.|Las llevaré de inmediato.
+housekeeping_runner|The elevator is busy, I'll take the service one.|El elevador está ocupado, tomaré el de servicio.|Good idea, use the service elevator.|Buena idea, use el de servicio.
+housekeeping_runner|I need extra hangers for room 210.|Necesito ganchos extra para la habitación 210.|I will bring them in 5 minutes.|Los traeré en 5 minutos.
+housekeeping_runner|The linens for room 505 are missing.|Faltan los blancos de la habitación 505.|I will check the storage room.|Revisaré el almacén.
+housekeeping_runner|I need to pick up the dirty towels from the pool area.|Necesito recoger las toallas sucias del área de la piscina.|I will bring the cart.|Llevaré el carrito.
+housekeeping_runner|Please take these bathrobes to the presidential suite.|Por favor lleve estas batas a la suite presidencial.|On my way now.|Voy en camino.
+housekeeping_runner|We are out of slippers on the 4th floor.|Se nos acabaron las pantuflas en el 4to piso.|I will bring a new box.|Traeré una caja nueva.
+housekeeping_runner|The bed runner is missing in room 308.|Falta el cobertor de cama en la habitación 308.|I will check if it's in laundry.|Revisaré si está en lavandería.
+housekeeping_runner|I need the extra bed for room 512.|Necesito la cama extra para la habitación 512.|I will bring it right away.|La llevaré de inmediato.
+housekeeping_runner|Please take this broken lamp to maintenance.|Por favor lleve esta lámpara rota a mantenimiento.|I will take it now.|La llevaré ahora.
+housekeeping_runner|The cleaning supplies are running low.|Se están acabando los artículos de limpieza.|I will bring more from storage.|Traeré más del almacén.
+housekeeping_runner|Please deliver the guest's iron to room 207.|Por favor entregue la plancha del huésped a la habitación 207.|I will take it immediately.|La llevaré de inmediato.
+housekeeping_runner|All carts must be restocked before the night shift.|Todos los carritos deben reabastecerse antes del turno noche.|I will finish before 10 PM.|Terminaré antes de las 10 PM.

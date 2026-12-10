@@ -1,6 +1,6 @@
 // === GRUPOS DE CATEGORÍAS Y PERFILES ===
 const CATEGORY_GROUPS = {
-  hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes'] },
+  hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'housekeeping', 'housekeeping_runner', 'housekeeping_supervisor', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes'] },
   transporte: { icon: '🚐', label: 'Transporte y Renta', cats: ['aeropuerto', 'operador_camioneta', 'asistencia_pmr', 'renta_reserva', 'renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas'] },
   tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
   ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria', 'deli_comida', 'deli_bebidas', 'deli_snacks', 'tequila_tipos', 'tequila_maridaje', 'tequila_cata', 'foto_paquetes', 'foto_sesiones', 'foto_entregas'] },
@@ -9,7 +9,7 @@ const CATEGORY_GROUPS = {
 };
 
 const PROFILE_GROUPS = {
-  hotel: { icon: '🏨', label: 'Hotel y Resort', profiles: ['botones', 'roomservice', 'banquetes', 'spa', 'mesero', 'camarista', 'seguridad', 'mantenimiento', 'night', 'ninera', 'bartender', 'mesero_rest', 'chef', 'guest', 'butler', 'wedding', 'fotografo', 'beach'] },
+  hotel: { icon: '🏨', label: 'Hotel y Resort', profiles: ['botones', 'roomservice', 'banquetes', 'spa', 'mesero', 'camarista', 'runner_roperia', 'areas_publicas_hk', 'lavanderia_hk', 'seguridad', 'mantenimiento', 'night', 'ninera', 'bartender', 'mesero_rest', 'chef', 'guest', 'butler', 'wedding', 'fotografo', 'beach'] },
   transporte: { icon: '🚐', label: 'Transporte', profiles: ['driver', 'pmr', 'renta'] },
   tours: { icon: '🏝️', label: 'Tours', profiles: ['tours'] },
   ventas: { icon: '🛒', label: 'Ventas', profiles: ['deli', 'tequila', 'atencion'] }
@@ -18,7 +18,7 @@ const PROFILE_GROUPS = {
 
 const PROFILES = {
   deli: { name: '🛒 Deli / Tienda', cats: ['deli_comida', 'deli_bebidas', 'deli_snacks', 'bienvenida', 'precios', 'objeciones', 'cierre'] },
-  ama_llaves: { name: '🧹 Ama de Llaves', cats: ['camarista', 'areas_publicas', 'recepcion', 'preguntas_generales'] },
+  ama_llaves: { name: '🧑‍💼 Supervisor Housekeeping', cats: ['housekeeping_supervisor', 'housekeeping', 'camarista', 'areas_publicas'] },
   botones: { name: '🧳 Botones/Concierge', cats: ['botones', 'recepcion', 'tour', 'preguntas_generales', 'taxfree'] },
   roomservice: { name: '🛎️ Room Service', cats: ['room_service', 'producto', 'precios', 'cierre'] },
   banquetes: { name: '🍽️ Banquetes', cats: ['banquetes', 'recepcion', 'areas_publicas'] },
@@ -29,7 +29,10 @@ const PROFILES = {
   tequila: { name: '🥂 Vendedor Tequila', cats: ['tequila', 'tequila_tipos', 'tequila_maridaje', 'tequila_cata', 'precios', 'cierre', 'objeciones'] },
   atencion: { name: '🙋‍♂️ Atención al Cliente', cats: ['preguntas_clientes', 'objeciones', 'preguntas_generales', 'postventa', 'cierre'] },
   pmr: { name: '♿ Asistente PMR', cats: ['asistencia_pmr', 'aeropuerto', 'preguntas_generales', 'preguntas_clientes'] },
-  camarista: { name: '🧹 Camarista', cats: ['camarista', 'areas_publicas', 'lavanderia'] },
+  camarista: { name: '🧹 Camarista', cats: ['camarista', 'housekeeping', 'preguntas_generales'] },
+  runner_roperia: { name: '🛒 Runner / Ropería', cats: ['housekeeping_runner', 'housekeeping', 'camarista'] },
+  areas_publicas_hk: { name: '🏊 Áreas Públicas', cats: ['areas_publicas', 'housekeeping', 'preguntas_generales'] },
+  lavanderia_hk: { name: '👕 Lavandería', cats: ['lavanderia', 'housekeeping', 'camarista'] },
   seguridad: { name: '🛡️ Seguridad', cats: ['seguridad', 'areas_publicas', 'mantenimiento', 'auditoria_nocturna'] },
   mantenimiento: { name: '🔧 Mantenimiento', cats: ['mantenimiento', 'seguridad', 'areas_publicas'] },
   night: { name: '🌙 Turno Nocturno', cats: ['auditoria_nocturna', 'recepcion', 'seguridad', 'preguntas_generales'] },
@@ -73,6 +76,9 @@ const CATEGORY_META = {
   spa:           { icon:'💆', label:'Spa' },
   preguntas_clientes: { icon:'🙋‍♂️', label:'Preguntas del Cliente' },
   camarista: { icon:'🧹', label:'Camarista' },
+  housekeeping: { icon:'🛏️', label:'Housekeeping (Depto)' },
+  housekeeping_runner: { icon:'🛒', label:'Housekeeping - Runner' },
+  housekeeping_supervisor: { icon:'🧑‍💼', label:'Housekeeping - Supervisor' },
   auditoria_nocturna: { icon:'🌙', label:'Auditoría Nocturna' },
   seguridad: { icon:'🛡️', label:'Seguridad' },
   mantenimiento: { icon:'🔧', label:'Mantenimiento' },

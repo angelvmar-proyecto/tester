@@ -25590,5 +25590,530 @@ const db_master = [
     "e": "Gracias por elegir nuestro servicio de fotografia.",
     "rn": "Thank you for the beautiful memories.",
     "re": "Gracias por los hermosos recuerdos."
+  },
+  {
+    "c": "housekeeping",
+    "n": "We must follow the hotel's cleaning standards at all times.",
+    "e": "Debemos seguir los estándares de limpieza del hotel en todo momento.",
+    "rn": "Understood, I will follow the standards.",
+    "re": "Entendido, seguiré los estándares."
+  },
+  {
+    "c": "housekeeping",
+    "n": "All rooms must be cleaned within 30 minutes.",
+    "e": "Todas las habitaciones deben limpiarse en 30 minutos.",
+    "rn": "I will finish on time.",
+    "re": "Terminaré a tiempo."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always knock three times before entering a room.",
+    "e": "Siempre toque tres veces antes de entrar a una habitación.",
+    "rn": "I always knock three times.",
+    "re": "Siempre toco tres veces."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not enter if the \"Do Not Disturb\" sign is on.",
+    "e": "No entre si el letrero de \"No Molestar\" está puesto.",
+    "rn": "Understood, I will skip that room.",
+    "re": "Entendido, omitiré esa habitación."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Report any broken items to maintenance immediately.",
+    "e": "Reporte cualquier artículo roto a mantenimiento de inmediato.",
+    "rn": "I will report it right away.",
+    "re": "Lo reportaré de inmediato."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always use the checklist for every room.",
+    "e": "Siempre use la lista de verificación para cada habitación.",
+    "rn": "I have my checklist ready.",
+    "re": "Tengo mi lista lista."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not use the guest's bathroom or amenities.",
+    "e": "No use el baño ni las amenidades del huésped.",
+    "rn": "I never use guest amenities.",
+    "re": "Nunca uso las amenidades del huésped."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Report lost and found items to the supervisor.",
+    "e": "Reporte los objetos perdidos y encontrados al supervisor.",
+    "rn": "I will report them now.",
+    "re": "Los reportaré ahora."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Wear your uniform and name tag at all times.",
+    "e": "Use su uniforme y gafete en todo momento.",
+    "rn": "My uniform is complete.",
+    "re": "Mi uniforme está completo."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Keep your cart clean and organized.",
+    "e": "Mantenga su carrito limpio y organizado.",
+    "rn": "My cart is always organized.",
+    "re": "Mi carrito siempre está organizado."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not discuss guest information with anyone.",
+    "e": "No comente información del huésped con nadie.",
+    "rn": "I always respect confidentiality.",
+    "re": "Siempre respeto la confidencialidad."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Use eco-friendly products when possible.",
+    "e": "Use productos ecológicos cuando sea posible.",
+    "rn": "I prefer eco-friendly products.",
+    "re": "Prefiero los productos ecológicos."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Turn off lights and AC when leaving a clean room.",
+    "e": "Apague las luces y el aire al salir de una habitación limpia.",
+    "rn": "I always turn them off.",
+    "re": "Siempre los apago."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not leave cleaning supplies in the hallway.",
+    "e": "No deje los artículos de limpieza en el pasillo.",
+    "rn": "I keep them in my cart.",
+    "re": "Los mantengo en mi carrito."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always close the door when you leave.",
+    "e": "Siempre cierre la puerta al salir.",
+    "rn": "I always close it.",
+    "re": "Siempre la cierro."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Report any suspicious activity to security.",
+    "e": "Reporte cualquier actividad sospechosa a seguridad.",
+    "rn": "I will report it immediately.",
+    "re": "Lo reportaré de inmediato."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not accept tips without informing the supervisor.",
+    "e": "No acepte propinas sin informar al supervisor.",
+    "rn": "I will inform my supervisor.",
+    "re": "Informaré a mi supervisor."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Use the service elevator, not the guest elevators.",
+    "e": "Use el elevador de servicio, no los de huéspedes.",
+    "rn": "I always use the service elevator.",
+    "re": "Siempre uso el elevador de servicio."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Keep the linen closet locked at all times.",
+    "e": "Mantenga el clóset de blancos cerrado con llave siempre.",
+    "rn": "I check it every hour.",
+    "re": "Lo reviso cada hora."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Coordinate with the front desk before cleaning occupied rooms.",
+    "e": "Coordine con recepción antes de limpiar habitaciones ocupadas.",
+    "rn": "I will call the front desk.",
+    "re": "Llamaré a recepción."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always check the room twice before marking it as ready.",
+    "e": "Siempre revise la habitación dos veces antes de marcarla como lista.",
+    "rn": "I do a final inspection.",
+    "re": "Hago una inspección final."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not throw away items that look personal.",
+    "e": "No tire objetos que parezcan personales.",
+    "rn": "I leave them on the desk.",
+    "re": "Los dejo en el escritorio."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always restock the minibar according to the list.",
+    "e": "Siempre reabastezca el minibar según la lista.",
+    "rn": "I follow the list exactly.",
+    "re": "Sigo la lista al pie de la letra."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Report any stains that cannot be removed.",
+    "e": "Reporte cualquier mancha que no se pueda quitar.",
+    "rn": "I will report it to my supervisor.",
+    "re": "Lo reportaré a mi supervisor."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Do not mix cleaning chemicals without authorization.",
+    "e": "No mezcle químicos de limpieza sin autorización.",
+    "rn": "I never mix them.",
+    "re": "Nunca los mezclo."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Keep the ice machine clean and full.",
+    "e": "Mantenga la máquina de hielo limpia y llena.",
+    "rn": "I check it every morning.",
+    "re": "La reviso cada mañana."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always fold towels uniformly for presentation.",
+    "e": "Siempre doble las toallas de manera uniforme para presentación.",
+    "rn": "I follow the hotel standard.",
+    "re": "Sigo el estándar del hotel."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Report any guest complaint to the supervisor immediately.",
+    "e": "Reporte cualquier queja del huésped al supervisor de inmediato.",
+    "rn": "I report it right away.",
+    "re": "Lo reporto de inmediato."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Use gloves when handling cleaning products.",
+    "e": "Use guantes al manipular productos de limpieza.",
+    "rn": "I always wear gloves.",
+    "re": "Siempre uso guantes."
+  },
+  {
+    "c": "housekeeping",
+    "n": "Always leave the room with a fresh, clean smell.",
+    "e": "Siempre deje la habitación con un aroma fresco y limpio.",
+    "rn": "I use the air freshener.",
+    "re": "Uso el ambientador."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "I need to restock my cart with towels.",
+    "e": "Necesito reabastecer mi carrito con toallas.",
+    "rn": "I will bring you more towels.",
+    "re": "Le traeré más toallas."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The linen closet is running low on sheets.",
+    "e": "El clóset de blancos se está quedando sin sábanas.",
+    "rn": "I will refill it right away.",
+    "re": "Lo reabasteceré ahora mismo."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "Please bring 20 clean towels to the third floor.",
+    "e": "Por favor traiga 20 toallas limpias al tercer piso.",
+    "rn": "I will deliver them in 10 minutes.",
+    "re": "Las entregaré en 10 minutos."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "I need more pillowcases for floor 5.",
+    "e": "Necesito más fundas de almohada para el piso 5.",
+    "rn": "I will bring them immediately.",
+    "re": "Las traeré de inmediato."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The dirty linen needs to go to the laundry room.",
+    "e": "La ropa sucia debe ir al cuarto de lavandería.",
+    "rn": "I will take it now.",
+    "re": "La llevaré ahora."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "Can you bring more toilet paper to room 402?",
+    "e": "¿Puede traer más papel higiénico a la habitación 402?",
+    "rn": "On my way right now.",
+    "re": "Voy en camino ahora mismo."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The cart is full, I need to empty it.",
+    "e": "El carrito está lleno, necesito vaciarlo.",
+    "rn": "I will help you empty it.",
+    "re": "Le ayudaré a vaciarlo."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "Please deliver these amenities to the VIP floor.",
+    "e": "Por favor entregue estas amenidades al piso VIP.",
+    "rn": "I will take them immediately.",
+    "re": "Las llevaré de inmediato."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The elevator is busy, I'll take the service one.",
+    "e": "El elevador está ocupado, tomaré el de servicio.",
+    "rn": "Good idea, use the service elevator.",
+    "re": "Buena idea, use el de servicio."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "I need extra hangers for room 210.",
+    "e": "Necesito ganchos extra para la habitación 210.",
+    "rn": "I will bring them in 5 minutes.",
+    "re": "Los traeré en 5 minutos."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The linens for room 505 are missing.",
+    "e": "Faltan los blancos de la habitación 505.",
+    "rn": "I will check the storage room.",
+    "re": "Revisaré el almacén."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "I need to pick up the dirty towels from the pool area.",
+    "e": "Necesito recoger las toallas sucias del área de la piscina.",
+    "rn": "I will bring the cart.",
+    "re": "Llevaré el carrito."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "Please take these bathrobes to the presidential suite.",
+    "e": "Por favor lleve estas batas a la suite presidencial.",
+    "rn": "On my way now.",
+    "re": "Voy en camino."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "We are out of slippers on the 4th floor.",
+    "e": "Se nos acabaron las pantuflas en el 4to piso.",
+    "rn": "I will bring a new box.",
+    "re": "Traeré una caja nueva."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The bed runner is missing in room 308.",
+    "e": "Falta el cobertor de cama en la habitación 308.",
+    "rn": "I will check if it's in laundry.",
+    "re": "Revisaré si está en lavandería."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "I need the extra bed for room 512.",
+    "e": "Necesito la cama extra para la habitación 512.",
+    "rn": "I will bring it right away.",
+    "re": "La llevaré de inmediato."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "Please take this broken lamp to maintenance.",
+    "e": "Por favor lleve esta lámpara rota a mantenimiento.",
+    "rn": "I will take it now.",
+    "re": "La llevaré ahora."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "The cleaning supplies are running low.",
+    "e": "Se están acabando los artículos de limpieza.",
+    "rn": "I will bring more from storage.",
+    "re": "Traeré más del almacén."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "Please deliver the guest's iron to room 207.",
+    "e": "Por favor entregue la plancha del huésped a la habitación 207.",
+    "rn": "I will take it immediately.",
+    "re": "La llevaré de inmediato."
+  },
+  {
+    "c": "housekeeping_runner",
+    "n": "All carts must be restocked before the night shift.",
+    "e": "Todos los carritos deben reabastecerse antes del turno noche.",
+    "rn": "I will finish before 10 PM.",
+    "re": "Terminaré antes de las 10 PM."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "I need to inspect room 402 before marking it ready.",
+    "e": "Necesito inspeccionar la habitación 402 antes de marcarla lista.",
+    "rn": "I will inspect it now.",
+    "re": "La inspeccionaré ahora."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The cleanliness of this room is not up to standard.",
+    "e": "La limpieza de esta habitación no está a la altura del estándar.",
+    "rn": "I will send the camarista to redo it.",
+    "re": "Enviaré a la camarista a rehacerlo."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Assign camarista Maria to floors 3 and 4.",
+    "e": "Asigne a la camarista María a los pisos 3 y 4.",
+    "rn": "Understood, I will assign her.",
+    "re": "Entendido, la asignaré."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "We have 15 rooms pending for check-in.",
+    "e": "Tenemos 15 habitaciones pendientes para check-in.",
+    "rn": "I will prioritize them.",
+    "re": "Las priorizaré."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Report any damaged furniture to the front desk.",
+    "e": "Reporte cualquier mueble dañado a recepción.",
+    "rn": "I will report it right away.",
+    "re": "Lo reportaré de inmediato."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Please check that all amenities are in place.",
+    "e": "Por favor verifique que todas las amenidades estén en su lugar.",
+    "rn": "I will do the check now.",
+    "re": "Haré la verificación ahora."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The guest in room 210 complained about the bathroom.",
+    "e": "El huésped de la habitación 210 se quejó del baño.",
+    "rn": "I will inspect and resolve it.",
+    "re": "Lo inspeccionaré y resolveré."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "We need to do a deep clean of room 305.",
+    "e": "Necesitamos hacer una limpieza profunda de la habitación 305.",
+    "rn": "I will assign a team of two.",
+    "re": "Asignaré un equipo de dos."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The VIP suite needs special attention today.",
+    "e": "La suite VIP necesita atención especial hoy.",
+    "rn": "I will inspect it personally.",
+    "re": "La inspeccionaré personalmente."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Make sure all the towels are folded uniformly.",
+    "e": "Asegúrese de que todas las toallas estén dobladas uniformemente.",
+    "rn": "I will check each one.",
+    "re": "Revisaré cada una."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Schedule extra staff for the weekend.",
+    "e": "Programe personal extra para el fin de semana.",
+    "rn": "I will adjust the schedule.",
+    "re": "Ajustaré el horario."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The room was marked clean, but the bed wasn't made.",
+    "e": "La habitación estaba marcada como limpia, pero la cama no estaba hecha.",
+    "rn": "I will investigate and fix it.",
+    "re": "Investigaré y lo corregiré."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Report any items left behind by guests.",
+    "e": "Reporte cualquier artículo olvidado por los huéspedes.",
+    "rn": "I will send them to lost and found.",
+    "re": "Los enviaré a objetos perdidos."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "We need to close the floor for maintenance.",
+    "e": "Necesitamos cerrar el piso por mantenimiento.",
+    "rn": "I will inform the front desk.",
+    "re": "Informaré a recepción."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Make sure all staff clock in on time.",
+    "e": "Asegúrese de que todo el personal registre entrada a tiempo.",
+    "rn": "I will check the attendance.",
+    "re": "Revisaré la asistencia."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The guest requested an early cleaning.",
+    "e": "El huésped solicitó limpieza temprana.",
+    "rn": "I will assign someone right away.",
+    "re": "Asignaré a alguien de inmediato."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Coordinate with maintenance for the broken AC in 508.",
+    "e": "Coordine con mantenimiento por el aire roto en 508.",
+    "rn": "I already called them.",
+    "re": "Ya los llamé."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The minibar wasn't restocked in room 412.",
+    "e": "No se reabasteció el minibar en la habitación 412.",
+    "rn": "I will send the runner.",
+    "re": "Enviaré al runner."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "We need to train the new camarista on standards.",
+    "e": "Necesitamos capacitar a la nueva camarista en estándares.",
+    "rn": "I will schedule the training.",
+    "re": "Programaré la capacitación."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "All rooms must be inspected before 3 PM.",
+    "e": "Todas las habitaciones deben ser inspeccionadas antes de las 3 PM.",
+    "rn": "I will finish in time.",
+    "re": "Terminaré a tiempo."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Please provide feedback to your team every morning.",
+    "e": "Por favor dé retroalimentación a su equipo cada mañana.",
+    "rn": "I will do the briefing at 7 AM.",
+    "re": "Haré la reunión a las 7 AM."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "The guest in 220 requested extra pillows.",
+    "e": "El huésped de la 220 solicitó almohadas extra.",
+    "rn": "I will send the runner.",
+    "re": "Enviaré al runner."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Log all cleaning products used today.",
+    "e": "Registre todos los productos de limpieza usados hoy.",
+    "rn": "I will fill out the log.",
+    "re": "Llenaré el registro."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "We are running low on cleaning supplies.",
+    "e": "Nos estamos quedando sin artículos de limpieza.",
+    "rn": "I will place the order today.",
+    "re": "Haré el pedido hoy."
+  },
+  {
+    "c": "housekeeping_supervisor",
+    "n": "Thank you team, we finished all rooms on time.",
+    "e": "Gracias equipo, terminamos todas las habitaciones a tiempo.",
+    "rn": "Excellent work, supervisor.",
+    "re": "Excelente trabajo, supervisor."
   }
 ];
