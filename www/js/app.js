@@ -964,6 +964,14 @@ function closeAccordions() {
   updateModeButtons();
 
 
+
+  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
+  if (audioPanelCloseBtn) {
+    audioPanelCloseBtn.addEventListener('click', () => {
+      if (audioEl.panel) audioEl.panel.style.display = 'none';
+      if (audioEl.toggleBtn) audioEl.toggleBtn.textContent = '🔊 Escuchar';
+    });
+  }
 }
 
   // === LÓGICA DE TRADUCCIÓN SIMULTÁNEA (TURNOS ESTRICTOS) ===
@@ -1127,13 +1135,6 @@ function closeAccordions() {
   });
 
 
-  const audioPanelCloseBtn = document.getElementById('audioPanelClose');
-  if (audioPanelCloseBtn) {
-    audioPanelCloseBtn.addEventListener('click', () => {
-      if (audioEl.panel) audioEl.panel.style.display = 'none';
-      if (audioEl.toggleBtn) audioEl.toggleBtn.textContent = '🔊 Escuchar';
-    });
-  }
 
 document.addEventListener('DOMContentLoaded', async () => {
   alert("ALERT-2-DOM-LISTO: DOMContentLoaded se ejecutó");
