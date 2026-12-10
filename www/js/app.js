@@ -1,4 +1,3 @@
-alert("ALERT-1-JS-CARGADO: el archivo app.js se cargó");
 // === GRUPOS DE CATEGORÍAS Y PERFILES ===
 const CATEGORY_GROUPS = {
   hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes'] },
@@ -1137,7 +1136,6 @@ function closeAccordions() {
 
 
 document.addEventListener('DOMContentLoaded', async () => {
-  alert("ALERT-2-DOM-LISTO: DOMContentLoaded se ejecutó");
   // === INICIALIZACIÓN DEL SISTEMA DE LICENCIAS ===
   // DESACTIVADO: if (typeof checkLicenseStatus === 'function') {
   // DESACTIVADO: try {
@@ -1207,25 +1205,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   // === EL RESTO DE TU LÓGICA DE LA APP ===
   el.audioStatus.textContent = hasCap ? '✅ Capacitor nativo' : '✅ Modo web';
   el.audioStatus.textContent = hasCap ? '✅ Capacitor nativo' : '✅ Modo web';
-  alert("ALERT-A: antes de loadAllData");
   loadAllData();
-  alert("ALERT-B: despues de loadAllData");
   try { state.history = JSON.parse(localStorage.getItem('tvp_history') || '[]'); } catch(e){ state.history = []; }
-  alert("ALERT-C: antes de renderCategories");
   renderCategories();
-  alert("ALERT-D: despues de renderCategories");
-  alert("ALERT-E: antes de renderPhrases");
   renderPhrases();
-  alert("ALERT-F: despues de renderPhrases");
-  alert("ALERT-G: antes de updateLangUI");
   updateLangUI();
-  alert("ALERT-H: despues de updateLangUI");
-  alert("ALERT-I: antes de updateLiveUI");
   updateLiveUI();
-  alert("ALERT-J: despues de updateLiveUI");
-  alert("ALERT-3-ANTES-SETUP: llegó antes de setupEvents");
-  alert("ALERT-K: antes de setupEvents");
   setupEvents();
-  alert("ALERT-L: despues de setupEvents");
-  alert("ALERT-4-DESPUES-SETUP: setupEvents terminó OK");
 });
