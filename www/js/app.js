@@ -2,8 +2,8 @@
 const CATEGORY_GROUPS = {
   hotel: { icon: '🏨', label: 'Hotel y Resort', cats: ['camarista', 'housekeeping', 'housekeeping_runner', 'housekeeping_supervisor', 'areas_publicas', 'recepcion', 'botones', 'concierge', 'room_service', 'banquetes', 'animacion', 'spa', 'mantenimiento', 'seguridad', 'auditoria_nocturna', 'lavanderia', 'ninera', 'bartender', 'mesero_restaurante', 'chef', 'guest_relations', 'butler', 'wedding_planner', 'fotografo', 'beach_attendant', 'wedding_flores', 'wedding_musica', 'wedding_catering', 'wedding_decoracion', 'wedding_pastel', 'spa_tratamientos', 'spa_rituales', 'spa_paquetes'] },
   transporte: { icon: '🚐', label: 'Transporte y Renta', cats: ['aeropuerto', 'operador_camioneta', 'asistencia_pmr', 'renta_reserva', 'renta_seguros', 'renta_infracciones', 'renta_percances', 'renta_quejas'] },
-  tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
-  ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria', 'deli_comida', 'deli_bebidas', 'deli_snacks', 'tequila_tipos', 'tequila_maridaje', 'tequila_cata', 'foto_paquetes', 'foto_sesiones', 'foto_entregas'] },
+  tours: { icon: '🏝️', label: 'Tours y Aventura', cats: ['tour', 'presentacion_guia', 'tirolesa', 'buceo', 'cuatrimotos', 'yates', 'paquetes'] },
+  ventas: { icon: '🛒', label: 'Ventas y Tienda', cats: ['bienvenida', 'cierre', 'objeciones', 'postventa', 'upselling', 'precios', 'producto', 'timeshare_club', 'regalos', 'souvenirs', 'taxfree', 'licores', 'perfumes', 'cosmeticos', 'skincare', 'moda', 'calzado', 'tech', 'hogar', 'salud', 'joyeria', 'deli_comida', 'deli_bebidas', 'deli_snacks', 'tequila_tipos', 'tequila_maridaje', 'tequila_cata', 'foto_paquetes', 'foto_sesiones', 'foto_entregas'] },
   atencion: { icon: '💬', label: 'Atención al Cliente', cats: ['preguntas_clientes', 'informacion', 'postventa', 'bienvenida'] },
   experiencias: { icon: '🥂', label: 'Experiencias', cats: ['tequila'] }
 };
@@ -131,6 +131,8 @@ const CATEGORY_META = {
   foto_sesiones: { icon:'🌅', label:'Foto - Sesiones' },
   foto_entregas: { icon:'🖼️', label:'Foto - Entregas' },
   informacion: { icon:'ℹ️', label:'Información' },
+  timeshare_club: { icon:'🏖️', label:'Timeshare / Club Vacacional' },
+  presentacion_guia: { icon:'🎤', label:'Presentación del Guía' },
   custom:        { icon:'⭐', label:'Personalizadas' }
 };
 function catMeta(c){

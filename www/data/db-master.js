@@ -3523,7 +3523,7 @@ const db_master = [
   {
     "e": "¿Busca algo en particular o solo está mirando?",
     "n": "Are you looking for something specific or just browsing?",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "Estoy buscando un recuerdo para mi familia.",
     "rn": "I am looking for a souvenir for my family."
   },
@@ -3537,21 +3537,21 @@ const db_master = [
   {
     "e": "¡Hola! Hoy tenemos promociones especiales.",
     "n": "Hello! We have special promotions today.",
-    "c": "bienvenida",
+    "c": "upselling",
     "re": "",
     "rn": ""
   },
   {
     "e": "Permítame mostrarle nuestras novedades.",
     "n": "Allow me to show you our new arrivals.",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría una bolsa para sus pertenencias?",
     "n": "Would you like a bag for your belongings?",
-    "c": "bienvenida",
+    "c": "botones",
     "re": "Sí, por favor, una bolsa me vendría bien.",
     "rn": "Yes, please, a bag would be helpful."
   },
@@ -3579,28 +3579,28 @@ const db_master = [
   {
     "e": "¿Necesita ayuda para encontrar una talla?",
     "n": "Do you need help finding a size?",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "Sí, estoy buscando una talla mediana.",
     "rn": "Yes, I am looking for a size medium."
   },
   {
     "e": "Hola, ¿ya conoce nuestro programa de lealtad?",
     "n": "Hello, are you familiar with our loyalty program?",
-    "c": "bienvenida",
+    "c": "upselling",
     "re": "No, no lo conozco. ¿Podría explicarme cómo funciona?",
     "rn": "No, I am not. Could you explain how it works?"
   },
   {
     "e": "Gracias por elegirnos, no se arrepentirá.",
     "n": "Thank you for choosing us, you will not regret it.",
-    "c": "bienvenida",
+    "c": "cierre",
     "re": "",
     "rn": ""
   },
   {
     "e": "Permítame presentarle las opciones disponibles.",
     "n": "Allow me to introduce the available options.",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "",
     "rn": ""
   },
@@ -3621,7 +3621,7 @@ const db_master = [
   {
     "e": "¿Busca un regalo o algo para usted?",
     "n": "Are you looking for a gift or something for yourself?",
-    "c": "bienvenida",
+    "c": "cierre",
     "re": "Es un regalo para mi esposa.",
     "rn": "It is a gift for my wife."
   },
@@ -3649,7 +3649,7 @@ const db_master = [
   {
     "e": "¿Le gustaría que le muestre lo más vendido?",
     "n": "Would you like me to show you our best-sellers?",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "Sí, por favor muéstreme lo más popular.",
     "rn": "Yes, please show me what is most popular."
   },
@@ -3663,7 +3663,7 @@ const db_master = [
   {
     "e": "Hola, ¿en qué categoría le puedo orientar?",
     "n": "Hello, which category can I guide you in?",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "Estoy interesado en las artesanías locales.",
     "rn": "I am interested in the local crafts."
   },
@@ -3677,7 +3677,7 @@ const db_master = [
   {
     "e": "¡Bienvenido! ¿Le gustaría una demostración?",
     "n": "Welcome! Would you like a demonstration?",
-    "c": "bienvenida",
+    "c": "tour",
     "re": "Sí, una demostración sería genial.",
     "rn": "Yes, a demonstration would be great."
   },
@@ -3691,14 +3691,14 @@ const db_master = [
   {
     "e": "Permítame ayudarle a encontrar lo que necesita.",
     "n": "Allow me to help you find what you need.",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hola, ¿tiene alguna preferencia de marca?",
     "n": "Hello, do you have any brand preferences?",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "Usualmente prefiero las marcas locales.",
     "rn": "I usually prefer local brands."
   },
@@ -3726,7 +3726,7 @@ const db_master = [
   {
     "e": "¿Le gustaría conocer nuestras ofertas del día?",
     "n": "Would you like to know our daily deals?",
-    "c": "bienvenida",
+    "c": "precios",
     "re": "Sí, ¿cuáles son las ofertas de hoy?",
     "rn": "Yes, what are the specials today?"
   },
@@ -3761,14 +3761,14 @@ const db_master = [
   {
     "e": "Permítame guiarle por nuestra tienda.",
     "n": "Allow me to guide you through our store.",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hola, ¿busca algo para una ocasión especial?",
     "n": "Hello, are you looking for something for a special occasion?",
-    "c": "bienvenida",
+    "c": "regalos",
     "re": "Sí, es para nuestro aniversario.",
     "rn": "Yes, it is for our anniversary."
   },
@@ -3824,7 +3824,7 @@ const db_master = [
   {
     "e": "Permítame ser su guía de compras hoy.",
     "n": "Allow me to be your shopping guide today.",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "",
     "rn": ""
   },
@@ -7555,126 +7555,126 @@ const db_master = [
   {
     "e": "No somos un timeshare; somos un club residencial con puntos.",
     "n": "We're not a timeshare; we're a residential club with points.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Con nuestros puntos pueden elegir cuándo y dónde viajar.",
     "n": "With our points you can choose when and where to travel.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club les permite disfrutar de hoteles y resorts asociados.",
     "n": "The club allows you to enjoy partner hotels and resorts.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los puntos son flexibles y no caducan tan rápido.",
     "n": "The points are flexible and don't expire so quickly.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Pueden usar sus puntos en temporada alta o baja.",
     "n": "You can use your points in high or low season.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Nuestro club les da acceso preferencial a promociones.",
     "n": "Our club gives you preferential access to promotions.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Formar parte del club es una membresía, no una compra de propiedad.",
     "n": "Being part of the club is a membership, not a property purchase.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "La diferencia es que no están atados a una sola semana.",
     "n": "The difference is that you're not tied to a single week.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Pueden intercambiar sus puntos por noches en otros destinos.",
     "n": "You can exchange your points for nights in other destinations.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club tiene más de cien destinos afiliados.",
     "n": "The club has over a hundred affiliated destinations.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Contamos con un equipo de atención personalizado.",
     "n": "We have a personalized customer service team.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Sus puntos se administran desde una app o página web.",
     "n": "Your points are managed from an app or website.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "También pueden regalar noches a familiares.",
     "n": "You can also gift nights to family members.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club les da beneficios en restaurantes y spas.",
     "n": "The club gives you benefits at restaurants and spas.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "No hay obligación de viajar todos los años.",
     "n": "There is no obligation to travel every year.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hoy en día muchas familias prefieren este modelo.",
     "n": "Nowadays many families prefer this model.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Lo importante es que su inversión se convierta en experiencias.",
     "n": "The important thing is that your investment becomes experiences.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "El club es ideal para quienes aman viajar con flexibilidad.",
     "n": "The club is ideal for those who love to travel with flexibility.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
@@ -12448,140 +12448,140 @@ const db_master = [
   {
     "e": "Buenos días, mi nombre es [Nombre] y seré su guía hoy.",
     "n": "Good morning, my name is [Name] and I will be your guide today.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Bienvenidos a bordo, estamos felices de tenerlos aquí.",
     "n": "Welcome aboard, we are happy to have you here.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Les presento a nuestro equipo de trabajo.",
     "n": "Let me introduce you to our work team.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tengo 5 años de experiencia en este destino.",
     "n": "I have 5 years of experience in this destination.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estoy aquí para asegurarme de que tengan un día increíble.",
     "n": "I am here to make sure you have an amazing day.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Permítanme explicarles cómo funcionará el día de hoy.",
     "n": "Let me explain how today is going to work.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por favor, presten atención a las instrucciones de seguridad.",
     "n": "Please pay attention to the safety instructions.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Alguien tiene alguna pregunta antes de comenzar?",
     "n": "Does anyone have any questions before we start?",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "No, estamos listos para empezar.",
     "rn": "No, we are ready to go."
   },
   {
     "e": "Si necesitan algo, no duden en llamarme.",
     "n": "If you need anything, don't hesitate to call me.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hoy aprenderemos sobre la historia y la cultura local.",
     "n": "Today we will learn about local history and culture.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estamos en contacto con la base por cualquier emergencia.",
     "n": "We are in contact with the base for any emergency.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Este es el asistente que los acompañará en el bote.",
     "n": "This is the assistant who will accompany you on the boat.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Somos un equipo certificado y apasionado por el servicio.",
     "n": "We are a certified team, passionate about service.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Mi objetivo es que se lleven un recuerdo inolvidable.",
     "n": "My goal is for you to take away an unforgettable memory.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Antes de empezar, vamos a conocernos un poco.",
     "n": "Before we start, let's get to know each other a bit.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "A nombre de la empresa, les doy la más cordial bienvenida.",
     "n": "On behalf of the company, I give you the warmest welcome.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Les agradezco su confianza al elegirnos.",
     "n": "I thank you for your trust in choosing us.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estaremos divididos en dos grupos para mayor comodidad.",
     "n": "We will be divided into two groups for greater comfort.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por favor, revisen que tengan todo su equipo.",
     "n": "Please check that you have all your gear.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "¡Vamos a pasarla muy bien!",
     "n": "We are going to have a great time!",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
@@ -13596,7 +13596,7 @@ const db_master = [
   {
     "e": "Mucho gusto, mi nombre es Ángel y los atenderé hoy.",
     "n": "Nice to meet you, my name is Angel and I will assist you today.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
@@ -13610,7 +13610,7 @@ const db_master = [
   {
     "e": "Bienvenidos a nuestra tienda, ¿buscaban algo en especial?",
     "n": "Welcome to our store, were you looking for something special?",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "Sí, estoy buscando un recuerdo.",
     "rn": "Yes, I am looking for a souvenir."
   },
@@ -13624,28 +13624,28 @@ const db_master = [
   {
     "e": "¿Vienen solos o con la familia?",
     "n": "Are you coming alone or with family?",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "Estoy aquí con mi familia.",
     "rn": "I am here with my family."
   },
   {
     "e": "Pasen, pasen, aquí encontrarán las mejores ofertas.",
     "n": "Come in, come in, here you will find the best offers.",
-    "c": "bienvenida",
+    "c": "producto",
     "re": "",
     "rn": ""
   },
   {
     "e": "¡Hola! ¿Cómo están? Bienvenidos a nuestro club.",
     "n": "Hello! How are you? Welcome to our club.",
-    "c": "bienvenida",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Déjenme ayudarles con su equipaje, por favor.",
     "n": "Let me help you with your luggage, please.",
-    "c": "bienvenida",
+    "c": "botones",
     "re": "",
     "rn": ""
   },
@@ -13659,14 +13659,14 @@ const db_master = [
   {
     "e": "Acompáñenme, les mostraré las instalaciones.",
     "n": "Follow me, I will show you the facilities.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Bienvenidos al tour, prepárense para divertirse.",
     "n": "Welcome to the tour, get ready to have fun.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
@@ -13680,14 +13680,14 @@ const db_master = [
   {
     "e": "¿Necesitan algo para refrescarse antes de comenzar?",
     "n": "Do you need anything to refresh before starting?",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "Un poco de agua sería genial.",
     "rn": "Some water would be great."
   },
   {
     "e": "Hola, buenas tardes, bienvenidos a la actividad.",
     "n": "Hello, good afternoon, welcome to the activity.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
@@ -13701,14 +13701,14 @@ const db_master = [
   {
     "e": "¿Les puedo ofrecer un mapa de la zona?",
     "n": "Can I offer you a map of the area?",
-    "c": "bienvenida",
+    "c": "informacion",
     "re": "Sí, un mapa sería útil.",
     "rn": "Yes, a map would be helpful."
   },
   {
     "e": "Bienvenidos a bordo, relájense y disfruten.",
     "n": "Welcome aboard, relax and enjoy.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
@@ -13729,14 +13729,14 @@ const db_master = [
   {
     "e": "¡Qué buen día para disfrutar del mar!",
     "n": "What a great day to enjoy the sea!",
-    "c": "bienvenida",
+    "c": "tour",
     "re": "",
     "rn": ""
   },
   {
     "e": "Vamos a comenzar, síganme por aquí.",
     "n": "Let's get started, follow me this way.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
@@ -13757,7 +13757,7 @@ const db_master = [
   {
     "e": "Que tengan un excelente inicio de tour.",
     "n": "Have an excellent start to the tour.",
-    "c": "bienvenida",
+    "c": "presentacion_guia",
     "re": "",
     "rn": ""
   },
