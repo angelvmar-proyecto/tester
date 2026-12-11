@@ -11188,70 +11188,70 @@ const db_master = [
   {
     "e": "¿Tienen alguna duda sobre horarios o precios?",
     "n": "Do you have any questions about schedules or prices?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "No, todo está muy claro, gracias.",
     "rn": "No, everything is very clear, thank you."
   },
   {
     "e": "Nuestro parque abre todos los días de 8:00 a 18:00 horas.",
     "n": "Our park is open daily from 8:00 AM to 6:00 PM.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Use ropa cómoda y traiga su bloqueador solar.",
     "n": "Wear comfortable clothing and bring your sunscreen.",
-    "c": "preguntas_generales",
+    "c": "tour",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tenemos regaderas y vestuarios para que se refresquen después.",
     "n": "We have showers and changing rooms so you can freshen up afterwards.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Su seguridad es nuestra prioridad, siga siempre las indicaciones del personal.",
     "n": "Your safety is our priority — always follow staff instructions.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Las fotos oficiales las puede recoger en nuestra tienda de recuerdos.",
     "n": "Official photos can be picked up at our souvenir shop.",
-    "c": "preguntas_generales",
+    "c": "fotografo",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aceptamos tarjetas de crédito, débito y efectivo en moneda local y dólares.",
     "n": "We accept credit cards, debit cards, cash in local currency and USD.",
-    "c": "preguntas_generales",
+    "c": "precios",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Tienen alguna condición médica que debamos conocer?",
     "n": "Do you have any medical conditions we should be aware of?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "No, estoy completamente sano.",
     "rn": "No, I am completely healthy."
   },
   {
     "e": "Gracias por visitarnos, ¡compartan sus fotos con nosotros!",
     "n": "Thank you for visiting — please share your photos with us!",
-    "c": "preguntas_generales",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
   {
     "e": "¡Que tengan una experiencia inolvidable en nuestro paraíso!",
     "n": "Wishing you an unforgettable experience in our paradise!",
-    "c": "preguntas_generales",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
@@ -11335,7 +11335,7 @@ const db_master = [
   {
     "e": "Siga nuestras redes sociales para ver fotos y promociones.",
     "n": "Follow our social media for photos and promotions.",
-    "c": "preguntas_generales",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
@@ -11391,7 +11391,7 @@ const db_master = [
   {
     "e": "¿Recomendaría nuestro parque a sus amigos y familiares? ¡Gracias por su visita!",
     "n": "Would you recommend our park to friends and family? Thank you for visiting!",
-    "c": "preguntas_generales",
+    "c": "postventa",
     "re": "",
     "rn": ""
   },
@@ -11454,7 +11454,7 @@ const db_master = [
   {
     "e": "Todas nuestras actividades incluyen instructores certificados y equipo seguro.",
     "n": "All our activities include certified instructors and safe equipment.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -12728,140 +12728,140 @@ const db_master = [
   {
     "e": "El horario de atención es de 8 de la mañana a 6 de la tarde.",
     "n": "Our hours of operation are 8 AM to 6 PM.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los baños se encuentran al fondo a la derecha.",
     "n": "The restrooms are located in the back on the right.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hay una tienda de conveniencia a dos cuadras de aquí.",
     "n": "There is a convenience store two blocks from here.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Contamos con servicio de wifi gratuito en el lobby.",
     "n": "We have free Wi-Fi service in the lobby.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El transporte pasa cada 30 minutos por la entrada.",
     "n": "The shuttle passes every 30 minutes by the entrance.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede dejar su equipaje en la recepción sin costo.",
     "n": "You can leave your luggage at the reception at no cost.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "En caso de extraviar algo, acuda a servicio al cliente.",
     "n": "If you lose something, go to customer service.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "No hay cajero automático dentro, pero sí en la plaza.",
     "n": "There is no ATM inside, but there is one at the plaza.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La playa es de acceso público y muy segura.",
     "n": "The beach is public access and very safe.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El hospital más cercano está a 10 minutos en taxi.",
     "n": "The nearest hospital is 10 minutes away by taxi.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita un mapa de la zona? Se lo puedo dar.",
     "n": "Do you need a map of the area? I can give you one.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Los niños deben estar acompañados por un adulto.",
     "n": "Children must be accompanied by an adult.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El agua de la llave es potable, puede tomarla.",
     "n": "The tap water is potable, you can drink it.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Para llamar a un taxi, marque este número.",
     "n": "To call a taxi, dial this number.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La farmacia abre hasta las 10 de la noche.",
     "n": "The pharmacy is open until 10 PM.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede rentar sillas y sombrillas en la playa.",
     "n": "You can rent chairs and umbrellas on the beach.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La propina es opcional, pero muy agradecida.",
     "n": "Tipping is optional but highly appreciated.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Hay estacionamiento gratuito para clientes.",
     "n": "There is free parking for customers.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El restaurante principal abre a partir de la 1 PM.",
     "n": "The main restaurant opens from 1 PM onwards.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede cargar su celular en las estaciones de la recepción.",
     "n": "You can charge your phone at the reception stations.",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -18412,140 +18412,140 @@ const db_master = [
   {
     "e": "¿Dónde está el baño?",
     "n": "Where is the bathroom?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "Está al fondo a la derecha, junto al área de la piscina.",
     "rn": "It is in the back to the right, next to the pool area."
   },
   {
     "e": "¿Cuánto cuesta?",
     "n": "How much does it cost?",
-    "c": "preguntas_generales",
+    "c": "precios",
     "re": "El precio es de 45 dólares por persona, con todo incluido.",
     "rn": "The price is 45 dollars per person, all-inclusive."
   },
   {
     "e": "¿Aceptan tarjeta?",
     "n": "Do you accept credit cards?",
-    "c": "preguntas_generales",
+    "c": "precios",
     "re": "Sí, aceptamos Visa, Mastercard y American Express.",
     "rn": "Yes, we accept Visa, Mastercard, and American Express."
   },
   {
     "e": "¿Tienen cambio para 100 dólares?",
     "n": "Do you have change for 100 dollars?",
-    "c": "preguntas_generales",
+    "c": "precios",
     "re": "Sí, permítame un momento para revisar la caja.",
     "rn": "Yes, let me check the register for a moment."
   },
   {
     "e": "¿A qué hora sale el tour?",
     "n": "What time does the tour leave?",
-    "c": "preguntas_generales",
+    "c": "tour",
     "re": "La salida es a las 9:00 de la mañana en el lobby principal.",
     "rn": "The departure is at 9:00 AM in the main lobby."
   },
   {
     "e": "¿Qué pasa si llueve?",
     "n": "What happens if it rains?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "El tour se reprograma sin costo o le devolvemos su dinero.",
     "rn": "The tour is rescheduled at no cost or we refund your money."
   },
   {
     "e": "¿Necesito saber nadar?",
     "n": "Do I need to know how to swim?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "No se preocupe, usamos chalecos salvavidas y hay guías en el agua.",
     "rn": "Don't worry, we use life jackets and there are guides in the water."
   },
   {
     "e": "¿Cómo llamo a un taxi?",
     "n": "How do I call a taxi?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "Puedo llamarlo por usted, o hay un módulo de taxis en la entrada.",
     "rn": "I can call one for you, or there is a taxi stand at the entrance."
   },
   {
     "e": "¿Tienen esto en otra talla?",
     "n": "Do you have this in another size?",
-    "c": "preguntas_generales",
+    "c": "producto",
     "re": "Déjeme revisar el almacén, ¿qué talla necesita?",
     "rn": "Let me check the stockroom, what size do you need?"
   },
   {
     "e": "¿El tour incluye comida?",
     "n": "Does the tour include food?",
-    "c": "preguntas_generales",
+    "c": "tour",
     "re": "Sí, incluye un buffet y bebidas ilimitadas durante el recorrido.",
     "rn": "Yes, it includes a buffet and unlimited drinks during the tour."
   },
   {
     "e": "¿Me pueden tomar una foto?",
     "n": "Can you take a picture of me?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "¡Con mucho gusto! Póngase junto a la fuente, por favor.",
     "rn": "With pleasure! Please stand next to the fountain."
   },
   {
     "e": "¿Hay un doctor cerca?",
     "n": "Is there a doctor nearby?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "Sí, el hotel cuenta con servicio médico 24 horas.",
     "rn": "Yes, the hotel has a 24-hour medical service."
   },
   {
     "e": "¿Es seguro caminar de noche?",
     "n": "Is it safe to walk at night?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "Sí, la zona turística es muy segura y está bien iluminada.",
     "rn": "Yes, the tourist area is very safe and well-lit."
   },
   {
     "e": "¿Dónde está la playa?",
     "n": "Where is the beach?",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "Saliendo del lobby, cruce el jardín y llegará directo.",
     "rn": "Exit the lobby, cross the garden, and you will arrive directly."
   },
   {
     "e": "¿Tienen toallas para la alberca?",
     "n": "Do you have pool towels?",
-    "c": "preguntas_generales",
+    "c": "areas_publicas",
     "re": "Sí, el encargado de la alberca se las proporcionará.",
     "rn": "Yes, the pool attendant will provide them to you."
   },
   {
     "e": "¿Puedo dejar mi equipaje?",
     "n": "Can I leave my luggage?",
-    "c": "preguntas_generales",
+    "c": "recepcion",
     "re": "Sí, en recepción se lo guardamos sin costo hasta su vuelo.",
     "rn": "Yes, we can store it at the front desk at no cost until your flight."
   },
   {
     "e": "¿Hacen envíos a mi país?",
     "n": "Do you ship to my country?",
-    "c": "preguntas_generales",
+    "c": "preguntas_clientes",
     "re": "Sí, tenemos envío internacional por paquetería exprés.",
     "rn": "Yes, we have international shipping via express courier."
   },
   {
     "e": "¿El agua de la llave es potable?",
     "n": "Is the tap water drinkable?",
-    "c": "preguntas_generales",
+    "c": "informacion",
     "re": "Le recomendamos tomar agua embotellada, se la llevamos a su mesa.",
     "rn": "We recommend drinking bottled water, we will bring it to your table."
   },
   {
     "e": "¿Hay descuento para niños?",
     "n": "Is there a discount for children?",
-    "c": "preguntas_generales",
+    "c": "precios",
     "re": "Sí, los niños menores de 10 años pagan el 50%.",
     "rn": "Yes, children under 10 pay 50%."
   },
   {
     "e": "¿Las fotos están incluidas?",
     "n": "Are the photos included?",
-    "c": "preguntas_generales",
+    "c": "fotografo",
     "re": "Las fotos se venden por separado, el paquete digital cuesta 30 dólares.",
     "rn": "Photos are sold separately, the digital package costs 30 dollars."
   },
