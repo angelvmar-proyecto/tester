@@ -7415,21 +7415,21 @@ const db_master = [
   {
     "e": "¿Cuántas veces al año suelen viajar?",
     "n": "How many times a year do you usually travel?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Viajamos unas 3 veces al año.",
     "rn": "We travel about 3 times a year."
   },
   {
     "e": "¿Prefieren playa, montaña o ciudad?",
     "n": "Do you prefer beach, mountain, or city?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Definitivamente preferimos la playa.",
     "rn": "We definitely prefer the beach."
   },
   {
     "e": "¿Suelen viajar en temporada alta o baja?",
     "n": "Do you usually travel in high or low season?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Usualmente en temporada baja para evitar multitudes.",
     "rn": "Usually in low season to avoid crowds."
   },
@@ -7457,91 +7457,91 @@ const db_master = [
   {
     "e": "¿Acostumbran hospedarse en hoteles de lujo?",
     "n": "Do you usually stay at luxury hotels?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, nos gusta hospedarnos en hoteles de 5 estrellas.",
     "rn": "Yes, we like to stay at 5-star hotels."
   },
   {
     "e": "¿Cuánto destinan al año en vacaciones?",
     "n": "How much do you spend a year on vacations?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Usualmente gastamos alrededor de $5,000 al año.",
     "rn": "We usually spend around $5,000 a year."
   },
   {
     "e": "¿Les gustaría viajar más seguido?",
     "n": "Would you like to travel more often?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, por eso mismo estamos aquí.",
     "rn": "Yes, that's exactly why we are here."
   },
   {
     "e": "¿Suelen planear sus vacaciones con tiempo?",
     "n": "Do you usually plan your vacations in advance?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, los planeamos con unos 6 meses de anticipación.",
     "rn": "Yes, we plan them about 6 months ahead."
   },
   {
     "e": "¿Han pensado en tener un lugar fijo para vacacionar?",
     "n": "Have you thought about having a fixed place to vacation?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, lo hemos pensado.",
     "rn": "Yes, we have thought about it."
   },
   {
     "e": "¿Qué es lo más importante para ustedes al viajar?",
     "n": "What is most important to you when traveling?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "La comodidad y la seguridad son nuestras prioridades.",
     "rn": "Comfort and safety are our priorities."
   },
   {
     "e": "¿Valoran más la comodidad o la aventura?",
     "n": "Do you value comfort or adventure more?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "La comodidad, definitivamente.",
     "rn": "Comfort, definitely."
   },
   {
     "e": "¿Suelen viajar en pareja, en familia o con amigos?",
     "n": "Do you usually travel as a couple, with family, or with friends?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Principalmente en familia.",
     "rn": "Mostly as a family."
   },
   {
     "e": "¿Cuántos días suelen tomar de vacaciones al año?",
     "n": "How many vacation days do you usually take per year?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Tomamos alrededor de 15 días al año.",
     "rn": "We take about 15 days a year."
   },
   {
     "e": "¿Tienen alguna fecha especial que celebren viajando?",
     "n": "Do you have a special date you celebrate by traveling?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, nuestro aniversario en junio.",
     "rn": "Yes, our anniversary in June."
   },
   {
     "e": "¿Han viajado fuera del país en el último año?",
     "n": "Have you traveled abroad in the last year?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, fuimos a Europa el verano pasado.",
     "rn": "Yes, we went to Europe last summer."
   },
   {
     "e": "¿Qué los motiva a viajar?",
     "n": "What motivates you to travel?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Crear recuerdos con nuestra familia.",
     "rn": "Creating memories with our family."
   },
   {
     "e": "¿Qué es lo que menos les gusta de planear vacaciones?",
     "n": "What do you like least about planning vacations?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "La logística y encontrar hoteles.",
     "rn": "The logistics and finding hotels."
   },
@@ -8206,98 +8206,98 @@ const db_master = [
   {
     "e": "Bienvenido al club, ¿cómo podemos ayudarle?",
     "n": "Welcome to the club; how can we help you?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Gracias, estamos emocionados de ser miembros.",
     "rn": "Thank you, we are excited to be members."
   },
   {
     "e": "Su primera reserva la puede hacer desde la app.",
     "n": "You can make your first reservation from the app.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Ya descargó la aplicación del club?",
     "n": "Have you downloaded the club app yet?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Todavía no, ¿dónde puedo descargarla?",
     "rn": "Not yet, where can I download it?"
   },
   {
     "e": "Le enviaremos un correo con sus credenciales.",
     "n": "We'll send you an email with your credentials.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "En la app puede consultar sus puntos disponibles.",
     "n": "In the app you can check your available points.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede reservar hasta 11 meses antes del viaje.",
     "n": "You can book up to 11 months before your trip.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Recuerde que puede regalar noches a familiares.",
     "n": "Remember you can gift nights to family members.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Su asesor estará disponible para cualquier duda.",
     "n": "Your advisor will be available for any questions.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría reservar su próxima visita ahora?",
     "n": "Would you like to book your next visit now?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Sí, queremos reservar para el próximo verano.",
     "rn": "Yes, we want to book for next summer."
   },
   {
     "e": "Le explicaré cómo usar sus puntos en otros destinos.",
     "n": "I'll explain how to use your points in other destinations.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede transferir puntos a otro miembro del club.",
     "n": "You can transfer points to another club member.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Su cuota anual se cobra automáticamente.",
     "n": "Your annual fee is charged automatically.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea actualizar su paquete de puntos más adelante?",
     "n": "Would you like to upgrade your points package later?",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "Quizás más tarde, lo revisaremos el próximo año.",
     "rn": "Maybe later, we will check it next year."
   },
   {
     "e": "Existen descuentos para miembros en restaurantes.",
     "n": "There are member discounts at restaurants.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
@@ -8311,21 +8311,21 @@ const db_master = [
   {
     "e": "Si trae un referido, ambos reciben puntos extra.",
     "n": "If you bring a referral, both of you get extra points.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le avisaremos cuando haya promociones exclusivas.",
     "n": "We'll notify you when there are exclusive promotions.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Recuerde que puede pausar su membresía un año.",
     "n": "Remember you can pause your membership for a year.",
-    "c": "postventa",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
