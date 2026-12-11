@@ -16130,14 +16130,14 @@ const db_master = [
   {
     "e": "El servicio de lavandería se recoge a las 9 de la mañana.",
     "n": "Laundry service is picked up at 9 AM.",
-    "c": "camarista",
+    "c": "lavanderia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si necesita algo extra, marque el 0 a recepción.",
     "n": "If you need anything extra, dial 0 for the front desk.",
-    "c": "camarista",
+    "c": "recepcion",
     "re": "",
     "rn": ""
   },
@@ -16158,7 +16158,7 @@ const db_master = [
   {
     "e": "Las toallas de playa se piden en el área de la piscina.",
     "n": "Beach towels are requested at the pool area.",
-    "c": "camarista",
+    "c": "areas_publicas",
     "re": "",
     "rn": ""
   },
@@ -16193,7 +16193,7 @@ const db_master = [
   {
     "e": "Estamos haciendo mantenimiento en el pasillo, disculpe el ruido.",
     "n": "We are doing maintenance in the hallway, excuse the noise.",
-    "c": "camarista",
+    "c": "mantenimiento",
     "re": "",
     "rn": ""
   },
@@ -20169,7 +20169,7 @@ const db_master = [
   {
     "e": "Reemplazaré el foco que está fundido.",
     "n": "I will replace the light bulb that is burnt out.",
-    "c": "camarista",
+    "c": "mantenimiento",
     "re": "Gracias, estaba oscuro.",
     "rn": "Thank you, it was dark."
   },
