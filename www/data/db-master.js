@@ -8339,7 +8339,7 @@ const db_master = [
   {
     "e": "¡Bienvenido a nuestro resort! ¿Cómo está hoy?",
     "n": "Welcome to our resort! How are you today?",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "Estamos maravillosos, gracias por preguntar.",
     "rn": "We are wonderful, thank you for asking."
   },
@@ -8402,7 +8402,7 @@ const db_master = [
   {
     "e": "El desayuno se sirve de 7 a 11 de la mañana.",
     "n": "Breakfast is served from 7 to 11 AM.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8423,35 +8423,35 @@ const db_master = [
   {
     "e": "El wifi es gratuito, la contraseña está en su llave.",
     "n": "Wifi is free; the password is on your key.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Un botones lo acompañará a su habitación.",
     "n": "A bellboy will accompany you to your room.",
-    "c": "recepcion",
+    "c": "botones",
     "re": "",
     "rn": ""
   },
   {
     "e": "Tenemos un mapa del resort, ¿le gustaría uno?",
     "n": "We have a resort map; would you like one?",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "Sí, un mapa sería muy útil.",
     "rn": "Yes, a map would be very helpful."
   },
   {
     "e": "La playa está justo al final de este pasillo.",
     "n": "The beach is right at the end of this hallway.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La alberca principal cierra a las 8 de la noche.",
     "n": "The main pool closes at 8 PM.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8472,14 +8472,14 @@ const db_master = [
   {
     "e": "¿Viaja con niños? Tenemos un club infantil.",
     "n": "Are you traveling with children? We have a kids' club.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El gimnasio está abierto las 24 horas.",
     "n": "The gym is open 24 hours.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8493,7 +8493,7 @@ const db_master = [
   {
     "e": "El servicio a la habitación está disponible hasta las 11.",
     "n": "Room service is available until 11 PM.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8507,14 +8507,14 @@ const db_master = [
   {
     "e": "Si necesita algo, marque el 0 desde su teléfono.",
     "n": "If you need anything, dial 0 from your phone.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aquí tiene el horario de las actividades del día.",
     "n": "Here is the schedule of today's activities.",
-    "c": "recepcion",
+    "c": "animacion",
     "re": "",
     "rn": ""
   },
@@ -8556,7 +8556,7 @@ const db_master = [
   {
     "e": "El estacionamiento es gratuito para huéspedes.",
     "n": "Parking is free for guests.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8612,7 +8612,7 @@ const db_master = [
   {
     "e": "La habitación está equipada con cafetera y minibar.",
     "n": "The room is equipped with a coffee maker and minibar.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8626,21 +8626,21 @@ const db_master = [
   {
     "e": "¿Necesita toallas extra para la playa?",
     "n": "Do you need extra towels for the beach?",
-    "c": "recepcion",
+    "c": "areas_publicas",
     "re": "Sí, dos toallas extra por favor.",
     "rn": "Yes, two extra towels please."
   },
   {
     "e": "Puede solicitar toallas en el módulo de la piscina.",
     "n": "You can request towels at the pool hut.",
-    "c": "recepcion",
+    "c": "areas_publicas",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le informamos que el hotel está en remodelación.",
     "n": "We inform you that the hotel is under renovation.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8654,119 +8654,119 @@ const db_master = [
   {
     "e": "El área de la piscina es para uso exclusivo de huéspedes.",
     "n": "The pool area is for guests only.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea un masaje o un tratamiento facial?",
     "n": "Would you like a massage or a facial treatment?",
-    "c": "recepcion",
+    "c": "spa",
     "re": "Sí, me gustaría reservar un masaje.",
     "rn": "Yes, I would like to book a massage."
   },
   {
     "e": "Le recomiendo reservar el spa con anticipación.",
     "n": "I recommend booking the spa in advance.",
-    "c": "recepcion",
+    "c": "spa",
     "re": "",
     "rn": ""
   },
   {
     "e": "El bar de la playa abre a las 10 de la mañana.",
     "n": "The beach bar opens at 10 AM.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La cena se sirve en el restaurante principal.",
     "n": "Dinner is served at the main restaurant.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que le preparemos una cena romántica?",
     "n": "Would you like us to prepare a romantic dinner?",
-    "c": "recepcion",
+    "c": "guest_relations",
     "re": "Sí, eso sería increíble.",
     "rn": "Yes, that would be amazing."
   },
   {
     "e": "Tenemos menú vegetariano y sin gluten.",
     "n": "We have vegetarian and gluten-free menus.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El servicio de niñera está disponible por horas.",
     "n": "Babysitting service is available by the hour.",
-    "c": "recepcion",
+    "c": "ninera",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita una cuna en la habitación?",
     "n": "Do you need a crib in the room?",
-    "c": "recepcion",
+    "c": "ninera",
     "re": "Sí, necesitamos una cuna para nuestro bebé.",
     "rn": "Yes, we need a crib for our baby."
   },
   {
     "e": "Podemos proporcionarle una cama adicional.",
     "n": "We can provide an extra bed.",
-    "c": "recepcion",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "La habitación tiene aire acondicionado y ventilador.",
     "n": "The room has air conditioning and a fan.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si el aire no funciona, envíe un técnico enseguida.",
     "n": "If the AC is not working, I'll send a technician right away.",
-    "c": "recepcion",
+    "c": "mantenimiento",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría participar en las clases de baile?",
     "n": "Would you like to join the dance classes?",
-    "c": "recepcion",
+    "c": "animacion",
     "re": "Sí, suena divertido.",
     "rn": "Yes, that sounds like fun."
   },
   {
     "e": "La clase de yoga es a las 7 de la mañana en la playa.",
     "n": "The yoga class is at 7 AM on the beach.",
-    "c": "recepcion",
+    "c": "animacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El show nocturno es a las 9 en el teatro.",
     "n": "The evening show is at 9 PM in the theater.",
-    "c": "recepcion",
+    "c": "animacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Tiene alguna queja o sugerencia?",
     "n": "Do you have any complaint or suggestion?",
-    "c": "recepcion",
+    "c": "postventa",
     "re": "No, todo es perfecto hasta ahora.",
     "rn": "No, everything is perfect so far."
   },
   {
     "e": "Agradecemos mucho su preferencia.",
     "n": "We greatly appreciate your preference.",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
@@ -8787,14 +8787,14 @@ const db_master = [
   {
     "e": "El ascensor está a la derecha.",
     "n": "The elevator is to your right.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El desayuno se sirve hasta las 11:30.",
     "n": "Breakfast is served until 11:30 AM.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8836,21 +8836,21 @@ const db_master = [
   {
     "e": "El hotel cuenta con médico disponible.",
     "n": "The hotel has a doctor available.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si requiere una ambulancia, la llamamos.",
     "n": "If you require an ambulance, we'll call one.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "La farmacia más cercana está a 5 minutos.",
     "n": "The nearest pharmacy is 5 minutes away.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8864,28 +8864,28 @@ const db_master = [
   {
     "e": "El tour a la isla sale a las 9 de la mañana.",
     "n": "The island tour leaves at 9 AM.",
-    "c": "recepcion",
+    "c": "tour",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Quiere que le agende el tour para mañana?",
     "n": "Do you want me to schedule the tour for tomorrow?",
-    "c": "recepcion",
+    "c": "tour",
     "re": "Sí, por favor agéndelo para mañana por la mañana.",
     "rn": "Yes, please schedule it for tomorrow morning."
   },
   {
     "e": "El transporte al aeropuerto sale cada hora.",
     "n": "The airport shuttle leaves every hour.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El último transporte sale a las 6 de la tarde.",
     "n": "The last shuttle leaves at 6 PM.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8906,7 +8906,7 @@ const db_master = [
   {
     "e": "La caja fuerte de la habitación es digital.",
     "n": "The room safe is digital.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -8934,91 +8934,91 @@ const db_master = [
   {
     "e": "El hotel cuenta con servicio de lavandería.",
     "n": "The hotel has a laundry service.",
-    "c": "recepcion",
+    "c": "lavanderia",
     "re": "",
     "rn": ""
   },
   {
     "e": "La ropa estará lista en 24 horas.",
     "n": "The clothes will be ready in 24 hours.",
-    "c": "recepcion",
+    "c": "lavanderia",
     "re": "",
     "rn": ""
   },
   {
     "e": "Puede dejar la ropa en la bolsa de la habitación.",
     "n": "You can leave the clothes in the room bag.",
-    "c": "recepcion",
+    "c": "lavanderia",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita planchar su traje?",
     "n": "Do you need to iron your suit?",
-    "c": "recepcion",
+    "c": "lavanderia",
     "re": "Sí, ¿podrían enviar una plancha a mi habitación?",
     "rn": "Yes, could you send an iron to my room?"
   },
   {
     "e": "Le enviamos una plancha a su habitación.",
     "n": "We'll send an iron to your room.",
-    "c": "recepcion",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "El servicio de mucama es de 9 a 5.",
     "n": "Housekeeping service is from 9 to 5.",
-    "c": "recepcion",
+    "c": "camarista",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que limpiemos la habitación ahora?",
     "n": "Would you like us to clean the room now?",
-    "c": "recepcion",
+    "c": "camarista",
     "re": "Sí, por favor límpienla ahora, gracias.",
     "rn": "Yes, please clean it now, thank you."
   },
   {
     "e": "Puede colgar el letrero de 'No molestar'.",
     "n": "You can hang the 'Do Not Disturb' sign.",
-    "c": "recepcion",
+    "c": "housekeeping",
     "re": "",
     "rn": ""
   },
   {
     "e": "Le deseamos una excelente estancia.",
     "n": "We wish you an excellent stay.",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "No dude en contactarnos para cualquier cosa.",
     "n": "Do not hesitate to contact us for anything.",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "Nuestro equipo está para servirle.",
     "n": "Our team is here to serve you.",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Le gustaría una copa de bienvenida?",
     "n": "Would you like a welcome drink?",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "Sí, una margarita sería genial.",
     "rn": "Yes, a margarita would be great."
   },
   {
     "e": "¡Disfrute su estancia en el paraíso!",
     "n": "Enjoy your stay in paradise!",
-    "c": "recepcion",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
@@ -16137,7 +16137,7 @@ const db_master = [
   {
     "e": "Si necesita algo extra, marque el 0 a recepción.",
     "n": "If you need anything extra, dial 0 for the front desk.",
-    "c": "recepcion",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
