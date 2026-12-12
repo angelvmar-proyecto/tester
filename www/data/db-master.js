@@ -5280,7 +5280,7 @@ const db_master = [
   {
     "e": "¿Dónde puedo cambiar mi dinero?",
     "n": "Where can I exchange my money?",
-    "c": "aeropuerto",
+    "c": "informacion",
     "re": "Puede cambiarlo en el mostrador de divisas cerca de la salida.",
     "rn": "You can exchange it at the currency desk near the exit."
   },
@@ -5371,14 +5371,14 @@ const db_master = [
   {
     "e": "¿Hay una farmacia en la terminal?",
     "n": "Is there a pharmacy in the terminal?",
-    "c": "aeropuerto",
+    "c": "informacion",
     "re": "Sí, hay una en el pasillo principal.",
     "rn": "Yes, there is one in the main hall."
   },
   {
     "e": "¿Dónde puedo comprar un adaptador de corriente?",
     "n": "Where can I buy a power adapter?",
-    "c": "aeropuerto",
+    "c": "producto",
     "re": "Hay una tienda de electrónica cerca de la puerta B.",
     "rn": "There is an electronics store near gate B."
   },
@@ -5427,7 +5427,7 @@ const db_master = [
   {
     "e": "Necesito asistencia para persona con movilidad reducida.",
     "n": "I need assistance for a person with reduced mobility.",
-    "c": "aeropuerto",
+    "c": "asistencia_pmr",
     "re": "",
     "rn": ""
   },
@@ -5532,21 +5532,21 @@ const db_master = [
   {
     "e": "¿Dónde está la oficina de información turística?",
     "n": "Where is the tourist information office?",
-    "c": "aeropuerto",
+    "c": "informacion",
     "re": "Está en el pasillo principal, junto a la salida.",
     "rn": "It is in the main hall, next to the exit."
   },
   {
     "e": "¿Hay mapas gratuitos de la ciudad?",
     "n": "Are there free city maps?",
-    "c": "aeropuerto",
+    "c": "informacion",
     "re": "Sí, puede obtenerlos en el mostrador de información.",
     "rn": "Yes, you can get them at the information desk."
   },
   {
     "e": "¿Dónde puedo contratar un tour desde el aeropuerto?",
     "n": "Where can I book a tour from the airport?",
-    "c": "aeropuerto",
+    "c": "tour",
     "re": "Hay mostradores de operadores turísticos justo después de aduanas.",
     "rn": "There are tour operator desks right after customs."
   },
@@ -9494,49 +9494,49 @@ const db_master = [
   {
     "e": "¿Necesita protección solar?",
     "n": "Do you need sunscreen?",
-    "c": "concierge",
+    "c": "producto",
     "re": "Sí, tenemos protector solar disponible en recepción.",
     "rn": "Yes, we have sunscreen available at the front desk."
   },
   {
     "e": "Olvidé mi bloqueador, ¿me puede vender uno?",
     "n": "I forgot my sunscreen; can you sell me one?",
-    "c": "concierge",
+    "c": "producto",
     "re": "Sí, puedo venderle una botella ahora mismo.",
     "rn": "Yes, I can sell you a bottle right now."
   },
   {
     "e": "¿Dónde puedo comprar repelente de mosquitos?",
     "n": "Where can I buy mosquito repellent?",
-    "c": "concierge",
+    "c": "producto",
     "re": "Puede comprarlo en la tienda del hotel.",
     "rn": "You can buy it at the hotel shop."
   },
   {
     "e": "¿Hay un supermercado cerca?",
     "n": "Is there a supermarket nearby?",
-    "c": "concierge",
+    "c": "informacion",
     "re": "Sí, hay un supermercado grande a dos cuadras.",
     "rn": "Yes, there is a large supermarket two blocks away."
   },
   {
     "e": "El supermercado más cercano abre hasta las 10.",
     "n": "The nearest supermarket is open until 10 PM.",
-    "c": "concierge",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Necesita una silla de ruedas o andadera?",
     "n": "Do you need a wheelchair or walker?",
-    "c": "concierge",
+    "c": "asistencia_pmr",
     "re": "Sí, tenemos sillas de ruedas disponibles bajo pedido.",
     "rn": "Yes, we have wheelchairs available upon request."
   },
   {
     "e": "El hotel cuenta con sillas de ruedas disponibles.",
     "n": "The hotel has wheelchairs available.",
-    "c": "concierge",
+    "c": "asistencia_pmr",
     "re": "",
     "rn": ""
   },
@@ -9557,14 +9557,14 @@ const db_master = [
   {
     "e": "¿Necesita hielo para su bebida?",
     "n": "Do you need ice for your drink?",
-    "c": "concierge",
+    "c": "room_service",
     "re": "Sí, enviaré hielo a su habitación de inmediato.",
     "rn": "Yes, I will send ice to your room immediately."
   },
   {
     "e": "Le enviamos hielo a la habitación.",
     "n": "We'll send ice to your room.",
-    "c": "concierge",
+    "c": "room_service",
     "re": "",
     "rn": ""
   },
