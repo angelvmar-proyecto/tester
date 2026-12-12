@@ -16562,13 +16562,6 @@ const db_master = [
     "rn": ""
   },
   {
-    "e": "¿Quiere que le lleve cubiertos para dos personas?",
-    "n": "Would you like me to bring cutlery for two people?",
-    "c": "room_service",
-    "re": "Sí, para dos personas, por favor.",
-    "rn": "Yes, for two people, please."
-  },
-  {
     "e": "El menú infantil está disponible en room service.",
     "n": "The kids' menu is available in room service.",
     "c": "room_service",
@@ -19334,13 +19327,6 @@ const db_master = [
     "rn": ""
   },
   {
-    "e": "Buenas noches, room service. ¿En qué puedo ayudarle?",
-    "n": "Good evening, room service. How can I help you?",
-    "c": "room_service",
-    "re": "Me gustaría ordenar la cena, por favor.",
-    "rn": "I would like to order dinner, please."
-  },
-  {
     "e": "¿Le gustaría ver nuestro menú?",
     "n": "Would you like to see our menu?",
     "c": "room_service",
@@ -19460,25 +19446,11 @@ const db_master = [
     "rn": "Yes, we have a baby with us."
   },
   {
-    "e": "Su pedido llegará en unos 30 minutos.",
-    "n": "Your order will arrive in about 30 minutes.",
-    "c": "room_service",
-    "re": "Perfecto, gracias.",
-    "rn": "Perfect, thank you."
-  },
-  {
     "e": "Lamento informarle que la cocina tiene un retraso.",
     "n": "I apologize, the kitchen is experiencing a delay.",
     "c": "room_service",
     "re": "Está bien, por favor avísenos cuando esté listo.",
     "rn": "That's fine, please let us know when it's ready."
-  },
-  {
-    "e": "¿Desea cargar esto a su habitación?",
-    "n": "Would you like to charge this to your room?",
-    "c": "room_service",
-    "re": "Sí, por favor cárguelo a la habitación 402.",
-    "rn": "Yes, please charge it to room 402."
   },
   {
     "e": "¿Puedo dejar la charola afuera de la puerta?",
