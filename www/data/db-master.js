@@ -18685,70 +18685,70 @@ const db_master = [
   {
     "e": "Bienvenidos al club vacacional.",
     "n": "Welcome to the vacation club.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Solo vamos a un recorrido de 90 minutos.",
     "n": "We are just going for a 90-minute tour.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Es un desayuno de cortesía.",
     "n": "It is a complimentary breakfast.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "No tienen que comprar nada.",
     "n": "You don't have to buy anything.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "El vendedor les mostrará los paquetes.",
     "n": "The salesperson will show you the packages.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Si tienen alguna duda, me avisan.",
     "n": "If you have any doubts, let me know.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Estaré esperando afuera.",
     "n": "I will be waiting outside.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "Por favor, regresen en el tiempo acordado.",
     "n": "Please return at the agreed time.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "El chofer pasará por ustedes en 90 minutos.",
     "n": "The driver will pick you up in 90 minutes.",
-    "c": "operador_camioneta",
+    "c": "timeshare_club",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Alguien necesita silla de ruedas?",
     "n": "Does anyone need a wheelchair?",
-    "c": "operador_camioneta",
+    "c": "asistencia_pmr",
     "re": "",
     "rn": ""
   },
@@ -18832,7 +18832,7 @@ const db_master = [
   {
     "e": "El equipo de tirolesa lo llevamos aparte.",
     "n": "The zip-lining gear is kept separate.",
-    "c": "operador_camioneta",
+    "c": "tirolesa",
     "re": "",
     "rn": ""
   },
@@ -18881,14 +18881,14 @@ const db_master = [
   {
     "e": "Recuerden poner sus pertenencias en los casilleros.",
     "n": "Remember to put your belongings in the lockers.",
-    "c": "operador_camioneta",
+    "c": "tirolesa",
     "re": "",
     "rn": ""
   },
   {
     "e": "No se permiten celulares durante la tirolesa.",
     "n": "Cell phones are not allowed during the zip line.",
-    "c": "operador_camioneta",
+    "c": "tirolesa",
     "re": "",
     "rn": ""
   },
