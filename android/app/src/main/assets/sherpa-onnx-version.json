@@ -1,0 +1,6 @@
+{
+  "version": "1.13.4-espeak-voice.2",
+  "npmPackage": "@nexuscloud/sherpa-onnx",
+  "syncedAt": "2026-12-13T02:34:35.185Z",
+  "note": "Android jniLibs + Tts.kt from @nexuscloud/sherpa-onnx (ZipVoice espeakVoice fork)"
+}

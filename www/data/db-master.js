@@ -9536,7 +9536,7 @@ const db_master = [
   {
     "e": "El hotel cuenta con sillas de ruedas disponibles.",
     "n": "The hotel has wheelchairs available.",
-    "c": "asistencia_pmr",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
