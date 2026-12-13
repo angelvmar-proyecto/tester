@@ -9963,7 +9963,7 @@ const db_master = [
   {
     "e": "¿Hay un cargo por limpieza si el auto se ensucia mucho?",
     "n": "Is there a cleaning fee if the car gets very dirty?",
-    "c": "renta_seguros",
+    "c": "renta_reserva",
     "re": "Sí, hay un cargo extra por limpieza.",
     "rn": "Yes, there is an extra cleaning fee."
   },
@@ -14261,7 +14261,7 @@ const db_master = [
   {
     "e": "Reporte cualquier ruido extraño al momento de la entrega.",
     "n": "Report any strange noise at the time of delivery.",
-    "c": "renta_percances",
+    "c": "renta_reserva",
     "re": "",
     "rn": ""
   },
