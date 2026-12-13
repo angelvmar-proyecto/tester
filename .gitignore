@@ -6,3 +6,6 @@ android/local.properties
 .DS_Store
 *.log
 backups/
+android/app/src/main/jniLibs/
+android/app/src/main/assets/sherpa-onnx-version.json
+android/app/src/main/java/com/k2fsa/
