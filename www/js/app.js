@@ -304,7 +304,9 @@ function phraseItemHTML(p){
     rEs = "Permítame revisar eso por usted. / Puedo ayudarle con eso.";
   }
 
-  if (isQuestion) {
+  const hasReply = !!(p.reply_en && p.reply_en.trim());
+  const showReply = isQuestion || hasReply;
+  if (showReply) {
     replyHtml = '<div style="margin-top:10px; padding:10px; background:#fdfbf7; border:1px solid #d4af37; border-radius:8px;">'
       + '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">'
       + '<span style="font-size:10px; font-weight:700; color:#b8860b; text-transform:uppercase;">💡 Respuesta Sugerida:</span>'
