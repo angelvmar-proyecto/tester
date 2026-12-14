@@ -293,23 +293,18 @@ function escapeHtml(s){
 
 function phraseItemHTML(p){
   let replyHtml = '';
-  const isQuestion = p.translation.trim().endsWith('?');
   
-  // Si tiene respuesta específica, la usamos. Si es pregunta pero no tiene, usamos una genérica.
+  // Respuesta específica (si existe en la BD)
   let rEn = p.reply_en;
   let rEs = p.reply_es;
   
-  if (isQuestion && !rEn) {
-    rEn = "Let me check that for you. / I can help you with that.";
-    rEs = "Permítame revisar eso por usted. / Puedo ayudarle con eso.";
-  }
 
   const hasReply = !!(p.reply_en && p.reply_en.trim());
-  const showReply = isQuestion || hasReply;
+  const showReply = hasReply;
   if (showReply) {
     replyHtml = '<div style="margin-top:10px; padding:10px; background:#fdfbf7; border:1px solid #d4af37; border-radius:8px;">'
       + '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">'
-      + '<span style="font-size:10px; font-weight:700; color:#b8860b; text-transform:uppercase;">💡 Respuesta Sugerida:</span>'
+      + '<span style="font-size:10px; font-weight:700; color:#b8860b; text-transform:uppercase;">💬 Respuesta:</span>'
       + '<button class="saved-btn" data-act="say-reply" data-reply="' + escapeHtml(rEn) + '" style="background:#d4af37; color:#fff; padding:2px 6px; font-size:10px; border-radius:4px;">🔊 Escuchar</button>'
       + '</div>'
       + '<div style="font-size:14px; color:#1e293b; font-weight:600;">' + escapeHtml(rEn) + '</div>'
