@@ -1306,3 +1306,806 @@ window.db_learn.push(...[
     ]
   }
 ]);
+
+// ============ TEMA 12: VERBOS MODALES ============
+window.db_learn.push(...[
+  { id: "modal_01", tema: "modales", titulo: "Can / Can't: habilidad y permiso", subtitulo: "El modal más usado en atención al cliente",
+    explicacion: "'Can' se usa para habilidad (poder hacer algo) y para pedir permiso. Después de 'can' el verbo va SIN 'to' (nunca 'I can to go'). Es el modal más usado en atención al cliente.",
+    ejemplos: [
+      { en: "Can you help me?", es: "¿Puede ayudarme?" },
+      { en: "I can speak English", es: "Puedo hablar inglés" },
+      { en: "Can I see your ID?", es: "¿Puedo ver su identificación?" },
+      { en: "I can't come tomorrow", es: "No puedo venir mañana" },
+      { en: "Can I help you?", es: "¿Puedo ayudarle?" }
+    ],
+    errores: [{ mal: "I can to speak English", bien: "I can speak English", razon: "Los modales (can, could, should, will) NUNCA llevan 'to' después." }],
+    regla: "REGLA: can/can't + verbo base (SIN 'to'). 'Can' para habilidad o permiso. 'Can't' = no poder.",
+    relacionados: [{ palabra: "could", nota: "forma más educada de 'can' (¿podría?)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["Can you to help me?", "Can you help me?", "Can you helping me?"], correcta: 1, exp: "Can + verbo base sin 'to'" },
+      { q: "¿Qué significa 'Can I see your ID?'", opciones: ["¿Ves mi ID?", "¿Puedo ver su ID?", "¿Dame tu ID?"], correcta: 1, exp: "Can I = ¿puedo?" }
+    ]
+  },
+  { id: "modal_02", tema: "modales", titulo: "Could: cortesía y pasado", subtitulo: "La versión educada de 'can'",
+    explicacion: "'Could' es la forma cortés de 'can' y también el pasado de 'can'. En hotelería es MUY importante para hacer peticiones educadas: 'Could you help me?' suena mejor que 'Can you help me?'.",
+    ejemplos: [
+      { en: "Could you help me, please?", es: "¿Podría ayudarme, por favor?" },
+      { en: "Could I have the menu?", es: "¿Podría traerme el menú?" },
+      { en: "I couldn't sleep last night", es: "No pude dormir anoche (pasado)" },
+      { en: "Could you repeat that?", es: "¿Podría repetir eso?" }
+    ],
+    errores: [{ mal: "Could you to help me?", bien: "Could you help me?", razon: "Igual que 'can', 'could' NO lleva 'to' después." }],
+    regla: "REGLA: could + verbo base (SIN 'to'). Más educado que 'can'. Pasado de 'can' cuando hablas de habilidad pasada.",
+    relacionados: [{ palabra: "would", nota: "otro modal de cortesía: 'Would you like...?'" }],
+    quiz: [
+      { q: "¿Cuál es más educado?", opciones: ["Can you help me?", "Could you help me?", "Both are equal"], correcta: 1, exp: "Could es más cortés" },
+      { q: "¿Qué significa 'I couldn't sleep'?", opciones: ["No duermo", "No pude dormir", "No dormiré"], correcta: 1, exp: "Couldn't = pasado de can't" }
+    ]
+  },
+  { id: "modal_03", tema: "modales", titulo: "Should: deberías", subtitulo: "Consejos y recomendaciones",
+    explicacion: "'Should' se usa para dar consejos o recomendaciones (deberías). Es más suave que 'must' (deber obligatorio). Muy útil en atención al cliente: 'You should try...'.",
+    ejemplos: [
+      { en: "You should try our tequila", es: "Deberías probar nuestro tequila" },
+      { en: "You shouldn't worry", es: "No deberías preocuparte" },
+      { en: "Should I call a taxi?", es: "¿Debería llamar un taxi?" },
+      { en: "You should see a doctor", es: "Deberías ver a un médico" }
+    ],
+    errores: [{ mal: "You should to see a doctor", bien: "You should see a doctor", razon: "'Should' no lleva 'to'." }],
+    regla: "REGLA: should + verbo base (SIN 'to'). 'Should' = deberías (consejo). 'Shouldn't' = no deberías.",
+    relacionados: [{ palabra: "must", nota: "obligación más fuerte (debes)" }, { palabra: "had better", nota: "más fuerte que should" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["You should to rest", "You should rest", "You should resting"], correcta: 1, exp: "Should + verbo base" },
+      { q: "¿Qué significa 'Should I call a taxi?'", opciones: ["¿Llamé un taxi?", "¿Debería llamar un taxi?", "¿Llamo taxis?"], correcta: 1, exp: "Should I = ¿debería?" }
+    ]
+  },
+  { id: "modal_04", tema: "modales", titulo: "Must / Mustn't: obligación fuerte", subtitulo: "Lo que es obligatorio",
+    explicacion: "'Must' expresa obligación fuerte (deber, tener que). 'Mustn't' significa 'prohibido' (NO 'no deber'). Cuidado: 'mustn't' es muy diferente a 'don't have to'.",
+    ejemplos: [
+      { en: "You must show your passport", es: "Debe mostrar su pasaporte" },
+      { en: "You mustn't smoke here", es: "Está prohibido fumar aquí" },
+      { en: "I must go now", es: "Debo irme ahora" },
+      { en: "Passengers must fasten their seatbelt", es: "Los pasajeros deben abrocharse el cinturón" }
+    ],
+    errores: [{ mal: "You mustn't pay (queriendo decir 'no tienes que pagar')", bien: "You don't have to pay", razon: "'Mustn't' = prohibido. 'Don't have to' = no es necesario." }],
+    regla: "REGLA: must + verbo base = debes (obligación). mustn't + verbo base = prohibido. NO confundir con 'don't have to' (no es necesario).",
+    relacionados: [{ palabra: "mustn't", nota: "prohibido" }, { palabra: "don't have to", nota: "no es necesario" }],
+    quiz: [
+      { q: "¿Qué significa 'You mustn't smoke here'?", opciones: ["No tienes que fumar aquí", "Está prohibido fumar aquí", "Puedes fumar aquí"], correcta: 1, exp: "Mustn't = prohibido" },
+      { q: "¿Cómo se dice 'no tienes que pagar' (no es necesario)?", opciones: ["You mustn't pay", "You don't have to pay", "You can't pay"], correcta: 1, exp: "Don't have to = no es necesario" }
+    ]
+  },
+  { id: "modal_05", tema: "modales", titulo: "May / Might: posibilidad", subtitulo: "Quizás, tal vez",
+    explicacion: "'May' y 'might' expresan posibilidad (puede que, quizás). 'May' es un poco más formal y también se usa para pedir permiso formal. 'Might' es más incierto (menos probable).",
+    ejemplos: [
+      { en: "It may rain later", es: "Puede que llueva más tarde" },
+      { en: "May I come in?", es: "¿Puedo pasar? (formal)" },
+      { en: "She might be late", es: "Puede que ella llegue tarde" },
+      { en: "Might I suggest something?", es: "¿Podría sugerir algo? (muy formal)" }
+    ],
+    errores: [{ mal: "It may to rain", bien: "It may rain", razon: "'May/might' no llevan 'to'." }],
+    regla: "REGLA: may/might + verbo base (SIN 'to'). May = posibilidad (más formal) o permiso formal. Might = posibilidad menos segura.",
+    relacionados: [{ palabra: "maybe", nota: "quizás (adverbio)" }, { palabra: "perhaps", nota: "tal vez (adverbio)" }],
+    quiz: [
+      { q: "¿Qué significa 'It may rain'?", opciones: ["Está lloviendo", "Puede que llueva", "Va a llover seguro"], correcta: 1, exp: "May = posibilidad" },
+      { q: "¿Cuál es más formal para pedir permiso?", opciones: ["Can I come in?", "May I come in?", "Might I come in?"], correcta: 2, exp: "Might I = muy formal" }
+    ]
+  }
+]);
+
+// ============ TEMA 13: CUANTIFICADORES ============
+window.db_learn.push(...[
+  { id: "cuant_01", tema: "cuantificadores", titulo: "Much vs Many: incontable vs contable", subtitulo: "El error más común con cantidades",
+    explicacion: "'Much' se usa con sustantivos INCONTABLES (water, money, time, information). 'Many' se usa con CONTABLES (books, people, cars, rooms). En positivo se prefiere 'a lot of'.",
+    ejemplos: [
+      { en: "How much water?", es: "¿Cuánta agua?" },
+      { en: "How many rooms?", es: "¿Cuántas habitaciones?" },
+      { en: "I don't have much time", es: "No tengo mucho tiempo" },
+      { en: "There are many people", es: "Hay muchas personas" },
+      { en: "A lot of money", es: "Mucho dinero (positivo)" }
+    ],
+    errores: [{ mal: "How many money?", bien: "How much money?", razon: "'Money' es incontable, se usa 'much'. 'How many' solo con contables." }],
+    regla: "REGLA: MUCH + incontable (water, money, time). MANY + contable (books, rooms, people). En positivo se usa 'a lot of' con ambos.",
+    relacionados: [{ palabra: "a lot of", nota: "mucho/muchos (positivo, ambos)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["How many money?", "How much money?", "Both"], correcta: 1, exp: "Money es incontable → much" },
+      { q: "¿Cuál es correcto?", opciones: ["How much rooms?", "How many rooms?", "Both"], correcta: 1, exp: "Rooms es contable → many" }
+    ]
+  },
+  { id: "cuant_02", tema: "cuantificadores", titulo: "Few vs A few / Little vs A little", subtitulo: "La gran diferencia de una sola 'a'",
+    explicacion: "Esta es una de las trampas más grandes del inglés: 'few' = casi ninguno (negativo), 'a few' = algunos (positivo). Lo mismo con 'little' = casi nada vs 'a little' = un poco.",
+    ejemplos: [
+      { en: "I have few friends", es: "Tengo pocos amigos (casi ninguno)" },
+      { en: "I have a few friends", es: "Tengo algunos amigos (positivo)" },
+      { en: "There's little water", es: "Hay poca agua (casi nada)" },
+      { en: "There's a little water", es: "Hay un poco de agua" }
+    ],
+    errores: [{ mal: "I have a few friends (queriendo decir 'casi ninguno')", bien: "I have few friends", razon: "La 'a' cambia el significado: 'few' = casi ninguno, 'a few' = algunos." }],
+    regla: "REGLA: FEW/LITTLE = casi ninguno (negativo). A FEW/A LITTLE = algunos/un poco (positivo). 'Few/little' con incontable 'little', con contable 'few'.",
+    relacionados: [{ palabra: "quite a few", nota: "bastantes (positivo)" }, { palabra: "only a few", nota: "solo unos pocos" }],
+    quiz: [
+      { q: "¿Qué significa 'I have few friends'?", opciones: ["Tengo algunos amigos", "Tengo pocos amigos (casi ninguno)", "Tengo muchos amigos"], correcta: 1, exp: "Few = casi ninguno" },
+      { q: "¿Cómo se dice 'tengo un poco de dinero'?", opciones: ["I have little money", "I have a little money", "I have few money"], correcta: 1, exp: "A little = un poco" }
+    ]
+  },
+  { id: "cuant_03", tema: "cuantificadores", titulo: "Some vs Any", subtitulo: "Afirmativo vs negativo/pregunta",
+    explicacion: "'Some' se usa en oraciones afirmativas. 'Any' se usa en negativas y preguntas. Pero hay excepciones: en preguntas que ofrecen algo se usa 'some' (Would you like some coffee?).",
+    ejemplos: [
+      { en: "I have some water", es: "Tengo algo de agua (afirmativo)" },
+      { en: "I don't have any water", es: "No tengo nada de agua (negativo)" },
+      { en: "Do you have any questions?", es: "¿Tienes alguna pregunta?" },
+      { en: "Would you like some coffee?", es: "¿Quieres café? (ofrecimiento)" }
+    ],
+    errores: [{ mal: "Would you like any coffee?", bien: "Would you like some coffee?", razon: "En ofrecimientos se usa 'some', no 'any'." }],
+    regla: "REGLA: SOME = afirmativas. ANY = negativas y preguntas. EXCEPCIÓN: en ofrecimientos ('Would you like some...?') se usa 'some'.",
+    relacionados: [{ palabra: "something", nota: "algo (afirmativo)" }, { palabra: "anything", nota: "algo/nada (negativo/pregunta)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I don't have some money", "I don't have any money", "Both"], correcta: 1, exp: "Negativo → any" },
+      { q: "¿Cuál es correcto?", opciones: ["Would you like any coffee?", "Would you like some coffee?", "Both"], correcta: 1, exp: "Ofrecimiento → some" }
+    ]
+  },
+  { id: "cuant_04", tema: "cuantificadores", titulo: "Too / Enough / Very", subtitulo: "Exceso, suficiente, muy",
+    explicacion: "'Too' = demasiado (negativo). 'Enough' = suficiente. 'Very' = muy (con adjetivos). El orden es importante: 'too' va ANTES del adjetivo, 'enough' va DESPUÉS.",
+    ejemplos: [
+      { en: "It's too expensive", es: "Es demasiado caro" },
+      { en: "It's cheap enough", es: "Es suficientemente barato" },
+      { en: "It's very expensive", es: "Es muy caro" },
+      { en: "I don't have enough money", es: "No tengo suficiente dinero" }
+    ],
+    errores: [{ mal: "It's enough cheap", bien: "It's cheap enough", razon: "'Enough' va DESPUÉS del adjetivo. 'Too' va ANTES." }],
+    regla: "REGLA: TOO + adjetivo (too expensive). ADJETIVO + ENOUGH (cheap enough). VERY + adjetivo (very expensive).",
+    relacionados: [{ palabra: "too many / too much", nota: "demasiados / demasiado" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["It's enough cheap", "It's cheap enough", "It's too cheap"], correcta: 1, exp: "Enough va después del adjetivo" },
+      { q: "¿Qué significa 'too expensive'?", opciones: ["Muy caro", "Demasiado caro", "Barato"], correcta: 1, exp: "Too = demasiado" }
+    ]
+  }
+]);
+
+// ============ TEMA 14: ADVERBIOS DE TIEMPO ============
+window.db_learn.push(...[
+  { id: "adv_01", tema: "adverbios_tiempo", titulo: "Already / Yet: ya / todavía no", subtitulo: "La posición en la oración importa",
+    explicacion: "'Already' (ya) se usa en afirmativas. 'Yet' (todavía no) se usa en negativas y preguntas. La posición es clave: 'already' va entre auxiliar y verbo, 'yet' va al final.",
+    ejemplos: [
+      { en: "I've already finished", es: "Ya he terminado" },
+      { en: "I haven't finished yet", es: "Todavía no he terminado" },
+      { en: "Have you finished yet?", es: "¿Ya has terminado?" },
+      { en: "She's already left", es: "Ella ya se fue" }
+    ],
+    errores: [{ mal: "I have finished already", bien: "I've already finished", razon: "'Already' suele ir entre auxiliar y verbo. Aunque al final también es aceptable." }],
+    regla: "REGLA: ALREADY = ya (afirmativas, entre auxiliar y verbo). YET = todavía (negativas/preguntas, al final).",
+    relacionados: [{ palabra: "just", nota: "acabar de (I've just arrived)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I haven't finished already", "I haven't finished yet", "I haven't yet finished"], correcta: 1, exp: "Negativas con present perfect → yet al final" },
+      { q: "¿Cuál es correcto?", opciones: ["I've already finished", "I've finished already", "Both are correct"], correcta: 2, exp: "Ambos son correctos, aunque 'already' entre auxiliar y verbo es más común" }
+    ]
+  },
+  { id: "adv_02", tema: "adverbios_tiempo", titulo: "Still: todavía (continuo)", subtitulo: "Algo que continúa",
+    explicacion: "'Still' (todavía, aún) se usa para acciones que continúan. Se diferencia de 'yet' porque 'still' es positivo (sigue pasando) y 'yet' es negativo (no ha pasado).",
+    ejemplos: [
+      { en: "I'm still waiting", es: "Todavía estoy esperando" },
+      { en: "She still works here", es: "Ella todavía trabaja aquí" },
+      { en: "Are you still there?", es: "¿Sigues ahí?" },
+      { en: "It's still raining", es: "Todavía está lloviendo" }
+    ],
+    errores: [{ mal: "I still haven't finished", bien: "I still haven't finished (correcto - énfasis)", razon: "'Still' + negativa = todavía no (con énfasis). Ambas son posibles." }],
+    regla: "REGLA: STILL = todavía/aún (positivo). Posición: antes del verbo principal, después del auxiliar. Se usa para algo que continúa.",
+    relacionados: [{ palabra: "still", nota: "todavía (positivo)" }, { palabra: "yet", nota: "todavía (negativo)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I'm waiting still", "I'm still waiting", "I still wait"], correcta: 1, exp: "Still va antes del verbo principal" },
+      { q: "¿Cuál significa 'todavía trabaja aquí'?", opciones: ["She still works here", "She works yet here", "She yet works here"], correcta: 0, exp: "Still = todavía (positivo)" }
+    ]
+  },
+  { id: "adv_03", tema: "adverbios_tiempo", titulo: "Just: acabar de / solo", subtitulo: "Dos significados importantes",
+    explicacion: "'Just' puede significar 'acabar de' (con present perfect) o 'solo/solamente' según el contexto. Muy usado en inglés cotidiano.",
+    ejemplos: [
+      { en: "I've just arrived", es: "Acabo de llegar" },
+      { en: "Just a moment, please", es: "Solo un momento, por favor" },
+      { en: "She's just left", es: "Ella acaba de salir" },
+      { en: "It's just a suggestion", es: "Es solo una sugerencia" }
+    ],
+    errores: [{ mal: "I just arrived (ambiguo)", bien: "I've just arrived (acabo de llegar)", razon: "Con present perfect 'have just' = acabar de. Sin 'have' = solo/únicamente." }],
+    regla: "REGLA: HAVE JUST + participio = acabar de. JUST = solo/solamente (sin have).",
+    relacionados: [{ palabra: "just now", nota: "ahora mismo" }],
+    quiz: [
+      { q: "¿Qué significa 'I've just arrived'?", opciones: ["Solo llegué", "Acabo de llegar", "Llegaré pronto"], correcta: 1, exp: "Have just + participio = acabar de" },
+      { q: "¿Qué significa 'Just a moment'?", opciones: ["Acabo de llegar", "Solo un momento", "Hace un momento"], correcta: 1, exp: "Just = solo/solamente" }
+    ]
+  },
+  { id: "adv_04", tema: "adverbios_tiempo", titulo: "Ever / Never: alguna vez / nunca", subtitulo: "Experiencias de vida",
+    explicacion: "'Ever' (alguna vez) se usa en preguntas. 'Never' (nunca) se usa en afirmativas (con negación implícita). Muy usado con present perfect para experiencias.",
+    ejemplos: [
+      { en: "Have you ever been to Mexico?", es: "¿Alguna vez has estado en México?" },
+      { en: "I've never been there", es: "Nunca he estado allí" },
+      { en: "It's the best I've ever had", es: "Es lo mejor que he tenido" },
+      { en: "I never drink coffee", es: "Nunca tomo café" }
+    ],
+    errores: [{ mal: "I haven't ever been there", bien: "I've never been there", razon: "En inglés preferimos 'never' (una sola palabra) en lugar de 'haven't ever'." }],
+    regla: "REGLA: EVER = alguna vez (preguntas). NEVER = nunca (afirmativas con negación implícita). Con present perfect para experiencias.",
+    relacionados: [{ palabra: "never", nota: "nunca" }, { palabra: "ever", nota: "alguna vez" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["Have you been ever to Cancún?", "Have you ever been to Cancún?", "Did you ever been to Cancún?"], correcta: 1, exp: "Ever va después del auxiliar" },
+      { q: "¿Cuál es correcto?", opciones: ["I haven't ever been there", "I've never been there", "Both are correct"], correcta: 2, exp: "Ambos son correctos, 'never' es más común" }
+    ]
+  }
+]);
+
+// ============ TEMA 15: GERUNDIO VS INFINITIVO ============
+window.db_learn.push(...[
+  { id: "ger_01", tema: "gerundio_infinitivo", titulo: "Cuándo usar -ing o 'to'", subtitulo: "El infierno de los hispanohablantes",
+    explicacion: "En español se usa el infinitivo (-ar, -er, -ir) después de preposiciones o verbos. En inglés depende del verbo: algunos van con -ing (gerundio) y otros con 'to' (infinitivo). Hay que memorizarlos.",
+    ejemplos: [
+      { en: "I enjoy reading", es: "Disfruto leer (-ing)" },
+      { en: "I want to go", es: "Quiero ir (to)" },
+      { en: "I'm thinking of buying", es: "Estoy pensando en comprar (-ing)" },
+      { en: "I need to work", es: "Necesito trabajar (to)" }
+    ],
+    errores: [{ mal: "I enjoy to read", bien: "I enjoy reading", razon: "'Enjoy' siempre va con -ing (enjoy reading, enjoy eating)." }],
+    regla: "REGLA: los verbos se dividen en dos grupos: los que van con -ing (enjoy, finish, avoid, consider, mind) y los que van con 'to' (want, need, decide, plan, hope).",
+    relacionados: [{ palabra: "after / before / without", nota: "preposiciones van con -ing (after eating)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I enjoy to read", "I enjoy reading", "Both"], correcta: 1, exp: "Enjoy + -ing" },
+      { q: "¿Cuál es correcto?", opciones: ["I want going", "I want to go", "Both"], correcta: 1, exp: "Want + to" }
+    ]
+  },
+  { id: "ger_02", tema: "gerundio_infinitivo", titulo: "Verbos que van con -ing (gerundio)", subtitulo: "Los más comunes",
+    explicacion: "Estos verbos SIEMPRE van seguidos de gerundio (-ing): enjoy, finish, avoid, consider, mind, suggest, recommend, keep, practice, imagine. Hay que memorizarlos.",
+    ejemplos: [
+      { en: "I enjoy cooking", es: "Disfruto cocinar" },
+      { en: "Have you finished eating?", es: "¿Has terminado de comer?" },
+      { en: "Avoid driving in rush hour", es: "Evita conducir en hora pico" },
+      { en: "I don't mind waiting", es: "No me importa esperar" },
+      { en: "I suggest going early", es: "Sugiero ir temprano" }
+    ],
+    errores: [{ mal: "I finished to eat", bien: "I finished eating", razon: "'Finish' va con -ing, no con 'to'." }],
+    regla: "REGLA: verbos con -ing: enjoy, finish, avoid, consider, mind, suggest, recommend, keep, practice, imagine, miss, deny.",
+    relacionados: [{ palabra: "look forward to", nota: "va con -ing: 'look forward to seeing you'" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I finished to eat", "I finished eating", "Both"], correcta: 1, exp: "Finish + -ing" },
+      { q: "¿Cuál es correcto?", opciones: ["I suggest to go early", "I suggest going early", "Both"], correcta: 1, exp: "Suggest + -ing" }
+    ]
+  },
+  { id: "ger_03", tema: "gerundio_infinitivo", titulo: "Verbos que van con 'to' (infinitivo)", subtitulo: "Los más comunes",
+    explicacion: "Estos verbos van seguidos de infinitivo con 'to': want, need, decide, plan, hope, promise, agree, refuse, offer, learn, expect. Son los más intuitivos para hispanohablantes.",
+    ejemplos: [
+      { en: "I want to travel", es: "Quiero viajar" },
+      { en: "I need to sleep", es: "Necesito dormir" },
+      { en: "We decided to stay", es: "Decidimos quedarnos" },
+      { en: "She promised to help", es: "Ella prometió ayudar" },
+      { en: "I learned to swim", es: "Aprendí a nadar" }
+    ],
+    errores: [{ mal: "I want going", bien: "I want to go", razon: "'Want' va con 'to' (want to go)." }],
+    regla: "REGLA: verbos con 'to': want, need, decide, plan, hope, promise, agree, refuse, offer, learn, expect, wish, would like.",
+    relacionados: [{ palabra: "would like", nota: "would like to = me gustaría" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I want going home", "I want to go home", "Both"], correcta: 1, exp: "Want + to" },
+      { q: "¿Cuál es correcto?", opciones: ["We decided staying", "We decided to stay", "Both"], correcta: 1, exp: "Decide + to" }
+    ]
+  },
+  { id: "ger_04", tema: "gerundio_infinitivo", titulo: "Verbos con ambos (cambio de significado)", subtitulo: "El grupo más complicado",
+    explicacion: "Algunos verbos (like, love, hate, remember, forget, stop, try) pueden ir con -ing o con 'to' pero cambian de significado. Este es el grupo más confuso.",
+    ejemplos: [
+      { en: "I stopped smoking", es: "Dejé de fumar (parar de hacerlo)" },
+      { en: "I stopped to smoke", es: "Me detuve para fumar (parar para hacer algo)" },
+      { en: "I remember locking the door", es: "Recuerdo haber cerrado la puerta (el recuerdo)" },
+      { en: "I remembered to lock the door", es: "Me acordé de cerrar la puerta (la acción)" },
+      { en: "I like reading", es: "Me gusta leer (en general)" },
+      { en: "I like to read before bed", es: "Me gusta leer antes de dormir (hábito)" }
+    ],
+    errores: [{ mal: "I stopped to smoke (queriendo decir 'dejé de fumar')", bien: "I stopped smoking", razon: "Stop + -ing = dejar de. Stop + to = parar para." }],
+    regla: "REGLA: STOP + -ing = dejar de. STOP + to = parar para. REMEMBER + -ing = recordar haber hecho. REMEMBER + to = acordarse de hacer.",
+    relacionados: [{ palabra: "try", nota: "try + -ing = probar (experimentar), try + to = intentar" }],
+    quiz: [
+      { q: "¿Cuál significa 'dejé de fumar'?", opciones: ["I stopped to smoke", "I stopped smoking", "Both"], correcta: 1, exp: "Stop + -ing = dejar de" },
+      { q: "¿Cuál significa 'me detuve para fumar'?", opciones: ["I stopped to smoke", "I stopped smoking", "Both"], correcta: 0, exp: "Stop + to = parar para" }
+    ]
+  },
+  { id: "ger_05", tema: "gerundio_infinitivo", titulo: "Preposiciones + -ing", subtitulo: "Después de preposición SIEMPRE -ing",
+    explicacion: "En inglés, después de CUALQUIER preposición (in, on, at, of, about, without, after, before, for), el verbo va en gerundio (-ing). En español, en cambio, se usa el infinitivo.",
+    ejemplos: [
+      { en: "After eating, we went out", es: "Después de comer, salimos" },
+      { en: "I'm thinking about going", es: "Estoy pensando en ir" },
+      { en: "Thank you for coming", es: "Gracias por venir" },
+      { en: "Without saying anything", es: "Sin decir nada" },
+      { en: "Before leaving, check your room", es: "Antes de salir, revisa tu habitación" }
+    ],
+    errores: [{ mal: "After eat", bien: "After eating", razon: "Después de preposición ('after'), el verbo va con -ing." }],
+    regla: "REGLA: cualquier preposición (after, before, without, for, about, in, on, of) + verbo = -ing. NUNCA infinitivo.",
+    relacionados: [{ palabra: "instead of", nota: "instead of going (en vez de ir)" }, { palabra: "look forward to", nota: "look forward to seeing you" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["After eat, we went out", "After eating, we went out", "Both"], correcta: 1, exp: "After + -ing" },
+      { q: "¿Cuál es correcto?", opciones: ["Thank you for come", "Thank you for coming", "Both"], correcta: 1, exp: "For + -ing" }
+    ]
+  }
+]);
+
+// ============ TEMA 16: TAG QUESTIONS ============
+window.db_learn.push(...[
+  { id: "tag_01", tema: "tag_questions", titulo: "¿No es verdad? (isn't it?, aren't you?)", subtitulo: "El equivalente a '¿verdad?' en inglés",
+    explicacion: "Los 'tag questions' son esas mini-preguntas al final de la oración. En español usamos '¿verdad?', '¿no?', '¿cierto?' pero en inglés se forma con el auxiliar opuesto + pronombre.",
+    ejemplos: [
+      { en: "You're from Mexico, aren't you?", es: "Eres de México, ¿verdad?" },
+      { en: "It's hot today, isn't it?", es: "Hace calor hoy, ¿no?" },
+      { en: "You like coffee, don't you?", es: "Te gusta el café, ¿cierto?" },
+      { en: "She doesn't speak English, does she?", es: "Ella no habla inglés, ¿verdad?" }
+    ],
+    errores: [{ mal: "You're from Mexico, no?", bien: "You're from Mexico, aren't you?", razon: "En inglés se forma con el verbo auxiliar opuesto + pronombre, no con 'no?'" }],
+    regla: "REGLA: oración afirmativa → tag negativo (isn't it, aren't you). oración negativa → tag positivo (is it, are you). Se usa el mismo auxiliar de la oración.",
+    relacionados: [{ palabra: "right?", nota: "also possible: 'You're from Mexico, right?'" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["It's hot, no?", "It's hot, isn't it?", "It's hot, isn't?"], correcta: 1, exp: "Afirmativa → tag negativo" },
+      { q: "¿Cuál es correcto?", opciones: ["She doesn't speak English, doesn't she?", "She doesn't speak English, does she?", "She doesn't speak English, no?"], correcta: 1, exp: "Negativa → tag positivo" }
+    ]
+  },
+  { id: "tag_02", tema: "tag_questions", titulo: "Cómo elegir el auxiliar correcto", subtitulo: "El mismo que ya está en la oración",
+    explicacion: "El auxiliar del tag se toma de la oración principal. Si la oración tiene 'is', el tag usa 'isn't' o 'is'. Si tiene 'can', el tag usa 'can' o 'can't'. Si es un verbo simple sin auxiliar, se usa 'do/does/did'.",
+    ejemplos: [
+      { en: "You are a waiter, aren't you?", es: "Eres mesero, ¿verdad?" },
+      { en: "You can drive, can't you?", es: "Puedes conducir, ¿verdad?" },
+      { en: "He likes tequila, doesn't he?", es: "Le gusta el tequila, ¿verdad?" },
+      { en: "They went home, didn't they?", es: "Se fueron a casa, ¿verdad?" }
+    ],
+    errores: [{ mal: "He likes tequila, isn't he?", bien: "He likes tequila, doesn't he?", razon: "El auxiliar debe coincidir con el verbo de la oración principal." }],
+    regla: "REGLA: mismo auxiliar de la oración (is → isn't, can → can't, have → haven't). Si no hay auxiliar, se usa do/does/did.",
+    relacionados: [{ palabra: "did", nota: "para pasado simple: 'You went, didn't you?'" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["He likes tequila, isn't he?", "He likes tequila, doesn't he?", "He likes tequila, don't he?"], correcta: 1, exp: "Verbo simple → do/does" },
+      { q: "¿Cuál es correcto?", opciones: ["They went home, did they?", "They went home, didn't they?", "They went home, weren't they?"], correcta: 1, exp: "Pasado simple → didn't" }
+    ]
+  },
+  { id: "tag_03", tema: "tag_questions", titulo: "Entonación: pregunta o confirmación", subtitulo: "La entonación cambia el significado",
+    explicacion: "La entonación del tag cambia completamente el significado: subiendo al final = pregunta real (no sabes la respuesta), bajando = confirmación (estás casi seguro).",
+    ejemplos: [
+      { en: "You're from Mexico ↗ aren't you? (↗ pregunta)", es: "Eres de México, ¿verdad? (no lo sabes)" },
+      { en: "You're from Mexico ↘ aren't you? (↘ confirmación)", es: "Eres de México, ¿verdad? (estás seguro)" },
+      { en: "It's hot today ↗ isn't it? (busca respuesta)", es: "Hace calor hoy, ¿no?" },
+      { en: "Nice day ↘ isn't it? (conversación)", es: "Bonito día, ¿verdad?" }
+    ],
+    errores: [{ mal: "Usar entonación de pregunta siempre", bien: "Bajar en confirmaciones", razon: "Con entonación descendente el tag es una confirmación, no una pregunta." }],
+    regla: "REGLA: entonación ↗ ascendente = pregunta real. Entonación ↘ descendente = confirmación (busca acuerdo).",
+    relacionados: [{ palabra: "right?", nota: "más informal, siempre suena a pregunta" }],
+    quiz: [
+      { q: "Si alguien dice 'It's a beautiful day, isn't it? ↘', está:", opciones: ["Preguntando genuinamente", "Buscando confirmación/acuerdo", "Siendo sarcástico"], correcta: 1, exp: "Entonación descendente = confirmación" }
+    ]
+  }
+]);
+
+// ============ TEMA 17: REPORTED SPEECH ============
+window.db_learn.push(...[
+  { id: "rep_01", tema: "reported_speech", titulo: "Estilo directo vs indirecto", subtitulo: "Cómo contar lo que alguien dijo",
+    explicacion: "Cuando reportas lo que alguien dijo, los tiempos verbales retroceden (backshift): presente → pasado, will → would, can → could. Los pronombres también cambian.",
+    ejemplos: [
+      { en: "He said, 'I'm tired'", es: "Él dijo: 'Estoy cansado' (directo)" },
+      { en: "He said he was tired", es: "Él dijo que estaba cansado (indirecto)" },
+      { en: "She said, 'I'll come'", es: "Ella dijo: 'Vendré'" },
+      { en: "She said she would come", es: "Ella dijo que vendría" }
+    ],
+    errores: [{ mal: "He said he is tired", bien: "He said he was tired", razon: "En estilo indirecto, el tiempo verbal retrocede: is → was, will → would, can → could." }],
+    regla: "REGLA: backshift (retroceso): present → past, past → past perfect, will → would, can → could, must → had to.",
+    relacionados: [{ palabra: "told", nota: "told + persona: 'He told me he was tired'" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["He said he is tired", "He said he was tired", "Both"], correcta: 1, exp: "Backshift: is → was" },
+      { q: "¿Cómo se reporta 'I'll come'?", opciones: ["She said she'll come", "She said she would come", "Both"], correcta: 1, exp: "Will → would" }
+    ]
+  },
+  { id: "rep_02", tema: "reported_speech", titulo: "Say vs Tell: cuándo usar cada uno", subtitulo: "El error más común",
+    explicacion: "'Tell' SIEMPRE necesita una persona (told me, told him). 'Say' NUNCA lleva persona directamente (said to me, dijo). El error 'he said me' es muy común en hispanohablantes.",
+    ejemplos: [
+      { en: "He told me the truth", es: "Él me dijo la verdad" },
+      { en: "He said the truth (WRONG)", es: "❌ INCORRECTO" },
+      { en: "She said to me that she was tired", es: "Ella me dijo que estaba cansada" },
+      { en: "She told me she was tired", es: "Ella me dijo que estaba cansada (más natural)" }
+    ],
+    errores: [{ mal: "He said me the truth", bien: "He told me the truth", razon: "'Tell' necesita la persona directamente. 'Say' usa 'to me' o nada." }],
+    regla: "REGLA: TELL + persona (told me, told him). SAY + to + persona (said to me) o solo (said the truth).",
+    relacionados: [{ palabra: "ask", nota: "ask + persona: 'He asked me' (preguntar a alguien)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["He said me the truth", "He told me the truth", "Both"], correcta: 1, exp: "Tell + persona" },
+      { q: "¿Cuál es correcto?", opciones: ["She said me she was tired", "She told me she was tired", "Both"], correcta: 1, exp: "Tell + persona" }
+    ]
+  },
+  { id: "rep_03", tema: "reported_speech", titulo: "Preguntas reportadas", subtitulo: "Cómo reportar una pregunta",
+    explicacion: "Para reportar una pregunta se usa 'asked' + if/whether (para preguntas cerradas) o el wh-word (para preguntas abiertas). El orden es afirmativo (sujeto + verbo), no interrogativo.",
+    ejemplos: [
+      { en: "He asked me if I was hungry", es: "Me preguntó si tenía hambre" },
+      { en: "She asked me where I lived", es: "Ella me preguntó dónde vivía" },
+      { en: "He asked, 'Are you coming?'", es: "Él preguntó: '¿Vienes?'" },
+      { en: "He asked if I was coming", es: "Él preguntó si venía" }
+    ],
+    errores: [{ mal: "He asked me where did I live", bien: "He asked me where I lived", razon: "En preguntas reportadas el orden es afirmativo (sujeto + verbo), no interrogativo." }],
+    regla: "REGLA: asked + if/whether + sujeto + verbo (preguntas cerradas). asked + wh-word + sujeto + verbo (preguntas abiertas). SIN do/did auxiliar.",
+    relacionados: [{ palabra: "wanted to know", nota: "He wanted to know where I lived" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["He asked me where did I live", "He asked me where I lived", "Both"], correcta: 1, exp: "Orden afirmativo en reported speech" },
+      { q: "¿Cuál es correcto?", opciones: ["He asked me if was I coming", "He asked me if I was coming", "Both"], correcta: 1, exp: "Sujeto + verbo" }
+    ]
+  },
+  { id: "rep_04", tema: "reported_speech", titulo: "Cambios de pronombres y tiempo", subtitulo: "I → he/she, now → then, today → that day",
+    explicacion: "Además del tiempo verbal, los pronombres y las palabras de tiempo cambian. 'I' → he/she, 'my' → his/her, 'now' → then, 'today' → that day, 'tomorrow' → the next day.",
+    ejemplos: [
+      { en: "'I'll see you tomorrow' → He said he would see me the next day", es: "Dijo que me vería al día siguiente" },
+      { en: "'This is my house' → He said that was his house", es: "Dijo que esa era su casa" },
+      { en: "'I'm here now' → He said he was there then", es: "Dijo que estaba ahí entonces" },
+      { en: "'I love this place' → She said she loved that place", es: "Ella dijo que amaba ese lugar" }
+    ],
+    errores: [{ mal: "He said he'll see me tomorrow", bien: "He said he would see me the next day", razon: "'Tomorrow' cambia a 'the next day', 'here' a 'there', 'this' a 'that'." }],
+    regla: "REGLA: I → he/she. my → his/her. now → then. today → that day. tomorrow → the next day. here → there. this → that. these → those.",
+    relacionados: [{ palabra: "the following day", nota: "alternativa a 'the next day'" }],
+    quiz: [
+      { q: "¿Cómo se reporta 'I'll see you tomorrow'?", opciones: ["He said he'll see me tomorrow", "He said he would see me the next day", "Both"], correcta: 1, exp: "Will → would, tomorrow → the next day" },
+      { q: "¿Cómo se reporta 'this is my house'?", opciones: ["He said this is my house", "He said that was his house", "He said this was my house"], correcta: 1, exp: "This → that, my → his" }
+    ]
+  }
+]);
+
+// ============ TEMA 18: VOZ PASIVA ============
+window.db_learn.push(...[
+  { id: "pasiva_01", tema: "voz_pasiva", titulo: "Voz activa vs voz pasiva", subtitulo: "El sujeto cambia de foco",
+    explicacion: "En voz activa, el sujeto hace la acción. En voz pasiva, el objeto recibe la acción y se convierte en sujeto. Se forma con 'to be' + participio pasado.",
+    ejemplos: [
+      { en: "The chef cooks the food", es: "El chef cocina la comida (activa)" },
+      { en: "The food is cooked by the chef", es: "La comida es cocinada por el chef (pasiva)" },
+      { en: "They clean the rooms daily", es: "Limpian las habitaciones a diario (activa)" },
+      { en: "The rooms are cleaned daily", es: "Las habitaciones son limpiadas a diario (pasiva)" }
+    ],
+    errores: [{ mal: "The food is cook by the chef", bien: "The food is cooked by the chef", razon: "En voz pasiva se usa el participio pasado (cooked), no el verbo base." }],
+    regla: "REGLA: VOZ PASIVA = to be (is/are/was/were) + participio pasado + (by + agente). El objeto se convierte en sujeto.",
+    relacionados: [{ palabra: "by", nota: "el agente va con 'by': 'cooked by the chef'" }],
+    quiz: [
+      { q: "¿Cuál es pasiva?", opciones: ["The chef cooks the food", "The food is cooked by the chef", "Both"], correcta: 1, exp: "To be + participio + by" },
+      { q: "¿Cuál es correcto?", opciones: ["The room is clean daily", "The room is cleaned daily", "Both"], correcta: 1, exp: "To be + participio pasado" }
+    ]
+  },
+  { id: "pasiva_02", tema: "voz_pasiva", titulo: "Pasiva sin agente (muy común)", subtitulo: "Cuando no importa quién hace la acción",
+    explicacion: "En inglés se usa mucho la voz pasiva sin agente cuando no importa quién hace la acción, o cuando se habla de procesos, reglas o servicios. En español se usa la pasiva refleja ('se habla español').",
+    ejemplos: [
+      { en: "English is spoken here", es: "Aquí se habla inglés" },
+      { en: "The hotel was built in 1990", es: "El hotel fue construido en 1990" },
+      { en: "Breakfast is served from 7 to 11", es: "El desayuno se sirve de 7 a 11" },
+      { en: "Credit cards are accepted", es: "Se aceptan tarjetas de crédito" }
+    ],
+    errores: [{ mal: "Here speaks English", bien: "English is spoken here", razon: "En español 'se habla inglés', pero en inglés se usa pasiva: 'English is spoken'." }],
+    regla: "REGLA: para 'se habla/se sirve/se acepta', el inglés usa pasiva: 'is spoken/is served/is accepted'. El agente ('by') se omite cuando no importa.",
+    relacionados: [{ palabra: "se habla", nota: "Spanish 'se habla' = 'is spoken'" }],
+    quiz: [
+      { q: "¿Cómo se dice 'aquí se habla inglés'?", opciones: ["Here speaks English", "English is spoken here", "English speaks here"], correcta: 1, exp: "Pasiva: 'is spoken'" },
+      { q: "¿Cómo se dice 'se aceptan tarjetas'?", opciones: ["Cards accept", "Credit cards are accepted", "Both"], correcta: 1, exp: "Pasiva: 'are accepted'" }
+    ]
+  },
+  { id: "pasiva_03", tema: "voz_pasiva", titulo: "Tiempos de la voz pasiva", subtitulo: "Pasado, presente, futuro, modales",
+    explicacion: "La voz pasiva puede usarse en cualquier tiempo verbal. Solo se conjuga el verbo 'to be' y el participio pasado queda fijo.",
+    ejemplos: [
+      { en: "The room is cleaned every day", es: "La habitación se limpia cada día (presente)" },
+      { en: "The room was cleaned yesterday", es: "La habitación se limpió ayer (pasado)" },
+      { en: "The room will be cleaned tomorrow", es: "La habitación se limpiará mañana (futuro)" },
+      { en: "The room must be cleaned", es: "La habitación debe ser limpiada (modal)" }
+    ],
+    errores: [{ mal: "The room was clean yesterday", bien: "The room was cleaned yesterday", razon: "Si es acción (alguien la limpió) se usa 'cleaned'. Si es estado (estaba limpia) se usa 'clean' (adjetivo)." }],
+    regla: "REGLA: presente = is/are + participio. Pasado = was/were + participio. Futuro = will be + participio. Modales = must/can/should + be + participio.",
+    relacionados: [{ palabra: "was cleaned", nota: "pasado: fue limpiada" }],
+    quiz: [
+      { q: "¿Cuál es futuro pasivo?", opciones: ["The room is cleaned", "The room will be cleaned", "The room was cleaned"], correcta: 1, exp: "Futuro: will be + participio" },
+      { q: "¿Cuál es correcto?", opciones: ["The room must cleaned", "The room must be cleaned", "Both"], correcta: 1, exp: "Modal + be + participio" }
+    ]
+  }
+]);
+
+// ============ TEMA 19: VERBOS DE COMUNICACIÓN ============
+window.db_learn.push(...[
+  { id: "com_01", tema: "verbos_comunicacion", titulo: "Say vs Tell", subtitulo: "El error más persistente de los hispanohablantes",
+    explicacion: "'Tell' SIEMPRE lleva persona (told me, told him, told Maria). 'Say' NO lleva persona directamente (se dice 'said to me' o solo 'said'). Esta es la regla que más cuesta a hispanohablantes.",
+    ejemplos: [
+      { en: "He told me the truth", es: "Él me dijo la verdad" },
+      { en: "He said to me the truth (raro)", es: "Él me dijo la verdad (poco natural)" },
+      { en: "She said she was tired", es: "Ella dijo que estaba cansada" },
+      { en: "She told me she was tired", es: "Ella me dijo que estaba cansada (más natural)" },
+      { en: "What did you say?", es: "¿Qué dijiste?" }
+    ],
+    errores: [{ mal: "He said me the truth", bien: "He told me the truth", razon: "'Tell' + persona (told me). 'Say' + to + persona o sin persona." }],
+    regla: "REGLA: TELL + persona (told me, told him). SAY + to + persona (said to me) o sin persona (said). Nunca 'said me'.",
+    relacionados: [{ palabra: "ask", nota: "ask + persona: 'He asked me' (preguntar a alguien)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["He said me the truth", "He told me the truth", "Both"], correcta: 1, exp: "Tell + persona" },
+      { q: "¿Cuál es correcto?", opciones: ["She said she was tired", "She told she was tired", "Both"], correcta: 0, exp: "Say sin persona (o said to me)" }
+    ]
+  },
+  { id: "com_02", tema: "verbos_comunicacion", titulo: "Speak vs Talk", subtitulo: "Hablar (idioma) vs conversar",
+    explicacion: "'Speak' se usa para idiomas (speak English), situaciones formales (speak to the manager), o hablar en público. 'Talk' se usa para conversaciones informales (talk to a friend).",
+    ejemplos: [
+      { en: "I speak English and Spanish", es: "Hablo inglés y español" },
+      { en: "Can I speak to the manager?", es: "¿Puedo hablar con el gerente? (formal)" },
+      { en: "Let's talk about your trip", es: "Hablemos de tu viaje (informal)" },
+      { en: "I need to talk to you", es: "Necesito hablar contigo (informal)" }
+    ],
+    errores: [{ mal: "I speak to my friend (informal)", bien: "I talk to my friend", razon: "'Speak' es más formal. 'Talk' es informal/conversación." }],
+    regla: "REGLA: SPEAK + idioma (speak English), o formal (speak to the manager). TALK = conversar (informal). 'Talk to' o 'talk with'.",
+    relacionados: [{ palabra: "talk to / talk with", nota: "talk to (EE.UU.), talk with (UK)" }],
+    quiz: [
+      { q: "¿Cuál usarías para 'hablo inglés'?", opciones: ["I talk English", "I speak English", "Both"], correcta: 1, exp: "Idioma → speak" },
+      { q: "¿Cuál es más formal?", opciones: ["Can I talk to the manager?", "Can I speak to the manager?", "Both are equal"], correcta: 1, exp: "Speak es más formal" }
+    ]
+  },
+  { id: "com_03", tema: "verbos_comunicacion", titulo: "Say / Tell / Speak / Talk en contexto", subtitulo: "Cuándo usar cada uno",
+    explicacion: "En resumen: 'tell' lleva persona, 'say' no lleva persona (o lleva 'to'), 'speak' es formal o idioma, 'talk' es conversación informal. La regla es simple pero hay que memorizarla.",
+    ejemplos: [
+      { en: "He told me he was sick", es: "Él me dijo que estaba enfermo" },
+      { en: "He said he was sick", es: "Él dijo que estaba enfermo" },
+      { en: "She speaks three languages", es: "Ella habla tres idiomas" },
+      { en: "We talked for two hours", es: "Conversamos por dos horas" }
+    ],
+    errores: [{ mal: "She talks English", bien: "She speaks English", razon: "Para idiomas se usa 'speak', no 'talk'." }],
+    regla: "REGLA: TELL + persona. SAY (sin persona). SPEAK (idioma, formal). TALK (conversación, informal).",
+    relacionados: [{ palabra: "communicate", nota: "comunicar (formal, ambos)" }],
+    quiz: [
+      { q: "¿Cuál es correcto para un idioma?", opciones: ["She talks English", "She speaks English", "Both"], correcta: 1, exp: "Idiomas → speak" },
+      { q: "¿Cuál es correcto?", opciones: ["He told me the news", "He said me the news", "Both"], correcta: 0, exp: "Tell + persona" }
+    ]
+  },
+  { id: "com_04", tema: "verbos_comunicacion", titulo: "Ask vs Question vs Request", subtitulo: "Preguntar, cuestionar, solicitar",
+    explicacion: "'Ask' es la forma general de preguntar. 'Question' como verbo es cuestionar (dudar de algo). 'Request' es solicitar formalmente.",
+    ejemplos: [
+      { en: "I asked him a question", es: "Le hice una pregunta" },
+      { en: "I questioned his decision", es: "Cuestioné su decisión" },
+      { en: "I requested a late check-out", es: "Solicité un check-out tardío" },
+      { en: "Can I ask you something?", es: "¿Puedo preguntarte algo?" }
+    ],
+    errores: [{ mal: "I asked him a question to him", bien: "I asked him a question", razon: "'Ask' puede llevar la persona directamente sin 'to'." }],
+    regla: "REGLA: ASK + persona + pregunta (ask him a question). QUESTION = cuestionar. REQUEST = solicitar (formal).",
+    relacionados: [{ palabra: "inquire", nota: "preguntar (formal)" }, { palabra: "beg", nota: "rogar" }],
+    quiz: [
+      { q: "¿Cuál significa 'pregunté'?", opciones: ["I questioned", "I asked", "I requested"], correcta: 1, exp: "Ask = preguntar" },
+      { q: "¿Cuál significa 'cuestioné'?", opciones: ["I asked", "I questioned", "I requested"], correcta: 1, exp: "Question (verbo) = cuestionar" }
+    ]
+  }
+]);
+
+// ============ TEMA 20: USED TO VS BE USED TO ============
+window.db_learn.push(...[
+  { id: "used_01", tema: "used_to", titulo: "Used to: solía (pasado)", subtitulo: "Hábitos del pasado que ya no haces",
+    explicacion: "'Used to' + verbo base describe un hábito del pasado que ya no haces o un estado que cambió. En español equivale a 'solía' o al pretérito imperfecto (antes hacía).",
+    ejemplos: [
+      { en: "I used to smoke", es: "Solía fumar (ya no fumo)" },
+      { en: "She used to live in Cancún", es: "Ella solía vivir en Cancún" },
+      { en: "We used to go to the beach every weekend", es: "Solíamos ir a la playa cada fin de semana" },
+      { en: "I didn't use to like coffee", es: "Antes no me gustaba el café" }
+    ],
+    errores: [{ mal: "I use to smoke (presente)", bien: "I used to smoke (pasado)", razon: "En 'used to' del pasado se escribe con -d: 'used to'. Sin -d es presente (use to)." }],
+    regla: "REGLA: USED TO + verbo base = solía (pasado que ya no es). Negativo: didn't use to. Pregunta: Did you use to...?",
+    relacionados: [{ palabra: "would (past)", nota: "también para hábitos del pasado: 'I would go every summer'" }],
+    quiz: [
+      { q: "¿Qué significa 'I used to smoke'?", opciones: ["Fumo actualmente", "Solía fumar (ya no)", "Fumaré"], correcta: 1, exp: "Used to = pasado que ya no" },
+      { q: "¿Cuál es correcto?", opciones: ["I use to smoke when I was young", "I used to smoke when I was young", "Both"], correcta: 1, exp: "Pasado → used to" }
+    ]
+  },
+  { id: "used_02", tema: "used_to", titulo: "Be used to: estar acostumbrado a", subtitulo: "Adaptación presente",
+    explicacion: "'Be used to' + verbo-ing (o sustantivo) significa 'estar acostumbrado a'. Es completamente diferente de 'used to' (solía). Este es el error más grande.",
+    ejemplos: [
+      { en: "I'm used to the heat", es: "Estoy acostumbrado al calor" },
+      { en: "I'm used to working long hours", es: "Estoy acostumbrado a trabajar largas horas" },
+      { en: "I'm not used to spicy food", es: "No estoy acostumbrado a la comida picante" },
+      { en: "She got used to the humidity", es: "Ella se acostumbró a la humedad" }
+    ],
+    errores: [{ mal: "I'm used to work long hours", bien: "I'm used to working long hours", razon: "Después de 'used to' en 'be used to' se usa -ing (gerundio) o sustantivo, no verbo base." }],
+    regla: "REGLA: BE USED TO + sustantivo o verbo-ing = estar acostumbrado a. GET USED TO = acostumbrarse.",
+    relacionados: [{ palabra: "get used to", nota: "acostumbrarse (proceso)" }],
+    quiz: [
+      { q: "¿Qué significa 'I'm used to the heat'?", opciones: ["Solía estar en el calor", "Estoy acostumbrado al calor", "Voy a estar en el calor"], correcta: 1, exp: "Be used to = estar acostumbrado" },
+      { q: "¿Cuál es correcto?", opciones: ["I'm used to work long hours", "I'm used to working long hours", "Both"], correcta: 1, exp: "Be used to + -ing" }
+    ]
+  },
+  { id: "used_03", tema: "used_to", titulo: "Used to vs Would (comparación)", subtitulo: "Cuándo usar cada uno para hábitos pasados",
+    explicacion: "'Used to' y 'would' pueden describir hábitos del pasado. 'Would' se usa para acciones repetidas (we would go), mientras 'used to' se usa para estados (used to be, used to have) y acciones.",
+    ejemplos: [
+      { en: "I used to live in Cancún", es: "Solía vivir en Cancún (estado)" },
+      { en: "I would go to the beach every day", es: "Solía ir a la playa todos los días (acción repetida)" },
+      { en: "I used to have a dog", es: "Solía tener un perro (estado)" },
+      { en: "We would play on the beach", es: "Solíamos jugar en la playa (acción repetida)" }
+    ],
+    errores: [{ mal: "I would live in Cancún (queriendo decir 'vivía')", bien: "I used to live in Cancún", razon: "'Would' NO se usa con estados (be, have, live, etc.) en pasado. Solo acciones repetidas." }],
+    regla: "REGLA: USED TO = estados + acciones. WOULD = solo acciones repetidas (no estados). 'Would' NO se usa con 'be, have, live, know, love' etc.",
+    relacionados: [{ palabra: "used to", nota: "más versátil que 'would'" }],
+    quiz: [
+      { q: "¿Cuál es correcto para 'vivía en Cancún'?", opciones: ["I would live in Cancún", "I used to live in Cancún", "Both"], correcta: 1, exp: "Live es estado → solo used to" },
+      { q: "¿Cuál es correcto para 'iba a la playa todos los días'?", opciones: ["I would go to the beach every day", "I used to go to the beach every day", "Both"], correcta: 2, exp: "Go es acción repetida → ambos" }
+    ]
+  }
+]);
+
+// ============ TEMA 21: MUST VS HAVE TO ============
+window.db_learn.push(...[
+  { id: "must_01", tema: "must_have_to", titulo: "Must vs Have to: obligación", subtitulo: "Diferencia sutil pero importante",
+    explicacion: "'Must' expresa obligación INTERNA (tú decides, sientes que debes). 'Have to' expresa obligación EXTERNA (reglas, leyes, alguien te obliga). En español ambos son 'tener que'.",
+    ejemplos: [
+      { en: "I must finish this (yo decido)", es: "Debo terminar esto (obligación interna)" },
+      { en: "I have to wear a uniform (regla del hotel)", es: "Tengo que usar uniforme (obligación externa)" },
+      { en: "You must try the tequila (recomendación)", es: "Debes probar el tequila" },
+      { en: "You have to show your passport (ley)", es: "Tienes que mostrar tu pasaporte" }
+    ],
+    errores: [{ mal: "Usar must siempre", bien: "Have to para reglas externas, must para obligaciones personales", razon: "En inglés la diferencia es importante: must = interno, have to = externo." }],
+    regla: "REGLA: MUST = obligación interna (yo decido). HAVE TO = obligación externa (reglas, leyes, otros).",
+    relacionados: [{ palabra: "should", nota: "consejo (deberías)" }],
+    quiz: [
+      { q: "Si es una REGLA del hotel, usas:", opciones: ["must", "have to", "should"], correcta: 1, exp: "Regla externa → have to" },
+      { q: "Si es tu DECISIÓN personal, usas:", opciones: ["must", "have to", "should"], correcta: 0, exp: "Obligación interna → must" }
+    ]
+  },
+  { id: "must_02", tema: "must_have_to", titulo: "Mustn't vs Don't have to", subtitulo: "Prohibido vs no es necesario",
+    explicacion: "Esta es la diferencia más crítica: 'mustn't' = PROHIBIDO (no puedes). 'Don't have to' = NO ES NECESARIO (puedes hacerlo si quieres, pero no es obligatorio).",
+    ejemplos: [
+      { en: "You mustn't smoke here", es: "Está PROHIBIDO fumar aquí" },
+      { en: "You don't have to smoke", es: "NO es necesario fumar (puedes no hacerlo)" },
+      { en: "You mustn't park here", es: "NO puedes estacionar aquí (prohibido)" },
+      { en: "You don't have to park there", es: "NO tienes que estacionar allí (puedes otro lugar)" }
+    ],
+    errores: [{ mal: "You mustn't pay (queriendo decir 'no tienes que pagar')", bien: "You don't have to pay", razon: "'Mustn't' = prohibido. 'Don't have to' = no es necesario." }],
+    regla: "REGLA: MUSTN'T = PROHIBIDO (no puedes). DON'T HAVE TO = no es necesario (puedes si quieres).",
+    relacionados: [{ palabra: "can't", nota: "no puedes (también prohibición)" }],
+    quiz: [
+      { q: "¿Qué significa 'You mustn't smoke here'?", opciones: ["No tienes que fumar aquí", "Está prohibido fumar aquí", "Puedes fumar"], correcta: 1, exp: "Mustn't = prohibido" },
+      { q: "¿Cómo se dice 'no es necesario pagar'?", opciones: ["You mustn't pay", "You don't have to pay", "Both"], correcta: 1, exp: "Don't have to = no es necesario" }
+    ]
+  },
+  { id: "must_03", tema: "must_have_to", titulo: "Must (deducción) vs Have to (obligación)", subtitulo: "Otro uso de must: deducir",
+    explicacion: "'Must' también se usa para DEDUCIR (suposición lógica, como 'debe de ser'). 'Have to' NO se usa para deducciones.",
+    ejemplos: [
+      { en: "He must be tired (deducción)", es: "Debe estar cansado (deduzco)" },
+      { en: "She must be the manager (deducción)", es: "Debe ser la gerente (deduzco)" },
+      { en: "You must be hungry (deducción)", es: "Debes tener hambre (deduzco)" },
+      { en: "He has to work today (obligación)", es: "Tiene que trabajar hoy (obligación)" }
+    ],
+    errores: [{ mal: "He has to be tired (deducción)", bien: "He must be tired (deducción)", razon: "Para deducciones se usa 'must', no 'have to'." }],
+    regla: "REGLA: MUST = deducción (debe de ser) O obligación interna. HAVE TO = solo obligación externa. Para deducciones, SIEMPRE must.",
+    relacionados: [{ palabra: "must be", nota: "debe de ser (deducción)" }],
+    quiz: [
+      { q: "¿Cuál es correcto para 'debe de estar cansado' (deducción)?", opciones: ["He has to be tired", "He must be tired", "Both"], correcta: 1, exp: "Deducción → must" },
+      { q: "¿Cuál es correcto para 'tiene que trabajar' (obligación)?", opciones: ["He must work", "He has to work", "Both"], correcta: 2, exp: "Obligación externa → has to (must también puede)" }
+    ]
+  }
+]);
+
+// ============ TEMA 22: PREPOSICIONES CON VERBOS ============
+window.db_learn.push(...[
+  { id: "prepverb_01", tema: "preposiciones_verbos", titulo: "Arrive IN / Arrive AT", subtitulo: "Llegar a un lugar",
+    explicacion: "Para llegar a un lugar se usa 'arrive in' (ciudades/países) o 'arrive at' (lugares específicos). NUNCA 'arrive to' (error muy común).",
+    ejemplos: [
+      { en: "I arrived in Cancún", es: "Llegué a Cancún (ciudad)" },
+      { en: "I arrived at the hotel", es: "Llegué al hotel (lugar específico)" },
+      { en: "When did you arrive?", es: "¿Cuándo llegaste?" },
+      { en: "We arrived at the airport", es: "Llegamos al aeropuerto" }
+    ],
+    errores: [{ mal: "I arrived to Cancún", bien: "I arrived in Cancún", razon: "Nunca 'arrive to'. Se usa 'in' (ciudades/países) o 'at' (lugares específicos)." }],
+    regla: "REGLA: ARRIVE IN + ciudad/país. ARRIVE AT + lugar específico (hotel, aeropuerto, restaurante). ARRIVE + solo (sin preposición).",
+    relacionados: [{ palabra: "get to", nota: "llegar a (más informal): 'I got to the hotel'" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I arrived to Cancún", "I arrived in Cancún", "Both"], correcta: 1, exp: "Ciudad → arrive in" },
+      { q: "¿Cuál es correcto?", opciones: ["I arrived to the hotel", "I arrived at the hotel", "Both"], correcta: 1, exp: "Lugar específico → arrive at" }
+    ]
+  },
+  { id: "prepverb_02", tema: "preposiciones_verbos", titulo: "Depend ON / Wait FOR / Agree WITH", subtitulo: "Preposiciones fijas con verbos comunes",
+    explicacion: "En inglés cada verbo tiene su preposición fija. 'Depend on' (depender de), 'wait for' (esperar), 'agree with' (estar de acuerdo con). Estas son las más usadas y las que más se equivocan.",
+    ejemplos: [
+      { en: "It depends on the weather", es: "Depende del clima" },
+      { en: "I'm waiting for the bus", es: "Estoy esperando el autobús" },
+      { en: "I agree with you", es: "Estoy de acuerdo contigo" },
+      { en: "Listen to me", es: "Escúchame" }
+    ],
+    errores: [{ mal: "It depends the weather", bien: "It depends on the weather", razon: "'Depend' SIEMPRE lleva 'on'. 'Wait' SIEMPRE lleva 'for'. 'Agree' lleva 'with'." }],
+    regla: "REGLA: DEPEND ON, WAIT FOR, AGREE WITH, LISTEN TO, ASK FOR, LOOK AT, LOOK FOR, BELIEVE IN.",
+    relacionados: [{ palabra: "wait for", nota: "esperar a (persona o cosa)" }, { palabra: "ask for", nota: "pedir algo" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["It depends the weather", "It depends on the weather", "Both"], correcta: 1, exp: "Depend on" },
+      { q: "¿Cuál es correcto?", opciones: ["I'm waiting the bus", "I'm waiting for the bus", "Both"], correcta: 1, exp: "Wait for" },
+      { q: "¿Cuál es correcto?", opciones: ["I agree you", "I agree with you", "Both"], correcta: 1, exp: "Agree with" }
+    ]
+  },
+  { id: "prepverb_03", tema: "preposiciones_verbos", titulo: "Good AT / Afraid OF / Interested IN", subtitulo: "Adjetivo + preposición",
+    explicacion: "Los adjetivos también llevan preposiciones fijas. 'Good at' (bueno en), 'afraid of' (asustado de), 'interested in' (interesado en). Muy comunes en conversaciones.",
+    ejemplos: [
+      { en: "I'm good at math", es: "Soy bueno en matemáticas" },
+      { en: "I'm afraid of heights", es: "Tengo miedo a las alturas" },
+      { en: "I'm interested in the tour", es: "Estoy interesado en el tour" },
+      { en: "She's proud of her work", es: "Ella está orgullosa de su trabajo" }
+    ],
+    errores: [{ mal: "I'm good in math", bien: "I'm good at math", razon: "'Good at' (no 'good in'). 'Afraid of' (no 'afraid from')." }],
+    regla: "REGLA: GOOD AT, AFRAID OF, INTERESTED IN, PROUD OF, DEPENDS ON, TIRED OF, HAPPY WITH, WORRIED ABOUT.",
+    relacionados: [{ palabra: "good at", nota: "bueno en (habilidad)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["I'm good in math", "I'm good at math", "Both"], correcta: 1, exp: "Good at" },
+      { q: "¿Cuál es correcto?", opciones: ["I'm afraid of heights", "I'm afraid from heights", "Both"], correcta: 0, exp: "Afraid of" },
+      { q: "¿Cuál es correcto?", opciones: ["Interested on the tour", "Interested in the tour", "Both"], correcta: 1, exp: "Interested in" }
+    ]
+  },
+  { id: "prepverb_04", tema: "preposiciones_verbos", titulo: "Look AT / Look FOR / Look AFTER", subtitulo: "El verbo 'look' con 3 preposiciones diferentes",
+    explicacion: "'Look' cambia completamente de significado según la preposición: 'look at' = mirar, 'look for' = buscar, 'look after' = cuidar. Muy importante no confundirlos.",
+    ejemplos: [
+      { en: "Look at this photo", es: "Mira esta foto" },
+      { en: "I'm looking for my keys", es: "Estoy buscando mis llaves" },
+      { en: "Can you look after my bag?", es: "¿Puedes cuidar mi bolsa?" },
+      { en: "Look for the sign", es: "Busca el letrero" }
+    ],
+    errores: [{ mal: "Look for the photo (queriendo decir 'mira la foto')", bien: "Look at the photo", razon: "'Look at' = mirar. 'Look for' = buscar. 'Look after' = cuidar." }],
+    regla: "REGLA: LOOK AT = mirar. LOOK FOR = buscar. LOOK AFTER = cuidar.",
+    relacionados: [{ palabra: "look forward to", nota: "esperar con ganas" }],
+    quiz: [
+      { q: "¿Cuál significa 'buscar'?", opciones: ["Look at", "Look for", "Look after"], correcta: 1, exp: "Look for = buscar" },
+      { q: "¿Cuál significa 'mirar'?", opciones: ["Look at", "Look for", "Look after"], correcta: 0, exp: "Look at = mirar" },
+      { q: "¿Cuál significa 'cuidar'?", opciones: ["Look at", "Look for", "Look after"], correcta: 2, exp: "Look after = cuidar" }
+    ]
+  },
+  { id: "prepverb_05", tema: "preposiciones_verbos", titulo: "Turn ON / Turn OFF / Turn INTO", subtitulo: "El verbo 'turn' con preposiciones",
+    explicacion: "'Turn' cambia de significado según la preposición: 'turn on' = encender, 'turn off' = apagar, 'turn into' = convertirse en. También 'turn' solo = girar.",
+    ejemplos: [
+      { en: "Turn on the lights", es: "Enciende las luces" },
+      { en: "Turn off the TV", es: "Apaga la TV" },
+      { en: "Turn left at the corner", es: "Gira a la izquierda en la esquina" },
+      { en: "The caterpillar turned into a butterfly", es: "La oruga se convirtió en mariposa" }
+    ],
+    errores: [{ mal: "Open the lights", bien: "Turn on the lights", razon: "Para luces/aparatos se usa 'turn on/off', no 'open/close'." }],
+    regla: "REGLA: TURN ON = encender. TURN OFF = apagar. TURN INTO = convertirse en. TURN = girar.",
+    relacionados: [{ palabra: "switch on/off", nota: "encender/apagar (interruptor)" }],
+    quiz: [
+      { q: "¿Cómo se dice 'apaga la luz'?", opciones: ["Close the light", "Turn off the light", "Turn on the light"], correcta: 1, exp: "Turn off = apagar" },
+      { q: "¿Qué significa 'turn into'?", opciones: ["Encender", "Apagar", "Convertirse en"], correcta: 2, exp: "Turn into = convertirse en" }
+    ]
+  }
+]);
+
+// ============ TEMA 23: MAKE VS DO (PROFUNDIZACIÓN) ============
+window.db_learn.push(...[
+  { id: "makedo_01", tema: "make_do", titulo: "Make: crear, producir, causar", subtitulo: "Lo que se CREA o PRODUCE",
+    explicacion: "Regla práctica: 'make' se usa para cosas que se CREAN, se PRODUCEN, o se CAUSAN. Comidas, decisiones, dinero, ruido, errores, amigos.",
+    ejemplos: [
+      { en: "Make a cake", es: "Hacer un pastel (crear)" },
+      { en: "Make a decision", es: "Tomar una decisión" },
+      { en: "Make money", es: "Ganar dinero" },
+      { en: "Make a reservation", es: "Hacer una reservación (hotel)" },
+      { en: "Make a mistake", es: "Cometer un error" },
+      { en: "Make noise", es: "Hacer ruido" }
+    ],
+    errores: [{ mal: "Do a reservation", bien: "Make a reservation", razon: "'Make' para crear o producir. Las reservaciones se hacen con 'make'." }],
+    regla: "REGLA: MAKE = crear/producir/causar. Ej: make a cake, make a decision, make money, make a reservation, make a mistake, make noise, make friends.",
+    relacionados: [{ palabra: "create", nota: "crear (más formal)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["Do a reservation", "Make a reservation", "Both"], correcta: 1, exp: "Make a reservation" },
+      { q: "¿Cuál es correcto?", opciones: ["Do a mistake", "Make a mistake", "Both"], correcta: 1, exp: "Make a mistake" }
+    ]
+  },
+  { id: "makedo_02", tema: "make_do", titulo: "Do: realizar, ejecutar", subtitulo: "Lo que se REALIZA o EJECUTA",
+    explicacion: "'Do' se usa para acciones, tareas, trabajos, y actividades generales. No se crea nada nuevo, solo se ejecuta.",
+    ejemplos: [
+      { en: "Do your homework", es: "Hacer tu tarea" },
+      { en: "Do the dishes", es: "Lavar los platos" },
+      { en: "Do exercise", es: "Hacer ejercicio" },
+      { en: "Do your job", es: "Hacer tu trabajo" },
+      { en: "Do the cleaning", es: "Hacer la limpieza" },
+      { en: "Do a favor", es: "Hacer un favor" }
+    ],
+    errores: [{ mal: "Make exercise", bien: "Do exercise", razon: "'Do' para acciones y tareas. El ejercicio se hace con 'do'." }],
+    regla: "REGLA: DO = realizar/ejecutar tareas. Ej: do homework, do the dishes, do exercise, do your job, do the shopping, do a favor.",
+    relacionados: [{ palabra: "perform", nota: "realizar (más formal)" }],
+    quiz: [
+      { q: "¿Cuál es correcto?", opciones: ["Make exercise", "Do exercise", "Both"], correcta: 1, exp: "Do exercise" },
+      { q: "¿Cuál es correcto?", opciones: ["Make your homework", "Do your homework", "Both"], correcta: 1, exp: "Do homework" }
+    ]
+  },
+  { id: "makedo_03", tema: "make_do", titulo: "Casos especiales y memoria", subtitulo: "Excepciones que hay que memorizar",
+    explicacion: "Algunos casos no siguen la regla lógica y hay que memorizarlos. Los más importantes: 'make the bed' (tender la cama), 'do the laundry' (lavar la ropa), 'make breakfast' (preparar el desayuno) pero 'do the shopping' (hacer las compras).",
+    ejemplos: [
+      { en: "Make the bed", es: "Tender la cama" },
+      { en: "Do the laundry", es: "Lavar la ropa" },
+      { en: "Make breakfast", es: "Preparar el desayuno" },
+      { en: "Do the shopping", es: "Hacer las compras" },
+      { en: "Make the coffee", es: "Preparar el café" },
+      { en: "Do the ironing", es: "Planchar la ropa" }
+    ],
+    errores: [{ mal: "Do the bed", bien: "Make the bed", razon: "Aunque no creas nada nuevo, se dice 'make the bed' (tender la cama)." }],
+    regla: "REGLA: excepciones importantes. MAKE THE BED, MAKE BREAKFAST, MAKE THE COFFEE. DO THE LAUNDRY, DO THE SHOPPING, DO THE IRONING.",
+    relacionados: [{ palabra: "make the bed", nota: "tender la cama (hotelería)" }],
+    quiz: [
+      { q: "¿Cómo se dice 'tender la cama'?", opciones: ["Do the bed", "Make the bed", "Both"], correcta: 1, exp: "Make the bed" },
+      { q: "¿Cómo se dice 'lavar la ropa'?", opciones: ["Make the laundry", "Do the laundry", "Both"], correcta: 1, exp: "Do the laundry" }
+    ]
+  }
+]);
+
+// Marcar como disponible globalmente
+window.db_learn = window.db_learn;

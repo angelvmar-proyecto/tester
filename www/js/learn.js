@@ -13,7 +13,19 @@ window.Learn.TOPICS = {
   pronunciacion: { icon: '🗣️', label: 'Pronunciación' },
   plurales: { icon: '🔢', label: 'Plurales' },
   pronunciacion_ed: { icon: '📢', label: 'Pronunciación -ED' },
-  sonidos_parecidos: { icon: '👂', label: 'Sonidos parecidos' }
+  sonidos_parecidos: { icon: '👂', label: 'Sonidos parecidos' },
+  modales: { icon: '🔧', label: 'Verbos modales' },
+  cuantificadores: { icon: '📊', label: 'Cuantificadores' },
+  adverbios_tiempo: { icon: '⏱️', label: 'Adverbios de tiempo' },
+  gerundio_infinitivo: { icon: '🔀', label: 'Gerundio vs infinitivo' },
+  tag_questions: { icon: '❓', label: 'Tag questions' },
+  reported_speech: { icon: '💬', label: 'Reported speech' },
+  voz_pasiva: { icon: '🔄', label: 'Voz pasiva' },
+  verbos_comunicacion: { icon: '🗣️', label: 'Verbos de comunicación' },
+  used_to: { icon: '📅', label: 'Used to / Be used to' },
+  must_have_to: { icon: '⚖️', label: 'Must vs Have to' },
+  preposiciones_verbos: { icon: '🔗', label: 'Preposiciones con verbos' },
+  make_do: { icon: '⚙️', label: 'Make vs Do' }
 };
 window.Learn.currentTopic = 'all';
 window.Learn.currentLesson = null;
