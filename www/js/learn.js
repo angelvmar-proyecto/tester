@@ -278,6 +278,8 @@ window.Learn.setTopic = function(topic) {
   window.Learn.currentTopic = topic;
   window.Learn.renderTopics();
   window.Learn.renderLessonList();
+  // Scroll al inicio para que el usuario vea la nueva lista
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 };
 
 window.Learn.attachEvents = function() {
