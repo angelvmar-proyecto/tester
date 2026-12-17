@@ -278,8 +278,11 @@ window.Learn.setTopic = function(topic) {
   window.Learn.currentTopic = topic;
   window.Learn.renderTopics();
   window.Learn.renderLessonList();
-  // Scroll al inicio para que el usuario vea la nueva lista
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  // Scroll hacia abajo hasta el inicio de la lista de lecciones
+  setTimeout(function() {
+    var listEl = document.getElementById('learnLessonList');
+    if (listEl) listEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 50);
 };
 
 window.Learn.attachEvents = function() {
