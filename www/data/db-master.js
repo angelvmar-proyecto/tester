@@ -3551,7 +3551,7 @@ const db_master = [
   {
     "e": "¿Le gustaría una bolsa para sus pertenencias?",
     "n": "Would you like a bag for your belongings?",
-    "c": "botones",
+    "c": "producto",
     "re": "Sí, por favor, una bolsa me vendría bien.",
     "rn": "Yes, please, a bag would be helpful."
   },
@@ -8710,7 +8710,7 @@ const db_master = [
   {
     "e": "¿Necesita una cuna en la habitación?",
     "n": "Do you need a crib in the room?",
-    "c": "ninera",
+    "c": "housekeeping",
     "re": "Sí, necesitamos una cuna para nuestro bebé.",
     "rn": "Yes, we need a crib for our baby."
   },
@@ -16620,7 +16620,7 @@ const db_master = [
   {
     "e": "La conexión Wi-Fi es gratis, la contraseña está en el escritorio.",
     "n": "The Wi-Fi connection is free, the password is on the desk.",
-    "c": "botones",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -16634,14 +16634,14 @@ const db_master = [
   {
     "e": "El desayuno se sirve en el restaurante de la planta baja.",
     "n": "Breakfast is served in the ground floor restaurant.",
-    "c": "botones",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "El hotel cuenta con servicio de playa, el tren pasa cada 15 min.",
     "n": "The hotel has beach service, the train passes every 15 min.",
-    "c": "botones",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
@@ -16676,35 +16676,35 @@ const db_master = [
   {
     "e": "¿Tienen algunas recomendaciones para cenar fuera del hotel?",
     "n": "Do you have any recommendations for dinner outside the hotel?",
-    "c": "botones",
+    "c": "concierge",
     "re": "Sí, el lugar de mariscos en el centro es excelente.",
     "rn": "Yes, the seafood place downtown is great."
   },
   {
     "e": "Los viernes hay una fiesta mexicana en la terraza, no se la pierdan.",
     "n": "On Fridays there is a Mexican party on the terrace, don't miss it.",
-    "c": "botones",
+    "c": "animacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "Aquí tiene el mapa del hotel y las instalaciones.",
     "n": "Here is the map of the hotel and the facilities.",
-    "c": "botones",
+    "c": "informacion",
     "re": "",
     "rn": ""
   },
   {
     "e": "¿Desea que activemos el servicio de despertador?",
     "n": "Would you like us to activate the wake-up call service?",
-    "c": "botones",
+    "c": "recepcion",
     "re": "Sí, a las 7 AM, por favor.",
     "rn": "Yes, at 7 AM, please."
   },
   {
     "e": "Puede rentar un auto con nuestro socio comercial en el lobby.",
     "n": "You can rent a car with our business partner in the lobby.",
-    "c": "botones",
+    "c": "renta_reserva",
     "re": "",
     "rn": ""
   },
@@ -16732,7 +16732,7 @@ const db_master = [
   {
     "e": "Le agradezco su preferencia y esperamos que disfrute Cancún.",
     "n": "I thank you for choosing us and hope you enjoy Cancun.",
-    "c": "botones",
+    "c": "bienvenida",
     "re": "",
     "rn": ""
   },
@@ -20337,28 +20337,28 @@ const db_master = [
   {
     "e": "¿Podría hablar más despacio, por favor?",
     "n": "Could you speak more slowly, please?",
-    "c": "auditoria_nocturna",
+    "c": "preguntas_clientes",
     "re": "Por supuesto, lo haré.",
     "rn": "Of course, I will."
   },
   {
     "e": "Lo siento, no hablo español.",
     "n": "I am sorry, I don't speak Spanish.",
-    "c": "auditoria_nocturna",
+    "c": "preguntas_clientes",
     "re": "Está bien, yo hablo inglés.",
     "rn": "That's fine, I speak English."
   },
   {
     "e": "¿Hay una caja fuerte en la habitación?",
     "n": "Is there a safe in the room?",
-    "c": "auditoria_nocturna",
+    "c": "informacion",
     "re": "Sí, está en el clóset.",
     "rn": "Yes, it is in the closet."
   },
   {
     "e": "Olvidé la combinación de la caja fuerte.",
     "n": "I forgot the safe combination.",
-    "c": "auditoria_nocturna",
+    "c": "recepcion",
     "re": "Le ayudaré a abrirla.",
     "rn": "I will help you open it."
   },
@@ -20372,7 +20372,7 @@ const db_master = [
   {
     "e": "¿Puedo obtener un check-out tardío?",
     "n": "Can I get a late check-out?",
-    "c": "auditoria_nocturna",
+    "c": "recepcion",
     "re": "Déjeme revisar la disponibilidad.",
     "rn": "Let me check availability."
   },
@@ -20386,7 +20386,7 @@ const db_master = [
   {
     "e": "¿Tienen una silla de ruedas disponible?",
     "n": "Do you have a wheelchair available?",
-    "c": "auditoria_nocturna",
+    "c": "asistencia_pmr",
     "re": "Sí, puedo llevarla al lobby.",
     "rn": "Yes, I can bring it to the lobby."
   },
